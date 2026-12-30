@@ -1,4 +1,4 @@
-# Installing Smooth Shell 0.32.3
+# Installing Smooth Shell 0.32.6
 
 This repository is source-only. Use KDE Plasma 6 (not Plasma 5). Build locally for your architecture and current Qt/KF6 ABI. Tested development builds used Plasma 6.3.4 / Qt 6.8 and Plasma 6.7.4 Wayland; the source-only candidate has not been installed on a new user's desktop.
 
@@ -18,7 +18,7 @@ The installer stages the package and 40 versioned localization catalogs in your 
 
 Enter desktop edit mode in Plasma. Choose Add Panel → Smooth Shell, or add the Smooth Shell widget manually to a panel. Adjust height, placement and autohide through the standard KDE panel settings. Keep your existing panel until the new one works.
 
-For native desktop notification banners, keep KDE's standard notification applet (`org.kde.plasma.notifications`) active. One such companion can share the Smooth panel without forcing its opaque full-width background. Adding a bell is optional, not part of the installer.
+For native KDE notification banners, keep KDE's standard notification applet (`org.kde.plasma.notifications`) active. One such companion can share the Smooth panel without forcing its opaque full-width background. Adding a bell is optional, not part of the installer.
 
 ## 3. Optional switcher
 
@@ -43,3 +43,7 @@ Back up existing panel settings and the previous package before upgrading. The s
 Use the documented local restore helper after reviewing its usage (`scripts/restore-package.sh`); the uninstall helper removes only the explicitly installed Smooth packages, not unrelated settings. Remove the applet from the panel first. To remove the optional switcher, select the previous theme in KWin Settings and remove its user-local package.
 
 Settings export/import includes appearance and selected panel preferences only, not private files, clipboard history, accounts, credentials or hardware identifiers.
+
+Optional independent Smooth notification banners are disabled by default; see [the notification guide](NOTIFICATION-BANNERS.md) for per-app permissions, native history and limitations.
+
+The full prebuilt source-inclusive release bundle is labelled Linux x86-64, glibc ≥2.39, Qt 6.8/KF6 6.13 ABI. It includes the native modules; no compiler is needed for that matching ABI. Otherwise use the core-only bundle where glibc is compatible or build locally. Verify SHA256SUMS before extracting. Checksums are not signatures.

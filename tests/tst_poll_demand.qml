@@ -20,6 +20,13 @@ TestCase {
         compare(D.controls([],false,true,false,false,"none"),"--controls")
         verify(D.media([],false,true,false))
     }
+    function test_calendarBattery() {
+        compare(D.metrics([],false,false,true,true),"--metrics-panel 16")
+        compare(D.metrics([],true,false,true,true),"--metrics-panel 16")
+        compare(D.metrics(["cpu"],true,false,true,true),"--metrics-panel 17")
+        compare(D.metrics([],false,false,false,true),"")
+        compare(D.metrics([],true,false,false,true),"")
+    }
     function test_hiddenDisabled() {
         compare(D.metrics(["cpu","gpu"],false,false,true),"")
         compare(D.controls(["pill","disk"],false,false,true,true,"volume"),"")

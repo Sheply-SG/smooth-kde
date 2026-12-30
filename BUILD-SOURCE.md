@@ -23,7 +23,7 @@ Do not install multiple versions with duplicate protected native QML modules in 
 ## Translation catalogs
 The 40 dictionaries in src/lang are byte-identical to the original Smooth v0.7.1 source archive (GPL-3.0-only with component exceptions). The generator verifies their SHA256 against upstream/dictionary-manifest.json and requires no archive or network. Original archive SHA256: 89aac5ec7767b743315957737eee30f102ce8bbfac90acae9f410b6668c585e7; upstream release URL is recorded in upstream/NOTICE.md.
 
-The public 0.32.3 catalog is independent of 0.32.2. No extracted KDE translation dataset is bundled. The 40 original dictionaries and directly authored supplements generate all app and switcher labels. The distinct domain is smooth_kde_ui_v0_32_3; previous domains are retained for rollback. scripts/install-user.sh calls the generator and installs the versioned domain. For a build-only translation test:
+The public 0.32.6 catalog is independent of 0.32.2. No extracted KDE translation dataset is bundled. The 40 original dictionaries and directly authored supplements generate all app and switcher labels. The distinct domain is smooth_kde_ui_v0_32_6; previous domains are retained for rollback. scripts/install-user.sh calls the generator and installs the versioned domain. For a build-only translation test:
 
     python3 scripts/generate_smooth_i18n.py --project "$PWD" --output build/i18n-test
     python3 tests/test_language_catalogs.py build/i18n-test

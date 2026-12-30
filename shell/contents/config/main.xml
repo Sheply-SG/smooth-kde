@@ -91,6 +91,8 @@
 <entry name="highContrast" type="Bool"><default>false</default></entry>
 <entry name="notificationAppRules" type="String"><default>{}</default></entry>
 <entry name="notificationCapsuleQuiet" type="Bool"><default>false</default></entry>
+<entry name="notificationBannerEnabled" type="Bool"><default>false</default></entry>
+<entry name="notificationBannerRules" type="String"><default>{}</default></entry>
 <entry name="aiCatalogDirectory" type="String"><default></default></entry>
 <entry name="aiCatalogApproved" type="String"><default>[]</default></entry>
 <entry name="lyricCatalogDirectory" type="String"><default></default></entry>
@@ -116,7 +118,7 @@
 <entry name="statusNetwork" type="Bool"><default>true</default></entry>
 <entry name="statusSound" type="Bool"><default>true</default></entry>
 <entry name="statusBattery" type="Bool"><default>true</default></entry>
-<entry name="statusBatteryWithWeather" type="Bool"><default>false</default></entry>
+<entry name="statusBatteryWithWeather" type="Bool"><default>true</default></entry>
 <entry name="statusMicrophone" type="Bool"><default>false</default></entry>
 <entry name="statusCamera" type="Bool"><default>false</default></entry>
 <entry name="idlePillMode" type="String"><default>current</default></entry>

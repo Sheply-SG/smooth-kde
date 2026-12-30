@@ -6,6 +6,16 @@ function batteryMode(v){return ["always","low","never"].includes(v)?v:"always"}
 function percent(v){return Number.isFinite(v)&&v>=0&&v<=100?v:null}
 function batteryTextVisible(v,m){return batteryMode(m)==="always"||batteryMode(m)==="low"&&percent(v)!==null&&v<=20}
 function percentText(v){return percent(v)===null?"—":Math.round(v)+"%"}
+// The kernel collector omits explicitly absent batteries; null means unavailable.
+function clockBattery(stats){
+    const cards=Array.isArray(stats?.batteries)?stats.batteries:[]
+    const value=percent(stats?.battery)
+    const present=cards.length>0||value!==null
+    const status=cards.map(b=>b?.status)
+    const charging=status.includes("Charging")
+    const state=charging?"Charging":status.includes("Discharging")?"Discharging":status.length>0&&status.every(s=>s==="Full")?"Full":status.includes("Not charging")?"Not charging":"Unknown"
+    return {present:present,value:value,charging:charging,status:state}
+}
 function bytes(v){return Number.isFinite(v)&&v>=0?v:null}
 function vramCard(card){const u=bytes(card?.vram_used_bytes),t=bytes(card?.vram_total_bytes);return u!==null&&t!==null&&t>0&&u<=t?{used:u,total:t,percent:u/t*100}:null}
 function gpu(stats,selected,kind){

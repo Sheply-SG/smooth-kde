@@ -26,4 +26,4 @@ belong to their respective services. Only bundled source used; no logo requests.
 
 Public candidate 0.29.1 omits provider brand contour SVGs and KDE catalog excerpts; attribution above describes the upstream/private-prototype origin, not distributed logos. Uses neutral initials and explicit EN fallback. Original start-assets/smooth.png is the 64px image from upstream smooth.ico under original license.
 
-Public 0.32.3 retains the original byte-identical dictionaries, and additional directly authored UI translations. No KDE gettext excerpts are redistributed.
+Public 0.32.6 retains the original byte-identical dictionaries, and additional directly authored UI translations. No KDE gettext excerpts are redistributed.

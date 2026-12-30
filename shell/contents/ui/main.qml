@@ -22,6 +22,7 @@ import "SettingsSearchLogic.js" as SettingsSearch
 import "ScreenTimeLogic.js" as ScreenTimeLogic
 import "NotificationRules.js" as NotificationRules
 import "NotificationDisplay.js" as NotificationDisplay
+import "NotificationBannerLogic.js" as NotificationBannerLogic
 import "CalendarReminderLogic.js" as CalendarReminderLogic
 import "SmoothLanguage.js" as SmoothLanguage
 import "CalendarWeekLogic.js" as CalendarWeek
@@ -141,12 +142,14 @@ PlasmoidItem {
  readonly property string gpuMeterTip:"GPU · "+(gpuMeter.card?gpuMeter.card+" · ":"")+(gpuMeterMode==="temperature"?i18n("Температура"):gpuMeterMode==="memory"?i18n("Видеопамять"):i18n("Нагрузка"))+" · "+gpuMeterNumber+(gpuMeterDetail?" · "+gpuMeterDetail:"")
  readonly property string diskMeterText:Meter.bytes(ctl.disk_free_gib)===null?"—":Math.round(ctl.disk_free_gib)+" "+i18n("ГБ")
  readonly property bool clockHasWeather:Plasmoid.configuration.statusWeather!==false&&weather.available
- readonly property bool clockHasBattery:Plasmoid.configuration.statusBattery!==false&&Meter.percent(stats.battery)!==null&&(!clockHasWeather||Plasmoid.configuration.statusBatteryWithWeather===true)
- readonly property string clockStatusText:[clockHasWeather?WeatherData.degrees(weather.temperature,Plasmoid.configuration.weatherUnits,true):"",clockHasBattery&&batteryPercentVisible?Meter.percentText(stats.battery):""].filter(Boolean).join(" · ")
- readonly property bool clockBatteryIcon:clockHasBattery&&!batteryPercentVisible
+ readonly property var clockBatteryData:Meter.clockBattery(stats)
+ readonly property bool calendarHasBattery:Plasmoid.configuration.statusBattery!==false&&clockBatteryData.present
+ readonly property bool clockHasBattery:calendarHasBattery&&(!clockHasWeather||Plasmoid.configuration.statusBatteryWithWeather!==false)
+ readonly property string clockStatusText:clockHasWeather?WeatherData.degrees(weather.temperature,Plasmoid.configuration.weatherUnits,true):""
+ readonly property string clockBatteryTip:i18n("Батарея")+" · "+Meter.percentText(clockBatteryData.value)+" · "+metricBatteryStatus(clockBatteryData.status)
  readonly property bool clockMicActive:Plasmoid.configuration.statusMicrophone===true&&Plasmoid.configuration.privacyIndicators&&privacyStatus.microphone==="active"
  readonly property bool clockCamActive:Plasmoid.configuration.statusCamera===true&&Plasmoid.configuration.privacyIndicators&&privacyStatus.camera==="active"
- readonly property int clockStatusExtra:(clockMicActive?26:0)+(clockCamActive?26:0)+(clockHasWeather&&clockHasBattery?42:0)
+ readonly property int clockStatusExtra:(clockMicActive?26:0)+(clockCamActive?26:0)
  readonly property bool statusClock:Plasmoid.configuration.statusClock!==false
  function gpuMeterChoices(){const rows=[{key:"",label:i18n("По умолчанию")}];if(Array.isArray(stats.gpus))for(const g of stats.gpus){if(typeof g.id==="string")rows.push({key:g.id,label:(g.model||g.id)})}if(gpuMeterDevice&&!rows.some(v=>v.key===gpuMeterDevice))rows.push({key:gpuMeterDevice,label:gpuMeterDevice+" · "+i18n("Недоступно")});return rows}
  readonly property bool clockWide:statusClock&&(clockMode!=="24"||Plasmoid.configuration.clockSeconds||(!Plasmoid.configuration.clockDateBelow&&clockDateMode!=="off")||clockDateMode==="full")
@@ -356,7 +359,7 @@ PlasmoidItem {
  readonly property real alphaGlass:Math.min(.95,Math.max(.2,Plasmoid.configuration.glassOpacity/100))
  readonly property bool powerSaving:Plasmoid.configuration.respectPowerSaver&&ctl?.power==="power-saver"
  // Poll only features with an on-screen consumer. Full settings remains unchanged.
- readonly property string metricDemand:PollDemand.metrics(islandOrder,visible,flyoutOpen&&page===2,Plasmoid.configuration.statusBattery!==false)
+ readonly property string metricDemand:PollDemand.metrics(islandOrder,visible,flyoutOpen&&page===2,Plasmoid.configuration.statusBattery!==false,flyoutOpen&&page===1)
  readonly property string controlsDemand:PollDemand.controls(islandOrder,visible,flyoutOpen&&page===2,Plasmoid.configuration.statusSound!==false,Plasmoid.configuration.respectPowerSaver===true,barWheelMode)
  readonly property bool mediaDemand:PollDemand.media(islandOrder,visible,flyoutOpen&&page===1&&!clockCalendarOnly,Plasmoid.configuration.lyricCatalogAuto===true&&lyricCatalogDirectory.length>0)
  property int metricPollEpoch:0
@@ -438,8 +441,10 @@ PlasmoidItem {
  readonly property string notificationFullscreenState:fullscreenNotificationProbe.item?.stateValue??"unknown"
  readonly property bool notificationFullscreenSuppressed:Plasmoid.configuration.notificationSuppressFullscreen===true&&notificationFullscreenState==="fullscreen"
  readonly property bool notificationEventActive:NotificationDisplay.active(Plasmoid.configuration.notifyPill,Plasmoid.configuration.notificationCapsuleQuiet,notificationFullscreenSuppressed?"fullscreen":"clear",notificationUntil,now.getTime())
- readonly property bool notificationCardActive:NotificationDisplay.cornerVisible(notificationPlacement,flyoutOpen,notificationEventActive)
- readonly property bool notificationPillActive:notificationEventActive&&!notificationCardActive
+ readonly property bool customBannerActive:notificationBanner.item?.showing===true
+ onCustomBannerActiveChanged:if(customBannerActive)dismissNotification()
+ readonly property bool notificationCardActive:!customBannerActive&&NotificationDisplay.cornerVisible(notificationPlacement,flyoutOpen,notificationEventActive)
+ readonly property bool notificationPillActive:notificationEventActive&&!notificationCardActive&&!customBannerActive
  readonly property bool notificationCanMute:Plasmoid.configuration.notifyPillApp&&!!notificationApp&&NotificationRules.safeKey(notificationAppKey)
  function dismissNotification(generation){
    if(generation!==undefined&&generation!==notificationGeneration)return false
@@ -463,13 +468,27 @@ PlasmoidItem {
    openNotificationHistory();return false
  }
  function acceptNotification(n,app,icon,critical,key,target){
-   if(notificationFullscreenSuppressed||Plasmoid.configuration.notificationCapsuleQuiet||!Plasmoid.configuration.notifyPill)return
+   if(customBannerActive||notificationFullscreenSuppressed||Plasmoid.configuration.notificationCapsuleQuiet||!Plasmoid.configuration.notifyPill)return
    notificationGeneration++;notificationTarget=Plasmoid.configuration.notifyPillApp&&n===1&&!!app?(target??null):null;notificationCount=n;notificationApp=app;notificationIcon=icon;notificationCritical=critical
    notificationAppKey=Plasmoid.configuration.notifyPillApp&&NotificationRules.safeKey(key)?key:""
    notificationUntil=Date.now()+1000*NotificationDisplay.seconds(Plasmoid.configuration.notifyPillSeconds)
  }
  onNotificationEventActiveChanged:if(!notificationEventActive&&notificationUntil>0&&(!Plasmoid.configuration.notifyPill||notificationUntil<=now.getTime()))dismissNotification()
  onNotificationFullscreenSuppressedChanged:if(notificationFullscreenSuppressed)dismissNotification()
+ Loader{
+   id:notificationBanner
+   active:Plasmoid.configuration.notificationBannerEnabled===true
+   source:"NotificationBannerController.qml"
+   onLoaded:{
+     item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.bannerRules=Qt.binding(()=>Plasmoid.configuration.notificationBannerRules)
+     item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet);item.animated=Qt.binding(()=>root.animated)
+     item.durationSeconds=Qt.binding(()=>Plasmoid.configuration.notifyPillSeconds)
+     item.placement=Qt.binding(()=>root.notificationPlacement==="pill"?"top-right":root.notificationPlacement)
+     item.screenGeometry=Qt.binding(()=>root.screenGeometry)
+     item.availableArea=Qt.binding(()=>{const a=root.availableScreenRect,g=root.screenGeometry;return a.width>=240&&a.height>=240?Qt.rect(g.x+a.x,g.y+a.y,a.width,a.height):root.popupScreenRect})
+     item.openHistory.connect(()=>root.openNotificationHistory())
+   }
+ }
  Loader{id:fullscreenNotificationProbe;active:Plasmoid.configuration.notifyPill&&Plasmoid.configuration.notificationSuppressFullscreen;source:"NotificationFullscreen.qml";onLoaded:item.ownScreen=Qt.binding(()=>root.screenGeometry)}
  Loader{id:notificationBadgeLoader;active:Plasmoid.configuration.notifyPill;source:"NotificationBadge.qml";onLoaded:{item.includeMetadata=Qt.binding(()=>Plasmoid.configuration.notifyPillApp);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet||root.notificationFullscreenSuppressed);item.suppress.connect(()=>root.dismissNotification());item.increase.connect((n,app,icon,critical,key,target)=>root.acceptNotification(n,app,icon,critical,key,target))}}
  property bool hotkeysEnabled:Plasmoid.configuration.originalHotkeys
@@ -1220,7 +1239,7 @@ PlasmoidItem {
          property real widthWanted:widget.item?Math.max(44,widget.item.Layout.preferredWidth):90
          Behavior on widthWanted{enabled:tile.modelData==="dock"&&root.animated&&!root.calmMotion&&!root.islandEditing;NumberAnimation{duration:Math.round(190*root.motionScale);easing.type:Easing.OutCubic}}
          readonly property real groupDesired:widthWanted
-         readonly property real groupMinimum:Math.min(widthWanted,modelData==="dock"?DockMetrics.minimumIsland(kdeTaskModel.count,Math.max(1,islandsRow.height),root.dockTrashEnabled):modelData==="tray"?(widget.item?.Layout.minimumWidth??44):44)
+         readonly property real groupMinimum:Math.min(widthWanted,modelData==="dock"?DockMetrics.minimumIsland(kdeTaskModel.count,Math.max(1,islandsRow.height),root.dockTrashEnabled):(modelData==="tray"||(modelData==="clock"&&root.clockHasBattery))?(widget.item?.Layout.minimumWidth??44):44)
          readonly property real plannedWidth:root.groupedPlacement?((isSpacer?bar.horizontalPlan.gaps[modelData]:bar.horizontalPlan.widths[modelData])??0):widthWanted
          visible:!root.groupedPlacement||isSpacer||plannedWidth>0
          Layout.preferredWidth:plannedWidth
@@ -1273,21 +1292,26 @@ PlasmoidItem {
        MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onClicked:root.openPage(2)}
      }}
    Component{id:islandclock;Glass {
-       id:clock;readonly property bool expanded:width>=colors.unit(100);readonly property bool showDate:root.statusClock&&root.clockDateMode!=="off"&&Plasmoid.configuration.clockDateBelow&&width>=colors.unit(65)&&height>=colors.line(15)+colors.line(10)+4;readonly property bool inlineDate:root.statusClock&&root.clockDateMode!=="off"&&!Plasmoid.configuration.clockDateBelow&&width>=colors.unit(115);Layout.preferredWidth:(bar.width<colors.unit(850)?colors.unit(120):colors.unit(165))+(root.clockWide?colors.unit(55):0)+colors.unit(root.clockStatusExtra);Layout.minimumWidth:100;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:clockMouse.containsMouse
+       id:clock;readonly property bool expanded:width>=colors.unit(100);readonly property bool showDate:root.statusClock&&root.clockDateMode!=="off"&&Plasmoid.configuration.clockDateBelow&&width>=colors.unit(65)&&height>=colors.line(15)+colors.line(10)+4;readonly property bool inlineDate:root.statusClock&&root.clockDateMode!=="off"&&!Plasmoid.configuration.clockDateBelow&&width>=colors.unit(115);readonly property real batteryReserve:root.clockHasBattery?clockBatteryBadge.implicitWidth+colors.unit(8):0
+       readonly property real optionalReserve:colors.unit(22)+batteryReserve+colors.unit(root.clockWide?112:64)
+       readonly property real weatherReserve:clockWeather.text?clockWeather.implicitWidth+colors.unit(8):0
+       readonly property real privacyReserve:colors.unit(root.clockStatusExtra)
+       readonly property bool spareStatusRoom:!root.clockHasBattery||clock.width>=clock.optionalReserve+clock.weatherReserve+clock.privacyReserve+colors.unit(50)
+       Layout.preferredWidth:(bar.width<colors.unit(850)?colors.unit(120):colors.unit(165))+(root.clockWide?colors.unit(55):0)+colors.unit(root.clockStatusExtra)+batteryReserve;Layout.minimumWidth:root.clockHasBattery?Math.min(Layout.preferredWidth,colors.unit(88)+batteryReserve):100;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:clockMouse.containsMouse
        RowLayout{anchors.fill:parent;anchors.leftMargin:clock.expanded?colors.unit(11):4;anchors.rightMargin:clock.expanded?colors.unit(11):4;spacing:clock.expanded?colors.unit(8):2
-         SystemGlyph{source:"network-wireless";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:Plasmoid.configuration.statusNetwork!==false&&(!root.clockWide||clock.width>=colors.unit(215))&&bar.width>=colors.unit(850)&&clock.expanded&&clock.width>=colors.unit(145)}
-         SystemGlyph{source:root.ctl.muted?"audio-volume-muted":"audio-volume-medium";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:Plasmoid.configuration.statusSound!==false&&(!root.clockWide||clock.width>=colors.unit(215))&&bar.width>=colors.unit(850)&&clock.expanded&&clock.width>=colors.unit(145)}
-         Text{font.family:colors.fontFamily;text:root.clockStatusText;color:colors.muted;font.pixelSize:colors.panelPx(11,clock.height,1,6);visible:(!root.clockWide||clock.width>=colors.unit(245))&&!!text&&clock.expanded&&clock.width>=colors.unit(115)}
-         SystemGlyph{source:"battery";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:root.clockBatteryIcon&&clock.expanded&&(!root.clockWide||clock.width>=colors.unit(245))&&clock.width>=colors.unit(115)}
-         SystemGlyph{source:"audio-input-microphone";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:root.clockMicActive&&clock.width>=colors.unit(root.clockWide?240:185)}
-         SystemGlyph{source:"camera-web";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:root.clockCamActive&&clock.width>=colors.unit((root.clockWide?240:185)+(root.clockMicActive?25:0))}
+         SystemGlyph{source:"network-wireless";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:Plasmoid.configuration.statusNetwork!==false&&(!root.clockWide||clock.width>=colors.unit(215))&&bar.width>=colors.unit(850)&&clock.expanded&&clock.width>=colors.unit(145)&&clock.spareStatusRoom}
+         SystemGlyph{source:root.ctl.muted?"audio-volume-muted":"audio-volume-medium";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:Plasmoid.configuration.statusSound!==false&&(!root.clockWide||clock.width>=colors.unit(215))&&bar.width>=colors.unit(850)&&clock.expanded&&clock.width>=colors.unit(145)&&clock.spareStatusRoom}
+         Text{id:clockWeather; font.family:colors.fontFamily;text:root.clockStatusText;color:colors.muted;font.pixelSize:colors.panelPx(11,clock.height,1,6);visible:!!text&&clock.expanded&&clock.width>=colors.unit(115)&&(root.clockHasBattery?clock.width>=clock.optionalReserve+clock.weatherReserve+clock.privacyReserve:(!root.clockWide||clock.width>=colors.unit(245)))}
+         ClockBattery{id:clockBatteryBadge; batteryData:root.clockBatteryData;shown:root.clockHasBattery&&clock.width>=clockBatteryBadge.implicitWidth+colors.unit(38);showPercent:root.batteryPercentVisible;ink:colors.fg;typeface:colors.fontFamily;pixelSize:colors.panelPx(11,clock.height,1,6);description:root.clockBatteryTip;Layout.alignment:Qt.AlignVCenter}
+         SystemGlyph{source:"audio-input-microphone";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:root.clockMicActive&&clock.width>=colors.unit(root.clockWide?240:185)+clock.batteryReserve}
+         SystemGlyph{source:"camera-web";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17;visible:root.clockCamActive&&clock.width>=colors.unit((root.clockWide?240:185)+(root.clockMicActive?25:0))+clock.batteryReserve}
          ColumnLayout{spacing:0;Layout.fillWidth:true;Layout.minimumWidth:0
            Text{font.family:colors.fontFamily;text:(root.statusClock?root.clockTimeText:root.clockDateMode!=="off"?root.clockDateText:"")+(clock.inlineDate?" · "+root.clockDateText:"");color:colors.fg;font.pixelSize:colors.panelPx(15,clock.height,clock.showDate?2:1,4);font.bold:true;visible:!!text;Layout.fillWidth:true;Layout.minimumWidth:0;horizontalAlignment:Text.AlignHCenter;fontSizeMode:Text.HorizontalFit;minimumPixelSize:8}
            SystemGlyph{visible:!root.statusClock&&root.clockDateMode==="off";source:"view-calendar";ink:colors.fg;Layout.alignment:Qt.AlignHCenter;Layout.preferredWidth:17;Layout.preferredHeight:17}
            Text{font.family:colors.fontFamily;visible:clock.showDate;text:root.clockDateText;color:colors.muted;font.pixelSize:colors.panelPx(10,clock.height,2,4);Layout.fillWidth:true;Layout.minimumWidth:0;horizontalAlignment:Text.AlignHCenter;fontSizeMode:Text.HorizontalFit;minimumPixelSize:8}
          }
        }
-       MouseArea{id:clockMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Часы и календарь")+" · "+root.clockTimeText+" · "+root.clockFullDate;onClicked:root.openClock()}
+       MouseArea{id:clockMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Часы и календарь")+" · "+root.clockTimeText+" · "+root.clockFullDate+(root.calendarHasBattery?" · "+root.clockBatteryTip:"");onClicked:root.openClock()}
      }}
    Component{id:islandpill;Glass {
        id:dynamic;Component.onCompleted:root.startPillAnchor=dynamic;Component.onDestruction:if(root.startPillAnchor===dynamic)root.startPillAnchor=null;readonly property bool showTitle:!root.idlePillDot&&width>=colors.unit(84);readonly property bool showDetail:showTitle&&height>=colors.line(13)+colors.line(10)+4;Layout.preferredWidth:root.idlePillDot?44:(bar.width<colors.unit(850)?145:220);Layout.minimumWidth:root.idlePillDot?44:120;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:dynMouse.containsMouse||mediaPill.hovered
@@ -1384,8 +1408,8 @@ PlasmoidItem {
          id:vCell;required property string modelData;readonly property Item glassItem:vWidget.item
          readonly property bool isSpacer:modelData.startsWith("@")
          Layout.fillWidth:true
-         readonly property real groupDesired:modelData==="dock"?Math.min(Math.max(110+DockMetrics.trashReserve(root.dockTrashEnabled),bar.height*.60),Math.max(110+DockMetrics.trashReserve(root.dockTrashEnabled),76+DockMetrics.trashReserve(root.dockTrashEnabled)+kdeTaskModel.count*(DockMetrics.preferredCell(bar.width-6)+1))):modelData==="btbattery"?Math.max(42,root.btRingsVisible.length*(Math.min(colors.unit(27),Math.max(16,bar.width-12))+colors.unit(4))+8):42
-         readonly property real groupMinimum:modelData==="dock"?110+DockMetrics.trashReserve(root.dockTrashEnabled):30
+         readonly property real groupDesired:modelData==="dock"?Math.min(Math.max(110+DockMetrics.trashReserve(root.dockTrashEnabled),bar.height*.60),Math.max(110+DockMetrics.trashReserve(root.dockTrashEnabled),76+DockMetrics.trashReserve(root.dockTrashEnabled)+kdeTaskModel.count*(DockMetrics.preferredCell(bar.width-6)+1))):modelData==="btbattery"?Math.max(42,root.btRingsVisible.length*(Math.min(colors.unit(27),Math.max(16,bar.width-12))+colors.unit(4))+8):modelData==="clock"&&root.clockHasBattery?Math.max(60,colors.unit(68)):42
+         readonly property real groupMinimum:modelData==="dock"?110+DockMetrics.trashReserve(root.dockTrashEnabled):modelData==="clock"&&root.clockHasBattery?Math.max(50,colors.unit(55)):30
          readonly property real plannedHeight:root.groupedPlacement?((isSpacer?bar.verticalPlan.gaps[modelData]:bar.verticalPlan.widths[modelData])??0):groupDesired
          visible:!root.groupedPlacement||isSpacer||plannedHeight>0
          Layout.preferredHeight:plannedHeight
@@ -1412,6 +1436,7 @@ PlasmoidItem {
              SystemGlyph{anchors.horizontalCenter:parent.horizontalCenter;width:18;height:18;visible:(k!=="clock"||!metric)&&!(k==="pill"&&root.idlePillDot);ink:colors.fg;useVector:!(k==="pill"&&root.notificationPillActive&&Plasmoid.configuration.notifyPillApp);fallbackMask:["disk","diskio","network"].includes(k);source:({ai:"applications-science",cpu:"cpu",ram:"media-memory",clock:"clock",pill:root.pillIcon,disk:"drive-harddisk",gpu:"video-display",battery:"battery",network:"network-wireless",weather:"weather-clear",wallpaper:"preferences-desktop-wallpaper",github:"vcs-normal",screentime:"chronometer",diskio:"drive-harddisk",desktops:"virtual-desktops",tray:"system-tray",showDesktop:"user-desktop",layout:"input-keyboard"})[k]||"configure"}
              Rectangle{anchors.horizontalCenter:parent.horizontalCenter;visible:k==="pill"&&root.idlePillDot;width:9;height:9;radius:width/2;color:root.accent}
              Text{font.family:colors.fontFamily;anchors.horizontalCenter:parent.horizontalCenter;width:Math.max(1,parent.parent.width-4);horizontalAlignment:Text.AlignHCenter;fontSizeMode:Text.HorizontalFit;minimumPixelSize:8;text:metric;color:colors.fg;font.pixelSize:colors.px(10);visible:!!text}
+             ClockBattery{id:verticalBattery;anchors.horizontalCenter:parent.horizontalCenter;batteryData:root.clockBatteryData;shown:k==="clock"&&root.clockHasBattery&&verticalIconShell.height>=colors.unit(48)&&verticalIconShell.width>=verticalBattery.implicitWidth+4;showPercent:root.batteryPercentVisible;vertical:true;ink:colors.fg;typeface:colors.fontFamily;pixelSize:colors.px(9);description:root.clockBatteryTip}
            }
            Loader{active:specialMeter&&k!=="network";visible:active;anchors.fill:parent;anchors.margins:2;sourceComponent:PanelMeter{form:root.panelMeterMode;label:k.toUpperCase();percent:k==="cpu"?Meter.percent(root.stats.cpu):k==="ram"?Meter.percent(root.stats.ram):k==="gpu"?root.gpuMeter.value:Meter.percent(root.ctl.disk);numberText:metric;ringAllowed:k!=="gpu"||root.gpuMeterMode!=="temperature";accent:k==="gpu"?"#ffacbf":k==="ram"?"#75c4d2":root.accent}}
            Loader{active:specialMeter&&k==="network";visible:active;anchors.fill:parent;anchors.margins:2;sourceComponent:NetworkRates{glyphEnabled:false;receive:Meter.compactRate(root.selectedNetworkStats.rx_bytes_sec);transmit:Meter.compactRate(root.selectedNetworkStats.tx_bytes_sec)}}
@@ -1427,7 +1452,7 @@ PlasmoidItem {
              interactionEnabled:!root.islandEditing;flyoutOpen:root.flyoutOpen;ink:colors.fg;muted:colors.muted;background:colors.surface;border:colors.border
              onAnnotateRequested:url=>root.openScreenshot(url)
            }
-           MouseArea{id:verticalIslandMouse;visible:!verticalShot.visible;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:k==="gpu"?root.gpuMeterTip:k==="network"?i18n("Сеть")+" · ↓ "+root.speed(root.selectedNetworkStats.rx_bytes_sec)+" ↑ "+root.speed(root.selectedNetworkStats.tx_bytes_sec):k==="clock"?root.clockTimeText+" · "+root.clockFullDate:k==="pill"?(root.pillTitle+" · "+(root.mediaPillActive?verticalMedia.fullDetail:root.pillDetail)):(root.islandCatalog.find(x=>x.key===k)?.label??k);onClicked:{if(k==="clock")root.openClock();else if(k==="showDesktop")root.perform("show-desktop");else if(k==="wallpaper")root.openWallpaperGallery();else if(k==="ai"||k==="github")root.openPage(3);else if(k==="pill"&&root.notificationPillActive)root.clickNotification(root.notificationGeneration,verticalIslandMouse.Window.window);else if(k==="clock"||k==="pill"||k==="weather"||k==="desktops"||k==="screentime")root.openPage(1);else{if(k==="tray")root.trayConfigOpen=true;if(k==="layout")root.extraConfigOpen=true;root.openPage(2)}}}
+           MouseArea{id:verticalIslandMouse;visible:!verticalShot.visible;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:k==="gpu"?root.gpuMeterTip:k==="network"?i18n("Сеть")+" · ↓ "+root.speed(root.selectedNetworkStats.rx_bytes_sec)+" ↑ "+root.speed(root.selectedNetworkStats.tx_bytes_sec):k==="clock"?root.clockTimeText+" · "+root.clockFullDate+(root.calendarHasBattery?" · "+root.clockBatteryTip:""):k==="pill"?(root.pillTitle+" · "+(root.mediaPillActive?verticalMedia.fullDetail:root.pillDetail)):(root.islandCatalog.find(x=>x.key===k)?.label??k);onClicked:{if(k==="clock")root.openClock();else if(k==="showDesktop")root.perform("show-desktop");else if(k==="wallpaper")root.openWallpaperGallery();else if(k==="ai"||k==="github")root.openPage(3);else if(k==="pill"&&root.notificationPillActive)root.clickNotification(root.notificationGeneration,verticalIslandMouse.Window.window);else if(k==="clock"||k==="pill"||k==="weather"||k==="desktops"||k==="screentime")root.openPage(1);else{if(k==="tray")root.trayConfigOpen=true;if(k==="layout")root.extraConfigOpen=true;root.openPage(2)}}}
          }}
          Component{id:verticalDock;Glass{shapeBaseRadius:14;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
            ColumnLayout{anchors.fill:parent;anchors.margins:2;spacing:3
@@ -1512,7 +1537,10 @@ PlasmoidItem {
      RowLayout{Layout.minimumWidth:0;
        Layout.fillWidth:true;visible:root.page!==0
        Text{font.family:colors.fontFamily;text:root.page===1?(root.clockCalendarOnly?i18n("Календарь"):root.idleGreeting):root.page===2?i18n("Быстрые настройки"):root.page===3?i18n("Лимиты ИИ"):root.page===5?i18n("Диспетчер задач"):i18n("Буфер");color:colors.fg;font.pixelSize:colors.px(22);font.bold:colors.headingBold;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere}
-       Text{font.family:colors.fontFamily;text:root.clockTimeText;color:colors.muted;font.pixelSize:colors.px(15)}
+       ColumnLayout{spacing:2;Layout.alignment:Qt.AlignRight|Qt.AlignVCenter
+         Text{font.family:colors.fontFamily;text:root.clockTimeText;color:colors.muted;font.pixelSize:colors.px(15);Layout.alignment:Qt.AlignRight}
+         ClockBattery{batteryData:root.clockBatteryData;shown:root.page===1&&root.calendarHasBattery;showPercent:root.batteryPercentVisible;ink:colors.fg;typeface:colors.fontFamily;pixelSize:colors.px(11);description:root.clockBatteryTip;Layout.alignment:Qt.AlignRight}
+       }
      }
      GridLayout{Layout.minimumWidth:0;
        Layout.fillWidth:true;visible:root.page!==0&&!root.clockCalendarOnly;columns:flyout.width<colors.unit(490)?3:5;columnSpacing:5;rowSpacing:5
@@ -1773,7 +1801,7 @@ PlasmoidItem {
           }
           NotificationCurrentCard{Layout.minimumWidth:0;Layout.fillWidth:true;visible:root.notificationOpen&&root.notificationEventActive&&!root.notificationCardActive;showOpen:false
             eventGeneration:root.notificationGeneration;applicationName:root.notificationApp;iconName:root.notificationIcon;count:root.notificationCount;canMute:root.notificationCanMute;critical:root.notificationCritical;canOpenNative:root.notificationCanOpenNative;onOpenNative:(g,w)=>root.clickNotification(g,w);onDismiss:g=>root.dismissNotification(g);onMute:g=>root.muteNotification(g)}
-          Loader{Layout.minimumWidth:0;Layout.fillWidth:true;active:root.notificationOpen&&root.flyoutOpen&&root.page===1;source:"NotificationPane.qml";onLoaded:{item.codesEnabled=Qt.binding(()=>Plasmoid.configuration.notificationCodes);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet);item.rulesEdited.connect(v=>Plasmoid.configuration.notificationAppRules=v);item.quietEdited.connect(v=>Plasmoid.configuration.notificationCapsuleQuiet=v);item.nativeSettings.connect(()=>root.request("--quick-native notifications"));item.copied.connect(()=>root.message=i18n("Код скопирован"))}}
+          Loader{Layout.minimumWidth:0;Layout.fillWidth:true;active:root.notificationOpen&&root.flyoutOpen&&root.page===1;source:"NotificationPane.qml";onLoaded:{item.codesEnabled=Qt.binding(()=>Plasmoid.configuration.notificationCodes);item.bannerEnabled=Qt.binding(()=>Plasmoid.configuration.notificationBannerEnabled);item.bannerRules=Qt.binding(()=>Plasmoid.configuration.notificationBannerRules);item.bannerRulesEdited.connect(v=>Plasmoid.configuration.notificationBannerRules=v);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet);item.rulesEdited.connect(v=>Plasmoid.configuration.notificationAppRules=v);item.quietEdited.connect(v=>Plasmoid.configuration.notificationCapsuleQuiet=v);item.nativeSettings.connect(()=>root.request("--quick-native notifications"));item.copied.connect(()=>root.message=i18n("Код скопирован"))}}
           Text{font.family:colors.fontFamily;text:i18n("Задачи");color:colors.fg;font.bold:true}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true;GlassField{id:todoField;Layout.fillWidth:true;placeholderText:i18n("Новая задача…");onAccepted:{root.addTodo(text);text=""}} GlassButton{text:"+";onClicked:{root.addTodo(todoField.text);todoField.text=""}}}
            Repeater{model:root.todos;RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
@@ -1985,12 +2013,22 @@ PlasmoidItem {
            }
            Loader{Layout.minimumWidth:0;Layout.fillWidth:true;Layout.preferredHeight:active?280:0;active:root.trayConfigOpen&&root.flyoutOpen&&root.page===2;visible:active;source:"TrayPanel.qml";onLoaded:{item.compact=false;item.accent=Qt.binding(()=>root.accent);item.preferences=Qt.binding(()=>Plasmoid.configuration.trayPrefs);item.preferencesEdited.connect(v=>Plasmoid.configuration.trayPrefs=v)}}
            NotificationRulesPane{id:settingsNotifications;Layout.fillWidth:true;appRules:Plasmoid.configuration.notificationAppRules;quiet:Plasmoid.configuration.notificationCapsuleQuiet;onRulesEdited:v=>Plasmoid.configuration.notificationAppRules=v;onQuietEdited:v=>Plasmoid.configuration.notificationCapsuleQuiet=v;onNativeSettings:root.request("--quick-native notifications")}
+           SmoothCheckBox{text:i18n("Показывать отдельные баннеры Smooth");checked:Plasmoid.configuration.notificationBannerEnabled;onToggled:Plasmoid.configuration.notificationBannerEnabled=checked}
+           Text{visible:Plasmoid.configuration.notificationBannerEnabled;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;font.pixelSize:colors.px(11);color:colors.muted;text:i18n("Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.")}
+           Text{visible:Plasmoid.configuration.notificationBannerEnabled;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;font.pixelSize:colors.px(11);color:colors.muted;text:i18n("Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.")}
+           Text{visible:Plasmoid.configuration.notificationBannerEnabled&&notificationBanner.item?.guardState!=="ready";Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;font.pixelSize:colors.px(11);color:colors.muted;text:i18n("Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.")}
+           Repeater{model:Plasmoid.configuration.notificationBannerEnabled?Object.keys(NotificationBannerLogic.clean(Plasmoid.configuration.notificationBannerRules)):[]
+             RowLayout{required property string modelData;Layout.fillWidth:true
+               Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;textFormat:Text.PlainText;font.family:colors.fontFamily;color:colors.fg;text:modelData.split(":")[1]}
+               GlassButton{text:i18n("Сбросить");onClicked:Plasmoid.configuration.notificationBannerRules=NotificationBannerLogic.edit(Plasmoid.configuration.notificationBannerRules,modelData,"off")}
+             }
+           }
            SmoothCheckBox{text:i18n("Капсула: количество новых уведомлений");checked:Plasmoid.configuration.notifyPill;onToggled:Plasmoid.configuration.notifyPill=checked}
            SmoothCheckBox{visible:Plasmoid.configuration.notifyPill;text:i18n("Показывать название приложения в капсуле");checked:Plasmoid.configuration.notifyPillApp;onToggled:Plasmoid.configuration.notifyPillApp=checked}
-           RowLayout{Layout.minimumWidth:0;visible:Plasmoid.configuration.notifyPill;Layout.fillWidth:true;Text{Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;text:i18n("Время показа уведомления (сек.)");color:colors.fg;Layout.fillWidth:true} GlassSpin{from:4;to:60;value:NotificationDisplay.seconds(Plasmoid.configuration.notifyPillSeconds);onValueModified:Plasmoid.configuration.notifyPillSeconds=value}}
-           Text{visible:Plasmoid.configuration.notifyPill;Layout.minimumWidth:0;Layout.fillWidth:true;font.family:colors.fontFamily;text:i18n("Где показывать новые уведомления");wrapMode:Text.WordWrap;color:colors.fg}
-           SmoothComboBox{visible:Plasmoid.configuration.notifyPill;Layout.fillWidth:true;model:[i18n("Капсула"),i18n("Сверху слева"),i18n("Сверху справа"),i18n("Снизу слева"),i18n("Снизу справа")];syncIndex:["pill","top-left","top-right","bottom-left","bottom-right"].indexOf(root.notificationPlacement);onActivated:i=>Plasmoid.configuration.notifyPillPosition=["pill","top-left","top-right","bottom-left","bottom-right"][i]}
-           Text{visible:Plasmoid.configuration.notifyPill;Layout.minimumWidth:0;Layout.fillWidth:true;text:i18n("Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
+           RowLayout{Layout.minimumWidth:0;visible:Plasmoid.configuration.notifyPill||Plasmoid.configuration.notificationBannerEnabled;Layout.fillWidth:true;Text{Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;text:i18n("Время показа уведомления (сек.)");color:colors.fg;Layout.fillWidth:true} GlassSpin{from:4;to:60;value:NotificationDisplay.seconds(Plasmoid.configuration.notifyPillSeconds);onValueModified:Plasmoid.configuration.notifyPillSeconds=value}}
+           Text{visible:Plasmoid.configuration.notifyPill||Plasmoid.configuration.notificationBannerEnabled;Layout.minimumWidth:0;Layout.fillWidth:true;font.family:colors.fontFamily;text:i18n("Где показывать новые уведомления");wrapMode:Text.WordWrap;color:colors.fg}
+           SmoothComboBox{visible:Plasmoid.configuration.notifyPill||Plasmoid.configuration.notificationBannerEnabled;Layout.fillWidth:true;model:[i18n("Капсула"),i18n("Сверху слева"),i18n("Сверху справа"),i18n("Снизу слева"),i18n("Снизу справа")];syncIndex:["pill","top-left","top-right","bottom-left","bottom-right"].indexOf(root.notificationPlacement);onActivated:i=>Plasmoid.configuration.notifyPillPosition=["pill","top-left","top-right","bottom-left","bottom-right"][i]}
+           Text{visible:Plasmoid.configuration.notifyPill&&!Plasmoid.configuration.notificationBannerEnabled;Layout.minimumWidth:0;Layout.fillWidth:true;text:i18n("Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
            SmoothCheckBox{visible:Plasmoid.configuration.notifyPill;text:i18n("Скрывать уведомления Smooth поверх полноэкранного окна");checked:Plasmoid.configuration.notificationSuppressFullscreen;onToggled:Plasmoid.configuration.notificationSuppressFullscreen=checked}
            Text{visible:Plasmoid.configuration.notifyPill&&Plasmoid.configuration.notificationSuppressFullscreen&&root.notificationFullscreenState==="unknown";Layout.minimumWidth:0;Layout.fillWidth:true;text:i18n("Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
 

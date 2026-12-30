@@ -7,7 +7,7 @@
     "Description[ru]": "Стеклянные островки системы и музыки с локальным ядром Rust",
     "Category": "System Information",
     "Icon": "utilities-system-monitor",
-    "Version": "0.32.3",
+    "Version": "0.32.6",
     "License": "GPL-3.0-only",
     "EnabledByDefault": true
   },

@@ -2,15 +2,15 @@
 .pragma library
 
 // Visible meter demand only; the settings pane always gets the full legacy schema.
-function metrics(islands,visible,settingsOpen,clockBattery) {
+function metrics(islands,visible,settingsOpen,clockBattery,calendarOpen) {
     if(settingsOpen)return "--metrics"
-    if(!visible)return ""
+    if(!visible)return clockBattery&&calendarOpen?"--metrics-panel 16":""
     let mask=0
     if(islands.includes("cpu"))mask|=1
     if(islands.includes("ram"))mask|=2
     if(islands.includes("network"))mask|=4
     if(islands.includes("diskio"))mask|=8
-    if(islands.includes("battery")||(islands.includes("clock")&&clockBattery))mask|=16
+    if(islands.includes("battery")||(clockBattery&&(islands.includes("clock")||calendarOpen)))mask|=16
     if(islands.includes("gpu"))mask|=32
     return mask?"--metrics-panel "+mask:""
 }

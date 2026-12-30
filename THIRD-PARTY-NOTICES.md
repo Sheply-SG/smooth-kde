@@ -28,7 +28,7 @@ NotoSansKR-Static-OFL.txt 6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9c
 NotoSansKR-OFL.txt 1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9
 
 ## Translation provenance
-The public source release removes 71 imported KDE mapping keys and all 1,970 translated values lacking complete source-domain attribution. The original 40 Smooth v0.7.1 dictionaries remain byte-identical and are SHA256-verified. Independently authored direct replacements are provided for all 1,970 previously missing values, alongside the prior direct supplements. The public domain smooth_kde_ui_v0_32_3 is distinct from the private 0.32.2 test build. Catalog completeness is not certification of native-speaker review.
+The public source release removes 71 imported KDE mapping keys and all 1,970 translated values lacking complete source-domain attribution. The original 40 Smooth v0.7.1 dictionaries remain byte-identical and are SHA256-verified. Independently authored direct replacements are provided for all 1,970 previously missing values, alongside the prior direct supplements. The public domain smooth_kde_ui_v0_32_6 is distinct from the private 0.32.2 test build. Catalog completeness is not certification of native-speaker review.
 
 ## Public identity
 The existing plugin IDs include the original developer pseudonym. They are public-facing identifiers, not credentials. The candidate intentionally preserves them to avoid breaking applet settings, config and shortcuts. The project owner must choose the public repository name and attribution identity; do not imply KDE or upstream endorsement.

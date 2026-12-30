@@ -28,6 +28,7 @@ Bluetooth	Bluetooth
 Bluetooth вкл.	Bluetooth on
 Bluetooth выкл.	Bluetooth off
 CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, batteries, network and disks
+Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter copies the selected item and closes the popup. Press Ctrl+V in the target window.
 GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU is the peak observed DRM client activity, not an application total. Shared clients, unsupported drivers and unavailable counters show “—”. Disk shows storage read and write counters only; per-process network data is unavailable.
 GPU: %1   Батарея: %2	GPU: %1   Battery: %2
 GitHub · %1 публичных событий	GitHub · %1 public events
@@ -62,7 +63,9 @@ Windows	Windows
 Автоматически	Automatically
 Автоматически показывать устройства	Show devices automatically
 Автоматически проверять подписанные обновления	Automatically check for signed updates
+Автопоиск локальных LRC	Automatic local LRC lookup
 Автоскрытие	Auto-hide
+Аккаунт не указан	Account not specified
 Активен	Active
 Акцент из системной темы / обоев KDE	Accent from KDE system theme / wallpaper
 Акцент:	Accent:
@@ -70,8 +73,12 @@ Windows	Windows
 А–Я / A–Z	A–Z / А–Я
 Баланс	Balance
 Баланс по экспорту: %1	Exported balance: %1
+Баннер Smooth:	Smooth banner:
+Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banners paused: quiet mode or safe KDE status unavailable.
 Батареи	Batteries
 Батареи не обнаружены	No batteries detected
+Батарея одновременно с погодой	Battery alongside weather
+Батарея рядом с часами	Battery beside the clock
 Без данных погоды показывается дата	Date is shown without weather data
 Без доп. столбца	No extra column
 Без звука	Muted
@@ -90,12 +97,16 @@ Windows	Windows
 В окне ИИ	In AI panel
 В папку…	Add to folder…
 Введите не менее трёх символов	Enter at least three characters
+Вернуть прежние обои	Restore previous wallpaper
 Вероятность осадков	Chance of precipitation
 Вид меню Пуск	Start menu appearance
 Вид музыкальной капсулы, длительность и позиция уведомлений.	Music capsule appearance, notification duration and position.
 Вид островка	Island appearance
+Вид показателей	Meter display
+Видеокарта	Graphics card
 Видеокарты	Graphics cards
 Видеокарты не обнаружены	No graphics cards detected
+Видеопамять	Video memory
 Видимость и порядок островков.	Visibility and order of islands.
 Видимость, порядок и группы островков.	Visibility, order and groups of islands.
 Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Enabling the hotspot may disconnect the current Wi-Fi connection. Continue?
@@ -109,6 +120,8 @@ Windows	Windows
 Воспроизведение	Playback
 Воспроизвести	Play
 Воспроизвести или поставить на паузу	Play or pause
+Восстановить прежние обои только на этом мониторе?	Restore previous wallpaper on this monitor only?
+Время	Time
 Время показа уведомления (сек.)	Notification display time (sec.)
 Время работы: %1	Uptime: %1
 Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Manually create a dedicated SmoothClipboard wallet with a non-empty password in KWalletManager and unlock it. Do not store other data in it: the app receives access to this entire wallet. Up to 20 items / 64 KiB. No saving when unavailable.
@@ -117,22 +130,29 @@ Windows	Windows
 Все приложения — категории	All apps — categories
 Все приложения — по алфавиту	All applications — alphabetically
 Все процессы	All processes
+Всегда	Always
 Всегда видна	Always visible
 Встреча	Meeting
 Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Built-in Plasma widgets are configured separately through the native system tray settings.
+Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Built-in file and image preview unavailable. Use Klipper.
 Вся сторона экрана	Fill screen edge
 Второй календарь недоступен	Secondary calendar unavailable
 Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Choose a specially prepared smooth-agent-targets-v1 JSON with local IDs and statuses only. Smooth does not read conversation history, accounts or project contents.
+Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Select apps in notification history under Rules. In KDE settings, disable popups only for those apps and keep history enabled. Smooth does not change these settings. Text is hidden by default.
 Выбор цвета	Color picker
+Выбранные	Selected
 Выбранный плеер исключён	Selected player is excluded
 Выбранный плеер недоступен	Selected player is unavailable
 Выбрано	Selected
+Выбрать другой рисунок	Choose another image
 Выбрать изображение	Choose an image
 Выбрать изображение для OCR	Choose an image for OCR
 Выбрать локальное изображение	Choose a local image
+Выбрать локальные обои	Choose local wallpaper
 Выбрать локальный текст LRC	Choose a local LRC file
 Выбрать локальный экспорт задач ИИ	Choose local AI task export
 Выбрать медиаплеер	Select media player
+Выбрать рисунок кнопки Пуск	Choose Start button image
 Выбрать шрифт Smooth	Choose Smooth typeface
 Выбрать шрифт…	Choose typeface…
 Выбрать экспорт задач	Choose task export
@@ -174,6 +194,7 @@ Windows	Windows
 Диск · запись	Disk · write
 Диск · чтение	Disk · read
 Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disk: %1  ·  Battery: %2  ·  CPU: %3 °C
+Диск: свободно %1, занято %2	Disk: %1 free, %2 used
 Дисплеи	Displays
 Длина панели	Panel length
 Для CalDAV и редактирования используйте календарь KDE.	Use the KDE calendar for CalDAV and editing.
@@ -196,9 +217,11 @@ Windows	Windows
 Дополнительные системные плитки	Additional system tiles
 Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet limit reached: 20 items / 64 KiB
 Доступен	Available
+Доступны только локальные файлы.	Only local files are supported.
 Другой провайдер	Other provider
 Еврейский	Hebrew
 Единицы температуры	Temperature units
+Жесты сенсорного экрана	Touchscreen Gestures
 Живое размытие	Live blur
 Живое размытие недоступно; используется локальный фон	Live blur unavailable; local wallpaper background in use
 Живой спектр только выходного звука (локально)	Live spectrum of audio output only (local)
@@ -218,9 +241,12 @@ Windows	Windows
 Задача %1	Task %1
 Закрепить	Pin
 Закрепить %1	Pin %1
+Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Pin the selected item in Klipper? Do not pin confidential data. KDE may retain the item across sessions without encryption.
 Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Pin selected text in the dedicated unlocked SmoothClipboard wallet? Do not store other data in this wallet; KWallet grants access to the whole wallet. Without access nothing is saved.
 Закрепить выбранный текст? Он будет храниться локально без шифрования, с правами 0600. Не сохраняй конфиденциальные данные.	Pin selected text? It will be stored locally unencrypted, with mode 0600. Do not store confidential data.
 Закрепить локальные файлы	Pin local files
+Закрепление недоступно. Откройте Klipper.	Pinning is unavailable. Open Klipper.
+Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Pinning files and images needs a newer Klipper version. Use KDE settings.
 Закрепления:	Pinned items:
 Закреплённое	Pinned
 Закреплённые записи KWallet обновлены	KWallet pinned items updated
@@ -231,20 +257,29 @@ Windows	Windows
 Закрыть просмотр	Close preview
 Закрыть уведомление	Dismiss notification
 Записи изменились; обнови список KWallet	Pins changed; refresh the KWallet list
+Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Item selected in Klipper. Paste manually (Ctrl+V).
 Запись есть	Entry exists
 Запись изменилась или защищена	Item changed or is protected
 Запись на диск	Disk write
+Запись недоступна. Откройте Klipper.	Item unavailable. Open Klipper.
 Запоминать выбор в поиске	Remember search selections
 Запоминать выбранные приложения при поиске (локально)	Remember selected apps in search (local)
 Запрос выполнен	Request completed
+Запрошено закрепление в Klipper.	Requested pinning in Klipper.
 Запрошено открытие в локальном приложении	Requested opening in a local application
+Запрошено снятие закрепления в Klipper.	Requested unpinning in Klipper.
 Запусти любой MPRIS-плеер	Start any MPRIS player
 Заряд Bluetooth	Bluetooth battery
 Заряд Bluetooth и съёмные носители	Bluetooth battery and removable storage
 Заряжается	Charging
 Заряжена	Charged
 Защита неизвестна	Security unknown
+Защищённое копирование не подтверждено	Protected copy could not be confirmed
+Защищённое копирование недоступно; обычное копирование кода отключено.	Protected copying is unavailable; ordinary code copying is disabled.
+Знак Smooth	Smooth mark
 Значки и числа	Symbols and numbers
+Значок звука рядом с часами	Sound icon beside the clock
+Значок сети рядом с часами	Network icon beside the clock
 ИИ	AI
 ИИ · %1	AI · %1
 ИИ: завершили %1	AI: %1 completed
@@ -255,8 +290,12 @@ Windows	Windows
 Изменение не подтверждено; проверьте настройки KDE	The change was not confirmed; check KDE settings
 Изменение применяется только к выбранному дисплею после нажатия кнопки.	Changes apply only to the selected display after pressing the button.
 Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Desktop change was not confirmed. Check its current state.
+Измените обои штатными средствами KDE.	Change wallpaper in the native KDE desktop settings.
+Изображение	Image
 Изображение из Klipper	Image from Klipper
 Изображение не удалось открыть	Could not open the image
+Изображение недоступно	Image unavailable
+Изображение слишком велико или недоступно.	Image is too large or unavailable.
 Изображения	Images
 Изображения/Screenshots	Pictures/Screenshots
 Израсходовано	Used
@@ -265,6 +304,7 @@ Windows	Windows
 Импорт оформления	Import appearance
 Имя	Name
 Индикаторы микрофона и камеры	Microphone and camera indicators
+Индикаторы панели и часы	Panel indicators and clock
 Инструменты	Tools
 Исключения	Exclusions
 Исключён	Excluded
@@ -275,7 +315,9 @@ Windows	Windows
 История выбора удалена	Selection history deleted
 История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	History loads only when requested. Smooth does not store it; known patterns for secrets and codes are hidden.
 История изменилась или запись защищена	History changed or the entry is protected
+История изменилась. Выберите запись заново.	History changed. Select the item again.
 История остаётся в Klipper. Файлы и изображения открываются в его полном просмотре; Smooth не читает их содержимое.	History stays in Klipper. Files and images open in its full view; Smooth does not read their contents.
+История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	History stays in Klipper. Files and images are opened only at your request.
 Источники подписок не настроены или выключены.	Subscription sources are not configured or are disabled.
 Итог фокуса в уведомлении	Focus summary notification
 Итоги сохранены без ID и путей	Summary saved without IDs and paths
@@ -288,6 +330,7 @@ Windows	Windows
 Календарь подключён	Calendar connected
 Календарь, таймер, фокус	Calendar, timer, focus
 Камера активна	Camera active
+Камера рядом с часами (при использовании)	Camera beside the clock (when in use)
 Капсула в покое	Capsule at rest
 Капсула:	Capsule:
 Капсула: активные микрофон и камера	Pill: active microphone and camera
@@ -296,14 +339,19 @@ Windows	Windows
 Капсула: управление музыкой при наведении	Capsule: media controls on hover
 Капсула: ход воспроизведения	Capsule: playback progress
 Категории	Categories
+Квадраты	Squares
 Квоты и задачи ИИ	AI quotas and tasks
 Китайский	Chinese
 Клик переключает окна группы	Click cycles grouped windows
 Клик текущего рабочего стола открывает обзор	Clicking the current desktop opens Overview
+Кнопка Пуск	Start button
+Кнопка Пуск и место открытия	Start button and placement
+Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	The selected notification's code can be copied only within 45 seconds of receipt. Klipper receives a secret marker to exclude it from history; clipboard sync services may share it with other devices.
 Код не найден	Code not found
 Код подтверждения скрыт	Verification code hidden
 Код скопирован	Code copied
 Колесо меняет громкость приложения	Wheel changes application volume
+Колесо над пустой частью панели	Mouse wheel over empty panel space
 Колесо переключает окна группы	Mouse wheel cycles grouped windows
 Колесо переключает рабочие столы	Wheel switches virtual desktops
 Кольцо на аккаунт	A ring per account
@@ -311,7 +359,9 @@ Windows	Windows
 Команда выполнена. Проверяем состояние.	Command completed. Checking state.
 Команда недоступна на этой системе	Command unavailable on this system
 Команда передана KWin; состояние обновляется.	Action sent to KWin; refreshing state.
+Компактный	Compact
 Контрастное оформление	High-contrast appearance
+Копировать и закрыть	Copy and close
 Копировать код	Copy code
 Копия сохранена	Copy saved
 Корейский	Korean
@@ -321,6 +371,9 @@ Windows	Windows
 Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Outer groups stay at the panel edges and the middle group stays centred. When space is tight, groups move together and some secondary islands temporarily hide. The ordinary order is kept.
 Красный	Red
 Краткая дата	Short date
+Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth limit: 64 pinned Klipper entries. Unpin one item.
+Лимиты Claude	Claude limits
+Лимиты Codex	Codex limits
 Лимиты ИИ	AI limits
 Локальная навигация недоступна на этой системе.	Local navigation is unavailable on this system.
 Локальная папка стабильных релизов не настроена	Local stable release directory is not configured
@@ -335,6 +388,7 @@ Windows	Windows
 Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Local Telegram, Discord and WhatsApp badges; native KDE badges take priority.
 Локальные экспорты и прогноз	Local exports and forecast
 Локальный аудиосервис недоступен	Local audio service unavailable
+Локальный просмотр недоступен. Откройте запись в Klipper.	Local preview unavailable. Open the item in Klipper.
 Локальный релиз: %1	Local release: %1
 Лёгкая обратная волна в режиме автоскрытия	Subtle reverse wave in auto-hide mode
 Маленький	Small
@@ -344,7 +398,9 @@ Windows	Windows
 Меньше	Less
 Меню пусто	Menu is empty
 Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Only existing dedicated Smooth panels are changed. Add or move a panel to another monitor in KDE's panel editor.
+Место открытия Пуска	Start menu placement
 Микрофон активен	Microphone active
+Микрофон рядом с часами (при использовании)	Microphone beside the clock (when in use)
 Микшер звука	Audio mixer
 Модель недавних файлов KDE недоступна	KDE recent files model unavailable
 Модель неизвестна	Model unknown
@@ -357,16 +413,21 @@ Windows	Windows
 На панели	On the bar
 На панели показываются до 4 выбранных устройств.	Up to 4 selected devices appear on the panel.
 Наблюдение: %1	Observed: %1
+Нагрузка	Load
+Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Default load is the maximum across graphics cards; memory and temperature use the first card. “—” means data is unavailable.
 Нагрузка: %1 · VRAM: %2 / %3	Load: %1 · VRAM: %2 / %3
 Назад	Back
 Назад к истории	Back to history
 Название папки	Folder name
 Названия и числа	Names and numbers
 Найдены панели Smooth: %1	Smooth panels found: %1
+Найти LRC	Find LRC
 Найти в истории…	Search history…
 Найти настройку…	Find a setting…
 Найти панели Smooth	Find Smooth panels
+Найти песню и текст в Spotify	Find song and lyrics in Spotify
 Найти приложение или посчитать выражение…	Find an app or calculate an expression…
+Найти экспорты	Find exports
 Напоминания из подключённых календарей	Reminders from connected calendars
 Напомнить за (мин.)	Remind before (min.)
 Настроить	Configure
@@ -385,6 +446,7 @@ Windows	Windows
 Настройки сети	Network settings
 Настройки сети KDE	KDE network settings
 Настройки уведомлений KDE	KDE notification settings
+Настройки хранения Klipper	Klipper retention settings
 Настройки экрана	Display settings
 Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Native navigation is unverified; only the checked workspace folder can be opened.
 Не заряжается	Not charging
@@ -395,6 +457,7 @@ Windows	Windows
 Не смонтировано	Not mounted
 Не удалось восстановить настройки раздела	Could not restore section settings
 Не удалось добавить папку	Could not add the folder
+Не удалось запустить безопасное обновление.	Could not start the safe update.
 Не удалось изменить звук; обновите список	Could not change audio; refresh the list
 Не удалось обновить подписки.	Could not refresh subscriptions.
 Не удалось открыть выбранный поиск KDE	Could not open selected KDE search
@@ -453,10 +516,12 @@ Windows	Windows
 Нет съёмных носителей	No removable media
 Нет уведомлений KDE	No KDE notifications
 Нет устройств с доступным зарядом	No devices reporting battery level
+Никогда	Never
 Ничего не найдено	Nothing found
 Ничего не найдено в KDE	No KDE results found
 Новая задача…	New task…
 Новое окно	New window
+Новое уведомление	New notification
 Новые уведомления KDE	New KDE notifications
 Новый экземпляр	New instance
 Ночной свет	Night light
@@ -465,11 +530,18 @@ Windows	Windows
 ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
 Оба приложения останутся закреплёнными.	Both apps will remain pinned.
 Обзор	Overview
+Обновить	Refresh
 Обновить закреплённое	Refresh pinned items
+Обновить и перезапустить	Update and restart
+Обновить сейчас	Update now
 Обновление (сек):	Refresh (sec):
+Обновление не прошло. Предыдущая версия восстановлена.	Update failed. The previous version was restored.
 Обновление подписок…	Refreshing subscriptions…
 Обновление…	Refreshing…
 Обновления Smooth	Smooth updates
+Обои изменены на этом мониторе	Wallpaper changed on this monitor
+Обои или монитор изменились. Обновите список.	Wallpaper or monitor has changed. Refresh the list.
+Обои этого монитора	Wallpaper on this monitor
 Обычная	Normal
 Обычно	Normal
 Обычный	Normal
@@ -486,6 +558,7 @@ Windows	Windows
 Операция недоступна или её результат не подтверждён	Operation unavailable or its result was not confirmed
 Основной	Primary
 Основной и второй календарь, время напоминания. События остаются.	Primary and secondary calendars, reminder timing. Events are kept.
+Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primary and secondary calendars, first day of the week and reminder lead time. Events are retained.
 Основной календарь	Primary calendar
 Основной календарь недоступен; показан григорианский	Primary calendar unavailable; Gregorian calendar shown
 Оставшееся время	Remaining time
@@ -496,16 +569,21 @@ Windows	Windows
 Островки панели	Panel islands
 Островок	Island
 Отдельная иконка для каждого окна	Separate icon for each window
+Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	These switches do not hide separate islands or capsule alerts. Only icons that fit are displayed on narrow panels.
 Отдельные панели Smooth не найдены	No dedicated Smooth panels found
 Отключить	Disconnect
+Отключить папку	Disconnect folder
 Отключить профиль «%1»?	Disconnect profile “%1”?
 Отключён	Disconnected
 Отключённый экран	Disconnected display
 Открепить	Unpin
+Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify opens. Only the title and artist are shared; lyrics depend on availability in the service.
 Открытая сеть	Open network
 Открытие и безопасное извлечение доступны в разделе «Устройства» Dolphin или в штатном уведомлении KDE. Smooth не размонтирует диски самостоятельно.	Open and safely remove devices in Dolphin’s Devices section or the native KDE notification. Smooth does not unmount disks by itself.
 Открытие не подтверждено: обнови экспорт или проверь приложение	Navigation not confirmed: refresh export or check the app
 Открыть Dolphin	Open Dolphin
+Открыть Spotify	Open Spotify
+Открыть в приложении	Open in application
 Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Open the selected task in %1? No model request is sent.
 Открыть задачу	Open task
 Открыть корзину	Open Recycle Bin
@@ -515,6 +593,7 @@ Windows	Windows
 Открыть профиль GitHub: %1	Open GitHub profile: %1
 Открыть системные настройки	Open system settings
 Открыть этот поиск в KRunner	Open this search in KRunner
+Отмена	Cancel
 Отображение календаря и время напоминания	Calendar display and reminder timing
 Отображение лимитов ИИ	AI quota display
 Отображение уведомлений и музыки	Notification and music display
@@ -532,11 +611,15 @@ Windows	Windows
 Панели по мониторам	Panels by monitor
 Панель KDE	KDE panel
 Панель изменилась. Обновите список.	The panel changed. Refresh the list.
+Панель не найдена. Измените обои штатными средствами KDE.	Panel not found. Change wallpaper in the native KDE desktop settings.
 Папка закреплений	Pinned apps folder
+Папка локальных LRC	Local LRC folder
+Папка локальных экспортов лимитов ИИ	Local AI limit export folder
 Папка проекта	Workspace folder
 Папка снимков экрана	Screenshots folder
 Пауза	Pause
 Первый	First
+Первый день недели	First day of the week
 Перейти	Go to
 Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	User entry switches change only the Hidden flag. Launching depends on other conditions too. Manage system entries and startup scripts in KDE's native editor.
 Переместить на экран	Move to screen
@@ -561,7 +644,9 @@ Windows	Windows
 По убыванию	Descending
 По умолчанию	Default
 По центру	Middle
+По центру панели	At the center of the panel
 Поведение окон и дока	Window and dock behaviour
+Погода рядом с часами	Weather beside the clock
 Подготовить обновление	Prepare update
 Подготовка QR…	Preparing QR…
 Подключено	Connected
@@ -571,6 +656,7 @@ Windows	Windows
 Подключить профиль «%1»?	Connect profile “%1”?
 Подключён	Connected
 Подменю недоступно	Submenu unavailable
+Подписанное обновление выполняется…	Signed update in progress…
 Подписанные обновления Smooth	Signed Smooth updates
 Подписки iCalendar (HTTPS)	iCalendar subscriptions (HTTPS)
 Подписки ещё не проверены.	Subscriptions have not been checked yet.
@@ -583,6 +669,7 @@ Windows	Windows
 Поиск в интернете	Web search
 Поиск по имени или PID…	Search by name or PID…
 Поиск приложения…	Search applications…
+Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Searches filenames only in the selected folder. Approve reading each export separately.
 Поиск файлов, настроек и веб — KRunner	Search files, settings and the web — KRunner
 Поиск: 	Search: 
 Поисковая система и вид Пуска	Search engine and Start appearance
@@ -590,6 +677,7 @@ Windows	Windows
 Показаны не все данные. Откройте настройки KDE для полного списка.	Some data is unavailable. Open KDE settings for the full list.
 Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Saved profiles and networks cached by NetworkManager. Open KDE settings for new networks, passwords, or removing profiles.
 Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Only paired devices are shown. Connect, disconnect, and pair in KDE Bluetooth settings.
+Показатели GPU, батарея и значки	GPU meters, battery and icons
 Показать все приложения (%1)	Show all apps (%1)
 Показать недавние файлы	Show recent files
 Показать снова	Show again
@@ -603,11 +691,13 @@ Windows	Windows
 Показывать название приложения в капсуле	Show app name in the capsule
 Показывать недавние файлы KDE	Show recent KDE files
 Показывать новые снимки из выбранной папки	Show new screenshots from the selected folder
+Показывать отдельные баннеры Smooth	Show separate Smooth notification banners
 Показывать секунды	Show seconds
 Показывать установленные игры Steam (локально)	Show installed Steam games (local)
 Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Only confirmed local streams are shown; no indicator does not mean the device is off.
 Полная дата	Full date
 Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE has not confirmed fullscreen mode. Normal capsule rules apply.
+Полный	Full
 Полный просмотр недоступен: запись изменилась или защищена.	Full preview is unavailable: the item changed or is protected.
 Положение и скрытие панели	Panel position and hiding
 Получать события из настроенных подписок	Fetch events from configured subscriptions
@@ -619,6 +709,9 @@ Windows	Windows
 Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	App rules only affect the Smooth capsule. KDE system notifications are unchanged. Choose a rule next to an app in notification history.
 Предыдущий	Previous
 Предыдущий день	Previous day
+Прежние обои восстановлены	Previous wallpaper restored
+При 20% и ниже	At 20% or below
+При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	On the next open, KDE will place the menu near the selected panel element.
 При событии, музыке или таймере капсула появится снова	The capsule returns for events, music or timers
 Приблизительное активное время	Approximate active time
 Приватность и статистика	Privacy and statistics
@@ -647,6 +740,8 @@ Windows	Windows
 Производительность	Performance
 Просмотр	View
 Просмотр выбранной записи	Preview selected item
+Профиль Codex	Codex profile
+Процент батареи	Battery percentage
 Процессор	Processor
 Процессы	Processes
 Прочее	Other
@@ -696,6 +791,8 @@ Windows	Windows
 Сверху	Top
 Сверху слева	Top left
 Сверху справа	Top right
+Сводка Smooth	Smooth summary
+Свой рисунок	Custom image
 Свой текст	Custom text
 Свой текст капсулы	Custom capsule text
 Своя	Custom
@@ -748,11 +845,15 @@ Windows	Windows
 Снизу справа	Bottom right
 Снимок	Screenshot
 Снимок готов · перетащить	Screenshot ready · drag to use
+Снимок профиля	Profile snapshot
 Снимок экрана	Screenshot
+Снять закрепление выбранной записи в Klipper?	Unpin the selected item in Klipper?
 Событие…	Event…
 События за выбранный период: %1	Events in the selected period: %1
 События: %1	Events: %1
 Содержимое корзины будет удалено без возможности восстановления.	The contents of the Recycle Bin will be permanently deleted.
+Содержимое открывается только по вашему выбору. Enter выбирает запись и закрывает окно; для вставки нажмите Ctrl+V.	Content opens only when selected. Enter chooses an item and closes the popup; press Ctrl+V to paste.
+Содержимое открывается только по вашему выбору. Копирование сохраняет тип записи; вставка выполняется вручную.	Contents are revealed only at your request. Copy preserves the item type; paste manually.
 Содержимое:	Contents:
 Создать новый рабочий стол в конце списка?	Create a virtual desktop at the end of the list?
 Создать папку закреплений	Create pinned apps folder
@@ -792,16 +893,21 @@ Windows	Windows
 Таймер завершён	Timer finished
 Таймер: 1ч 30м, 90 сек…	Timer: 1h 30m, 90 sec…
 Также будут применены указанные в файле настройки групп островков, оформления, Пуска и единиц температуры.	Any island group, appearance, Start menu and temperature-unit settings included in the file will also be applied.
+Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Any island group, appearance, Start menu, temperature-unit and first-day-of-week settings included in the file will also be applied.
 Текст	Text
 Текст композиции	Lyrics
+Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Text may contain private information. Allow previews only for trusted apps. Banners are suppressed if lock or fullscreen status is unknown.
 Текст скрыт	Text hidden
+Текст уведомления (личные данные)	Notification text (private information)
 Текущая строка	Current line
 Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	The current network connection may be interrupted. NetworkManager manages the other saved profiles.
+Текущие	Current
 Тема и прозрачность	Theme and transparency
 Тема, акцент, стекло, анимации, шрифт и контраст.	Theme, accent, glass, animations, typeface and contrast.
 Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Theme, accent, glass, corners, border, shadows, animations and typeface.
 Тема:	Theme:
 Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Theme: %1, transparency: %2%. Folders and pins will be replaced. Personal data and private toggles will not be imported.
+Температура	Temperature
 Температура CPU: %1	CPU temperature: %1
 Температура: %1	Temperature: %1
 Тени островков (%)	Island shadows (%)
@@ -809,16 +915,25 @@ Windows	Windows
 Тихий режим капсулы	Quiet capsule
 Тишина	Silence
 Только безопасные текстовые фрагменты по известным признакам. История не хранится в Smooth. Изображения и остальные форматы доступны в Klipper; постоянное закрепление буфера не поддерживается.	Only text snippets matching known safety checks. Smooth does not store history. Images and other formats are available in Klipper; persistent clipboard pinning is not supported.
+Только закреплённые	Pinned only
 Только кольца	Only rings
 Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Only Smooth settings. Pins, personal data, private sources and KDE settings are unchanged.
+Только приложение	Application only
+Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Only gaps between islands. Scrolling over icons, open panels and sliders works as before.
 Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Only current-user processes. Protected and unverified processes cannot be terminated. CPU is a share of total system capacity; RAM may include shared pages.
 Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Only removable, non-system devices. No forced eject or detachment of neighboring disks.
+Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Only the current wallpaper and your chosen local file. Other screens and the glass style are unchanged.
 Только уже сохранённые профили; ключи и пароли не читаются.	Existing saved profiles only; keys and passwords are not read.
 Только число	Number only
 Тонировка стекла (%)	Glass tint (%)
 Точка	Dot
 Точка доступа	Hotspot
+Требуется ручное восстановление пакета.	Manual package recovery is required.
 Трей KDE недоступен	KDE tray unavailable
+У капсулы	At the pill
+У кнопки Пуск	At the Start button
+Уведомление изменилось или действие недоступно	Notification changed or action is unavailable
+Уведомление изменилось или код устарел	The notification changed or the code expired
 Уведомления	Notifications
 Уведомления · %1	Notifications · %1
 Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Corners apply only inside the open Smooth panel on its own screen. While closed, notifications remain in the capsule. Use KDE settings to position system banners.
@@ -832,6 +947,9 @@ Windows	Windows
 Укажи название и время ЧЧ:ММ	Enter a name and time HH:MM
 Управление музыкой в капсуле	Music controls in the capsule
 Управление панелями недоступно; используйте редактор KDE	Panel controls are unavailable; use KDE's panel editor
+Установить выбранные обои только на этом мониторе?	Set selected wallpaper on this monitor only?
+Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Install signed version %1 and restart only the Plasma shell? The previous version will be restored if it fails.
+Установлена версия %1	Version %1 installed
 Установлено %1 · релиз %2	Installed %1 · release %2
 Устройств: %1	Devices: %1
 Устройства	Devices
@@ -843,6 +961,8 @@ Windows	Windows
 Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	File validation failed. A fresh local export with known fields and available workspace folders is required.
 Файлы	Files
 Файлы добавлены в закладки	Files added to bookmarks
+Файлы и изображения KDE	KDE files and images
+Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper stores files and images. Configure retention across sessions and the history limit in KDE; encryption is not guaranteed.
 Файлы из Klipper	Files from Klipper
 Файлы из индекса KDE	Files from KDE index
 Физический источник по умолчанию	Default physical source
@@ -881,8 +1001,11 @@ Windows	Windows
 Эскиз недоступен	Thumbnail unavailable
 Эта панель заблокирована или экран недоступен. Изменения отключены.	This panel is locked or its screen is unavailable. Changes are disabled.
 Это недавние публичные события, а не календарь вкладов.	These are recent public events, not a contribution calendar.
+Эффекты рабочего стола	Desktop Effects
 Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Explicit sources from calendar-subscriptions.json. Read-only; no calendar writes.
 Ядро не отвечает	Core unresponsive
+Язык Smooth	Smooth language
+Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	The language only changes the Smooth interface. Native KDE dialogs keep the system language.
 Яркость внешних дисплеев	External display brightness
 не показывать	muted
 только число	count only
@@ -892,119 +1015,4 @@ Windows	Windows
 ↑↓ — выбор, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ selects, Enter copies. Ctrl+P pins. Press Ctrl+V yourself in the destination app.
 ↑↓ — выбор, Enter — копировать. Вставь вручную Ctrl+V в нужном приложении.	↑↓ selects, Enter copies. Press Ctrl+V yourself in the destination app.
 ↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — select, Space — preview, Enter — copy. Ctrl+P — pin. Paste manually with Ctrl+V in the app you want.
-Вернуть прежние обои	Restore previous wallpaper
-Восстановить прежние обои только на этом мониторе?	Restore previous wallpaper on this monitor only?
-Выбранные	Selected
-Выбрать локальные обои	Choose local wallpaper
-Измените обои штатными средствами KDE.	Change wallpaper in the native KDE desktop settings.
-Изображение недоступно	Image unavailable
-Обновить	Refresh
-Обои изменены на этом мониторе	Wallpaper changed on this monitor
-Обои или монитор изменились. Обновите список.	Wallpaper or monitor has changed. Refresh the list.
-Обои этого монитора	Wallpaper on this monitor
-Отмена	Cancel
-Панель не найдена. Измените обои штатными средствами KDE.	Panel not found. Change wallpaper in the native KDE desktop settings.
-Прежние обои восстановлены	Previous wallpaper restored
-Текущие	Current
-Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Only the current wallpaper and your chosen local file. Other screens and the glass style are unchanged.
-Установить выбранные обои только на этом мониторе?	Set selected wallpaper on this monitor only?
-Индикаторы панели и часы	Panel indicators and clock
-Вид показателей	Meter display
-Полный	Full
-Компактный	Compact
-Нагрузка	Load
-Видеопамять	Video memory
-Температура	Temperature
-Видеокарта	Graphics card
-Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Default load is the maximum across graphics cards; memory and temperature use the first card. “—” means data is unavailable.
-Процент батареи	Battery percentage
-Всегда	Always
-При 20% и ниже	At 20% or below
-Никогда	Never
-Время	Time
-Погода рядом с часами	Weather beside the clock
-Значок сети рядом с часами	Network icon beside the clock
-Значок звука рядом с часами	Sound icon beside the clock
-Батарея рядом с часами	Battery beside the clock
-Батарея одновременно с погодой	Battery alongside weather
-Микрофон рядом с часами (при использовании)	Microphone beside the clock (when in use)
-Камера рядом с часами (при использовании)	Camera beside the clock (when in use)
-Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	These switches do not hide separate islands or capsule alerts. Only icons that fit are displayed on narrow panels.
-Показатели GPU, батарея и значки	GPU meters, battery and icons
-Диск: свободно %1, занято %2	Disk: %1 free, %2 used
-Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primary and secondary calendars, first day of the week and reminder lead time. Events are retained.
-Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Any island group, appearance, Start menu, temperature-unit and first-day-of-week settings included in the file will also be applied.
-Первый день недели	First day of the week
-Кнопка Пуск	Start button
-Квадраты	Squares
-Знак Smooth	Smooth mark
-Свой рисунок	Custom image
-Выбрать рисунок кнопки Пуск	Choose Start button image
-Выбрать другой рисунок	Choose another image
-Место открытия Пуска	Start menu placement
-По центру панели	At the center of the panel
-У кнопки Пуск	At the Start button
-У капсулы	At the pill
-При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	On the next open, KDE will place the menu near the selected panel element.
-Кнопка Пуск и место открытия	Start button and placement
-Колесо над пустой частью панели	Mouse wheel over empty panel space
-Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Only gaps between islands. Scrolling over icons, open panels and sliders works as before.
-Файлы и изображения KDE	KDE files and images
-Содержимое открывается только по вашему выбору. Копирование сохраняет тип записи; вставка выполняется вручную.	Contents are revealed only at your request. Copy preserves the item type; paste manually.
-История изменилась. Выберите запись заново.	History changed. Select the item again.
-Доступны только локальные файлы.	Only local files are supported.
-Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Item selected in Klipper. Paste manually (Ctrl+V).
-Запись недоступна. Откройте Klipper.	Item unavailable. Open Klipper.
-Локальный просмотр недоступен. Откройте запись в Klipper.	Local preview unavailable. Open the item in Klipper.
-Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Built-in file and image preview unavailable. Use Klipper.
-История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	History stays in Klipper. Files and images are opened only at your request.
-Изображение	Image
-Уведомление изменилось или код устарел	The notification changed or the code expired
-Защищённое копирование не подтверждено	Protected copy could not be confirmed
-Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	The selected notification's code can be copied only within 45 seconds of receipt. Klipper receives a secret marker to exclude it from history; clipboard sync services may share it with other devices.
-Защищённое копирование недоступно; обычное копирование кода отключено.	Protected copying is unavailable; ordinary code copying is disabled.
-Язык Smooth	Smooth language
-Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	The language only changes the Smooth interface. Native KDE dialogs keep the system language.
-Папка локальных экспортов лимитов ИИ	Local AI limit export folder
-Папка локальных LRC	Local LRC folder
-Найти LRC	Find LRC
-Отключить папку	Disconnect folder
-Автопоиск локальных LRC	Automatic local LRC lookup
-Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Searches filenames only in the selected folder. Approve reading each export separately.
-Найти экспорты	Find exports
-Открыть в приложении	Open in application
-Уведомление изменилось или действие недоступно	Notification changed or action is unavailable
-Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth limit: 64 pinned Klipper entries. Unpin one item.
-Изображение слишком велико или недоступно.	Image is too large or unavailable.
-Закрепление недоступно. Откройте Klipper.	Pinning is unavailable. Open Klipper.
-Запрошено закрепление в Klipper.	Requested pinning in Klipper.
-Запрошено снятие закрепления в Klipper.	Requested unpinning in Klipper.
-Содержимое открывается только по вашему выбору. Enter выбирает запись и закрывает окно; для вставки нажмите Ctrl+V.	Content opens only when selected. Enter chooses an item and closes the popup; press Ctrl+V to paste.
-Только закреплённые	Pinned only
-Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper stores files and images. Configure retention across sessions and the history limit in KDE; encryption is not guaranteed.
-Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Pinning files and images needs a newer Klipper version. Use KDE settings.
-Настройки хранения Klipper	Klipper retention settings
-Копировать и закрыть	Copy and close
-Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Pin the selected item in Klipper? Do not pin confidential data. KDE may retain the item across sessions without encryption.
-Снять закрепление выбранной записи в Klipper?	Unpin the selected item in Klipper?
-Профиль Codex	Codex profile
-Лимиты Codex	Codex limits
-Лимиты Claude	Claude limits
-Сводка Smooth	Smooth summary
-Аккаунт не указан	Account not specified
-Снимок профиля	Profile snapshot
-Найти песню и текст в Spotify	Find song and lyrics in Spotify
-Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify opens. Only the title and artist are shared; lyrics depend on availability in the service.
-Открыть Spotify	Open Spotify
 ↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: select; Space: preview; Enter: copy and close. Press Ctrl+V in the target window.
-Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter copies the selected item and closes the popup. Press Ctrl+V in the target window.
-Эффекты рабочего стола	Desktop Effects
-Жесты сенсорного экрана	Touchscreen Gestures
-Обновить сейчас	Update now
-Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Install signed version %1 and restart only the Plasma shell? The previous version will be restored if it fails.
-Обновить и перезапустить	Update and restart
-Установлена версия %1	Version %1 installed
-Обновление не прошло. Предыдущая версия восстановлена.	Update failed. The previous version was restored.
-Требуется ручное восстановление пакета.	Manual package recovery is required.
-Не удалось запустить безопасное обновление.	Could not start the safe update.
-Подписанное обновление выполняется…	Signed update in progress…

@@ -12,12 +12,17 @@ import "Codes.js" as Codes
 import "NotificationRules.js" as Rules
 import "OtpIdentity.js" as Otp
 import "NativeNotificationActions.js" as Native
+import "NotificationBannerLogic.js" as Banner
 
 ColumnLayout {
     id:pane
     ThemePalette{id:colors}
     property bool codesEnabled:false
     property string appRules:"{}"
+    property bool bannerEnabled:false
+    property string bannerRules:"{}"
+    readonly property var bannerPrefs:Banner.clean(bannerRules)
+    signal bannerRulesEdited(string value)
     property bool quiet:false
     property bool isRu:Qt.locale().name.startsWith("ru")
     function trLabel(ru,en){return isRu?ru:en}
@@ -157,6 +162,16 @@ ColumnLayout {
                         model:[i18n("Обычно"),i18n("Только число"),i18n("Не показывать")]
                         syncIndex:["normal","quiet","mute"].indexOf(Rules.mode(pane.rules,row.appKey))
                         onActivated:index=>pane.rulesEdited(Rules.edit(pane.appRules,row.appKey,["normal","quiet","mute"][index]))
+                    }
+                }
+                RowLayout{
+                    Layout.fillWidth:true;visible:pane.showRules&&pane.bannerEnabled&&!!row.appKey
+                    Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Баннер Smooth:");color:colors.muted;font.family:colors.fontFamily;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
+                    SmoothComboBox{
+                        Layout.fillWidth:true
+                        model:[i18n("Выключен"),i18n("Только приложение"),i18n("Текст уведомления (личные данные)")]
+                        syncIndex:["off","metadata","preview"].indexOf(Banner.mode(pane.bannerPrefs,row.appKey))
+                        onActivated:index=>pane.bannerRulesEdited(Banner.edit(pane.bannerRules,row.appKey,["off","metadata","preview"][index]))
                     }
                 }
                 AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;visible:row.revealed;Layout.fillWidth:true;wrapMode:Text.WordWrap;color:colors.fg;text:row.shownSummary;maximumLineCount:2;elide:Text.ElideRight;textFormat:Text.PlainText}

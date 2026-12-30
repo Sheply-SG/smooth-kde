@@ -769,7 +769,7 @@ Item {
                     onMoveRequested:(uuid,pid,output)=>dock.moveWindow(windowList.parentRow,index,uuid,pid,output)
                     onMonitorMenuChanged:opened=>dock.monitorMenu(opened)
                     captureEnabled: !windowList.actionPaneOpen && !dock.dragChooser && windowList.visible && windowList.group && model.IsExcludedFromCapture!==true
-                        && childCard.x+childCard.width>children.contentX && childCard.x<children.contentX+children.width
+                        && childCard.x+childCard.width>previewChildren.contentX && childCard.x<previewChildren.contentX+previewChildren.width
                     accent: dock.accent
                     onActivated: dock.activate(windowList.parentRow, index)
                     DropArea{
@@ -790,7 +790,7 @@ Item {
             }
 
             ListView {
-                id: children
+                id: previewChildren
                 visible: windowList.group&&!windowList.actionPaneOpen
                 anchors.left: parent.left
                 anchors.right: parent.right

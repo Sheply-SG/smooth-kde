@@ -11,7 +11,7 @@ Smooth KDE brings configurable islands, an animated application dock, an integra
 
 ## Interface
 
-The screenshots were captured in an isolated native Plasma Viewer running development build 0.32.2 with synthetic app names, metrics and media. They demonstrate the UI retained by this public release, not a user's desktop or captures of 0.32.3.
+The screenshots were captured in an isolated native Plasma Viewer running development build 0.32.2 with synthetic app names, metrics and media. They demonstrate the UI retained by this public release, not a user's desktop or captures of 0.32.6.
 
 ![Dark panel with synthetic apps and system metrics](docs/screenshots/panel-dark.png)
 ![Light panel](docs/screenshots/panel-light.png)
@@ -24,7 +24,7 @@ The screenshots were captured in an isolated native Plasma Viewer running develo
 
 - Glass-style panel islands, adaptive themes, dock and Start menu with app search, folders, and recent items.
 - Native Wayland window previews, including minimized windows when KWin supplies a frame; keyboard and touch interactions, workspace switching, optional Alt+Tab theme.
-- System meters, media controls, clock/calendar, focus timers, notifications, and clipboard utilities with native KDE integrations.
+- System meters, media controls, clock/calendar, focus timers, notifications, and clipboard utilities with native KDE integrations. The clock/calendar battery indicator respects local battery telemetry and display preferences. Optional independent notification banners are opt-in per app; see [the notification guide](NOTIFICATION-BANNERS.md).
 - 40 app-interface languages and localized switcher strings. English and Russian are fully supported; additional translations have been checked for key/parameter coverage but are open to community language review. Bengali/Korean fallback fonts are bundled only for the application.
 - Optional local AI task and quota display, encrypted clipboard pins via a dedicated KWallet, and user-chosen calendar or other external sources. No account or API token required to use the core panel.
 

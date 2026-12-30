@@ -1,0 +1,305 @@
+lang	source	translation
+ar	Баннер Smooth:	لافتة Smooth:
+ar	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	اللافتات متوقفة مؤقتًا: الوضع الصامت أو تعذّر التحقق من حالة KDE الآمنة.
+ar	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	اختر التطبيقات من سجل الإشعارات في قسم «القواعد». في إعدادات KDE، عطّل الإشعارات المنبثقة للتطبيقات المختارة فقط مع إبقاء السجل مفعّلًا. لا يغيّر Smooth هذه الإعدادات. النص مخفي افتراضيًا.
+ar	Новое уведомление	إشعار جديد
+ar	Показывать отдельные баннеры Smooth	عرض لافتات إشعارات Smooth المستقلة
+ar	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	قد يحتوي النص على معلومات خاصة. اسمح بالمعاينة للتطبيقات الموثوقة فقط. لا تظهر اللافتات إذا كانت حالة القفل أو ملء الشاشة غير معروفة.
+ar	Текст уведомления (личные данные)	نص الإشعار (معلومات خاصة)
+ar	Только приложение	التطبيق فقط
+bg	Баннер Smooth:	Банер на Smooth:
+bg	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Банерите са временно спрени: тих режим или липсва потвърдено безопасно състояние на KDE.
+bg	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Изберете приложенията в историята на известията, в раздел „Правила“. В настройките на KDE изключете изскачащите известия само за избраните приложения, като оставите историята включена. Smooth не променя тези настройки. Текстът е скрит по подразбиране.
+bg	Новое уведомление	Ново известие
+bg	Показывать отдельные баннеры Smooth	Показване на отделни банери на Smooth
+bg	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Текстът може да съдържа лични данни. Разрешавайте предварителен преглед само за доверени приложения. Банери не се показват при неизвестно състояние на заключването или режима на цял екран.
+bg	Текст уведомления (личные данные)	Текст на известието (лични данни)
+bg	Только приложение	Само приложението
+bn	Баннер Smooth:	Smooth ব্যানার:
+bn	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	ব্যানার সাময়িক বন্ধ: নীরব মোড অথবা KDE-এর নিরাপদ অবস্থা জানা যাচ্ছে না।
+bn	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	বিজ্ঞপ্তির ইতিহাসে «নিয়ম» বিভাগ থেকে অ্যাপ বেছে নিন। KDE সেটিংসে শুধু নির্বাচিত অ্যাপগুলির পপ-আপ বিজ্ঞপ্তি বন্ধ করুন, ইতিহাস চালু রাখুন। Smooth এই সেটিংস বদলায় না। ডিফল্টভাবে লেখা লুকানো থাকে।
+bn	Новое уведомление	নতুন বিজ্ঞপ্তি
+bn	Показывать отдельные баннеры Smooth	Smooth-এর পৃথক বিজ্ঞপ্তি ব্যানার দেখান
+bn	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	লেখায় ব্যক্তিগত তথ্য থাকতে পারে। শুধু বিশ্বস্ত অ্যাপের পূর্বরূপ অনুমোদন করুন। লক বা পূর্ণপর্দার অবস্থা অজানা হলে ব্যানার দেখা যাবে না।
+bn	Текст уведомления (личные данные)	বিজ্ঞপ্তির লেখা (ব্যক্তিগত তথ্য)
+bn	Только приложение	শুধু অ্যাপ
+ca	Баннер Smooth:	Bàner de Smooth:
+ca	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bàners en pausa: mode silenciós o estat segur del KDE no disponible.
+ca	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Tria les aplicacions a l'historial de notificacions, a «Regles». A la configuració del KDE, desactiva els avisos emergents només per a les aplicacions triades i mantén l'historial activat. Smooth no canvia aquesta configuració. Per defecte, el text està amagat.
+ca	Новое уведомление	Notificació nova
+ca	Показывать отдельные баннеры Smooth	Mostra bàners de notificació independents de Smooth
+ca	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	El text pot contenir dades privades. Permet la previsualització només per a aplicacions de confiança. Els bàners no es mostren si es desconeix l'estat del bloqueig o de la pantalla completa.
+ca	Текст уведомления (личные данные)	Text de la notificació (dades privades)
+ca	Только приложение	Només l'aplicació
+cs	Баннер Smooth:	Banner Smooth:
+cs	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannery pozastaveny: tichý režim nebo nedostupný bezpečný stav KDE.
+cs	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Vyberte aplikace v historii oznámení v části „Pravidla“. V nastavení KDE vypněte vyskakovací oznámení pouze pro vybrané aplikace a historii ponechte zapnutou. Smooth tato nastavení nemění. Text je ve výchozím stavu skrytý.
+cs	Новое уведомление	Nové oznámení
+cs	Показывать отдельные баннеры Smooth	Zobrazovat samostatné bannery Smooth
+cs	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Text může obsahovat soukromé údaje. Náhled povolujte pouze důvěryhodným aplikacím. Pokud není znám stav uzamčení nebo režimu celé obrazovky, bannery se nezobrazují.
+cs	Текст уведомления (личные данные)	Text oznámení (soukromé údaje)
+cs	Только приложение	Pouze aplikace
+da	Баннер Smooth:	Smooth-banner:
+da	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannere sat på pause: lydløs tilstand eller sikker KDE-tilstand er ikke tilgængelig.
+da	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Vælg programmer i notifikationshistorikken under »Regler«. Slå kun pop op-notifikationer fra for de valgte programmer i KDE-indstillingerne, og behold historikken slået til. Smooth ændrer ikke disse indstillinger. Teksten er skjult som standard.
+da	Новое уведомление	Ny notifikation
+da	Показывать отдельные баннеры Smooth	Vis separate Smooth-notifikationsbannere
+da	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Teksten kan indeholde private oplysninger. Tillad kun forhåndsvisning for programmer, du har tillid til. Bannere vises ikke, hvis låse- eller fuldskærmstilstanden er ukendt.
+da	Текст уведомления (личные данные)	Notifikationens tekst (private oplysninger)
+da	Только приложение	Kun programmet
+de	Баннер Smooth:	Smooth-Banner:
+de	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banner pausiert: Ruhemodus oder sicherer KDE-Status nicht verfügbar.
+de	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Wählen Sie unter „Regeln“ im Benachrichtigungsverlauf die Anwendungen aus. Deaktivieren Sie in den KDE-Einstellungen nur für diese Anwendungen die aufklappenden Benachrichtigungen und lassen Sie den Verlauf aktiviert. Smooth ändert diese Einstellungen nicht. Der Text ist standardmäßig ausgeblendet.
+de	Новое уведомление	Neue Benachrichtigung
+de	Показывать отдельные баннеры Smooth	Separate Smooth-Benachrichtigungsbanner anzeigen
+de	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Der Text kann private Daten enthalten. Erlauben Sie Vorschauen nur für vertrauenswürdige Anwendungen. Bei unbekanntem Sperr- oder Vollbildstatus werden keine Banner angezeigt.
+de	Текст уведомления (личные данные)	Benachrichtigungstext (private Daten)
+de	Только приложение	Nur die Anwendung
+el	Баннер Smooth:	Πλαίσιο Smooth:
+el	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Τα πλαίσια έχουν παύσει: αθόρυβη λειτουργία ή μη διαθέσιμη ασφαλής κατάσταση KDE.
+el	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Επιλέξτε εφαρμογές στο ιστορικό ειδοποιήσεων, στην ενότητα «Κανόνες». Στις ρυθμίσεις KDE απενεργοποιήστε τις αναδυόμενες ειδοποιήσεις μόνο για τις επιλεγμένες εφαρμογές, διατηρώντας ενεργό το ιστορικό. Το Smooth δεν αλλάζει αυτές τις ρυθμίσεις. Το κείμενο είναι κρυφό από προεπιλογή.
+el	Новое уведомление	Νέα ειδοποίηση
+el	Показывать отдельные баннеры Smooth	Εμφάνιση ανεξάρτητων πλαισίων ειδοποιήσεων Smooth
+el	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Το κείμενο ενδέχεται να περιέχει προσωπικά δεδομένα. Επιτρέπετε προεπισκοπήσεις μόνο για αξιόπιστες εφαρμογές. Τα πλαίσια δεν εμφανίζονται όταν η κατάσταση κλειδώματος ή πλήρους οθόνης είναι άγνωστη.
+el	Текст уведомления (личные данные)	Κείμενο ειδοποίησης (προσωπικά δεδομένα)
+el	Только приложение	Μόνο η εφαρμογή
+es	Баннер Smooth:	Báner de Smooth:
+es	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Báneres en pausa: modo silencioso o estado seguro de KDE no disponible.
+es	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Selecciona las aplicaciones en el historial de notificaciones, en «Reglas». En los ajustes de KDE, desactiva las notificaciones emergentes solo para las aplicaciones seleccionadas y conserva el historial activado. Smooth no cambia estos ajustes. El texto se oculta de forma predeterminada.
+es	Новое уведомление	Nueva notificación
+es	Показывать отдельные баннеры Smooth	Mostrar báneres de notificación independientes de Smooth
+es	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	El texto puede contener datos privados. Permite vistas previas solo para aplicaciones de confianza. Los báneres no se muestran si se desconoce el estado de bloqueo o de pantalla completa.
+es	Текст уведомления (личные данные)	Texto de la notificación (datos privados)
+es	Только приложение	Solo la aplicación
+et	Баннер Smooth:	Smoothi bänner:
+et	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bännerid peatatud: vaikne režiim või KDE turvaline olek pole teada.
+et	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Vali rakendused teavituste ajaloo jaotises „Reeglid“. Lülita KDE seadetes hüpikteavitused välja ainult valitud rakendustel ja jäta ajalugu lubatuks. Smooth neid sätteid ei muuda. Tekst on vaikimisi peidetud.
+et	Новое уведомление	Uus teavitus
+et	Показывать отдельные баннеры Smooth	Kuva eraldi Smoothi teavitusbännereid
+et	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Tekst võib sisaldada privaatseid andmeid. Luba eelvaade ainult usaldusväärsetele rakendustele. Bännereid ei kuvata, kui lukustuse või täisekraanirežiimi olek on teadmata.
+et	Текст уведомления (личные данные)	Teavituse tekst (privaatsed andmed)
+et	Только приложение	Ainult rakendus
+fa	Баннер Smooth:	بنر Smooth:
+fa	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	بنرها متوقف شده‌اند: حالت بی‌صدا یا عدم دسترسی به وضعیت امن KDE.
+fa	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	برنامه‌ها را در تاریخچهٔ اعلان‌ها، بخش «قواعد»، انتخاب کنید. در تنظیمات KDE اعلان‌های بازشو را فقط برای برنامه‌های انتخاب‌شده غیرفعال کنید و تاریخچه را روشن نگه دارید. Smooth این تنظیمات را تغییر نمی‌دهد. متن به‌طور پیش‌فرض پنهان است.
+fa	Новое уведомление	اعلان جدید
+fa	Показывать отдельные баннеры Smooth	نمایش بنرهای جداگانهٔ اعلان Smooth
+fa	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	متن ممکن است حاوی اطلاعات خصوصی باشد. پیش‌نمایش را فقط برای برنامه‌های مورد اعتماد مجاز کنید. اگر وضعیت قفل یا تمام‌صفحه نامشخص باشد، بنرها نمایش داده نمی‌شوند.
+fa	Текст уведомления (личные данные)	متن اعلان (اطلاعات خصوصی)
+fa	Только приложение	فقط برنامه
+fi	Баннер Smooth:	Smooth-banneri:
+fi	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannerit tauolla: hiljainen tila tai KDE:n turvallinen tila ei ole tiedossa.
+fi	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Valitse sovellukset ilmoitushistorian kohdasta ”Säännöt”. Poista KDE:n asetuksissa ponnahdusilmoitukset käytöstä vain valituilta sovelluksilta ja jätä historia käyttöön. Smooth ei muuta näitä asetuksia. Teksti on oletusarvoisesti piilotettu.
+fi	Новое уведомление	Uusi ilmoitus
+fi	Показывать отдельные баннеры Smooth	Näytä erilliset Smooth-ilmoitusbannerit
+fi	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Teksti voi sisältää yksityisiä tietoja. Salli esikatselu vain luotetuille sovelluksille. Bannereita ei näytetä, jos lukituksen tai koko näytön tilaa ei tunneta.
+fi	Текст уведомления (личные данные)	Ilmoituksen teksti (yksityiset tiedot)
+fi	Только приложение	Vain sovellus
+fr	Баннер Smooth:	Bannière Smooth :
+fr	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannières suspendues : mode silencieux ou état sécurisé de KDE indisponible.
+fr	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Sélectionnez les applications dans l’historique des notifications, rubrique « Règles ». Dans les réglages de KDE, désactivez les notifications contextuelles uniquement pour les applications sélectionnées, tout en conservant l’historique. Smooth ne modifie pas ces réglages. Le texte est masqué par défaut.
+fr	Новое уведомление	Nouvelle notification
+fr	Показывать отдельные баннеры Smooth	Afficher les bannières de notification indépendantes de Smooth
+fr	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Le texte peut contenir des données privées. N’autorisez l’aperçu que pour les applications de confiance. Les bannières ne s’affichent pas si l’état de verrouillage ou de plein écran est inconnu.
+fr	Текст уведомления (личные данные)	Texte de la notification (données privées)
+fr	Только приложение	Application uniquement
+hi	Баннер Smooth:	Smooth बैनर:
+hi	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	बैनर रोके गए: शांत मोड या KDE की सुरक्षित स्थिति उपलब्ध नहीं है।
+hi	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	सूचना इतिहास के «नियम» अनुभाग में ऐप चुनें। KDE सेटिंग्स में केवल चुने गए ऐप के पॉप-अप बंद करें और इतिहास चालू रखें। Smooth इन सेटिंग्स को नहीं बदलता। डिफ़ॉल्ट रूप से पाठ छिपा रहता है।
+hi	Новое уведомление	नई सूचना
+hi	Показывать отдельные баннеры Smooth	Smooth के अलग सूचना बैनर दिखाएँ
+hi	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	पाठ में निजी जानकारी हो सकती है। केवल विश्वसनीय ऐप के लिए पूर्वावलोकन की अनुमति दें। लॉक या पूर्ण स्क्रीन की स्थिति अज्ञात होने पर बैनर नहीं दिखेंगे।
+hi	Текст уведомления (личные данные)	सूचना का पाठ (निजी जानकारी)
+hi	Только приложение	केवल ऐप
+hr	Баннер Smooth:	Traka obavijesti Smooth:
+hr	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Trake su pauzirane: tihi način ili sigurno stanje KDE-a nije dostupno.
+hr	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Odaberite aplikacije u povijesti obavijesti, u odjeljku „Pravila”. U postavkama KDE-a isključite skočne obavijesti samo za odabrane aplikacije i ostavite povijest uključenu. Smooth ne mijenja te postavke. Tekst je prema zadanim postavkama skriven.
+hr	Новое уведомление	Nova obavijest
+hr	Показывать отдельные баннеры Smooth	Prikazuj zasebne trake obavijesti Smooth
+hr	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Tekst može sadržavati privatne podatke. Dopustite pregled samo pouzdanim aplikacijama. Trake se ne prikazuju ako je stanje zaključavanja ili prikaza preko cijelog zaslona nepoznato.
+hr	Текст уведомления (личные данные)	Tekst obavijesti (privatni podaci)
+hr	Только приложение	Samo aplikacija
+hu	Баннер Smooth:	Smooth értesítéssáv:
+hu	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Értesítéssávok szünetelnek: csendes mód vagy a KDE biztonságos állapota nem érhető el.
+hu	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Válassza ki az alkalmazásokat az értesítési előzmények „Szabályok” részében. A KDE beállításaiban csak a kiválasztott alkalmazások felugró értesítéseit kapcsolja ki, az előzményeket hagyja bekapcsolva. A Smooth nem módosítja ezeket a beállításokat. A szöveg alapértelmezés szerint rejtett.
+hu	Новое уведомление	Új értesítés
+hu	Показывать отдельные баннеры Smooth	Külön Smooth értesítéssávok megjelenítése
+hu	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	A szöveg személyes adatokat tartalmazhat. Előnézetet csak megbízható alkalmazásoknak engedélyezzen. A sávok nem jelennek meg, ha a zárolás vagy a teljes képernyős mód állapota ismeretlen.
+hu	Текст уведомления (личные данные)	Értesítésszöveg (személyes adatok)
+hu	Только приложение	Csak az alkalmazás
+id	Баннер Smooth:	Banner Smooth:
+id	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banner dijeda: mode senyap atau status aman KDE tidak tersedia.
+id	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	"Pilih aplikasi di riwayat notifikasi pada bagian ""Aturan"". Di pengaturan KDE, nonaktifkan notifikasi pop-up hanya untuk aplikasi terpilih dan biarkan riwayat tetap aktif. Smooth tidak mengubah pengaturan ini. Teks disembunyikan secara bawaan."
+id	Новое уведомление	Notifikasi baru
+id	Показывать отдельные баннеры Smooth	Tampilkan banner notifikasi Smooth yang terpisah
+id	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Teks dapat memuat informasi pribadi. Izinkan pratinjau hanya untuk aplikasi tepercaya. Banner tidak ditampilkan jika status kunci atau layar penuh tidak diketahui.
+id	Текст уведомления (личные данные)	Teks notifikasi (informasi pribadi)
+id	Только приложение	Hanya aplikasi
+it	Баннер Smooth:	Banner di Smooth:
+it	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banner in pausa: modalità silenziosa o stato sicuro di KDE non disponibile.
+it	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Seleziona le applicazioni nella cronologia delle notifiche, sezione «Regole». Nelle impostazioni di KDE, disattiva le notifiche a comparsa solo per le applicazioni selezionate e mantieni attiva la cronologia. Smooth non modifica queste impostazioni. Il testo è nascosto per impostazione predefinita.
+it	Новое уведомление	Nuova notifica
+it	Показывать отдельные баннеры Smooth	Mostra banner di notifica separati di Smooth
+it	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Il testo può contenere dati privati. Consenti le anteprime solo per le applicazioni fidate. I banner non vengono mostrati se lo stato del blocco o dello schermo intero è sconosciuto.
+it	Текст уведомления (личные данные)	Testo della notifica (dati privati)
+it	Только приложение	Solo l'applicazione
+ja	Баннер Smooth:	Smooth のバナー:
+ja	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	バナーを一時停止中: サイレントモード、または KDE の安全な状態を確認できません。
+ja	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	通知履歴の「ルール」でアプリを選択してください。KDE の設定で選択したアプリのポップアップ通知だけを無効にし、履歴は有効のままにします。Smooth はこの設定を変更しません。テキストは既定で非表示です。
+ja	Новое уведомление	新しい通知
+ja	Показывать отдельные баннеры Smooth	Smooth 独自の通知バナーを表示
+ja	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	テキストには個人情報が含まれる場合があります。信頼できるアプリにのみプレビューを許可してください。画面ロックまたは全画面表示の状態が不明な場合、バナーは表示されません。
+ja	Текст уведомления (личные данные)	通知テキスト（個人情報）
+ja	Только приложение	アプリのみ
+kk	Баннер Smooth:	Smooth баннері:
+kk	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Баннерлер уақытша тоқтатылды: тыныш режим немесе KDE қауіпсіз күйі қолжетімсіз.
+kk	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Хабарландырулар тарихындағы «Ережелер» бөлімінен қолданбаларды таңдаңыз. KDE баптауларында тек таңдалған қолданбалардың қалқымалы хабарландыруларын өшіріп, тарихты қосулы қалдырыңыз. Smooth бұл баптауларды өзгертпейді. Мәтін әдепкіде жасырылған.
+kk	Новое уведомление	Жаңа хабарландыру
+kk	Показывать отдельные баннеры Smooth	Smooth-тың жеке хабарландыру баннерлерін көрсету
+kk	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Мәтінде жеке деректер болуы мүмкін. Алдын ала қарауды тек сенімді қолданбаларға рұқсат етіңіз. Құлыптау немесе толық экран күйі белгісіз болса, баннерлер көрсетілмейді.
+kk	Текст уведомления (личные данные)	Хабарландыру мәтіні (жеке деректер)
+kk	Только приложение	Тек қолданба
+ko	Баннер Smooth:	Smooth 배너:
+ko	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	배너 일시 중지: 방해 금지 모드 또는 KDE의 안전 상태를 확인할 수 없습니다.
+ko	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	알림 기록의 '규칙'에서 앱을 선택하세요. KDE 설정에서 선택한 앱의 팝업 알림만 끄고 기록은 켜 두세요. Smooth는 이 설정을 변경하지 않습니다. 텍스트는 기본적으로 숨겨집니다.
+ko	Новое уведомление	새 알림
+ko	Показывать отдельные баннеры Smooth	별도의 Smooth 알림 배너 표시
+ko	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	텍스트에는 개인 정보가 포함될 수 있습니다. 신뢰할 수 있는 앱에만 미리보기를 허용하세요. 잠금 또는 전체 화면 상태를 알 수 없으면 배너가 표시되지 않습니다.
+ko	Текст уведомления (личные данные)	알림 텍스트(개인 정보)
+ko	Только приложение	앱만 표시
+lt	Баннер Smooth:	„Smooth“ pranešimų juosta:
+lt	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Pranešimų juostos pristabdytos: tylusis režimas arba nepasiekiama saugi KDE būsena.
+lt	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Pranešimų istorijoje, skiltyje „Taisyklės“, pasirinkite programas. KDE nuostatose išjunkite iškylančiuosius pranešimus tik pasirinktoms programoms, o istoriją palikite įjungtą. „Smooth“ šių nuostatų nekeičia. Pagal numatymą tekstas paslėptas.
+lt	Новое уведомление	Naujas pranešimas
+lt	Показывать отдельные баннеры Smooth	Rodyti atskiras „Smooth“ pranešimų juostas
+lt	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Tekste gali būti privačių duomenų. Leiskite peržiūrą tik patikimoms programoms. Jei nežinoma užrakinimo arba viso ekrano būsena, pranešimų juostos nerodomos.
+lt	Текст уведомления (личные данные)	Pranešimo tekstas (privatūs duomenys)
+lt	Только приложение	Tik programa
+lv	Баннер Smooth:	Smooth paziņojumu josla:
+lv	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Joslas apturētas: klusuma režīms vai KDE drošais stāvoklis nav pieejams.
+lv	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Paziņojumu vēsturē sadaļā „Noteikumi” atlasiet lietotnes. KDE iestatījumos izslēdziet uznirstošos paziņojumus tikai atlasītajām lietotnēm, saglabājot vēsturi ieslēgtu. Smooth šos iestatījumus nemaina. Teksts pēc noklusējuma ir paslēpts.
+lv	Новое уведомление	Jauns paziņojums
+lv	Показывать отдельные баннеры Smooth	Rādīt atsevišķas Smooth paziņojumu joslas
+lv	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Teksts var saturēt privātu informāciju. Atļaujiet priekšskatījumu tikai uzticamām lietotnēm. Joslas netiek rādītas, ja nav zināms bloķēšanas vai pilnekrāna režīma stāvoklis.
+lv	Текст уведомления (личные данные)	Paziņojuma teksts (privāta informācija)
+lv	Только приложение	Tikai lietotne
+nb	Баннер Smooth:	Smooth-banner:
+nb	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannere satt på pause: stillemodus eller sikker KDE-status er utilgjengelig.
+nb	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Velg programmer i varselhistorikken under «Regler». Deaktiver sprettoppvarsler bare for de valgte programmene i KDE-innstillingene, og behold historikken aktivert. Smooth endrer ikke disse innstillingene. Teksten er skjult som standard.
+nb	Новое уведомление	Nytt varsel
+nb	Показывать отдельные баннеры Smooth	Vis separate Smooth-varselbannere
+nb	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Teksten kan inneholde private opplysninger. Tillat forhåndsvisning bare for programmer du stoler på. Bannere vises ikke hvis status for låsing eller fullskjerm er ukjent.
+nb	Текст уведомления (личные данные)	Varseltekst (private opplysninger)
+nb	Только приложение	Bare programmet
+nl	Баннер Smooth:	Smooth-meldingsbanner:
+nl	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banners gepauzeerd: stille modus of veilige KDE-status niet beschikbaar.
+nl	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Selecteer toepassingen in de meldingsgeschiedenis onder 'Regels'. Schakel in de KDE-instellingen pop-upmeldingen alleen voor de geselecteerde toepassingen uit en laat de geschiedenis ingeschakeld. Smooth wijzigt deze instellingen niet. De tekst is standaard verborgen.
+nl	Новое уведомление	Nieuwe melding
+nl	Показывать отдельные баннеры Smooth	Afzonderlijke Smooth-meldingsbanners tonen
+nl	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	De tekst kan privégegevens bevatten. Sta voorvertoningen alleen toe voor vertrouwde toepassingen. Banners worden niet getoond als de vergrendelings- of volledigeschermstatus onbekend is.
+nl	Текст уведомления (личные данные)	Meldingstekst (privégegevens)
+nl	Только приложение	Alleen de toepassing
+pl	Баннер Smooth:	Baner Smooth:
+pl	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Banery wstrzymane: tryb cichy lub niedostępny bezpieczny stan KDE.
+pl	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Wybierz aplikacje w historii powiadomień w sekcji „Reguły”. W ustawieniach KDE wyłącz wyskakujące powiadomienia tylko dla wybranych aplikacji, pozostawiając włączoną historię. Smooth nie zmienia tych ustawień. Treść jest domyślnie ukryta.
+pl	Новое уведомление	Nowe powiadomienie
+pl	Показывать отдельные баннеры Smooth	Wyświetlaj osobne banery powiadomień Smooth
+pl	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Treść może zawierać dane prywatne. Zezwalaj na podgląd tylko zaufanym aplikacjom. Banery nie są wyświetlane, gdy stan blokady lub trybu pełnoekranowego jest nieznany.
+pl	Текст уведомления (личные данные)	Treść powiadomienia (dane prywatne)
+pl	Только приложение	Tylko aplikacja
+pt	Баннер Smooth:	Faixa do Smooth:
+pt	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Faixas em pausa: modo silencioso ou estado seguro do KDE indisponível.
+pt	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Selecione as aplicações no histórico de notificações, na secção «Regras». Nas definições do KDE, desative as notificações emergentes apenas para as aplicações selecionadas, mantendo o histórico ativo. O Smooth não altera estas definições. O texto fica oculto por predefinição.
+pt	Новое уведомление	Nova notificação
+pt	Показывать отдельные баннеры Smooth	Mostrar faixas de notificação separadas do Smooth
+pt	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	O texto pode conter dados privados. Permita a pré-visualização apenas para aplicações de confiança. As faixas não são mostradas se o estado de bloqueio ou ecrã inteiro for desconhecido.
+pt	Текст уведомления (личные данные)	Texto da notificação (dados privados)
+pt	Только приложение	Apenas a aplicação
+ro	Баннер Smooth:	Banner Smooth:
+ro	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannere puse pe pauză: mod silențios sau stare sigură KDE indisponibilă.
+ro	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Selectează aplicațiile în istoricul notificărilor, la secțiunea „Reguli”. În setările KDE, dezactivează notificările pop-up numai pentru aplicațiile selectate și păstrează istoricul activat. Smooth nu modifică aceste setări. Textul este ascuns implicit.
+ro	Новое уведомление	Notificare nouă
+ro	Показывать отдельные баннеры Smooth	Afișează bannere de notificare separate Smooth
+ro	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Textul poate conține date private. Permite previzualizarea numai pentru aplicații de încredere. Bannerele nu sunt afișate dacă starea de blocare sau de ecran complet este necunoscută.
+ro	Текст уведомления (личные данные)	Textul notificării (date private)
+ro	Только приложение	Doar aplicația
+sk	Баннер Smooth:	Banner Smooth:
+sk	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannery pozastavené: tichý režim alebo nedostupný bezpečný stav KDE.
+sk	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Vyberte aplikácie v histórii oznámení v časti „Pravidlá“. V nastaveniach KDE vypnite vyskakovacie oznámenia iba pre vybrané aplikácie a históriu nechajte zapnutú. Smooth tieto nastavenia nemení. Text je predvolene skrytý.
+sk	Новое уведомление	Nové oznámenie
+sk	Показывать отдельные баннеры Smooth	Zobrazovať samostatné bannery oznámení Smooth
+sk	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Text môže obsahovať súkromné údaje. Náhľad povoľujte iba dôveryhodným aplikáciám. Bannery sa nezobrazujú, ak nie je známy stav uzamknutia alebo režimu celej obrazovky.
+sk	Текст уведомления (личные данные)	Text oznámenia (súkromné údaje)
+sk	Только приложение	Iba aplikácia
+sl	Баннер Smooth:	Pasica Smooth:
+sl	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Pasice začasno ustavljene: tihi način ali varno stanje KDE ni na voljo.
+sl	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Izberite aplikacije v zgodovini obvestil v razdelku »Pravila«. V nastavitvah KDE izklopite pojavna obvestila samo za izbrane aplikacije in pustite zgodovino omogočeno. Smooth teh nastavitev ne spreminja. Besedilo je privzeto skrito.
+sl	Новое уведомление	Novo obvestilo
+sl	Показывать отдельные баннеры Smooth	Prikaži ločene pasice obvestil Smooth
+sl	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Besedilo lahko vsebuje zasebne podatke. Predogled dovolite samo zaupanja vrednim aplikacijam. Pasice se ne prikažejo, če je stanje zaklepa ali celozaslonskega načina neznano.
+sl	Текст уведомления (личные данные)	Besedilo obvestila (zasebni podatki)
+sl	Только приложение	Samo aplikacija
+sr	Баннер Smooth:	Smooth baner:
+sr	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Baneri su pauzirani: tihi režim ili nedostupno bezbedno stanje KDE-a.
+sr	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Izaberite aplikacije u istoriji obaveštenja, u odeljku „Pravila”. U podešavanjima KDE-a isključite iskačuća obaveštenja samo za izabrane aplikacije, a istoriju ostavite uključenu. Smooth ne menja ova podešavanja. Tekst je podrazumevano sakriven.
+sr	Новое уведомление	Novo obaveštenje
+sr	Показывать отдельные баннеры Smooth	Prikaži zasebne Smooth banere obaveštenja
+sr	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Tekst može sadržati privatne podatke. Dozvolite pregled samo pouzdanim aplikacijama. Baneri se ne prikazuju ako je nepoznato stanje zaključavanja ili prikaza preko celog ekrana.
+sr	Текст уведомления (личные данные)	Tekst obaveštenja (privatni podaci)
+sr	Только приложение	Samo aplikacija
+sv	Баннер Smooth:	Smooth-banner:
+sv	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bannrar pausade: tyst läge eller säkert KDE-tillstånd saknas.
+sv	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Välj program i aviseringshistoriken under ”Regler”. Stäng av popupaviseringar enbart för de valda programmen i KDE:s inställningar och behåll historiken aktiverad. Smooth ändrar inte dessa inställningar. Texten är dold som standard.
+sv	Новое уведомление	Ny avisering
+sv	Показывать отдельные баннеры Smooth	Visa separata aviseringsbannrar för Smooth
+sv	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Texten kan innehålla privata uppgifter. Tillåt förhandsvisning endast för betrodda program. Bannrar visas inte om status för skärmlås eller helskärmsläge är okänd.
+sv	Текст уведомления (личные данные)	Aviseringstext (privata uppgifter)
+sv	Только приложение	Bara programmet
+th	Баннер Smooth:	แบนเนอร์ Smooth:
+th	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	หยุดแบนเนอร์ชั่วคราว: โหมดเงียบหรือไม่ทราบสถานะที่ปลอดภัยของ KDE
+th	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	เลือกแอปในประวัติการแจ้งเตือนส่วน «กฎ» ในการตั้งค่า KDE ให้ปิดเฉพาะการแจ้งเตือนแบบป๊อปอัปของแอปที่เลือกและเปิดประวัติไว้ Smooth ไม่เปลี่ยนการตั้งค่าเหล่านี้ ข้อความจะถูกซ่อนไว้ตามค่าเริ่มต้น
+th	Новое уведомление	การแจ้งเตือนใหม่
+th	Показывать отдельные баннеры Smooth	แสดงแบนเนอร์แจ้งเตือนแยกของ Smooth
+th	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	ข้อความอาจมีข้อมูลส่วนตัว อนุญาตการแสดงตัวอย่างเฉพาะแอปที่เชื่อถือได้ จะไม่แสดงแบนเนอร์เมื่อไม่ทราบสถานะการล็อกหรือโหมดเต็มหน้าจอ
+th	Текст уведомления (личные данные)	ข้อความแจ้งเตือน (ข้อมูลส่วนตัว)
+th	Только приложение	เฉพาะแอป
+tr	Баннер Smooth:	Smooth bildirimi:
+tr	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Bildirim bantları duraklatıldı: sessiz mod veya güvenli KDE durumu kullanılamıyor.
+tr	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Bildirim geçmişindeki «Kurallar» bölümünden uygulamaları seçin. KDE ayarlarında yalnızca seçilen uygulamaların açılır bildirimlerini kapatın ve geçmişi açık bırakın. Smooth bu ayarları değiştirmez. Metin varsayılan olarak gizlenir.
+tr	Новое уведомление	Yeni bildirim
+tr	Показывать отдельные баннеры Smooth	Ayrı Smooth bildirim bantlarını göster
+tr	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Metin özel bilgiler içerebilir. Yalnızca güvenilen uygulamalar için önizlemeye izin verin. Kilit veya tam ekran durumu bilinmiyorsa bildirim bantları gösterilmez.
+tr	Текст уведомления (личные данные)	Bildirim metni (özel bilgiler)
+tr	Только приложение	Yalnızca uygulama
+uk	Баннер Smooth:	Банер Smooth:
+uk	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Банери призупинено: тихий режим або недоступний безпечний стан KDE.
+uk	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Виберіть застосунки в історії сповіщень у розділі «Правила». У налаштуваннях KDE вимкніть спливні сповіщення лише для вибраних застосунків, залишивши історію ввімкненою. Smooth не змінює ці налаштування. Текст типово приховано.
+uk	Новое уведомление	Нове сповіщення
+uk	Показывать отдельные баннеры Smooth	Показувати окремі банери сповіщень Smooth
+uk	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Текст може містити особисті дані. Дозволяйте попередній перегляд лише довіреним застосункам. Банери не відображаються, якщо стан блокування або повноекранного режиму невідомий.
+uk	Текст уведомления (личные данные)	Текст сповіщення (особисті дані)
+uk	Только приложение	Лише застосунок
+vi	Баннер Smooth:	Biểu ngữ Smooth:
+vi	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	Đã tạm dừng biểu ngữ: chế độ im lặng hoặc không xác định được trạng thái an toàn của KDE.
+vi	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	"Chọn ứng dụng trong lịch sử thông báo, mục ""Quy tắc"". Trong cài đặt KDE, chỉ tắt thông báo bật lên cho các ứng dụng đã chọn và giữ lịch sử bật. Smooth không thay đổi các cài đặt này. Theo mặc định, nội dung được ẩn."
+vi	Новое уведомление	Thông báo mới
+vi	Показывать отдельные баннеры Smooth	Hiện biểu ngữ thông báo riêng của Smooth
+vi	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	Nội dung có thể chứa thông tin riêng tư. Chỉ cho phép xem trước đối với ứng dụng đáng tin cậy. Không hiện biểu ngữ khi chưa xác định được trạng thái khóa hoặc toàn màn hình.
+vi	Текст уведомления (личные данные)	Nội dung thông báo (thông tin riêng tư)
+vi	Только приложение	Chỉ ứng dụng
+zh-cn	Баннер Smooth:	Smooth 通知横幅：
+zh-cn	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	横幅已暂停：静音模式或无法确认 KDE 的安全状态。
+zh-cn	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	在通知历史记录的“规则”中选择应用。在 KDE 设置中，仅关闭所选应用的弹出通知并保留历史记录。Smooth 不会修改这些设置。文本默认隐藏。
+zh-cn	Новое уведомление	新通知
+zh-cn	Показывать отдельные баннеры Smooth	显示独立的 Smooth 通知横幅
+zh-cn	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	文本可能包含私人信息。仅允许可信应用显示预览。锁屏或全屏状态未知时不显示横幅。
+zh-cn	Текст уведомления (личные данные)	通知文本（私人信息）
+zh-cn	Только приложение	仅显示应用
+zh-tw	Баннер Smooth:	Smooth 通知橫幅：
+zh-tw	Баннеры приостановлены: тихий режим или недоступен безопасный статус KDE.	橫幅已暫停：靜音模式或無法確認 KDE 的安全狀態。
+zh-tw	Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	在通知記錄的「規則」中選擇應用程式。在 KDE 設定中，僅關閉所選應用程式的彈出通知，並保留記錄。Smooth 不會變更這些設定。文字預設隱藏。
+zh-tw	Новое уведомление	新通知
+zh-tw	Показывать отдельные баннеры Smooth	顯示獨立的 Smooth 通知橫幅
+zh-tw	Текст может содержать личные данные. Разрешайте предпросмотр только доверенным приложениям. При неизвестном статусе блокировки или полноэкранного режима баннеры не отображаются.	文字可能包含私人資訊。僅允許可信任的應用程式顯示預覽。鎖定畫面或全螢幕狀態未知時，不顯示橫幅。
+zh-tw	Текст уведомления (личные данные)	通知文字（私人資訊）
+zh-tw	Только приложение	僅顯示應用程式
