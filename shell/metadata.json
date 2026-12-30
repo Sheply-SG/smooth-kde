@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Id": "online.zombold.smoothshell",
+    "Name": "Smooth Shell",
+    "Name[ru]": "Smooth Shell",
+    "Description[ru]": "Единая стеклянная оболочка Plasma",
+    "Description": "Unified glass shell for KDE Plasma",
+    "Category": "System Information",
+    "Icon": "preferences-desktop-theme",
+    "Version": "0.29.1",
+    "License": "GPL-3.0-only",
+    "EnabledByDefault": true
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.launchermenu"
+  ]
+}

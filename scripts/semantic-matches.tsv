@@ -1,0 +1,69 @@
+# ru_label	current_english	original_key	original_ru	transform	semantic_evidence
+Авиарежим	Airplane mode	Airplane mode	Режим полёта	identity	Same radio toggle
+Акцент:	Accent:	Accent	Акцентный цвет	colon	Accent color setting field
+Баланс	Balance	Balanced	Баланс	identity	Power profile, not quota Balance
+Без звука	Muted	Muted	Без звука	identity	Audio mute status, not Quiet mode
+Буфер	Clipboard	Clipboard	Буфер обмена	identity	Clipboard page tab
+Быстро	Fast	Snappy	Быстрая	identity	Animation speed preset (upstream settings.rs Speed)
+Включено	Enabled	On	Вкл	identity	Boolean toggle state
+Выключено	Disabled	Off	Выкл	identity	Boolean toggle state
+Выключен	Off	Off	Выкл	identity	Night light off status
+Bluetooth выкл.	Bluetooth off	Bluetooth is off	Bluetooth выключен	identity	Bluetooth disabled status
+Wi-Fi выкл.	Wi-Fi off	Wi-Fi is off	Wi-Fi выключен	identity	Wi-Fi disabled status
+Выход звука	Audio output	Play through	Вывод звука	identity	Output device selection (upstream quick.rs audio header)
+Вьетнамский	Vietnamese	Vietnamese lunar calendar	Вьетнамский лунный календарь	identity	Calendar picker Vietnamese lunar option
+Григорианский	Gregorian	Gregorian calendar	Григорианский календарь	identity	Calendar picker Gregorian option
+Еврейский	Hebrew	Hebrew calendar	Еврейский календарь	identity	Calendar picker Hebrew option
+Исламский	Islamic	Islamic calendar	Исламский календарь	identity	Calendar picker Islamic option
+Китайский	Chinese	Chinese lunar calendar	Китайский лунный календарь	identity	Calendar picker Chinese lunar option
+Корейский	Korean	Korean lunar calendar	Корейский лунный календарь	identity	Calendar picker Korean lunar option
+Персидский	Persian	Persian calendar	Персидский календарь	identity	Calendar picker Persian option
+Диск	Disk	Disk	Диск	identity	Disk resource island, not drive device picker
+Дисплеи	Displays	Display	Дисплей	identity	Opens display settings (upstream search.rs Display action)
+Домашняя панель	Home panel	Home panel	Главная панель	identity	Same flyout title
+Домой	Home	Home	Главная	identity	Home page navigation
+Загрузка завершена	Download completed	Downloaded	Скачано	identity	Completed download status
+Закрепления:	Pinned items:	Pinned	Закреплённые	colon	Pinned applications configuration field
+Камера активна	Camera active	Camera in use	Камера используется	identity	Confirmed camera capture stream
+Микрофон активен	Microphone active	Microphone in use	Микрофон используется	identity	Confirmed microphone capture stream
+Медленно	Slow	Relaxed	Медленная	identity	Animation speed preset (upstream settings.rs Speed)
+Обычно	Normal	Normal	Стандарт	identity	Animation speed preset (upstream settings.rs Speed)
+Микшер звука	Audio mixer	Volume mixer	Микшер громкости	identity	Audio mixer section
+Название папки	Folder name	Folder name	Имя папки	identity	Folder name field
+Не подключён	Not connected	Not connected	Нет подключения	identity	Connection status
+Не удалось прочитать	Could not read	This file cannot be read	Не удалось прочитать файл	identity	Local iCalendar file read failure
+Недоступен	Unavailable	Not available	Недоступно	identity	Unavailable status
+Нет	No	Off	Выкл	identity	Only use: second-calendar disabled choice
+Нет музыки	No music	Nothing is playing	Ничего не воспроизводится	identity	Player placeholder when no current playback
+Ночной цвет	Night Color	Night light	Ночной свет	identity	Equivalent KWin night color feature
+Островки панели	Panel islands	Islands	Островки	identity	Panel islands configuration section
+Отключить	Disconnect	Disconnect	Отключиться	identity	Disconnect action
+Подключить	Connect	Connect	Соединить	identity	Connect action
+Подключён	Connected	Connected	Подключено	identity	Connected status
+Поиск: 	Search: 	Search	Поиск	colon_space	Switcher search prefix
+Показ рабочего стола	Show desktop	Show desktop	Показать рабочий стол	identity	Show desktop action
+Предыдущий	Previous	Previous	Назад	identity	Media previous action (upstream home.rs)
+Следующий	Next	Next	Далее	identity	Media next action (upstream home.rs)
+Приостановлен	Paused	Paused	Приостановлено	identity	Paused/inhibited service status
+Производительность	Performance	Performance	Быстродействие	identity	Power profile
+Пуск:	Start:	Start	Пуск	colon	Start menu layout configuration, not timer Start
+Рабочий стол %1	Desktop %1	Desktop {}	Рабочий стол {}	single_arg	Desktop label; one anonymous placeholder
+Раскладка	Layout	Keyboard language	Язык клавиатуры	identity	Keyboard layout tooltip fallback, not panel Layout
+Раскладка клавиатуры	Keyboard layout	Keyboard language	Язык клавиатуры	identity	Keyboard layout island
+Сбалансированный	Balanced	Balanced	Баланс	identity	Power profile
+Сброс	Reset	Reset	Сбросить	identity	Reset action
+Скорость анимаций	Animation speed	Speed	Скорость	identity	Speed setting within animation controls (upstream settings.rs)
+Снимок	Screenshot	Screenshot	Снимок экрана	identity	Screen capture action
+Таймер завершён	Timer finished	Time is up	Время вышло	identity	Timer completion notification (upstream render.rs)
+Текст	Text	Texts	Тексты	identity	Clipboard Texts filter category (upstream clips.rs)
+Тема:	Theme:	Theme	Тема	colon	Theme option field
+Точка доступа	Hotspot	Hotspot	Хот-спот	identity	Network hotspot control
+Фокус завершён	Focus session finished	Focus is over	Сеанс фокуса завершён	identity	Focus timer completion
+Цвет	Color	Colour picker	Пипетка	identity	Opens color picker action (upstream quick.rs)
+Экономия энергии	Power saver	Efficiency	Экономия	identity	Power profile, only if preprocessed label emitted
+‹ Назад	‹ Back	Back	Назад	chevron	Back navigation with existing chevron
+Заглушён	Muted	Muted	Без звука	identity	Default microphone mute state, same native mute status
+Закреплённое	Pinned	Pinned	Закреплённые	identity	Clipboard pinned items collection, generic pinned heading
+Сплошное	Solid	Solid	Однотонный	identity	Opaque solid background glass mode
+Автозапуск	Startup	Startup apps	Автозагрузка	identity	Startup applications management tab
+Автоскрытие	Auto-hide	Hide by itself	Скрывать автоматически	identity	Same auto-hide panel mode

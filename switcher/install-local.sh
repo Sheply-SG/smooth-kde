@@ -1,0 +1,52 @@
+#!/bin/sh
+# User-local package only; preserve existing selected KWin switcher and prior package.
+set -eu
+id=online.zombold.smoothswitcher
+src=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)/$id
+data=${XDG_DATA_HOME:-"$HOME/.local/share"}
+dst="$data/kwin/tabbox/$id"
+# Exact constrained theme-only options. A regular upgrade preserves valid choices.
+placement=""; gap=""; selection=""
+usage() { printf '%s\n' 'Usage: install-local.sh [--placement middle|top|bottom|left|right] [--gap 8..160] [--selection click|hover]' 'The native KDE Task Switcher controls same-screen filtering.'; }
+valid_placement() { case "$1" in middle|top|bottom|left|right) return 0;; *) return 1;; esac; }
+valid_selection() { case "$1" in click|hover) return 0;; *) return 1;; esac; }
+valid_gap() { case "$1" in ''|*[!0-9]*|0[0-9]*|????*) return 1;; esac; test "$1" -ge 8 && test "$1" -le 160; }
+while test "$#" -gt 0; do
+    case "$1" in
+        --help) usage; exit 0;;
+        --placement|--gap|--selection)
+            test "$#" -ge 2 || { usage >&2; exit 2; }
+            case "$1" in --placement) valid_placement "$2" || { usage >&2; exit 2; }; placement="$2";;
+                --gap) valid_gap "$2" || { usage >&2; exit 2; }; gap="$2";;
+                --selection) valid_selection "$2" || { usage >&2; exit 2; }; selection="$2";; esac
+            shift 2;;
+        *) usage >&2; exit 2;;
+    esac
+done
+# Never execute or source previous package content. Read only the three bounded generated literals.
+previous="$dst/contents/ui/SwitcherPreferences.js"
+if test -d "$dst" && test ! -L "$dst" && test -f "$dst/metadata.json" && test ! -L "$dst/metadata.json" && grep -Eq '"Id"[[:space:]]*:[[:space:]]*"online.zombold.smoothswitcher"' "$dst/metadata.json" && test ! -L "$dst/contents" && test ! -L "$dst/contents/ui" && test -f "$previous" && test ! -L "$previous" && test "$(wc -c < "$previous")" -le 512; then
+    old_placement=$(sed -n 's/^var placement = "\([a-z]*\)"$/\1/p' "$previous")
+    old_gap=$(sed -n 's/^var gap = \([0-9]*\)$/\1/p' "$previous")
+    old_selection=$(sed -n 's/^var selection = "\([a-z]*\)"$/\1/p' "$previous")
+    if test -z "$placement" && valid_placement "$old_placement"; then placement="$old_placement"; fi
+    if test -z "$gap" && valid_gap "$old_gap"; then gap="$old_gap"; fi
+    if test -z "$selection" && valid_selection "$old_selection"; then selection="$old_selection"; fi
+fi
+placement=${placement:-middle}; gap=${gap:-76}; selection=${selection:-click}
+mkdir -p "$(dirname "$dst")" "$data/smooth-plasma-backups"
+stage="$(mktemp -d "$(dirname "$dst")/.smooth-switcher.XXXXXX")"
+backup=""
+trap 'test -z "$stage" || rm -rf -- "$stage"' EXIT HUP INT TERM
+cp -a "$src/." "$stage/"
+printf '// SPDX-License-Identifier: GPL-3.0-or-later\n.pragma library\nvar placement = "%s"\nvar gap = %s\nvar selection = "%s"\n' "$placement" "$gap" "$selection" > "$stage/contents/ui/SwitcherPreferences.js"
+if [ -e "$dst" ] || [ -L "$dst" ]; then
+    test -d "$dst" && test ! -L "$dst" && test -f "$dst/metadata.json" && test ! -L "$dst/metadata.json" && grep -Eq '"Id"[[:space:]]*:[[:space:]]*"online.zombold.smoothswitcher"' "$dst/metadata.json" || { echo "Existing path belongs to a different package; abort." >&2; exit 1; }
+    backup="$data/smooth-plasma-backups/switcher-$(date +%Y%m%d-%H%M%S)-$$"
+    mv "$dst" "$backup"
+fi
+if ! mv "$stage" "$dst"; then test -z "$backup" || mv "$backup" "$dst"; exit 1; fi
+stage=""
+test -z "$backup" || printf 'Previous package saved: %s\n' "$backup"
+printf 'Installed %s. Select Smooth Glass in System Settings → Window Management → Task Switcher.\n' "$dst"
+printf 'Smooth-only layout: %s, gap %s, selection %s. Re-select the layout in native KDE Settings if KWin cached the previous package.\n' "$placement" "$gap" "$selection"

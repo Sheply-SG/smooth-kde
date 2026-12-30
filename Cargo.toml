@@ -1,0 +1,15 @@
+[package]
+name = "smooth-kde-core"
+version = "0.29.1"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Local metrics and media backend for Smooth Plasma"
+rust-version = "1.70"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

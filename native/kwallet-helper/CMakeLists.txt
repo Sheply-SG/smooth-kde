@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(smooth_kwallet_helper LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(Qt6 6.4 REQUIRED COMPONENTS Core Gui DBus)
+find_package(KF6Wallet 6.0 REQUIRED)
+add_executable(smooth-kwallet-helper smooth-kwallet-helper.cpp)
+target_link_libraries(smooth-kwallet-helper PRIVATE Qt6::Core Qt6::Gui Qt6::DBus KF6::Wallet)
