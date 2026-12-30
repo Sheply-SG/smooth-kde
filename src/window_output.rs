@@ -7,7 +7,7 @@ use crate::{apps,json};
 #[derive(Clone,Debug,PartialEq,Eq)]
 struct Output {name:String,x:i64,y:i64,w:i64,h:i64}
 #[derive(Clone,Debug)]
-struct Window {pid:i64,x:i64,y:i64,w:i64,h:i64}
+struct Window {pid:i64,x:f64,y:f64,w:f64,h:f64}
 fn uuid(s:&str)->Option<String>{
     let s=s.strip_prefix('{').and_then(|v|v.strip_suffix('}')).unwrap_or(s);
     if s.len()!=36||!s.bytes().enumerate().all(|(i,b)|if [8,13,18,23].contains(&i){b==b'-'}else{b.is_ascii_hexdigit()}){return None}
@@ -39,25 +39,33 @@ fn outputs(text:&str)->Vec<Output>{
         else if let Some(v)=line.strip_prefix("Geometry:"){
             if !enabled||!connected||current.is_empty(){continue}
             let mut fields=v.split_whitespace();let Some((x,y))=fields.next().and_then(|s|pair(s,','))else{continue};let Some((w,h))=fields.next().and_then(|s|pair(s,'x'))else{continue};
-            if w<=0||h<=0||w>100000||h>100000||x.abs()>1_000_000||y.abs()>1_000_000{continue}
+            if w<=0||h<=0||w>100000||h>100000||!(-1_000_000..=1_000_000).contains(&x)||!(-1_000_000..=1_000_000).contains(&y){continue}
             found.push(Output{name:current.clone(),x,y,w,h});
         }
     }found
 }
 fn live_outputs()->Option<Vec<Output>>{Some(outputs(&run("/usr/bin/kscreen-doctor",&["-o"],128*1024)?))}
 fn window(text:&str,id:&str)->Option<Window>{
-    let get=|key:&str|text.lines().find_map(|l|{let(k,v)=l.split_once(':')?;(k.trim()==key).then_some(v.trim())});
+    // KWin returns qreal frame geometry (including fractional logical pixels).
+    // Reject duplicate fields rather than accepting a caption with an embedded key.
+    let get=|key:&str|{
+        let mut values=text.lines().filter_map(|line|{
+            let(k,v)=line.split_once(':')?;(k.trim()==key).then_some(v.trim())
+        });
+        let value=values.next()?;
+        if values.next().is_some(){None}else{Some(value)}
+    };
     if uuid(get("uuid")?)?!=id{return None}
-    let n=|k|get(k)?.parse::<i64>().ok();
-    let w=Window{pid:n("pid")?,x:n("x")?,y:n("y")?,w:n("width")?,h:n("height")?};
-    (w.pid>0&&w.w>0&&w.h>0&&w.w<100000&&w.h<100000&&w.x.abs()<1_000_000&&w.y.abs()<1_000_000).then_some(w)
+    let n=|k|get(k)?.parse::<f64>().ok().filter(|v|v.is_finite());
+    let w=Window{pid:get("pid")?.parse::<i64>().ok()?,x:n("x")?,y:n("y")?,w:n("width")?,h:n("height")?};
+    (w.pid>0&&w.pid<=i32::MAX as i64&&w.w>0.0&&w.h>0.0&&w.w<100000.0&&w.h<100000.0&&w.x.abs()<1_000_000.0&&w.y.abs()<1_000_000.0).then_some(w)
 }
 fn info(id:&str)->Option<Window>{
     window(&bus(&["org.kde.KWin","/KWin","org.kde.KWin.getWindowInfo",id])?,id)
 }
 fn unique_at<'a>(w:&Window,outputs:&'a[Output])->Option<&'a str>{
-    let(cx,cy)=(w.x*2+w.w,w.y*2+w.h);
-    let mut it=outputs.iter().filter(|o|cx>=o.x*2&&cx<(o.x+o.w)*2&&cy>=o.y*2&&cy<(o.y+o.h)*2);
+    let(cx,cy)=(w.x+w.w/2.0,w.y+w.h/2.0);
+    let mut it=outputs.iter().filter(|o|cx>=o.x as f64&&cx<(o.x+o.w) as f64&&cy>=o.y as f64&&cy<(o.y+o.h) as f64);
     let first=it.next()?;if it.next().is_some(){None}else{Some(&first.name)}
 }
 fn script(id:&str,pid:i64,target:&str)->String{
@@ -118,5 +126,21 @@ pub fn move_window(uuid_hex:&str,pid:&str,output_hex:&str)->String{
 #[cfg(test)]mod tests{
     use super::*;
     #[test]fn safe_input(){assert_eq!(uuid("AABBCCDD-1234-5678-90ab-123456789012").as_deref(),Some("{aabbccdd-1234-5678-90ab-123456789012}"));assert!(uuid("bad\n").is_none());assert!(!name("eDP-1;script"));assert!(name("DP-1"));assert!(move_window("bad","1","00").contains("invalid_uuid"));}
-    #[test]fn geometry(){let s="\x1b[32mOutput: \x1b[0m1 Virtual-1 uid\n enabled\n connected\n Geometry: 800,0 800x600\nOutput: 2 Virtual-0 uid\n enabled\n connected\n Geometry: -800,0 1600x600\nOutput: 3 offline uid\n disabled\n disconnected\n Geometry: 1600,0 800x600";let o=outputs(s);assert_eq!(o.len(),2);let w=Window{pid:1,x:800,y:52,w:800,h:496};assert_eq!(unique_at(&w,&o),Some("Virtual-1"));assert_eq!(unique_at(&w,&[o[0].clone(),Output{name:"mirror".into(),..o[0].clone()}]),None);}
+    #[test]fn geometry(){let s="\x1b[32mOutput: \x1b[0m1 Virtual-1 uid\n enabled\n connected\n Geometry: 800,0 800x600\nOutput: 2 Virtual-0 uid\n enabled\n connected\n Geometry: -800,0 1600x600\nOutput: 3 offline uid\n disabled\n disconnected\n Geometry: 1600,0 800x600";let o=outputs(s);assert_eq!(o.len(),2);let w=Window{pid:1,x:800.0,y:52.0,w:800.0,h:496.0};assert_eq!(unique_at(&w,&o),Some("Virtual-1"));assert_eq!(unique_at(&w,&[o[0].clone(),Output{name:"mirror".into(),..o[0].clone()}]),None);}
+    #[test]fn fractional_window(){
+        let id="{aabbccdd-1234-5678-90ab-123456789012}";
+        let raw=format!("uuid: {id}\npid: 77\nx: -400.25\ny: 32.5\nwidth: 800.25\nheight: 300.125\n");
+        let w=window(&raw,id).unwrap();
+        let screens=vec![Output{name:"left".into(),x:-800,y:0,w:800,h:600},Output{name:"right".into(),x:0,y:0,w:800,h:600}];
+        assert_eq!(unique_at(&w,&screens),Some("left")); // center -0.125: never round to another output
+        assert_eq!(unique_at(&window(&raw.replace("-400.25","-400.125"),id).unwrap(),&screens),Some("right"));
+        assert!(window(&raw.replace("32.5","NaN"),id).is_none());
+        assert!(window(&raw.replace("32.5","inf"),id).is_none());
+        assert!(window(&raw.replace("800.25","0"),id).is_none());
+        assert!(window(&raw.replace("77","77.0"),id).is_none());
+        assert!(window(&format!("{raw}x: 400\n"),id).is_none());
+        assert!(window(&format!("{raw}pid: 77\n"),id).is_none());
+        assert!(window(&raw,"{bbbbccdd-1234-5678-90ab-123456789012}").is_none());
+    }
+
 }

@@ -23,8 +23,13 @@ import "ScreenTimeLogic.js" as ScreenTimeLogic
 import "NotificationRules.js" as NotificationRules
 import "NotificationDisplay.js" as NotificationDisplay
 import "CalendarReminderLogic.js" as CalendarReminderLogic
+import "SmoothLanguage.js" as SmoothLanguage
 import "CalendarWeekLogic.js" as CalendarWeek
 import "WeatherData.js" as WeatherData
+import "MusicSearch.js" as MusicSearch
+import "LyricAssociation.js" as LyricAssociation
+import "ScreenshotLogic.js" as ScreenshotLogic
+import "PollDemand.js" as PollDemand
 
 PlasmoidItem {
  id:root
@@ -350,6 +355,19 @@ PlasmoidItem {
  readonly property color accent:colors.accentColor
  readonly property real alphaGlass:Math.min(.95,Math.max(.2,Plasmoid.configuration.glassOpacity/100))
  readonly property bool powerSaving:Plasmoid.configuration.respectPowerSaver&&ctl?.power==="power-saver"
+ // Poll only features with an on-screen consumer. Full settings remains unchanged.
+ readonly property string metricDemand:PollDemand.metrics(islandOrder,visible,flyoutOpen&&page===2,Plasmoid.configuration.statusBattery!==false)
+ readonly property string controlsDemand:PollDemand.controls(islandOrder,visible,flyoutOpen&&page===2,Plasmoid.configuration.statusSound!==false,Plasmoid.configuration.respectPowerSaver===true,barWheelMode)
+ readonly property bool mediaDemand:PollDemand.media(islandOrder,visible,flyoutOpen&&page===1&&!clockCalendarOnly,Plasmoid.configuration.lyricCatalogAuto===true&&lyricCatalogDirectory.length>0)
+ property int metricPollEpoch:0
+ property int controlsPollEpoch:0
+ property int mediaPollEpoch:0
+ onMetricDemandChanged:{metricPollEpoch++;Qt.callLater(root.requestMetrics)}
+ onControlsDemandChanged:{controlsPollEpoch++;Qt.callLater(root.requestControls)}
+ onMediaDemandChanged:{mediaPollEpoch++;if(mediaDemand)Qt.callLater(root.requestMedia)}
+ function requestMetrics(){if(metricDemand)request(metricDemand)}
+ function requestControls(){if(controlsDemand)request(controlsDemand)}
+
  readonly property bool animated:Plasmoid.configuration.animate && Kirigami.Units.longDuration > 0&&!powerSaving
  property var updateInfo:({available:false})
  property double updateUntil:0
@@ -405,7 +423,7 @@ PlasmoidItem {
  property bool waveAvailable:false
  readonly property bool waveEnabled:Plasmoid.configuration.waveEnabled
  onWaveEnabledChanged:if(!waveEnabled){waveBands=[];waveAvailable=false}
- Timer{interval:650;repeat:true;running:root.waveEnabled&&root.media.playing&&root.visible&&!root.powerSaving;onTriggered:root.request("--wave")}
+ Timer{interval:650;repeat:true;running:root.waveEnabled&&root.media.playing&&root.visible&&root.islandOrder.includes("pill")&&!root.powerSaving;onTriggered:root.request("--wave")}
  property int notificationCount:0
  property string notificationApp:""
  property string notificationIcon:"dialog-information"
@@ -414,6 +432,8 @@ PlasmoidItem {
  property double notificationUntil:0
  property string notificationAppKey:""
  property int notificationGeneration:0
+ property var notificationTarget:null
+ readonly property bool notificationCanOpenNative:notificationEventActive&&Plasmoid.configuration.notifyPillApp&&!!notificationTarget
  readonly property string notificationPlacement:NotificationDisplay.position(Plasmoid.configuration.notifyPillPosition)
  readonly property string notificationFullscreenState:fullscreenNotificationProbe.item?.stateValue??"unknown"
  readonly property bool notificationFullscreenSuppressed:Plasmoid.configuration.notificationSuppressFullscreen===true&&notificationFullscreenState==="fullscreen"
@@ -423,7 +443,7 @@ PlasmoidItem {
  readonly property bool notificationCanMute:Plasmoid.configuration.notifyPillApp&&!!notificationApp&&NotificationRules.safeKey(notificationAppKey)
  function dismissNotification(generation){
    if(generation!==undefined&&generation!==notificationGeneration)return false
-   notificationGeneration++;notificationUntil=0;notificationCount=0;notificationApp="";notificationAppKey="";notificationIcon="dialog-information";notificationCritical=false;return true
+   notificationGeneration++;notificationTarget=null;notificationUntil=0;notificationCount=0;notificationApp="";notificationAppKey="";notificationIcon="dialog-information";notificationCritical=false;return true
  }
  function muteNotification(generation){
    if(generation!==notificationGeneration||!notificationEventActive||!notificationCanMute)return false
@@ -435,16 +455,23 @@ PlasmoidItem {
    clockCalendarOnly=false;page=1;message="";flyoutOpen=true;notificationOpen=true
    Qt.callLater(()=>{if(!root.flyoutOpen||!root.notificationOpen||root.page!==1)return;const f=homeScroll.contentItem;if(f&&f.contentItem){const target=notificationHomeSection.mapToItem(f.contentItem,0,0);f.contentY=Math.max(0,Math.min(target.y,Math.max(0,f.contentHeight-f.height)))} })
  }
- function acceptNotification(n,app,icon,critical,key){
+ function clickNotification(generation,activationWindow){
+   if(generation!==notificationGeneration||!notificationEventActive)return false
+   if(notificationCanOpenNative&&notificationBadgeLoader.item&&notificationBadgeLoader.item.invokeDefault(notificationTarget,activationWindow)){
+     dismissNotification(generation);return true
+   }
+   openNotificationHistory();return false
+ }
+ function acceptNotification(n,app,icon,critical,key,target){
    if(notificationFullscreenSuppressed||Plasmoid.configuration.notificationCapsuleQuiet||!Plasmoid.configuration.notifyPill)return
-   notificationGeneration++;notificationCount=n;notificationApp=app;notificationIcon=icon;notificationCritical=critical
+   notificationGeneration++;notificationTarget=Plasmoid.configuration.notifyPillApp&&n===1&&!!app?(target??null):null;notificationCount=n;notificationApp=app;notificationIcon=icon;notificationCritical=critical
    notificationAppKey=Plasmoid.configuration.notifyPillApp&&NotificationRules.safeKey(key)?key:""
    notificationUntil=Date.now()+1000*NotificationDisplay.seconds(Plasmoid.configuration.notifyPillSeconds)
  }
  onNotificationEventActiveChanged:if(!notificationEventActive&&notificationUntil>0&&(!Plasmoid.configuration.notifyPill||notificationUntil<=now.getTime()))dismissNotification()
  onNotificationFullscreenSuppressedChanged:if(notificationFullscreenSuppressed)dismissNotification()
  Loader{id:fullscreenNotificationProbe;active:Plasmoid.configuration.notifyPill&&Plasmoid.configuration.notificationSuppressFullscreen;source:"NotificationFullscreen.qml";onLoaded:item.ownScreen=Qt.binding(()=>root.screenGeometry)}
- Loader{active:Plasmoid.configuration.notifyPill;source:"NotificationBadge.qml";onLoaded:{item.includeMetadata=Qt.binding(()=>Plasmoid.configuration.notifyPillApp);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet||root.notificationFullscreenSuppressed);item.suppress.connect(()=>root.dismissNotification());item.increase.connect((n,app,icon,critical,key)=>root.acceptNotification(n,app,icon,critical,key))}}
+ Loader{id:notificationBadgeLoader;active:Plasmoid.configuration.notifyPill;source:"NotificationBadge.qml";onLoaded:{item.includeMetadata=Qt.binding(()=>Plasmoid.configuration.notifyPillApp);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet||root.notificationFullscreenSuppressed);item.suppress.connect(()=>root.dismissNotification());item.increase.connect((n,app,icon,critical,key,target)=>root.acceptNotification(n,app,icon,critical,key,target))}}
  property bool hotkeysEnabled:Plasmoid.configuration.originalHotkeys
  property var hotkeyRegistered:hotkeyLoader.status===Loader.Ready?hotkeyLoader.item.registered:[]
  property var hotkeyUnavailable:hotkeyLoader.status===Loader.Ready?hotkeyLoader.item.unavailable:[]
@@ -473,9 +500,9 @@ PlasmoidItem {
  }
  function validMediaName(name){return typeof name==="string"&&name.length<=255&&/^org\.mpris\.MediaPlayer2\.[A-Za-z_-][A-Za-z0-9_-]*(\.[A-Za-z_-][A-Za-z0-9_-]*)*$/.test(name)&&!/^org\.mpris\.MediaPlayer2\.playerctld(\.|$)/.test(name)}
  function mediaCommand(){return "--media "+hex(mediaSelection||"invalid")+" "+hex(mediaExcludesJson||"invalid")}
- function requestMedia(){request(mediaCommand())}
+ function requestMedia(){if(mediaDemand)request(mediaCommand())}
  function resetMediaForChoice(){
-   mediaGeneration++;lyricsGeneration++;media={available:false,playing:false,title:"",artist:"",players:media.players||[],reason:"loading"};currentTrack="";lyricLines=[];mediaSampledAt=0
+   mediaGeneration++;lyricsGeneration++;resetLyricCatalog();media={available:false,playing:false,title:"",artist:"",players:media.players||[],reason:"loading"};currentTrack="";lyricLines=[];lyricAssociations=[];mediaSampledAt=0
    waveBands=[];waveAvailable=false;requestMedia()
  }
  onMediaSelectionChanged:Qt.callLater(()=>root.resetMediaForChoice())
@@ -514,13 +541,29 @@ PlasmoidItem {
  function loadAgentTargets(){if(aiTargetFile){aiTargetLoading=true;aiTargetResult="";request("--ai-targets "+hex(aiTargetFile)+" "+String(aiTargetGeneration))}}
  QD.FileDialog{id:aiTargetPicker;title:i18n("Выбрать локальный экспорт задач ИИ");fileMode:QD.FileDialog.OpenFile;nameFilters:["JSON (*.json)"];onAccepted:{if(root.page===3&&root.aiPickerActive){root.clearAgentTargets();root.flyoutOpen=true;root.aiTargetFile=root.localPath(selectedFile);root.loadAgentTargets()}root.aiPickerActive=false} onRejected:root.aiPickerActive=false}
  QD.FileDialog{id:aiTargetExportPicker;title:i18n("Сохранить итоги задач ИИ");fileMode:QD.FileDialog.SaveFile;defaultSuffix:"json";nameFilters:["JSON (*.json)"];onAccepted:{if(root.page===3&&root.aiPickerActive&&root.aiTargetFile){root.flyoutOpen=true;root.request("--ai-target-export "+root.hex(root.aiTargetFile)+" "+root.hex(root.localPath(selectedFile)))}root.aiPickerActive=false} onRejected:root.aiPickerActive=false}
+ property var aiCatalogCandidates:[]
+ property var discoveredAccounts:[]
+ property var discoveredProfiles:[]
+ property string aiDiscoveryRequest:""
+ property string aiSampleRequest:""
+ property int aiCatalogSerial:0
+ property bool catalogPickerActive:false
+ readonly property string aiCatalogDirectory:Plasmoid.configuration.aiCatalogDirectory
+ readonly property var aiApproved:{try{const a=JSON.parse(Plasmoid.configuration.aiCatalogApproved);return Array.isArray(a)?a.filter(x=>typeof x==="string"&&/^[a-f0-9]{2,256}$/.test(x)).slice(0,16):[]}catch(_){return []}}
+ onAiCatalogDirectoryChanged:{aiDiscoveryRequest="";aiSampleRequest="";aiCatalogCandidates=[];discoveredAccounts=[];discoveredProfiles=[]}
+ function clearAiCatalog(){aiCatalogSerial++;aiCatalogCandidates=[];discoveredAccounts=[];discoveredProfiles=[];aiDiscoveryRequest="";aiSampleRequest="";Plasmoid.configuration.aiCatalogApproved="[]";Plasmoid.configuration.aiCatalogDirectory=""}
+ function discoverAi(){if(!aiCatalogDirectory)return;aiDiscoveryRequest="--ai-discover "+hex(aiCatalogDirectory)+" "+(++aiCatalogSerial);request(aiDiscoveryRequest)}
+ function sampleDiscovered(){if(!aiCatalogDirectory||!aiApproved.length){discoveredAccounts=[];discoveredProfiles=[];aiSampleRequest="";return}aiSampleRequest="--ai-discovered-sample "+hex(aiCatalogDirectory)+" "+aiApproved.join(",")+" "+(++aiCatalogSerial);request(aiSampleRequest)}
+ function approveAi(id,enabled){if(!aiCatalogCandidates.some(x=>x.id===id)||!/^[a-f0-9]{2,256}$/.test(id))return;let a=aiApproved.filter(x=>x!==id);if(enabled&&a.length<16)a.push(id);if(!enabled){discoveredAccounts=[];discoveredProfiles=[]}Plasmoid.configuration.aiCatalogApproved=JSON.stringify(a);sampleDiscovered()}
+ QD.FolderDialog{id:aiCatalogPicker;title:i18n("Папка локальных экспортов лимитов ИИ");onAccepted:{root.clearAiCatalog();Plasmoid.configuration.aiCatalogDirectory=root.localPath(selectedFolder);root.catalogPickerActive=false;root.discoverAi()}onRejected:root.catalogPickerActive=false}
+ Timer{interval:30000;running:root.visible&&root.aiCatalogDirectory.length>0&&root.aiApproved.length>0;repeat:true;triggeredOnStart:true;onTriggered:root.sampleDiscovered()}
  readonly property int aiWaiting:aiStatusAccounts.reduce((n,a)=>n+(a.sessions?.available&&!a.sessions.stale?Number(a.sessions.waiting||0):0),0)
  readonly property int aiWorking:aiStatusAccounts.reduce((n,a)=>n+(a.sessions?.available&&!a.sessions.stale?Number(a.sessions.working||0):0),0)
  readonly property string aiQuotaDetail:Quota.detail(Plasmoid.configuration.aiQuotaDetail)
  readonly property string aiQuotaWindow:Quota.selection(Plasmoid.configuration.aiQuotaWindow)
  readonly property string aiQuotaCount:Quota.count(Plasmoid.configuration.aiQuotaCount)
  readonly property real aiQuotaMinute:Math.floor(now.getTime()/60000)*60
- readonly property var aiPlans:Quota.plans(aiStatusAccounts,exportedLimits,limits,Quota.seats(Plasmoid.configuration.aiQuotaSeats),aiQuotaMinute,s=>Qt.md5(s))
+ readonly property var aiPlans:Quota.plans(aiStatusAccounts.concat(discoveredAccounts.filter(a=>!aiStatusAccounts.some(b=>a.provider===b.provider&&a.account_label===b.account_label))),exportedLimits,limits,Quota.seats(Plasmoid.configuration.aiQuotaSeats),aiQuotaMinute,s=>Qt.md5(s))
  readonly property var aiBarRows:Quota.barRows(aiPlans,aiQuotaWindow,Plasmoid.configuration.aiQuotaBoth,aiQuotaCount,aiQuotaDetail)
  Timer{interval:30000;running:root.visible;repeat:true;triggeredOnStart:true;onTriggered:root.request("--ai-status")}
  property var limits:[]
@@ -573,6 +616,13 @@ PlasmoidItem {
  onLearnSearchChanged:if(page===0&&flyoutOpen)refreshSearch()
  readonly property bool steamSearch:Plasmoid.configuration.steamSearch
  onSteamSearchChanged:if(!steamSearch)steamGames=[];else if(page===0&&flyoutOpen)refreshSearch()
+ readonly property string uiLanguage:SmoothLanguage.mode(Plasmoid.configuration.smoothLanguage)
+ onUiLanguageChanged:Qt.callLater(()=>{
+   if(typeof calendarView==="undefined"||!calendarView)return
+   if(primaryMode==="gregorian")readAlt(calendarView.year,calendarView.month)
+   else readPrimary(calendarView.selected,0)
+   quickPreview=null;quickRequest="";timerRequest="";dateResult=null;message=""
+ })
  property var altDays:({})
  property bool altAvailable:false
  property string altRequest:""
@@ -633,6 +683,7 @@ PlasmoidItem {
  property var events:[]
  property var stash:[]
  property var clipboardItems:[]
+ property string clipboardCloseRequest:""
  property var clipboardPins:[]
  property var walletPins:[]
  property bool walletPinsAvailable:false
@@ -659,23 +710,26 @@ PlasmoidItem {
  property var screenshotWaiting:({})
  readonly property bool screenshotWatch:Plasmoid.configuration.screenshotWatch
  readonly property string screenshotDir:Plasmoid.configuration.screenshotDirectory
- readonly property bool screenshotActive:screenshotWatch&&screenshotNotice!==null&&screenshotUntil>now.getTime()
- function resetScreenshotWatch(){screenshotBaseline=false;screenshotNotice=null;screenshotUntil=0;screenshotSeen={};screenshotWaiting={}}
+ readonly property bool screenshotScopeReady:screenshotWatch&&screenshotDir.startsWith("/")&&screenshotDir!=="/"
+ readonly property bool screenshotActive:screenshotScopeReady&&screenshotNotice!==null&&screenshotUntil>now.getTime()
+ readonly property bool screenshotPillActive:screenshotActive&&!remaining&&!focusRemaining&&!focusBreakRemaining&&!privacyActive&&!volumeActive&&!notificationPillActive
+ property int screenshotGeneration:0
+ function resetScreenshotWatch(){screenshotGeneration++;screenshotExpiry.stop();screenshotBaseline=false;screenshotNotice=null;screenshotUntil=0;screenshotSeen={};screenshotWaiting={}}
  onScreenshotWatchChanged:resetScreenshotWatch()
  onScreenshotDirChanged:resetScreenshotWatch()
  QD.FolderDialog{id:screenshotFolderPicker;title:i18n("Папка снимков экрана");onAccepted:Plasmoid.configuration.screenshotDirectory=root.localPath(selectedFolder)}
- Timer{interval:4000;running:root.screenshotWatch;repeat:true;triggeredOnStart:true;onTriggered:root.request("--screenshots "+(root.screenshotDir?root.hex(root.screenshotDir):"default"))}
+ Timer{interval:4000;running:root.screenshotScopeReady;repeat:true;triggeredOnStart:true;onTriggered:root.request("--screenshots "+root.hex(root.screenshotDir))}
+ Timer{id:screenshotExpiry;interval:25000;repeat:false;onTriggered:{root.screenshotNotice=null;root.screenshotUntil=0}}
  function processScreenshots(v){
-   if(!screenshotWatch||!v.available)return
-   const rows=v.items||[],seen={},waiting={};let newest=null
-   for(const row of rows){const fp=row.modified+":"+row.bytes;if(!row.safe||!String(row.url).startsWith("file:///"))continue
-     seen[row.url]=fp
-     if(!screenshotBaseline)continue
-     if(screenshotSeen[row.url]===fp){if(screenshotWaiting[row.url]===fp&&now.getTime()/1000-row.modified<180&&!newest)newest=row}
-     else if(now.getTime()/1000-row.modified<180)waiting[row.url]=fp
-   }
-   screenshotBaseline=true;screenshotSeen=seen;screenshotWaiting=waiting
-   if(newest){screenshotNotice=newest;screenshotUntil=Date.now()+25000}
+   if(!screenshotScopeReady||!v.available)return
+   const result=ScreenshotLogic.observe(v.items,screenshotDir,screenshotSeen,screenshotWaiting,screenshotBaseline,Date.now()/1000)
+   screenshotBaseline=true;screenshotSeen=result.seen;screenshotWaiting=result.waiting
+   if(result.notice){screenshotNotice=result.notice;screenshotUntil=Date.now()+25000;screenshotExpiry.restart()}
+ }
+ function openScreenshot(url){
+   if(!screenshotPillActive||!screenshotNotice||url!==screenshotNotice.url)return
+   if(!flyoutOpen||page!==4)openPage(4)
+   markupPane.select(url)
  }
  property var downloadNotice:null
  property double downloadUntil:0
@@ -791,12 +845,37 @@ PlasmoidItem {
  QD.FileDialog{id:calendarPicker;title:i18n("Подключить локальный календарь iCalendar");fileMode:QD.FileDialog.OpenFile;nameFilters:["iCalendar (*.ics)"];onAccepted:Plasmoid.configuration.calendarFile=root.localPath(selectedFile)}
 
  property var lyricLines:[]
- function clearLyrics(){lyricsGeneration++;lyricLines=[]}
+ // Deliberately session only: no path persistence, media files or provider queries.
+ property var lyricAssociations:[]
+ function clearLyrics(){lyricsGeneration++;lyricLines=[];resetLyricCatalog()}
+ function forgetCurrentLyrics(){lyricAssociations=LyricAssociation.forget(lyricAssociations,LyricAssociation.key(media));clearLyrics()}
+ function restoreLyrics(value){lyricLines=LyricAssociation.recall(lyricAssociations,LyricAssociation.key(value))}
+ function acceptLyrics(value){
+   lyricLines=Array.isArray(value)?value:[]
+   lyricAssociations=LyricAssociation.remember(lyricAssociations,LyricAssociation.key(media),lyricLines)
+ }
+ property string lyricSearchTrack:""
+ readonly property string lyricSearchUrl:media.available&&currentTrack?MusicSearch.spotify(media.title,media.artist):""
+ function prepareLyricSearch(){if(lyricSearchUrl)lyricSearchTrack=currentTrack}
+ function confirmLyricSearch(){if(lyricSearchTrack&&lyricSearchTrack===currentTrack&&lyricSearchUrl){const url=lyricSearchUrl;lyricSearchTrack="";Qt.openUrlExternally(url)}else lyricSearchTrack=""}
+ function aiCatalogKind(kind){switch(kind){case "codex_account":return i18n("Профиль Codex");case "codex_limits":return i18n("Лимиты Codex");case "claude_statusline":return i18n("Лимиты Claude");default:return i18n("Сводка Smooth")}}
+ function aiProfileMode(mode){switch(mode){case "chatgpt":return "ChatGPT";case "apiKey":return "API";case "amazonBedrock":return "Amazon Bedrock";case "gcp":return "Google Cloud";default:return i18n("Аккаунт не указан")}}
+ property var lyricCatalogCandidates:[]
+ property int lyricCatalogSerial:0
+ property string lyricDiscoveryRequest:""
+ property string lyricLoadRequest:""
+ readonly property string lyricCatalogDirectory:Plasmoid.configuration.lyricCatalogDirectory
+ onLyricCatalogDirectoryChanged:resetLyricCatalog()
+ function resetLyricCatalog(){lyricSearchTrack="";lyricCatalogSerial++;lyricCatalogCandidates=[];lyricDiscoveryRequest="";lyricLoadRequest=""}
+ function lyricSongArgs(){if(!media.available||!currentTrack||!media.title||!media.artist)return "";return hex(media.title)+" "+hex(media.artist)+" "+(Number.isFinite(media.duration)?String(media.duration):"unknown")}
+ function discoverLyrics(){resetLyricCatalog();const args=lyricSongArgs();if(!lyricCatalogDirectory||!args)return;lyricDiscoveryRequest="--lyric-discover "+hex(lyricCatalogDirectory)+" "+args+" "+(++lyricCatalogSerial);request(lyricDiscoveryRequest)}
+ function loadCatalogLyrics(id){if(!lyricCatalogCandidates.some(x=>x.id===id)||typeof id!=="string"||!/^[a-f0-9]{2,510}$/.test(id))return;const args=lyricSongArgs();if(!args||!lyricCatalogDirectory)return;lyricLoadRequest="--lyric-catalog-load "+hex(lyricCatalogDirectory)+" "+id+" "+args+" "+(++lyricCatalogSerial);request(lyricLoadRequest)}
+ QD.FolderDialog{id:lyricCatalogPicker;title:i18n("Папка локальных LRC");onAccepted:{root.resetLyricCatalog();Plasmoid.configuration.lyricCatalogAuto=false;Plasmoid.configuration.lyricCatalogDirectory=root.localPath(selectedFolder);root.catalogPickerActive=false;root.discoverLyrics()}onRejected:root.catalogPickerActive=false}
  property var screenTime:({})
  property var currentTrack:""
  property bool screenTracking:Plasmoid.configuration.screenTracking
  property int clipGeneration:0
- function secureClear(){if(typeof clipPane!=="undefined"&&clipPane)clipPane.clear();if(typeof markupPane!=="undefined"&&markupPane)markupPane.clear();clipboardItems=[];clipboardAvailable=false;clipboardPins=[];clipboardPinsAvailable=false;clearWalletPins();clipGeneration++;qrData=null;ocrResult=null;downloads=[];hiddenCopy.text=""}
+ function secureClear(){clipboardCloseRequest="";if(typeof clipPane!=="undefined"&&clipPane)clipPane.clear();if(typeof markupPane!=="undefined"&&markupPane)markupPane.clear();clipboardItems=[];clipboardAvailable=false;clipboardPins=[];clipboardPinsAvailable=false;clearWalletPins();clipGeneration++;qrData=null;ocrResult=null;downloads=[];hiddenCopy.text=""}
  readonly property var todayScreen:screenTracking?ScreenTimeLogic.day(screenTime,ScreenTimeLogic.dateKey(now)):({known:false,total:null,rows:[]})
  function trackIdle(v){
      if(!screenTracking||v.idle_seconds===null||v.idle_seconds>60)return
@@ -816,11 +895,11 @@ PlasmoidItem {
  QD.FileDialog{id:ocrPicker;title:i18n("Выбрать изображение для OCR");fileMode:QD.FileDialog.OpenFile;nameFilters:["Images (*.png *.jpg *.jpeg *.bmp *.tiff *.webp)"];onAccepted:root.request("--ocr "+root.hex(root.localPath(selectedFile)))}
  QD.FileDialog{id:lrcPicker;title:i18n("Выбрать локальный текст LRC");fileMode:QD.FileDialog.OpenFile;nameFilters:["Lyrics (*.lrc)"]
    property string trackAtOpen:"";property int generationAtOpen:0
-   onAccepted:if(trackAtOpen===root.currentTrack&&generationAtOpen===root.mediaGeneration&&root.media.available){root.clearLyrics();root.request("--lyrics "+root.hex(root.localPath(selectedFile)))}
+   onAccepted:if(trackAtOpen===root.currentTrack&&generationAtOpen===root.mediaGeneration&&root.media.available){root.forgetCurrentLyrics();root.request("--lyrics "+root.hex(root.localPath(selectedFile))+" "+root.lyricsGeneration)}
  }
  function openLyrics(){if(media.available&&currentTrack){lrcPicker.trackAtOpen=currentTrack;lrcPicker.generationAtOpen=mediaGeneration;lrcPicker.open()}}
  onFlyoutOpenChanged:{
-   if(!root.flyoutOpen){root.connectivityMode="";if(typeof wallpaperGallery==="undefined"||!wallpaperGallery||!wallpaperGallery.picking)root.wallpaperGalleryOpen=false}
+   if(!root.flyoutOpen){root.lyricSearchTrack="";root.connectivityMode="";if(typeof wallpaperGallery==="undefined"||!wallpaperGallery||!wallpaperGallery.picking)root.wallpaperGalleryOpen=false}
    if(root.flyoutOpen){root.popupVisualOpen=!root.animated||root.popupVisible;root.popupVisible=true;if(!root.popupVisualOpen)popupFirstFrameFallback.restart();else popupFirstFrameFallback.stop();root.schedulePageRefresh(root.page)}
    else{if(root.startPicturePickerActive){root.startPicturePickerActive=false;startPicturePicker.close()}popupFirstFrameFallback.stop();root.popupVisualOpen=false;pageRefreshTimer.stop();root.clockCalendarOnly=false;root.startMenuExpanded=false;if(typeof settingsNavigator!=="undefined"&&settingsNavigator)settingsNavigator.clear();if(typeof startPins!=="undefined"&&startPins)startPins.cancelProposal();root.secureClear();root.clearAgentTargets();root.quickPreview=null;root.quickRequest="";root.timerRequest="";root.notificationOpen=false;/* Close the native Plasma dialog directly: no second fade/blur rectangle after its contents disappear. */root.popupVisible=false}
  }
@@ -857,13 +936,14 @@ PlasmoidItem {
  function countdown(v){const h=Math.floor(v/3600),m=Math.floor(v/60)%60,s=v%60;return (h?h+":":"")+("0"+m).slice(-2)+":"+("0"+s).slice(-2)}
  function speed(v){if(v===null||v===undefined)return "—";return v>=1048576?(v/1048576).toFixed(1)+" МБ/с":Math.round(v/1024)+" КБ/с"}
  function request(cmd){
-   const source=binary+" "+cmd
+   const localized=/^--(?:alt-calendar|primary-calendar|quickadd|timer-text|datesum)(?: |$)/.test(cmd),lang=localized?uiLanguage:"auto"
+   const source=(lang==="auto"?"":"env SMOOTH_LANGUAGE="+lang+" ")+binary+" "+cmd
    if(pending[source])return
-   pending[source]={generation:clipGeneration,walletGeneration:walletGeneration,aiGeneration:aiTargetGeneration,mediaGeneration:mediaGeneration,lyricsGeneration:lyricsGeneration,track:currentTrack,query:query.trim()}
+   pending[source]={command:cmd,localized:localized,language:lang,generation:clipGeneration,walletGeneration:walletGeneration,aiGeneration:aiTargetGeneration,mediaGeneration:mediaGeneration,lyricsGeneration:lyricsGeneration,track:currentTrack,screenshotGeneration:screenshotGeneration,metricPollEpoch:metricPollEpoch,controlsPollEpoch:controlsPollEpoch,mediaPollEpoch:mediaPollEpoch,query:query.trim()}
    engine.connectSource(source)
  }
  function schedulePageRefresh(index){pageRefreshTimer.targetPage=index;pageRefreshTimer.restart()}
- function refreshOpenPage(index){if(!flyoutOpen||page!==index)return;if(index===0)refreshSearch();if(index===2)request("--controls");if(index===3){request("--limits");request("--quotas");request("--ai-status")}if(index===5){request("--taskmanager");request("--startups")}}
+ function refreshOpenPage(index){if(!flyoutOpen||page!==index)return;if(index===0)refreshSearch();if(index===2)requestControls();if(index===3){request("--limits");request("--quotas");request("--ai-status")}if(index===5){request("--taskmanager");request("--startups")}}
  function openPage(index){if(root.flyoutOpen&&page===index&&!clockCalendarOnly){root.flyoutOpen=false;return}clockCalendarOnly=false;if(index===0){query="";activeStartPlacement=StartMenu.placement(Plasmoid.configuration.startPlacement)}page=index;root.message="";if(index===4)secureClear();root.flyoutOpen=true;schedulePageRefresh(index)}
  function perform(a,v){root.message="";request("--action "+a+(v===undefined?"":" "+Math.round(v)))}
 
@@ -924,9 +1004,10 @@ PlasmoidItem {
    if(root.remaining>0)root.timerWasRunning=true
    else if(root.timerWasRunning){root.timerWasRunning=false;Plasmoid.configuration.timerEnd="0";root.openPage(1);root.message=i18n("Таймер завершён");root.request("--alert "+root.hex("Таймер завершён"))}
  }}
- Timer{interval:root.powerSaving?5000:2500;running:root.visible;repeat:true;triggeredOnStart:true;onTriggered:{root.request("--metrics");root.requestMedia()}}
- Timer{interval:6000;running:root.flyoutOpen&&root.page===2;repeat:true;triggeredOnStart:true;onTriggered:root.request("--controls")}
- Timer{interval:30000;running:root.visible&&!(root.flyoutOpen&&root.page===2);repeat:true;triggeredOnStart:true;onTriggered:root.request("--controls")}
+ Timer{interval:root.powerSaving?5000:2500;running:!!root.metricDemand;repeat:true;triggeredOnStart:true;onTriggered:root.requestMetrics()}
+ Timer{interval:root.powerSaving?5000:2500;running:root.mediaDemand;repeat:true;triggeredOnStart:true;onTriggered:root.requestMedia()}
+ Timer{interval:6000;running:root.controlsDemand==="--controls";repeat:true;triggeredOnStart:true;onTriggered:root.requestControls()}
+ Timer{interval:30000;running:root.controlsDemand.startsWith("--controls-panel ");repeat:true;triggeredOnStart:true;onTriggered:root.requestControls()}
  Timer{interval:900000;running:root.visible;repeat:true;triggeredOnStart:true;onTriggered:{root.request("--weather");root.request("--github");root.request("--github-calendar");root.request("--quotas")}}
  Component.onCompleted:{
    try{const data=JSON.parse(Plasmoid.configuration.todo);if(Array.isArray(data))todos=data}catch(e){}
@@ -941,8 +1022,15 @@ PlasmoidItem {
  Plasma5Support.DataSource {
    id:engine;engine:"executable";connectedSources:[]
    onNewData:function(source,data){
-     const generation=root.pending[source]?.generation;const walletGeneration=root.pending[source]?.walletGeneration;const targetGeneration=root.pending[source]?.aiGeneration;const typedQuery=root.pending[source]?.query;const mediaGeneration=root.pending[source]?.mediaGeneration;const lyricsGeneration=root.pending[source]?.lyricsGeneration;const lyricTrack=root.pending[source]?.track;delete root.pending[source];engine.disconnectSource(source)
-     const cmd=source.slice(root.binary.length+1)
+     const requestState=root.pending[source];const generation=requestState?.generation;const walletGeneration=root.pending[source]?.walletGeneration;const targetGeneration=root.pending[source]?.aiGeneration;const typedQuery=root.pending[source]?.query;const mediaGeneration=root.pending[source]?.mediaGeneration;const lyricsGeneration=root.pending[source]?.lyricsGeneration;const lyricTrack=root.pending[source]?.track;delete root.pending[source];engine.disconnectSource(source)
+     if(!requestState||requestState.localized&&requestState.language!==root.uiLanguage)return
+     const cmd=requestState.command
+     // Reject a response from an earlier visibility/demand epoch, including a fast
+     // hide/show ABA. Retry only when the current request has the same source.
+     if((cmd==="--metrics"||cmd.startsWith("--metrics-panel "))&&!PollDemand.current(cmd,requestState.metricPollEpoch,root.metricDemand,root.metricPollEpoch)){if(cmd===root.metricDemand)Qt.callLater(root.requestMetrics);return}
+     if((cmd==="--controls"||cmd.startsWith("--controls-panel "))&&!PollDemand.current(cmd,requestState.controlsPollEpoch,root.controlsDemand,root.controlsPollEpoch)){if(cmd===root.controlsDemand)Qt.callLater(root.requestControls);return}
+     if(cmd.startsWith("--media ")&&(!root.mediaDemand||requestState.mediaPollEpoch!==root.mediaPollEpoch)){if(root.mediaDemand&&cmd===root.mediaCommand())Qt.callLater(root.requestMedia);return}
+
      const clipSelection=cmd.match(/^--clipboard-(preview|qr) ([0-9]+) ([0-9a-f]{16}) ([0-9]+)$/)
      if(clipSelection){
        if(root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){
@@ -952,15 +1040,15 @@ PlasmoidItem {
        }
        return
      }
-     if(data["exit code"]!==0){if(cmd===root.mediaCommand()&&mediaGeneration===root.mediaGeneration){root.media={available:false,playing:false,title:"",artist:"",players:root.media.players||[],reason:"bus_unavailable"};root.currentTrack="";root.clearLyrics()}if(cmd.startsWith("--clipboard-wallet")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration&&walletGeneration===root.walletGeneration)root.walletUnavailable();if(cmd.startsWith("--ai-target")&&root.page===3&&root.flyoutOpen&&targetGeneration===root.aiTargetGeneration){root.aiTargetLoading=false;root.aiTargetResult=i18n("Действие с экспортом задач не подтверждено")}if(cmd==="--bluetooth-battery")root.btInfo={available:false,devices:[]};if(cmd.startsWith("--action ")||cmd.startsWith("--launch ")||cmd.startsWith("--media-action ")||cmd.startsWith("--media-seek ")||cmd.startsWith("--media-volume ")||cmd.startsWith("--steam-launch "))root.message=i18n("Команда недоступна на этой системе");return}
+     if(data["exit code"]!==0){if(cmd===root.mediaCommand()&&mediaGeneration===root.mediaGeneration){root.media={available:false,playing:false,title:"",artist:"",players:root.media.players||[],reason:"bus_unavailable"};root.currentTrack="";root.lyricAssociations=[];root.clearLyrics()}if(cmd.startsWith("--clipboard-wallet")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration&&walletGeneration===root.walletGeneration)root.walletUnavailable();if(cmd.startsWith("--ai-target")&&root.page===3&&root.flyoutOpen&&targetGeneration===root.aiTargetGeneration){root.aiTargetLoading=false;root.aiTargetResult=i18n("Действие с экспортом задач не подтверждено")}if(cmd==="--bluetooth-battery")root.btInfo={available:false,devices:[]};if(cmd.startsWith("--action ")||cmd.startsWith("--launch ")||cmd.startsWith("--media-action ")||cmd.startsWith("--media-seek ")||cmd.startsWith("--media-volume ")||cmd.startsWith("--steam-launch "))root.message=i18n("Команда недоступна на этой системе");return}
      if(cmd.startsWith("--alert "))return
-     if(cmd.startsWith("--action ")){root.request("--controls");return}
+     if(cmd.startsWith("--action ")){root.requestControls();return}
      if(cmd.startsWith("--media-action ")||cmd.startsWith("--media-seek ")||cmd.startsWith("--media-volume ")){root.requestMedia();return}
      if(cmd.startsWith("--steam-launch ")){root.flyoutOpen=false;return}
      if(cmd.startsWith("--launch ")){root.rememberLaunch(cmd.slice(9));if(root.learnSearch&&typedQuery)root.request("--habit-learn "+cmd.slice(9)+" "+root.hex(typedQuery.slice(0,100)));root.flyoutOpen=false;return}
      try{
        const value=JSON.parse(data["stdout"])
-       if(cmd==="--metrics"){root.stats=value;if(value.cpu!==null)root.history=root.history.concat([value.cpu]).slice(-32)}
+       if(cmd==="--metrics"||cmd.startsWith("--metrics-panel ")){root.stats=value;if(value.cpu!==null)root.history=root.history.concat([value.cpu]).slice(-32)}
        else if(cmd.startsWith("--wallpaper ")){if(root.sampleWallpaper)root.wallpaperFile=typeof value==="string"&&value.startsWith("/")?value:""}
        else if(cmd.startsWith("--app-pin-drop ")){if(value.ok&&Plasmoid.immutability!==PlasmaCore.Types.SystemImmutable){for(const id of value.ids){if(kdeTaskModel.launcherPosition("applications:"+id)===-1&&kdeTaskModel.launcherList.length<16)kdeTaskModel.requestAddLauncher("applications:"+id)}kdeTaskModel.syncLaunchers();Qt.callLater(()=>{Plasmoid.configuration.pinList=Array.from(kdeTaskModel.launcherList).map(String).join(";");root.pinFolders=root.cleanFolders(root.pinFolders);root.saveFolders()})}}
        else if(cmd.startsWith("--window-move "))root.message=value.ok?(value.status==="moved"?i18n("Окно перемещено"):i18n("Окно уже на экране")):i18n("Перемещение окна не подтверждено")
@@ -980,11 +1068,15 @@ PlasmoidItem {
        else if(cmd.startsWith("--prefs-export "))root.message=value.ok?i18n("Настройки сохранены"):i18n("Не удалось сохранить; выбери новый файл .json")
        else if(cmd==="--wave"){if(root.waveEnabled&&root.media.playing){root.waveAvailable=value.available;root.waveBands=value.bands||[]}}
        else if(cmd===root.mediaCommand()&&mediaGeneration===root.mediaGeneration){
-         const track=value.available?[value.player,value.owner,value.track,value.title,value.artist].map(String).join("\n"):""
-         if(track!==root.currentTrack){root.currentTrack=track;root.clearLyrics();root.waveBands=[];root.waveAvailable=false}
+         const track=LyricAssociation.identity(value);const changed=track!==root.currentTrack
+         if(!value.available||!track)root.lyricAssociations=[]
+         if(track!==root.currentTrack){root.currentTrack=track;root.clearLyrics();root.restoreLyrics(value);root.waveBands=[];root.waveAvailable=false}
          root.mediaSampledAt=Date.now();root.media=value
+         if(changed&&Plasmoid.configuration.lyricCatalogAuto&&root.lyricLines.length===0)root.discoverLyrics()
        }
-       else if(cmd.startsWith("--lyrics ")&&mediaGeneration===root.mediaGeneration&&lyricsGeneration===root.lyricsGeneration&&lyricTrack===root.currentTrack&&root.media.available)root.lyricLines=Array.isArray(value)?value:[]
+       else if(cmd===root.lyricDiscoveryRequest&&mediaGeneration===root.mediaGeneration&&lyricsGeneration===root.lyricsGeneration&&lyricTrack===root.currentTrack&&root.media.available){root.lyricCatalogCandidates=value.available?value.candidates||[]:[];if(Plasmoid.configuration.lyricCatalogAuto&&root.lyricCatalogCandidates.length===1&&root.lyricLines.length===0)root.loadCatalogLyrics(root.lyricCatalogCandidates[0].id)}
+       else if(cmd===root.lyricLoadRequest&&mediaGeneration===root.mediaGeneration&&lyricsGeneration===root.lyricsGeneration&&lyricTrack===root.currentTrack&&root.media.available&&value.available)root.acceptLyrics(value.lines)
+       else if(cmd.startsWith("--lyrics ")&&mediaGeneration===root.mediaGeneration&&lyricsGeneration===root.lyricsGeneration&&lyricTrack===root.currentTrack&&root.media.available)root.acceptLyrics(value)
        else if(cmd==="--idle")root.trackIdle(value)
        else if(cmd==="--clipboard-history"&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){root.clipboardItems=value.items||[];root.clipboardAvailable=value.available}
        else if((cmd==="--clipboard-wallet-status"||cmd.startsWith("--clipboard-wallet-status "))&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration&&walletGeneration===root.walletGeneration){if(value.open!==true)root.walletUnavailable()}
@@ -992,13 +1084,13 @@ PlasmoidItem {
          if(value.ok===true){if(clipPane.showingPins&&clipPane.walletMode){root.walletPins=value.items||[];root.walletPinsAvailable=true}root.walletPinMessage=i18n("Закреплённые записи KWallet обновлены");root.message=root.walletPinMessage}else{root.walletUnavailable();if(value.reason==="limit")root.walletPinMessage=i18n("Достигнут лимит KWallet: 20 записей / 64 КиБ");else if(value.reason==="wallet_changed")root.walletPinMessage=i18n("Записи изменились; обнови список KWallet");else if(value.reason==="protected_or_changed")root.walletPinMessage=i18n("Запись изменилась или защищена");root.message=root.walletPinMessage}}
        else if(cmd.startsWith("--clipboard-wallet-text ")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration&&walletGeneration===root.walletGeneration){if(value.available&&clipPane.showingPins&&clipPane.walletMode&&root.walletPinsAvailable){hiddenCopy.text=value.text;hiddenCopy.selectAll();hiddenCopy.copy();hiddenCopy.text="";root.message=i18n("Текст скопирован")}else root.walletUnavailable()}
        else if((cmd==="--clipboard-pins"||cmd.startsWith("--clipboard-pin ")||cmd.startsWith("--clipboard-unpin "))&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){root.clipboardPins=value.ok?(value.items||[]):[];root.clipboardPinsAvailable=value.ok===true;root.message=value.ok?i18n("Закреплённые записи обновлены"):i18n("Не удалось открыть или изменить закреплённые записи")}
-       else if((cmd.startsWith("--clipboard-text ")||cmd.startsWith("--clipboard-pinned-text "))&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){if(value.available){hiddenCopy.text=value.text;hiddenCopy.selectAll();hiddenCopy.copy();hiddenCopy.text="";root.message=i18n("Текст скопирован")}else root.message=i18n("История изменилась или запись защищена")}
+       else if((cmd.startsWith("--clipboard-text ")||cmd.startsWith("--clipboard-pinned-text "))&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){const closeAfter=cmd===root.clipboardCloseRequest;if(closeAfter)root.clipboardCloseRequest="";if(value.available){hiddenCopy.text=value.text;hiddenCopy.selectAll();hiddenCopy.copy();hiddenCopy.text="";root.message=i18n("Текст скопирован");if(closeAfter)root.flyoutOpen=false}else root.message=i18n("История изменилась или запись защищена")}
        else if(cmd.startsWith("--markup-save ")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration){markupPane.busy=false;markupPane.status=value.ok?i18n("Копия сохранена"):i18n("Не удалось сохранить: выбери новое имя SVG")}
        else if(cmd.startsWith("--qr ")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration)root.qrData=value
        else if(cmd.startsWith("--ocr ")&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration)root.ocrResult=value
        else if(cmd==="--downloads"&&root.page===4&&root.flyoutOpen&&generation===root.clipGeneration)root.downloads=value.items||[]
 
-       else if(cmd.startsWith("--screenshots "))root.processScreenshots(value)
+       else if(cmd==="--screenshots "+root.hex(root.screenshotDir)&&requestState.screenshotGeneration===root.screenshotGeneration)root.processScreenshots(value)
        else if(cmd==="--downloads-watch")root.processDownloadWatch(value)
        else if(cmd===root.primaryRequest&&cmd.startsWith("--primary-calendar ")){
          root.primaryData=value.available&&value.week_start===root.calendarWeekStart&&value.days?.length===42?value:({available:false})
@@ -1006,7 +1098,7 @@ PlasmoidItem {
        }
        else if(cmd===root.altRequest&&cmd.startsWith("--alt-calendar ")){root.altDays=value.days||{};root.altAvailable=value.available}
        else if(cmd===root.calendarRequest&&cmd.startsWith("--calendar-file ")&&root.calendarFile){root.calendarAvailable=value.available;root.calendarLoading=false;root.localCalendarEvents=value.events||[]}
-       else if(cmd==="--controls")root.ctl=value
+       else if(cmd==="--controls"||cmd.startsWith("--controls-panel "))root.ctl=value
        else if(cmd===root.quickRequest&&cmd.startsWith("--quickadd ")&&root.page===1&&root.flyoutOpen)root.quickPreview=value
        else if(cmd===root.timerRequest&&cmd.startsWith("--timer-text ")&&root.page===1&&root.flyoutOpen){root.timerRequest="";if(value!==null)root.setTimerSeconds(value);else root.message=i18n("Не удалось распознать длительность")}
        else if(root.steamSearch&&((cmd==="--steam"&&!root.query.trim())||cmd==="--steam-search "+root.hex(root.query.trim().slice(0,200))))root.steamGames=value
@@ -1017,6 +1109,8 @@ PlasmoidItem {
        else if(cmd==="--weather")root.weather=value
        else if(cmd==="--github")root.github=value
        else if(cmd==="--github-calendar")root.githubCalendar=value&&value.mode==="contribution_calendar"?value:({available:false})
+       else if(cmd===root.aiDiscoveryRequest)root.aiCatalogCandidates=value.available?value.candidates||[]:[]
+       else if(cmd===root.aiSampleRequest){root.discoveredAccounts=value.available?value.accounts||[]:[];root.discoveredProfiles=value.available?value.profiles||[]:[]}
        else if(cmd==="--ai-status"){root.aiStatusAccounts=value.accounts||[];aiCompletions.sample(value.completion_sources||[],Date.now())}
        else if(cmd.startsWith("--ai-targets ")&&root.page===3&&root.flyoutOpen&&targetGeneration===root.aiTargetGeneration){root.aiTargetData=value;root.aiTargetLoading=false}
        else if(cmd.startsWith("--ai-target-open ")&&root.page===3&&root.flyoutOpen&&targetGeneration===root.aiTargetGeneration){root.aiTargetResult=value.ok?i18n("Запрошено открытие в локальном приложении"):i18n("Открытие не подтверждено: обнови экспорт или проверь приложение")}
@@ -1142,7 +1236,7 @@ PlasmoidItem {
          }
          Rectangle{anchors.fill:parent;visible:root.islandEditing&&!tile.isSpacer;radius:height/2;color:dragArea.pressed?"#55805cf6":"#22805cf6";border.width:1;border.color:root.accent}
          MouseArea{
-           id:dragArea;anchors.fill:parent;enabled:root.islandEditing&&!tile.isSpacer;hoverEnabled:enabled;cursorShape:pressed?Qt.ClosedHandCursor:Qt.OpenHandCursor
+           id:dragArea;anchors.fill:parent;enabled:root.islandEditing&&!tile.isSpacer;hoverEnabled:enabled;visible:enabled;cursorShape:!enabled?Qt.ArrowCursor:pressed?Qt.ClosedHandCursor:Qt.OpenHandCursor
            onReleased:function(event){
              const local=mapToItem(islandsRow,event.x,event.y)
              if(root.groupedPlacement){root.dropGroupedIsland(tile.modelData,local.x,bar.horizontalGroupSizes,bar.horizontalGroupExtent,8);return}
@@ -1159,7 +1253,7 @@ PlasmoidItem {
        Layout.preferredWidth:root.aiBarRows.length>0?(root.aiQuotaDetail==="current"?Math.min(156,38+root.aiBarRows.length*28):quotaIsland.naturalWidth):(bar.width<colors.unit(850)?42:92)
        Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
        AiQuotaIsland{id:quotaIsland;anchors.fill:parent;rows:root.aiBarRows;detailMode:root.aiQuotaDetail;countMode:root.aiQuotaCount;accountCount:root.aiPlans.filter(p=>p.seat!=="hidden").length;accent:root.accent}
-       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Лимиты ИИ")+(quotaIsland.fullSummary?" · "+(root.aiQuotaCount==="used"?i18n("Израсходовано"):i18n("Остаток"))+"\n"+quotaIsland.fullSummary:"");onClicked:root.openPage(3)}
+       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Лимиты ИИ")+(quotaIsland.fullSummary?" · "+(root.aiQuotaCount==="used"?i18n("Израсходовано"):i18n("Остаток"))+"\n"+quotaIsland.fullSummary:"");onClicked:root.openPage(3)}
      }}
    Component{id:islandcpu;Glass {
        id:sys;readonly property bool combined:bar.width<colors.unit(850)&&root.islandOrder.includes("ram");Layout.preferredWidth:root.panelMeterMode==="full"?(bar.width<colors.unit(850)?118:112):(combined?90:52);Layout.minimumWidth:root.panelMeterMode==="full"?105:44;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:sysMouse.containsMouse
@@ -1171,12 +1265,12 @@ PlasmoidItem {
          PanelMeter{Layout.fillWidth:true;Layout.fillHeight:true;form:root.panelMeterMode;label:"CPU";percent:Meter.percent(root.stats.cpu);accent:root.accent}
          PanelMeter{visible:sys.combined;Layout.fillWidth:true;Layout.fillHeight:true;form:root.panelMeterMode;label:"RAM";percent:Meter.percent(root.stats.ram);accent:"#75d9e3"}
        }}
-       MouseArea{id:sysMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Системные показатели")+" · CPU "+root.pct(root.stats.cpu)+" · RAM "+root.pct(root.stats.ram);onClicked:root.openPage(2)}
+       MouseArea{id:sysMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Системные показатели")+" · CPU "+root.pct(root.stats.cpu)+" · RAM "+root.pct(root.stats.ram);onClicked:root.openPage(2)}
      }}
    Component{id:islandram;Glass{id:ramCapsule;Layout.preferredWidth:root.panelMeterMode==="full"?114:52;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
        MetricBar{visible:root.panelMeterMode==="full";anchors.fill:parent;anchors.leftMargin:Math.min(ramCapsule.width*.25,Math.max(10,ramCapsule.height*.25));anchors.rightMargin:anchors.leftMargin;anchors.topMargin:Math.min(5,ramCapsule.height*.10);anchors.bottomMargin:anchors.topMargin;compact:true;label:"RAM";value:root.stats.ram;accent:"#75c4d2";animated:root.animated}
        Loader{active:root.panelMeterMode!=="full";visible:active;anchors.fill:parent;anchors.margins:2;sourceComponent:PanelMeter{form:root.panelMeterMode;label:"RAM";percent:Meter.percent(root.stats.ram);accent:"#75c4d2"}}
-       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onClicked:root.openPage(2)}
+       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onClicked:root.openPage(2)}
      }}
    Component{id:islandclock;Glass {
        id:clock;readonly property bool expanded:width>=colors.unit(100);readonly property bool showDate:root.statusClock&&root.clockDateMode!=="off"&&Plasmoid.configuration.clockDateBelow&&width>=colors.unit(65)&&height>=colors.line(15)+colors.line(10)+4;readonly property bool inlineDate:root.statusClock&&root.clockDateMode!=="off"&&!Plasmoid.configuration.clockDateBelow&&width>=colors.unit(115);Layout.preferredWidth:(bar.width<colors.unit(850)?colors.unit(120):colors.unit(165))+(root.clockWide?colors.unit(55):0)+colors.unit(root.clockStatusExtra);Layout.minimumWidth:100;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:clockMouse.containsMouse
@@ -1193,11 +1287,11 @@ PlasmoidItem {
            Text{font.family:colors.fontFamily;visible:clock.showDate;text:root.clockDateText;color:colors.muted;font.pixelSize:colors.panelPx(10,clock.height,2,4);Layout.fillWidth:true;Layout.minimumWidth:0;horizontalAlignment:Text.AlignHCenter;fontSizeMode:Text.HorizontalFit;minimumPixelSize:8}
          }
        }
-       MouseArea{id:clockMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Часы и календарь")+" · "+root.clockTimeText+" · "+root.clockFullDate;onClicked:root.openClock()}
+       MouseArea{id:clockMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Часы и календарь")+" · "+root.clockTimeText+" · "+root.clockFullDate;onClicked:root.openClock()}
      }}
    Component{id:islandpill;Glass {
-       id:dynamic;Component.onCompleted:root.startPillAnchor=dynamic;Component.onDestruction:if(root.startPillAnchor===dynamic)root.startPillAnchor=null;readonly property bool showTitle:!root.idlePillDot&&width>=colors.unit(84);readonly property bool showDetail:showTitle&&height>=colors.line(13)+colors.line(10)+4;Drag.active:screenshotDrag.active&&root.screenshotActive;Drag.dragType:Drag.Automatic;Drag.supportedActions:Qt.CopyAction;Drag.proposedAction:Qt.CopyAction;Drag.mimeData:root.screenshotActive?({"text/uri-list":root.screenshotNotice.url+"\r\n"}):({});Layout.preferredWidth:root.idlePillDot?44:(bar.width<colors.unit(850)?145:220);Layout.minimumWidth:root.idlePillDot?44:120;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:dynMouse.containsMouse||mediaPill.hovered
-       RowLayout{visible:!root.mediaPillActive;anchors.fill:parent;anchors.leftMargin:dynamic.showTitle?colors.unit(10):4;anchors.rightMargin:root.meetingPillActive?colors.unit(36):(dynamic.showTitle?colors.unit(10):4);spacing:colors.unit(6)
+       id:dynamic;Component.onCompleted:root.startPillAnchor=dynamic;Component.onDestruction:if(root.startPillAnchor===dynamic)root.startPillAnchor=null;readonly property bool showTitle:!root.idlePillDot&&width>=colors.unit(84);readonly property bool showDetail:showTitle&&height>=colors.line(13)+colors.line(10)+4;Layout.preferredWidth:root.idlePillDot?44:(bar.width<colors.unit(850)?145:220);Layout.minimumWidth:root.idlePillDot?44:120;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;highlighted:dynMouse.containsMouse||mediaPill.hovered
+       RowLayout{visible:!root.mediaPillActive&&!shotPill.visible;anchors.fill:parent;anchors.leftMargin:dynamic.showTitle?colors.unit(10):4;anchors.rightMargin:root.meetingPillActive?colors.unit(36):(dynamic.showTitle?colors.unit(10):4);spacing:colors.unit(6)
          SystemGlyph{source:root.pillIcon;ink:colors.fg;useVector:!(root.notificationPillActive&&Plasmoid.configuration.notifyPillApp);fallbackColor:root.accent;visible:!root.idlePillDot;Layout.preferredWidth:22;Layout.preferredHeight:22}
          Item{visible:root.idlePillDot;Layout.fillWidth:true;Layout.fillHeight:true;Rectangle{anchors.centerIn:parent;width:9;height:9;radius:width/2;color:root.accent}}
          ColumnLayout{spacing:0;Layout.fillWidth:true;Layout.minimumWidth:0;visible:dynamic.showTitle
@@ -1214,9 +1308,15 @@ PlasmoidItem {
          accent:root.accent;interactionEnabled:!root.islandEditing
          onActionRequested:(action,player,owner)=>{if(root.mediaPillActive)root.mediaControl(action,0,player,owner,"")}
        }
-       DragHandler{id:screenshotDrag;target:null;enabled:root.screenshotActive}
-       DropArea{anchors.fill:parent;onDropped:function(drop){if(drop.hasUrls){root.addStash(drop.urls);drop.acceptProposedAction()}}}
-       MouseArea{id:dynMouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onWheel:function(e){if(root.ctl.volume===null||root.ctl.volume===undefined){e.accepted=false;return}const delta=e.angleDelta.y||e.angleDelta.x;if(delta!==0)root.perform("volume",Math.max(0,Math.min(100,root.ctl.volume+(delta>0?5:-5))))} QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen&&!mediaPill.showingKeys;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.pillTitle+" · "+(root.mediaPillActive?mediaPill.fullDetail:root.pillDetail);onClicked:{if(root.notificationPillActive){root.openNotificationHistory();}else if(root.screenshotActive){root.openPage(4);markupPane.select(root.screenshotNotice.url)}else if(root.downloadActive){root.openPage(4);root.request("--downloads")}else if(root.updateActive){root.openPage(2);root.checkLocalUpdate()}else if((root.aiWaiting>0||root.aiCompletionActive)&&!root.remaining&&!root.focusRemaining&&!root.focusBreakRemaining&&!root.privacyActive&&!root.volumeActive&&!root.notificationPillActive&&!root.nextPillEvent)root.openPage(3);else root.openPage(1)}}
+       ScreenshotPill{
+         id:shotPill;anchors.fill:parent;z:3;active:root.screenshotPillActive
+         imageUrl:root.screenshotNotice?.url??"";title:root.screenshotNotice?.name??"";detail:i18n("Снимок готов · перетащить")
+         animated:root.animated;calmMotion:root.calmMotion;motionScale:root.motionScale;textScale:colors.textScale
+         interactionEnabled:!root.islandEditing;flyoutOpen:root.flyoutOpen;ink:colors.fg;muted:colors.muted;background:colors.surface;border:colors.border
+         onAnnotateRequested:url=>root.openScreenshot(url)
+       }
+       DropArea{anchors.fill:parent;enabled:!shotPill.dragging;onDropped:function(drop){if(drop.hasUrls){root.addStash(drop.urls);drop.acceptProposedAction()}}}
+       MouseArea{id:dynMouse;visible:!shotPill.visible;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onWheel:function(e){if(root.ctl.volume===null||root.ctl.volume===undefined){e.accepted=false;return}const delta=e.angleDelta.y||e.angleDelta.x;if(delta!==0)root.perform("volume",Math.max(0,Math.min(100,root.ctl.volume+(delta>0?5:-5))))} QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen&&!mediaPill.showingKeys;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.pillTitle+" · "+(root.mediaPillActive?mediaPill.fullDetail:root.pillDetail);onClicked:{if(root.notificationPillActive){root.clickNotification(root.notificationGeneration,dynMouse.Window.window);}else if(root.screenshotPillActive){root.openScreenshot(root.screenshotNotice.url)}else if(root.downloadActive){root.openPage(4);root.request("--downloads")}else if(root.updateActive){root.openPage(2);root.checkLocalUpdate()}else if((root.aiWaiting>0||root.aiCompletionActive)&&!root.remaining&&!root.focusRemaining&&!root.focusBreakRemaining&&!root.privacyActive&&!root.volumeActive&&!root.notificationPillActive&&!root.nextPillEvent)root.openPage(3);else root.openPage(1)}}
        QQC2.ToolButton {
          visible:root.meetingPillActive
          anchors.right:parent.right;anchors.rightMargin:3;anchors.verticalCenter:parent.verticalCenter
@@ -1252,27 +1352,27 @@ PlasmoidItem {
          AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;text:root.ctl.disk_free_gib===null||root.ctl.disk_free_gib===undefined?"—":Math.round(root.ctl.disk_free_gib)+" "+i18n("ГБ");Layout.fillWidth:true;color:colors.fg;font.pixelSize:colors.px(11);font.bold:true;elide:Text.ElideRight}
        }
        Loader{active:root.panelMeterMode!=="full";visible:active;anchors.fill:parent;anchors.margins:2;sourceComponent:PanelMeter{form:root.panelMeterMode;label:i18n("Диск");percent:Meter.percent(root.ctl.disk);numberText:root.diskMeterText;ringText:Meter.bytes(root.ctl.disk_free_gib)===null?"—":Math.round(root.ctl.disk_free_gib)+"G";accent:root.accent}}
-       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:root.panelMeterMode!=="full"&&containsMouse&&!root.flyoutOpen;QQC2.ToolTip.text:i18n("Диск: свободно %1, занято %2",root.diskMeterText,Meter.percentText(root.ctl.disk));onClicked:root.openPage(2)}
+       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:root.panelMeterMode!=="full"&&containsMouse&&!root.flyoutOpen;QQC2.ToolTip.text:i18n("Диск: свободно %1, занято %2",root.diskMeterText,Meter.percentText(root.ctl.disk));onClicked:root.openPage(2)}
      }}
    Component{id:islandgpu;Glass{Layout.preferredWidth:root.panelMeterMode==="full"?(root.gpuMeterMode==="memory"?145:98):60;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
        RowLayout{visible:root.panelMeterMode==="full";anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"video-display";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.gpuMeterNumber+(root.gpuMeterDetail?" · "+root.gpuMeterDetail:"");font.pixelSize:colors.px(11);color:colors.fg}}
        Loader{active:root.panelMeterMode!=="full";visible:active;anchors.fill:parent;anchors.margins:2;sourceComponent:PanelMeter{form:root.panelMeterMode;label:"GPU";percent:root.gpuMeter.value;numberText:root.gpuMeterNumber;ringAllowed:root.gpuMeterMode!=="temperature";accent:"#ffacbf"}}
-       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.gpuMeterTip;onClicked:root.openPage(2)}
+       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.gpuMeterTip;onClicked:root.openPage(2)}
    }}
    Component{id:islandnetwork;Glass{id:network;Layout.preferredWidth:networkRates.implicitWidth;Layout.fillHeight:true;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
        NetworkRates{id:networkRates;anchors.fill:parent;glyphEnabled:root.panelMeterMode==="full";receive:root.speed(root.selectedNetworkStats.rx_bytes_sec);transmit:root.speed(root.selectedNetworkStats.tx_bytes_sec)}
-       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Сеть")+" · "+networkRates.combinedText;onClicked:root.openPage(2)}
+       MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Сеть")+" · "+networkRates.combinedText;onClicked:root.openPage(2)}
      }}
-   Component{id:islandbattery;Glass{Layout.preferredWidth:root.batteryPercentVisible?100:44;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;Item{visible:!root.batteryPercentVisible;Layout.fillWidth:true} SystemGlyph{source:"battery";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{visible:root.batteryPercentVisible;Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.pct(root.stats.battery);font.pixelSize:colors.px(11);color:colors.fg} Item{visible:!root.batteryPercentVisible;Layout.fillWidth:true}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Батарея");onClicked:root.openPage(2)}}}
+   Component{id:islandbattery;Glass{Layout.preferredWidth:root.batteryPercentVisible?100:44;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;Item{visible:!root.batteryPercentVisible;Layout.fillWidth:true} SystemGlyph{source:"battery";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{visible:root.batteryPercentVisible;Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.pct(root.stats.battery);font.pixelSize:colors.px(11);color:colors.fg} Item{visible:!root.batteryPercentVisible;Layout.fillWidth:true}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Батарея");onClicked:root.openPage(2)}}}
    Component{id:islandwallpaper;Glass{Layout.preferredWidth:50;Layout.minimumWidth:44;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;IslandButton{anchors.fill:parent;iconSource:"preferences-desktop-wallpaper";symbolic:true;label:i18n("Обои");accent:root.accent;animated:root.animated;onClicked:root.openWallpaperGallery()}}}
-   Component{id:islandweather;Glass{Layout.preferredWidth:95;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"weather-clear";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.weather.available?WeatherData.degrees(root.weather.temperature,Plasmoid.configuration.weatherUnits,true):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Погода");onClicked:root.openPage(1)}}}
-   Component{id:islandgithub;Glass{Layout.preferredWidth:95;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;Kirigami.Icon{source:"vcs-normal";Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.githubCalendar.available?String(root.githubCalendar.total):root.github.available?String(root.github.count??0):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.githubCalendar.available?i18n("GitHub · вклады: %1",root.githubCalendar.total):root.github.available?i18n("GitHub · %1 публичных событий",root.github.count??0):"GitHub";onClicked:root.openPage(1)}}}
-   Component{id:islandscreentime;Glass{Layout.preferredWidth:110;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"chronometer";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.todayScreen.known?root.showTime(root.todayScreen.total):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Экранное время");onClicked:root.openPage(1)}}}
+   Component{id:islandweather;Glass{Layout.preferredWidth:95;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"weather-clear";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.weather.available?WeatherData.degrees(root.weather.temperature,Plasmoid.configuration.weatherUnits,true):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Погода");onClicked:root.openPage(1)}}}
+   Component{id:islandgithub;Glass{Layout.preferredWidth:95;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;Kirigami.Icon{source:"vcs-normal";Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.githubCalendar.available?String(root.githubCalendar.total):root.github.available?String(root.github.count??0):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.githubCalendar.available?i18n("GitHub · вклады: %1",root.githubCalendar.total):root.github.available?i18n("GitHub · %1 публичных событий",root.github.count??0):"GitHub";onClicked:root.openPage(1)}}}
+   Component{id:islandscreentime;Glass{Layout.preferredWidth:110;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"chronometer";ink:colors.fg;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:root.todayScreen.known?root.showTime(root.todayScreen.total):"—";font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Экранное время");onClicked:root.openPage(1)}}}
    Component{id:islandbtbattery;Glass{Layout.preferredWidth:Math.max(44,root.btRingsVisible.length*(Math.min(colors.unit(27),Math.max(16,bar.height-10))+colors.unit(4))+12);alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
        BluetoothRings{anchors.fill:parent;anchors.margins:4;info:root.btInfo;preferences:Plasmoid.configuration.btRingSelection;accent:root.accent;ringSize:Math.min(colors.unit(27),Math.max(16,height-2));maxRings:Math.min(4,Math.max(0,Math.floor((width+gap)/(ringSize+gap))));onClicked:{root.devicesConfigOpen=true;root.openPage(2)}}
        SystemGlyph{anchors.centerIn:parent;visible:root.islandEditing&&root.btRingsVisible.length===0;source:"bluetooth";ink:colors.fg;width:18;height:18}
    }}
-   Component{id:islanddiskio;Glass{Layout.preferredWidth:130;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"drive-harddisk";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:"← "+root.speed(root.selectedDiskStats.read_bytes_sec)+"  → "+root.speed(root.selectedDiskStats.write_bytes_sec);font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Диск")+" · ← "+root.speed(root.selectedDiskStats.read_bytes_sec)+" · → "+root.speed(root.selectedDiskStats.write_bytes_sec);onClicked:root.openPage(2)}}}
+   Component{id:islanddiskio;Glass{Layout.preferredWidth:130;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;RowLayout{anchors.fill:parent;anchors.margins:9;spacing:5;SystemGlyph{source:"drive-harddisk";ink:colors.fg;fallbackMask:true;Layout.preferredWidth:17;Layout.preferredHeight:17} AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;elide:Text.ElideRight;text:"← "+root.speed(root.selectedDiskStats.read_bytes_sec)+"  → "+root.speed(root.selectedDiskStats.write_bytes_sec);font.pixelSize:colors.px(11);color:colors.fg}} MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:i18n("Диск")+" · ← "+root.speed(root.selectedDiskStats.read_bytes_sec)+" · → "+root.speed(root.selectedDiskStats.write_bytes_sec);onClicked:root.openPage(2)}}}
    ColumnLayout{
      id:verticalBar
      HoverHandler{id:verticalHover;onHoveredChanged:if(hovered)Qt.callLater(()=>bar.revealFrom(verticalBar,verticalHover.point.position))}
@@ -1297,7 +1397,7 @@ PlasmoidItem {
            x:wave.perp;y:wave.along;opacity:wave.opacity;scale:wave.scale;transformOrigin:Item.Center
          }
          Rectangle{anchors.fill:parent;visible:root.islandEditing&&!vCell.isSpacer;radius:12;color:vDrag.pressed?"#55805cf6":"#22805cf6";border.width:1;border.color:root.accent}
-         MouseArea{id:vDrag;anchors.fill:parent;enabled:root.islandEditing&&!vCell.isSpacer;cursorShape:pressed?Qt.ClosedHandCursor:Qt.OpenHandCursor
+         MouseArea{id:vDrag;anchors.fill:parent;enabled:root.islandEditing&&!vCell.isSpacer;visible:enabled;cursorShape:!enabled?Qt.ArrowCursor:pressed?Qt.ClosedHandCursor:Qt.OpenHandCursor
            onReleased:function(event){const pos=mapToItem(verticalBar,event.x,event.y);if(root.groupedPlacement){root.dropGroupedIsland(vCell.modelData,pos.y,bar.verticalGroupSizes,bar.verticalGroupExtent,5);return}let target=null,d=Infinity;for(let i=0;i<vRepeater.count;i++){const it=vRepeater.itemAt(i);if(!it)continue;const n=Math.abs(pos.y-(it.y+it.height/2));if(n<d){d=n;target=it}}if(target)root.moveIsland(vCell.modelData,target.modelData)}
          }
          Component{id:verticalBtBattery;Glass{shapeBaseRadius:12;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
@@ -1308,7 +1408,7 @@ PlasmoidItem {
            readonly property string k:vCell.modelData
            readonly property string metric:k==="cpu"?root.pct(root.stats.cpu):k==="ram"?root.pct(root.stats.ram):k==="gpu"?root.gpuMeterNumber:k==="battery"?(root.batteryPercentVisible?Meter.percentText(root.stats.battery):""):k==="disk"?(Meter.bytes(root.ctl.disk_free_gib)===null?"—":Math.round(root.ctl.disk_free_gib)+"G"):k==="clock"?(root.statusClock?root.clockTimeText:root.clockDateMode!=="off"?root.clockDateText:""):k==="layout"?String(root.activeLayout?.short??"—").toUpperCase():k==="weather"&&root.weather.available?WeatherData.degrees(root.weather.temperature,Plasmoid.configuration.weatherUnits,true):""
            readonly property bool specialMeter:root.panelMeterMode!=="full"&&["cpu","ram","gpu","disk","network"].includes(k)
-           Column{visible:!specialMeter&&!(k==="pill"&&root.mediaPillActive);anchors.centerIn:parent;spacing:0
+           Column{visible:!specialMeter&&!(k==="pill"&&(root.mediaPillActive||verticalShot.visible));anchors.centerIn:parent;spacing:0
              SystemGlyph{anchors.horizontalCenter:parent.horizontalCenter;width:18;height:18;visible:(k!=="clock"||!metric)&&!(k==="pill"&&root.idlePillDot);ink:colors.fg;useVector:!(k==="pill"&&root.notificationPillActive&&Plasmoid.configuration.notifyPillApp);fallbackMask:["disk","diskio","network"].includes(k);source:({ai:"applications-science",cpu:"cpu",ram:"media-memory",clock:"clock",pill:root.pillIcon,disk:"drive-harddisk",gpu:"video-display",battery:"battery",network:"network-wireless",weather:"weather-clear",wallpaper:"preferences-desktop-wallpaper",github:"vcs-normal",screentime:"chronometer",diskio:"drive-harddisk",desktops:"virtual-desktops",tray:"system-tray",showDesktop:"user-desktop",layout:"input-keyboard"})[k]||"configure"}
              Rectangle{anchors.horizontalCenter:parent.horizontalCenter;visible:k==="pill"&&root.idlePillDot;width:9;height:9;radius:width/2;color:root.accent}
              Text{font.family:colors.fontFamily;anchors.horizontalCenter:parent.horizontalCenter;width:Math.max(1,parent.parent.width-4);horizontalAlignment:Text.AlignHCenter;fontSizeMode:Text.HorizontalFit;minimumPixelSize:8;text:metric;color:colors.fg;font.pixelSize:colors.px(10);visible:!!text}
@@ -1320,7 +1420,14 @@ PlasmoidItem {
              media:root.media;fallbackArtist:i18n("Медиаплеер");sampledAt:root.mediaSampledAt;clockMs:root.now.getTime()
              progressEnabled:Plasmoid.configuration.mediaPillProgress;keysEnabled:false;animated:false;extrapolate:!root.powerSaving;accent:root.accent
            }
-           MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:k==="gpu"?root.gpuMeterTip:k==="network"?i18n("Сеть")+" · ↓ "+root.speed(root.selectedNetworkStats.rx_bytes_sec)+" ↑ "+root.speed(root.selectedNetworkStats.tx_bytes_sec):k==="clock"?root.clockTimeText+" · "+root.clockFullDate:k==="pill"?(root.pillTitle+" · "+(root.mediaPillActive?verticalMedia.fullDetail:root.pillDetail)):(root.islandCatalog.find(x=>x.key===k)?.label??k);onClicked:{if(k==="clock")root.openClock();else if(k==="showDesktop")root.perform("show-desktop");else if(k==="wallpaper")root.openWallpaperGallery();else if(k==="ai"||k==="github")root.openPage(3);else if(k==="pill"&&root.notificationPillActive)root.openNotificationHistory();else if(k==="clock"||k==="pill"||k==="weather"||k==="desktops"||k==="screentime")root.openPage(1);else{if(k==="tray")root.trayConfigOpen=true;if(k==="layout")root.extraConfigOpen=true;root.openPage(2)}}}
+           ScreenshotPill{
+             id:verticalShot;anchors.fill:parent;z:3;compact:true;active:k==="pill"&&root.screenshotPillActive
+             imageUrl:root.screenshotNotice?.url??"";title:root.screenshotNotice?.name??"";detail:i18n("Снимок готов · перетащить")
+             animated:root.animated;calmMotion:root.calmMotion;motionScale:root.motionScale;textScale:colors.textScale
+             interactionEnabled:!root.islandEditing;flyoutOpen:root.flyoutOpen;ink:colors.fg;muted:colors.muted;background:colors.surface;border:colors.border
+             onAnnotateRequested:url=>root.openScreenshot(url)
+           }
+           MouseArea{id:verticalIslandMouse;visible:!verticalShot.visible;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:k==="gpu"?root.gpuMeterTip:k==="network"?i18n("Сеть")+" · ↓ "+root.speed(root.selectedNetworkStats.rx_bytes_sec)+" ↑ "+root.speed(root.selectedNetworkStats.tx_bytes_sec):k==="clock"?root.clockTimeText+" · "+root.clockFullDate:k==="pill"?(root.pillTitle+" · "+(root.mediaPillActive?verticalMedia.fullDetail:root.pillDetail)):(root.islandCatalog.find(x=>x.key===k)?.label??k);onClicked:{if(k==="clock")root.openClock();else if(k==="showDesktop")root.perform("show-desktop");else if(k==="wallpaper")root.openWallpaperGallery();else if(k==="ai"||k==="github")root.openPage(3);else if(k==="pill"&&root.notificationPillActive)root.clickNotification(root.notificationGeneration,verticalIslandMouse.Window.window);else if(k==="clock"||k==="pill"||k==="weather"||k==="desktops"||k==="screentime")root.openPage(1);else{if(k==="tray")root.trayConfigOpen=true;if(k==="layout")root.extraConfigOpen=true;root.openPage(2)}}}
          }}
          Component{id:verticalDock;Glass{shapeBaseRadius:14;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
            ColumnLayout{anchors.fill:parent;anchors.margins:2;spacing:3
@@ -1340,7 +1447,7 @@ PlasmoidItem {
    }
    Component{id:islandlayout;Glass{Layout.preferredWidth:50;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated
       Text{font.family:colors.fontFamily;anchors.centerIn:parent;text:String(root.activeLayout?.short??"—").toUpperCase();color:colors.fg;font.bold:true;font.pixelSize:colors.px(12)}
-      MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.activeLayout?.long??i18n("Раскладка");onClicked:{root.extraConfigOpen=true;root.openPage(2)} onWheel:function(e){const delta=e.angleDelta.y||e.angleDelta.x;if(delta)root.cycleLayout(delta>0?1:-1);else e.accepted=false}}
+      MouseArea{anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;QQC2.ToolTip.visible:containsMouse&&!root.flyoutOpen;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:root.activeLayout?.long??i18n("Раскладка");onClicked:{root.extraConfigOpen=true;root.openPage(2)} onWheel:function(e){const delta=e.angleDelta.y||e.angleDelta.x;if(delta)root.cycleLayout(delta>0?1:-1);else e.accepted=false}}
    }}
    Component{id:islandshowDesktop;Glass{Layout.preferredWidth:44;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;IslandButton{anchors.fill:parent;iconSource:"user-desktop";label:i18n("Показать рабочий стол");accent:root.accent;animated:root.animated;onClicked:root.perform("show-desktop")}}}
    Component{id:islandtray;Glass{Layout.preferredWidth:trayView.implicitWidth+8;Layout.minimumWidth:trayView.minimumCompactWidth+8;alphaGlass:root.alphaGlass;accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.panelWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated;TrayPanel{id:trayView;anchors.fill:parent;anchors.margins:4;accent:root.accent;preferences:Plasmoid.configuration.trayPrefs;onPreferencesEdited:v=>Plasmoid.configuration.trayPrefs=v}}}
@@ -1353,7 +1460,7 @@ PlasmoidItem {
    location:Plasmoid.location
    type:PlasmaCore.Dialog.AppletPopup
    backgroundHints:PlasmaCore.Dialog.NoBackground
-   hideOnWindowDeactivate:!root.aiPickerActive&&!root.startPicturePickerActive
+   hideOnWindowDeactivate:!root.aiPickerActive&&!root.startPicturePickerActive&&!root.catalogPickerActive
    onVisibleChanged:if(!visible&&root.flyoutOpen){root.popupVisible=false;root.flyoutOpen=false}
    mainItem: FocusScope {
    id:flyout
@@ -1370,18 +1477,20 @@ PlasmoidItem {
    Behavior on scale{enabled:root.animated&&root.flyoutOpen&&root.popupVisualOpen;NumberAnimation{duration:root.popupOpenMs;easing.type:root.calmMotion?Easing.OutCubic:Easing.BezierSpline;easing.bezierCurve:Visual.springBezier(23/root.motionScale,.87,root.popupOpenMs)}}
    Layout.minimumWidth:Math.min(320,width);Layout.minimumHeight:Math.min(340,height);Layout.preferredWidth:width;Layout.preferredHeight:height
    QQC2.Dialog{
-     id:folderDialog;title:i18n("Папка закреплений");modal:true;standardButtons:QQC2.Dialog.Ok|QQC2.Dialog.Cancel;anchors.centerIn:parent
+     id:folderDialog;property int pickedIndex:0;title:i18n("Папка закреплений");modal:true;standardButtons:QQC2.Dialog.Ok|QQC2.Dialog.Cancel;anchors.centerIn:parent
      ColumnLayout{
        GlassField{id:newFolder;Layout.fillWidth:true;placeholderText:i18n("Название папки")}
-       SmoothComboBox{id:folderChoice;Layout.fillWidth:true;model:[i18n("Новая папка")].concat(root.pinFolders.map(f=>f.name))}
+       SmoothComboBox{id:folderChoice;Layout.fillWidth:true;model:[i18n("Новая папка")].concat(root.pinFolders.map(f=>f.name));syncIndex:folderDialog.pickedIndex;onActivated:folderDialog.pickedIndex=currentIndex}
      }
-     onOpened:{newFolder.text="";folderChoice.currentIndex=0}
+     onOpened:{newFolder.text="";folderDialog.pickedIndex=0;folderChoice.queueSelectionSync()}
      onAccepted:{const name=folderChoice.currentIndex===0?newFolder.text:folderChoice.currentText;if(!root.addFolder(name,root.selectedFolderApp))root.message=i18n("Не удалось добавить папку")}
    }
    Connections{target:root;function onFolderEditorRequested(){folderDialog.open()}}
    QQC2.Dialog{
      id:clearRecentDialog;modal:true;title:i18n("Очистить недавние приложения Smooth?");standardButtons:QQC2.Dialog.Ok|QQC2.Dialog.Cancel;anchors.centerIn:parent
-     Text{width:Math.min(colors.unit(300),flyout.width-48);text:i18n("Удалится только локальный список Smooth, не история KDE.");wrapMode:Text.WordWrap;color:colors.fg}
+     // A changing translated header must not feed back into Fusion implicitWidth.
+     contentWidth:Math.min(colors.unit(300),Math.max(1,flyout.width-48))
+     Text{width:clearRecentDialog.contentWidth;text:i18n("Удалится только локальный список Smooth, не история KDE.");wrapMode:Text.WordWrap;color:colors.fg}
      onAccepted:root.clearStartRecents()
    }
    Glass{id:popupGlass;anchors.fill:parent;shapeBaseRadius:24;alphaGlass:Math.min(.95,root.alphaGlass+.12);accent:root.accent;wallpaperTint:root.wallpaperColor;wallpaperBackdrop:root.popupWallpaper;wallpaperPreview:root.wallpaperPreview;wallpaperScreen:root.screenGeometry;animated:root.animated}
@@ -1393,7 +1502,7 @@ PlasmoidItem {
      height:implicitHeight
      x:root.notificationPlacement.endsWith("left")?12:Math.max(0,flyout.width-width-12)
      y:root.notificationPlacement.startsWith("top")?12:Math.max(0,flyout.height-height-12)
-     eventGeneration:root.notificationGeneration;applicationName:root.notificationApp;iconName:root.notificationIcon;count:root.notificationCount;canMute:root.notificationCanMute;critical:root.notificationCritical
+     eventGeneration:root.notificationGeneration;applicationName:root.notificationApp;iconName:root.notificationIcon;count:root.notificationCount;canMute:root.notificationCanMute;critical:root.notificationCritical;canOpenNative:root.notificationCanOpenNative;onOpenNative:(g,w)=>root.clickNotification(g,w)
      onDismiss:g=>root.dismissNotification(g);onMute:g=>root.muteNotification(g)
      onOpenHistory:{root.openNotificationHistory();root.dismissNotification()}
    }
@@ -1402,7 +1511,7 @@ PlasmoidItem {
      anchors.fill:parent;anchors.margins:Math.min(colors.unit(20),Math.max(8,Math.floor(flyout.width*.045)));spacing:colors.unit(10)
      RowLayout{Layout.minimumWidth:0;
        Layout.fillWidth:true;visible:root.page!==0
-       Text{font.family:colors.fontFamily;text:root.page===1?(root.clockCalendarOnly?i18n("Календарь"):root.idleGreeting):root.page===2?i18n("Быстрые настройки"):root.page===3?i18n("Лимиты ИИ"):root.page===5?i18n("Диспетчер задач"):i18n("Буфер");color:colors.fg;font.pixelSize:colors.px(22);font.bold:true;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere}
+       Text{font.family:colors.fontFamily;text:root.page===1?(root.clockCalendarOnly?i18n("Календарь"):root.idleGreeting):root.page===2?i18n("Быстрые настройки"):root.page===3?i18n("Лимиты ИИ"):root.page===5?i18n("Диспетчер задач"):i18n("Буфер");color:colors.fg;font.pixelSize:colors.px(22);font.bold:colors.headingBold;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere}
        Text{font.family:colors.fontFamily;text:root.clockTimeText;color:colors.muted;font.pixelSize:colors.px(15)}
      }
      GridLayout{Layout.minimumWidth:0;
@@ -1431,16 +1540,16 @@ PlasmoidItem {
                visible:root.startMenuExpanded;Layout.fillWidth:true;Layout.minimumWidth:0;spacing:4
                RowLayout{Layout.fillWidth:true;Layout.minimumWidth:0
                  Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Размер меню");color:colors.fg;wrapMode:Text.WordWrap}
-                 SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Маленький"),key:"small"},{label:i18n("Обычный"),key:"normal"},{label:i18n("Большой"),key:"large"}];currentIndex:Math.max(0,indexOfValue(StartMenu.size(Plasmoid.configuration.startSize)));onActivated:Plasmoid.configuration.startSize=currentValue}
+                 SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Маленький"),key:"small"},{label:i18n("Обычный"),key:"normal"},{label:i18n("Большой"),key:"large"}];syncKey:StartMenu.size(Plasmoid.configuration.startSize);onActivated:Plasmoid.configuration.startSize=currentValue}
                }
                Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Кнопка Пуск");color:colors.fg;wrapMode:Text.WordWrap}
                RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true;spacing:5
                  StartButtonArt{Layout.preferredWidth:25;Layout.preferredHeight:25;style:root.startButtonStyle;picture:root.startButtonPicture;accent:root.accent}
-                 SmoothComboBox{id:startStyleCombo;Layout.minimumWidth:0;Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{label:i18n("Квадраты"),key:"squares"},{label:i18n("Знак Smooth"),key:"smooth"},{label:i18n("Свой рисунок"),key:"picture"}];currentIndex:Math.max(0,indexOfValue(root.startButtonStyle));onActivated:{if(currentValue==="picture"){root.startPicturePickerActive=true;startPicturePicker.open();currentIndex=Qt.binding(()=>Math.max(0,indexOfValue(root.startButtonStyle)))}else Plasmoid.configuration.startButtonStyle=currentValue}}
+                 SmoothComboBox{id:startStyleCombo;Layout.minimumWidth:0;Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{label:i18n("Квадраты"),key:"squares"},{label:i18n("Знак Smooth"),key:"smooth"},{label:i18n("Свой рисунок"),key:"picture"}];syncKey:root.startButtonStyle;onActivated:{if(currentValue==="picture"){root.startPicturePickerActive=true;startPicturePicker.open();queueSelectionSync()}else Plasmoid.configuration.startButtonStyle=currentValue}}
                }
                ActionButton{Layout.fillWidth:true;visible:root.startButtonStyle==="picture";text:i18n("Выбрать другой рисунок");onClicked:{root.startPicturePickerActive=true;startPicturePicker.open()}}
                Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Место открытия Пуска");color:colors.fg;wrapMode:Text.WordWrap}
-               SmoothComboBox{Layout.fillWidth:true;Layout.minimumWidth:0;textRole:"label";valueRole:"key";model:[{label:i18n("По центру панели"),key:"middle"},{label:i18n("У кнопки Пуск"),key:"button"},{label:i18n("У капсулы"),key:"pill"}];currentIndex:Math.max(0,indexOfValue(StartMenu.placement(Plasmoid.configuration.startPlacement)));onActivated:Plasmoid.configuration.startPlacement=currentValue}
+               SmoothComboBox{Layout.fillWidth:true;Layout.minimumWidth:0;textRole:"label";valueRole:"key";model:[{label:i18n("По центру панели"),key:"middle"},{label:i18n("У кнопки Пуск"),key:"button"},{label:i18n("У капсулы"),key:"pill"}];syncKey:StartMenu.placement(Plasmoid.configuration.startPlacement);onActivated:Plasmoid.configuration.startPlacement=currentValue}
                AdaptiveText{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("При следующем открытии KDE разместит меню рядом с выбранным элементом панели.");color:colors.muted;wrapMode:Text.WordWrap}
                SmoothCheckBox{Layout.fillWidth:true;text:i18n("Показывать закреплённые");checked:Plasmoid.configuration.startShowPinned;onToggled:Plasmoid.configuration.startShowPinned=checked}
                SmoothCheckBox{Layout.fillWidth:true;text:i18n("Показывать все приложения");checked:Plasmoid.configuration.startShowAll;onToggled:Plasmoid.configuration.startShowAll=checked}
@@ -1595,18 +1704,35 @@ PlasmoidItem {
              onExclusionRequested:(player,exclude)=>root.excludeMedia(player,exclude)
              onControlRequested:(action,value,player,owner,track)=>root.mediaControl(action,value,player,owner,track)
              onLyricsRequested:root.openLyrics()
-             onLyricsCleared:root.clearLyrics()
+             onLyricsCleared:root.forgetCurrentLyrics()
            }
-           RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
-             Text{font.family:colors.fontFamily;text:i18n("Таймер");color:colors.fg;font.bold:true}
-             Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:root.countdown(root.remaining);color:root.accent;font.bold:true;font.pixelSize:colors.px(22);Layout.fillWidth:true}
-             GlassSpin{id:minutes;from:1;to:720;value:25}
-             GlassButton{text:i18n("Старт");onClicked:root.setTimer(minutes.value)}
-             GlassButton{text:i18n("Сброс");onClicked:{Plasmoid.configuration.timerEnd="0";root.timerWasRunning=false}}
+           ColumnLayout{Layout.fillWidth:true;Layout.minimumWidth:0;visible:root.media.available===true
+             ActionFlow{
+               ActionButton{text:i18n("Папка локальных LRC");onClicked:{root.catalogPickerActive=true;lyricCatalogPicker.open()}}
+               ActionButton{text:i18n("Найти LRC");enabled:root.lyricCatalogDirectory.length>0&&root.lyricSongArgs().length>0;onClicked:root.discoverLyrics()}
+               ActionButton{text:i18n("Отключить папку");visible:root.lyricCatalogDirectory.length>0;onClicked:{root.resetLyricCatalog();Plasmoid.configuration.lyricCatalogDirectory="";Plasmoid.configuration.lyricCatalogAuto=false}}
+             }
+             SmoothCheckBox{Layout.fillWidth:true;visible:root.lyricCatalogDirectory.length>0;text:i18n("Автопоиск локальных LRC");checked:Plasmoid.configuration.lyricCatalogAuto;onToggled:{Plasmoid.configuration.lyricCatalogAuto=checked;if(checked&&root.lyricLines.length===0)root.discoverLyrics();else root.resetLyricCatalog()}}
+             GlassButton{Layout.fillWidth:true;enabled:root.lyricSearchUrl.length>0;text:i18n("Найти песню и текст в Spotify");onClicked:root.prepareLyricSearch()}
+             ColumnLayout{Layout.minimumWidth:0;Layout.fillWidth:true;visible:root.lyricSearchTrack.length>0&&root.lyricSearchTrack===root.currentTrack
+               Text{Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.muted;wrapMode:Text.WordWrap;text:i18n("Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.")}
+               Text{Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.fg;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;textFormat:Text.PlainText;text:root.media.title+" — "+root.media.artist}
+               ActionFlow{ActionButton{text:i18n("Открыть Spotify");enabled:root.lyricSearchUrl.length>0;onClicked:root.confirmLyricSearch()}ActionButton{text:i18n("Отмена");onClicked:root.lyricSearchTrack=""}}
+             }
+             Repeater{model:root.lyricCatalogCandidates;delegate:GlassButton{required property var modelData;Layout.fillWidth:true;Layout.minimumWidth:0;text:modelData.label;onClicked:root.loadCatalogLyrics(modelData.id)}}
            }
-           RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
+           HomeValueRow{
+             title:i18n("Таймер");value:root.countdown(root.remaining);valueColor:root.accent
+             actions:[
+                GlassSpin{id:minutes;from:1;to:720;value:25;width:Math.min(implicitWidth,parent.width);height:implicitHeight},
+                ActionButton{text:i18n("Старт");onClicked:root.setTimer(minutes.value)},
+                ActionButton{text:i18n("Сброс");onClicked:{Plasmoid.configuration.timerEnd="0";root.timerWasRunning=false}}
+             ]
+           }
+           GridLayout{Layout.minimumWidth:0;Layout.fillWidth:true
+             columns:width>=colors.unit(170)+timerGo.implicitWidth+columnSpacing?2:1
              GlassField{id:timerText;Layout.fillWidth:true;placeholderText:i18n("Таймер: 1ч 30м, 90 сек…");onAccepted:root.parseTimer(text)}
-             GlassButton{text:i18n("Старт");onClicked:root.parseTimer(timerText.text)}
+             GlassButton{id:timerGo;compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width);text:i18n("Старт");onClicked:root.parseTimer(timerText.text)}
            }
            ActionFlow{
              ActionButton{text:i18n("5 мин.");onClicked:root.setTimer(5)}
@@ -1627,25 +1753,26 @@ PlasmoidItem {
            SmoothCheckBox{Layout.fillWidth:true;text:i18n("Итог фокуса в уведомлении");checked:Plasmoid.configuration.focusSummary;onToggled:Plasmoid.configuration.focusSummary=checked}
            RowLayout{Layout.fillWidth:true;visible:root.focusBreakRemaining>0
              Text{Layout.fillWidth:true;text:i18n("Перерыв")+" · "+root.countdown(root.focusBreakRemaining);color:root.accent}
-             GlassButton{text:i18n("Стоп");onClicked:Plasmoid.configuration.focusBreakEnd="0"}
+             GlassButton{compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width);text:i18n("Стоп");onClicked:Plasmoid.configuration.focusBreakEnd="0"}
            }
            Loader{Layout.minimumWidth:0;
              Layout.fillWidth:true
              source:"DesktopPager.qml"
              onLoaded:item.accent=Qt.binding(()=>root.accent)
            }
-           RowLayout{
-             Text{font.family:colors.fontFamily;text:i18n("Секундомер");color:colors.fg;font.bold:true}
-             Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:root.countdown(Math.floor((root.stopwatchElapsed+(root.stopwatchStart?root.now.getTime()-root.stopwatchStart:0))/1000));color:root.accent;font.pixelSize:colors.px(20);Layout.fillWidth:true}
-             GlassButton{text:root.stopwatchStart?i18n("Пауза"):i18n("Старт");onClicked:{if(root.stopwatchStart){root.stopwatchElapsed+=Date.now()-root.stopwatchStart;root.stopwatchStart=0}else root.stopwatchStart=Date.now()}}
-             GlassButton{text:i18n("Сброс");onClicked:{root.stopwatchElapsed=0;root.stopwatchStart=0}}
+           HomeValueRow{
+             title:i18n("Секундомер");value:root.countdown(Math.floor((root.stopwatchElapsed+(root.stopwatchStart?root.now.getTime()-root.stopwatchStart:0))/1000));valueColor:root.accent;valueSize:colors.px(20)
+             actions:[
+                ActionButton{text:root.stopwatchStart?i18n("Пауза"):i18n("Старт");onClicked:{if(root.stopwatchStart){root.stopwatchElapsed+=Date.now()-root.stopwatchStart;root.stopwatchStart=0}else root.stopwatchStart=Date.now()}},
+                ActionButton{text:i18n("Сброс");onClicked:{root.stopwatchElapsed=0;root.stopwatchStart=0}}
+             ]
            }
            ActionFlow{id:notificationHomeSection;Layout.minimumWidth:0;Layout.fillWidth:true
              ActionButton{text:root.notificationOpen?i18n("Скрыть уведомления"):i18n("Уведомления");onClicked:root.notificationOpen=!root.notificationOpen}
              ActionButton{text:i18n("Буфер");onClicked:root.openPage(4)}
           }
           NotificationCurrentCard{Layout.minimumWidth:0;Layout.fillWidth:true;visible:root.notificationOpen&&root.notificationEventActive&&!root.notificationCardActive;showOpen:false
-            eventGeneration:root.notificationGeneration;applicationName:root.notificationApp;iconName:root.notificationIcon;count:root.notificationCount;canMute:root.notificationCanMute;critical:root.notificationCritical;onDismiss:g=>root.dismissNotification(g);onMute:g=>root.muteNotification(g)}
+            eventGeneration:root.notificationGeneration;applicationName:root.notificationApp;iconName:root.notificationIcon;count:root.notificationCount;canMute:root.notificationCanMute;critical:root.notificationCritical;canOpenNative:root.notificationCanOpenNative;onOpenNative:(g,w)=>root.clickNotification(g,w);onDismiss:g=>root.dismissNotification(g);onMute:g=>root.muteNotification(g)}
           Loader{Layout.minimumWidth:0;Layout.fillWidth:true;active:root.notificationOpen&&root.flyoutOpen&&root.page===1;source:"NotificationPane.qml";onLoaded:{item.codesEnabled=Qt.binding(()=>Plasmoid.configuration.notificationCodes);item.appRules=Qt.binding(()=>Plasmoid.configuration.notificationAppRules);item.quiet=Qt.binding(()=>Plasmoid.configuration.notificationCapsuleQuiet);item.rulesEdited.connect(v=>Plasmoid.configuration.notificationAppRules=v);item.quietEdited.connect(v=>Plasmoid.configuration.notificationCapsuleQuiet=v);item.nativeSettings.connect(()=>root.request("--quick-native notifications"));item.copied.connect(()=>root.message=i18n("Код скопирован"))}}
           Text{font.family:colors.fontFamily;text:i18n("Задачи");color:colors.fg;font.bold:true}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true;GlassField{id:todoField;Layout.fillWidth:true;placeholderText:i18n("Новая задача…");onAccepted:{root.addTodo(text);text=""}} GlassButton{text:"+";onClicked:{root.addTodo(todoField.text);todoField.text=""}}}
@@ -1671,18 +1798,18 @@ PlasmoidItem {
            Connections{target:root;function onCalendarFileChanged(){root.calendarRequest="";if(root.primaryMode!=="gregorian"&&root.primaryData?.available){const last=root.localDate(root.primaryData.days[41].date);last.setDate(last.getDate()+1);root.readCalendar(calendarView.year,calendarView.month,root.primaryData.days[0].date,Qt.formatDate(last,"yyyy-MM-dd"))}else root.readCalendar(calendarView.year,calendarView.month)} function onAltCalendarChanged(){root.readAlt(calendarView.year,calendarView.month)}}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Основной календарь");color:colors.fg;Layout.fillWidth:true}
-             SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Григорианский"),key:"gregorian"},{label:i18n("Персидский"),key:"persian"},{label:i18n("Исламский"),key:"islamic"},{label:i18n("Еврейский"),key:"hebrew"}];currentIndex:Math.max(0,indexOfValue(root.primaryMode));onActivated:Plasmoid.configuration.primaryCalendar=currentValue}
+             SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Григорианский"),key:"gregorian"},{label:i18n("Персидский"),key:"persian"},{label:i18n("Исламский"),key:"islamic"},{label:i18n("Еврейский"),key:"hebrew"}];syncKey:root.primaryMode;onActivated:Plasmoid.configuration.primaryCalendar=currentValue}
            }
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Первый день недели");color:colors.fg;Layout.fillWidth:true}
-             SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Автоматически"),key:"auto"},{label:CalendarWeek.dayLabel(1,Qt.locale(),Locale.LongFormat),key:"monday"},{label:CalendarWeek.dayLabel(6,Qt.locale(),Locale.LongFormat),key:"saturday"},{label:CalendarWeek.dayLabel(0,Qt.locale(),Locale.LongFormat),key:"sunday"}];currentIndex:Math.max(0,indexOfValue(["auto","monday","saturday","sunday"].includes(root.calendarWeekMode)?root.calendarWeekMode:"monday"));onActivated:Plasmoid.configuration.calendarWeekStart=currentValue}
+             SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Автоматически"),key:"auto"},{label:CalendarWeek.dayLabel(1,Qt.locale(),Locale.LongFormat),key:"monday"},{label:CalendarWeek.dayLabel(6,Qt.locale(),Locale.LongFormat),key:"saturday"},{label:CalendarWeek.dayLabel(0,Qt.locale(),Locale.LongFormat),key:"sunday"}];syncKey:["auto","monday","saturday","sunday"].includes(root.calendarWeekMode)?root.calendarWeekMode:"monday";onActivated:Plasmoid.configuration.calendarWeekStart=currentValue}
            }
            Text{Layout.minimumWidth:0;font.family:colors.fontFamily;visible:root.primaryMode!=="gregorian"&&root.primaryData?.available===false;text:i18n("Основной календарь недоступен; показан григорианский");color:colors.muted;wrapMode:Text.WordWrap;Layout.fillWidth:true}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Второй календарь");color:colors.fg;Layout.fillWidth:true}
              SmoothComboBox{
                 textRole:"label";valueRole:"key";model:[{label:i18n("Нет"),key:"off"},{label:i18n("Персидский"),key:"persian"},{label:i18n("Исламский"),key:"islamic"},{label:i18n("Еврейский"),key:"hebrew"},{label:i18n("Китайский"),key:"chinese"},{label:i18n("Вьетнамский"),key:"vietnamese"},{label:i18n("Корейский"),key:"korean"}]
-                currentIndex:Math.max(0,indexOfValue(root.altCalendar));onActivated:Plasmoid.configuration.altCalendar=currentValue
+                syncKey:root.altCalendar;onActivated:Plasmoid.configuration.altCalendar=currentValue
              }
            }
            Text{font.family:colors.fontFamily;visible:root.altCalendar!=="off"&&!root.altAvailable;text:i18n("Второй календарь недоступен");color:colors.warningText}
@@ -1703,16 +1830,17 @@ PlasmoidItem {
            SmoothCheckBox{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Напоминания из подключённых календарей");checked:Plasmoid.configuration.calendarExternalReminders;onToggled:Plasmoid.configuration.calendarExternalReminders=checked}
            Repeater{model:root.externalOn(calendarView.selected);RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;wrapMode:Text.WordWrap;textFormat:Text.PlainText;color:colors.muted;text:(modelData.all_day?i18n("Весь день"):String(modelData.start).slice(11,16))+" · "+modelData.title+(modelData.place?" · "+modelData.place:"")+(modelData.source?" · "+modelData.source:"")}
-             GlassButton{visible:!!CalendarReminderLogic.meeting(modelData.link);text:i18n("Встреча");onClicked:root.joinMeeting(modelData.link)}
+             GlassButton{compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width);visible:!!CalendarReminderLogic.meeting(modelData.link);text:i18n("Встреча");onClicked:root.joinMeeting(modelData.link)}
            }}
 
-           RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
+           GridLayout{Layout.minimumWidth:0;Layout.fillWidth:true
+             columns:width>=colors.unit(170)+quickGo.implicitWidth+columnSpacing?2:1
              GlassField{id:quickField;Layout.fillWidth:true;placeholderText:i18n("Стоматолог завтра в 15:30");onTextEdited:{root.quickPreview=null;root.quickRequest=""} onAccepted:root.parseQuick(text,calendarView.selected)}
-             GlassButton{text:i18n("Разобрать");onClicked:root.parseQuick(quickField.text,calendarView.selected)}
+             GlassButton{id:quickGo;compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width);text:i18n("Разобрать");onClicked:root.parseQuick(quickField.text,calendarView.selected)}
            }
            RowLayout{Layout.minimumWidth:0;visible:root.quickPreview!==null;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;font.family:colors.fontFamily;Layout.fillWidth:true;color:colors.fg;wrapMode:Text.WordWrap;text:root.quickPreview?root.quickPreview.day+" · "+(root.quickPreview.minutes===null?i18n("Задача"):""+Math.floor(root.quickPreview.minutes/60)+":"+("0"+root.quickPreview.minutes%60).slice(-2))+" · "+root.quickPreview.title:""}
-             GlassButton{text:i18n("Добавить");onClicked:if(root.confirmQuick())quickField.text=""}
+             GlassButton{compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width);text:i18n("Добавить");onClicked:if(root.confirmQuick())quickField.text=""}
            }
 
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
@@ -1756,13 +1884,13 @@ PlasmoidItem {
            GlassButton{visible:root.islandConfigOpen;Layout.fillWidth:true;text:i18n("Переставить островки мышью");onClicked:{root.islandEditing=true;root.flyoutOpen=false}}
            RowLayout{id:settingsAnimation;Layout.minimumWidth:0;visible:root.islandConfigOpen;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Скорость анимаций");color:colors.fg;Layout.fillWidth:true}
-             SmoothComboBox{model:[i18n("Медленно"),i18n("Обычно"),i18n("Быстро")];currentIndex:Math.max(0,["slow","normal","fast"].indexOf(Plasmoid.configuration.animationSpeed));onActivated:Plasmoid.configuration.animationSpeed=["slow","normal","fast"][currentIndex]}
+             SmoothComboBox{model:[i18n("Медленно"),i18n("Обычно"),i18n("Быстро")];syncIndex:Math.max(0,["slow","normal","fast"].indexOf(Plasmoid.configuration.animationSpeed));onActivated:Plasmoid.configuration.animationSpeed=["slow","normal","fast"][currentIndex]}
            }
            SmoothCheckBox{visible:root.islandConfigOpen;text:i18n("Спокойные анимации без прыжков");checked:root.calmMotion;onToggled:Plasmoid.configuration.calmMotion=checked}
            SmoothCheckBox{visible:root.islandConfigOpen;text:i18n("Цвет стекла по обоям");checked:root.wallpaperTintEnabled;onToggled:Plasmoid.configuration.wallpaperTint=checked}
            RowLayout{Layout.minimumWidth:0;visible:root.islandConfigOpen;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Стекло");color:colors.fg;Layout.fillWidth:true}
-             SmoothComboBox{model:[i18n("Живое размытие"),i18n("Обои"),i18n("Сплошное")];currentIndex:Math.max(0,["live","wallpaper","solid"].indexOf(Plasmoid.configuration.glassMode));onActivated:Plasmoid.configuration.glassMode=["live","wallpaper","solid"][currentIndex]}
+             SmoothComboBox{model:[i18n("Живое размытие"),i18n("Обои"),i18n("Сплошное")];syncIndex:Math.max(0,["live","wallpaper","solid"].indexOf(Plasmoid.configuration.glassMode));onActivated:Plasmoid.configuration.glassMode=["live","wallpaper","solid"][currentIndex]}
            }
            Text{Layout.minimumWidth:0;visible:root.islandConfigOpen&&root.glassMode==="live";text:root.panelBlurActive?i18n("KWin: запрос живого размытия активен"):i18n("Живое размытие недоступно; используется локальный фон");color:colors.muted;wrapMode:Text.WordWrap;Layout.fillWidth:true}
            SmoothCheckBox{id:settingsShortcuts;visible:root.islandConfigOpen;text:i18n("Дополнительные горячие клавиши Smooth (только свободные)");checked:root.hotkeysEnabled;onToggled:Plasmoid.configuration.originalHotkeys=checked}
@@ -1801,10 +1929,8 @@ PlasmoidItem {
            SmoothCheckBox{visible:root.islandConfigOpen;text:i18n("Средняя кнопка закрывает окно");checked:Plasmoid.configuration.dockMiddleClose;onToggled:Plasmoid.configuration.dockMiddleClose=checked}
            RowLayout{visible:root.islandConfigOpen;Layout.fillWidth:true;Layout.minimumWidth:0
              Text{Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.fg;wrapMode:Text.WordWrap;text:i18n("Колесо над пустой частью панели")}
-             SmoothComboBox{id:barWheelChoice;Layout.maximumWidth:Math.max(100,parent.width*.6);textRole:"label";valueRole:"key";model:[{label:i18n("Выключено"),key:"none"},{label:i18n("Громкость"),key:"volume"},{label:i18n("Рабочие столы"),key:"desktops"}];readonly property int desired:Math.max(0,["none","volume","desktops"].indexOf(root.barWheelMode));currentIndex:desired
-               Timer{id:wheelChoiceSync;interval:0;repeat:false;onTriggered:{if(barWheelChoice.count>barWheelChoice.desired&&barWheelChoice.currentIndex!==barWheelChoice.desired)barWheelChoice.currentIndex=barWheelChoice.desired}}
-               Component.onCompleted:wheelChoiceSync.restart();onCountChanged:if(wheelChoiceSync)wheelChoiceSync.restart();onDesiredChanged:if(wheelChoiceSync)wheelChoiceSync.restart()
-               onActivated:index=>{const key=["none","volume","desktops"][index];if(typeof key==="string"&&valueAt(index)===key)Plasmoid.configuration.barWheelMode=BarWheel.mode(key);wheelChoiceSync.restart()}}
+             SmoothComboBox{id:barWheelChoice;Layout.maximumWidth:Math.max(100,parent.width*.6);textRole:"label";valueRole:"key";model:[{label:i18n("Выключено"),key:"none"},{label:i18n("Громкость"),key:"volume"},{label:i18n("Рабочие столы"),key:"desktops"}];syncKey:root.barWheelMode
+               onActivated:index=>{const key=["none","volume","desktops"][index];if(typeof key==="string"&&valueAt(index)===key)Plasmoid.configuration.barWheelMode=BarWheel.mode(key);queueSelectionSync()}}
 
            }
            Text{visible:root.islandConfigOpen&&root.barWheelMode!=="none";Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.muted;wrapMode:Text.WordWrap;text:i18n("Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.")}
@@ -1863,7 +1989,7 @@ PlasmoidItem {
            SmoothCheckBox{visible:Plasmoid.configuration.notifyPill;text:i18n("Показывать название приложения в капсуле");checked:Plasmoid.configuration.notifyPillApp;onToggled:Plasmoid.configuration.notifyPillApp=checked}
            RowLayout{Layout.minimumWidth:0;visible:Plasmoid.configuration.notifyPill;Layout.fillWidth:true;Text{Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;text:i18n("Время показа уведомления (сек.)");color:colors.fg;Layout.fillWidth:true} GlassSpin{from:4;to:60;value:NotificationDisplay.seconds(Plasmoid.configuration.notifyPillSeconds);onValueModified:Plasmoid.configuration.notifyPillSeconds=value}}
            Text{visible:Plasmoid.configuration.notifyPill;Layout.minimumWidth:0;Layout.fillWidth:true;font.family:colors.fontFamily;text:i18n("Где показывать новые уведомления");wrapMode:Text.WordWrap;color:colors.fg}
-           SmoothComboBox{visible:Plasmoid.configuration.notifyPill;Layout.fillWidth:true;model:[i18n("Капсула"),i18n("Сверху слева"),i18n("Сверху справа"),i18n("Снизу слева"),i18n("Снизу справа")];currentIndex:["pill","top-left","top-right","bottom-left","bottom-right"].indexOf(root.notificationPlacement);onActivated:i=>Plasmoid.configuration.notifyPillPosition=["pill","top-left","top-right","bottom-left","bottom-right"][i]}
+           SmoothComboBox{visible:Plasmoid.configuration.notifyPill;Layout.fillWidth:true;model:[i18n("Капсула"),i18n("Сверху слева"),i18n("Сверху справа"),i18n("Снизу слева"),i18n("Снизу справа")];syncIndex:["pill","top-left","top-right","bottom-left","bottom-right"].indexOf(root.notificationPlacement);onActivated:i=>Plasmoid.configuration.notifyPillPosition=["pill","top-left","top-right","bottom-left","bottom-right"][i]}
            Text{visible:Plasmoid.configuration.notifyPill;Layout.minimumWidth:0;Layout.fillWidth:true;text:i18n("Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
            SmoothCheckBox{visible:Plasmoid.configuration.notifyPill;text:i18n("Скрывать уведомления Smooth поверх полноэкранного окна");checked:Plasmoid.configuration.notificationSuppressFullscreen;onToggled:Plasmoid.configuration.notificationSuppressFullscreen=checked}
            Text{visible:Plasmoid.configuration.notifyPill&&Plasmoid.configuration.notificationSuppressFullscreen&&root.notificationFullscreenState==="unknown";Layout.minimumWidth:0;Layout.fillWidth:true;text:i18n("Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap}
@@ -1896,12 +2022,12 @@ PlasmoidItem {
            Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Время работы: %1",root.metricDuration(root.stats.uptime_seconds));textFormat:Text.PlainText;color:colors.muted}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{font.family:colors.fontFamily;text:i18n("Сеть");color:colors.fg}
-             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:root.metricChoices(root.stats.network_devices,root.selectedNetworkDevice);currentIndex:Math.max(0,indexOfValue(root.selectedNetworkDevice));onActivated:root.selectedNetworkDevice=currentValue}
+             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:root.metricChoices(root.stats.network_devices,root.selectedNetworkDevice);syncKey:root.selectedNetworkDevice;onActivated:root.selectedNetworkDevice=currentValue}
            }
            Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:"↓ "+root.speed(root.selectedNetworkStats.rx_bytes_sec)+"   ↑ "+root.speed(root.selectedNetworkStats.tx_bytes_sec);textFormat:Text.PlainText;color:colors.muted}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              Text{font.family:colors.fontFamily;text:i18n("Диск");color:colors.fg}
-             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:root.metricChoices(root.stats.disk_devices,root.selectedDiskDevice);currentIndex:Math.max(0,indexOfValue(root.selectedDiskDevice));onActivated:root.selectedDiskDevice=currentValue}
+             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:root.metricChoices(root.stats.disk_devices,root.selectedDiskDevice);syncKey:root.selectedDiskDevice;onActivated:root.selectedDiskDevice=currentValue}
            }
            Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Диск")+"  ← "+root.speed(root.selectedDiskStats.read_bytes_sec)+"  → "+root.speed(root.selectedDiskStats.write_bytes_sec);textFormat:Text.PlainText;color:colors.muted}
            Text{Layout.fillWidth:true;font.family:colors.fontFamily;text:i18n("Батареи");font.bold:true;color:colors.fg}
@@ -1957,12 +2083,12 @@ PlasmoidItem {
            }
            RowLayout{id:settingsStart;Layout.minimumWidth:0;Layout.fillWidth:true
              Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;text:i18n("Поисковая система");color:colors.fg;Layout.fillWidth:true}
-             SmoothComboBox{model:["DuckDuckGo","Google","Яндекс","Bing",i18n("Своя")];currentIndex:Math.max(0,["duckduckgo","google","yandex","bing","custom"].indexOf(root.searchEngine));onActivated:Plasmoid.configuration.webSearchEngine=["duckduckgo","google","yandex","bing","custom"][currentIndex]}
+             SmoothComboBox{model:["DuckDuckGo","Google","Яндекс","Bing",i18n("Своя")];syncIndex:Math.max(0,["duckduckgo","google","yandex","bing","custom"].indexOf(root.searchEngine));onActivated:Plasmoid.configuration.webSearchEngine=["duckduckgo","google","yandex","bing","custom"][currentIndex]}
            }
            GlassField{visible:root.searchEngine==="custom";Layout.fillWidth:true;placeholderText:"https://example.com/search?q={q}";text:Plasmoid.configuration.customSearchTemplate;onEditingFinished:Plasmoid.configuration.customSearchTemplate=text}
            RowLayout{Layout.fillWidth:true;Layout.minimumWidth:0
              Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg;text:i18n("Вид меню Пуск")}
-             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"tiles",label:i18n("Плитки")},{key:"list",label:i18n("Список")}];currentIndex:Math.max(0,indexOfValue(Plasmoid.configuration.appDisplayMode));onActivated:Plasmoid.configuration.appDisplayMode=currentValue}
+             SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"tiles",label:i18n("Плитки")},{key:"list",label:i18n("Список")}];syncKey:Plasmoid.configuration.appDisplayMode;onActivated:Plasmoid.configuration.appDisplayMode=currentValue}
            }
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              SmoothCheckBox{text:i18n("Запоминать выбор в поиске");checked:root.learnSearch;onToggled:Plasmoid.configuration.learnSearch=checked;Layout.fillWidth:true}
@@ -1987,6 +2113,16 @@ PlasmoidItem {
              onOpenRequested:(id,action)=>{if(root.aiTargetFile&&/^[a-f0-9]{16}$/.test(id)&&["task","workspace"].includes(action))root.request("--ai-target-open "+root.hex(root.aiTargetFile)+" "+id+" "+action)}
            }
            SmoothCheckBox{Layout.fillWidth:true;text:i18n("Завершения ИИ в капсуле");checked:Plasmoid.configuration.aiCompletionPill;onToggled:{Plasmoid.configuration.aiCompletionPill=checked;if(checked)root.request("--ai-status")}}
+           ColumnLayout{Layout.fillWidth:true;Layout.minimumWidth:0
+             Text{Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.muted;wrapMode:Text.WordWrap;text:i18n("Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.")}
+             ActionFlow{
+               ActionButton{text:i18n("Папка локальных экспортов лимитов ИИ");onClicked:{root.catalogPickerActive=true;aiCatalogPicker.open()}}
+               ActionButton{text:i18n("Найти экспорты");enabled:root.aiCatalogDirectory.length>0;onClicked:root.discoverAi()}
+               ActionButton{text:i18n("Отключить папку");visible:root.aiCatalogDirectory.length>0;onClicked:root.clearAiCatalog()}
+             }
+             Repeater{model:root.aiCatalogCandidates;delegate:SmoothCheckBox{required property var modelData;Layout.fillWidth:true;text:modelData.provider+" / "+modelData.alias+" · "+root.aiCatalogKind(modelData.kind);checked:root.aiApproved.includes(modelData.id);onToggled:root.approveAi(modelData.id,checked)}}
+           }
+           Repeater{model:root.discoveredProfiles;delegate:Text{required property var modelData;Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;color:colors.fg;textFormat:Text.PlainText;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;text:modelData.account_label+" · "+root.aiProfileMode(modelData.mode)+(modelData.plan?" / "+modelData.plan:"")+" · "+i18n("Снимок профиля")+": "+Qt.formatDateTime(new Date(modelData.observed_at*1000),Qt.locale().dateTimeFormat(Locale.ShortFormat))}}
            AiQuotaSettings{
              Layout.fillWidth:true;Layout.minimumWidth:0
              plans:root.aiPlans;detailMode:root.aiQuotaDetail;windowMode:root.aiQuotaWindow;countMode:root.aiQuotaCount
@@ -1998,7 +2134,7 @@ PlasmoidItem {
              onGroupedRequested:v=>Plasmoid.configuration.aiQuotaGrouped=v
              onSeatRequested:(k,v)=>Plasmoid.configuration.aiQuotaSeats=Quota.setSeat(Plasmoid.configuration.aiQuotaSeats,k,v)
            }
-           Text{font.family:colors.fontFamily;visible:root.aiStatusAccounts.length>0;text:i18n("Локальные экспорты и прогноз");font.bold:true;color:colors.fg}
+           Text{font.family:colors.fontFamily;visible:root.aiStatusAccounts.length+root.discoveredAccounts.length>0;text:i18n("Локальные экспорты и прогноз");font.bold:true;color:colors.fg}
            AiQuotaDetails{Layout.fillWidth:true;Layout.minimumWidth:0;plans:root.aiPlans;grouped:Plasmoid.configuration.aiQuotaGrouped;detailMode:root.aiQuotaDetail;countMode:root.aiQuotaCount;accent:root.accent}
            Text{Layout.minimumWidth:0;font.family:colors.fontFamily;visible:root.aiStatusAccounts.length===0;text:i18n("Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.");color:colors.muted;wrapMode:Text.WordWrap;Layout.fillWidth:true}
            Text{Layout.minimumWidth:0;font.family:colors.fontFamily;visible:root.limits.length+root.exportedLimits.length===0;wrapMode:Text.WordWrap;Layout.fillWidth:true;text:i18n("Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.");color:colors.muted}
@@ -2022,7 +2158,9 @@ PlasmoidItem {
              onWalletCopyRequested:(id)=>root.request("--clipboard-wallet-text "+id+" acknowledged-wallet")
              onWalletStatusRequested:root.request("--clipboard-wallet-status "+root.walletGeneration)
              onWalletClearRequested:root.clearWalletPins()
-             onPinsRequested:root.request("--clipboard-pins");onPinRequested:(index,fingerprint)=>root.request("--clipboard-pin "+index+" "+fingerprint+" acknowledged-local");onUnpinRequested:(id)=>root.request("--clipboard-unpin "+id);onPinnedCopyRequested:(id)=>root.request("--clipboard-pinned-text "+id);onLoadRequested:root.request("--clipboard-history");onNativeRequested:{root.flyoutOpen=false;root.perform("clipboard")} onCopyRequested:(index,fingerprint)=>root.request("--clipboard-text "+index+" "+fingerprint)}
+             onPinsRequested:root.request("--clipboard-pins");onPinRequested:(index,fingerprint)=>root.request("--clipboard-pin "+index+" "+fingerprint+" acknowledged-local");onUnpinRequested:(id)=>root.request("--clipboard-unpin "+id);onPinnedCopyRequested:(id)=>root.request("--clipboard-pinned-text "+id);onLoadRequested:root.request("--clipboard-history");onNativeRequested:{root.flyoutOpen=false;root.perform("clipboard")} onTypedCopyCloseRequested:root.flyoutOpen=false
+             onCopyCloseRequested:(index,fingerprint)=>{root.clipboardCloseRequest="--clipboard-text "+index+" "+fingerprint;root.request(root.clipboardCloseRequest)}
+             onCopyRequested:(index,fingerprint)=>{root.clipboardCloseRequest="";root.request("--clipboard-text "+index+" "+fingerprint)}}
            Text{font.family:colors.fontFamily;text:i18n("QR для текста или ссылки");color:colors.fg;font.bold:true}
            RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
              GlassField{id:qrInput;placeholderText:"https://…";Layout.fillWidth:true}
@@ -2042,7 +2180,7 @@ PlasmoidItem {
            QQC2.TextArea{visible:!!root.ocrResult&&root.ocrResult.available;readOnly:true;selectByMouse:true;color:colors.fg;wrapMode:TextEdit.Wrap;Layout.fillWidth:true;text:root.ocrResult&&root.ocrResult.text||"";background:Rectangle{color:colors.tile;radius:8}}
            Text{font.family:colors.fontFamily;visible:!!root.ocrResult&&!root.ocrResult.available;text:i18n("OCR недоступен: нужен tesseract с языковыми пакетами.");color:colors.warningText}
            SmoothCheckBox{text:i18n("Показывать новые снимки из выбранной папки");checked:root.screenshotWatch;onToggled:Plasmoid.configuration.screenshotWatch=checked}
-           RowLayout{Layout.minimumWidth:0;visible:root.screenshotWatch;Layout.fillWidth:true;AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;text:root.screenshotDir||i18n("Изображения/Screenshots");color:colors.muted;Layout.fillWidth:true;elide:Text.ElideLeft}GlassButton{text:i18n("Папка");onClicked:screenshotFolderPicker.open()}}
+           RowLayout{Layout.minimumWidth:0;visible:root.screenshotWatch;Layout.fillWidth:true;AdaptiveText{Layout.minimumWidth:0;font.family:colors.fontFamily;text:root.screenshotDir||i18n("Папка снимков экрана");color:colors.muted;Layout.fillWidth:true;elide:Text.ElideLeft}GlassButton{text:i18n("Папка");onClicked:screenshotFolderPicker.open()}}
            SmoothCheckBox{text:i18n("Показывать завершённые загрузки на панели");checked:root.watchDownloads;onToggled:Plasmoid.configuration.watchDownloads=checked}
            GlassButton{text:i18n("Недавние загрузки");Layout.fillWidth:true;onClicked:root.request("--downloads")}
            Repeater{model:root.downloads;RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true

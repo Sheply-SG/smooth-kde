@@ -18,6 +18,9 @@ ColumnLayout {
     property var rows:[]
     property int selected:-1
     property var draftLayout:[]
+    property string draftEdge:""
+    property string draftHide:""
+    property string draftLength:""
     property string status:""
     property bool busy:false
     property string command:""
@@ -55,6 +58,7 @@ ColumnLayout {
     function select(index){
         selected=index
         draftLayout=Array.isArray(row?.layout)?row.layout.slice():[]
+        draftEdge=row?.edge||"";draftHide=row?.hide||"";draftLength=row?.length||""
     }
     function rowLabel(r){
         const name=r.connector|| (r.screen<0?i18n("Отключённый экран"):i18n("Экран Plasma %1",r.screen))
@@ -116,23 +120,23 @@ ColumnLayout {
         Text{Layout.fillWidth:true;Layout.minimumWidth:0;font.family:colors.fontFamily;wrapMode:Text.WordWrap;color:colors.muted;text:i18n("Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.")}
         GlassButton{Layout.fillWidth:true;text:i18n("Найти панели Smooth");enabled:!pane.busy;onClicked:pane.scan()}
         Text{Layout.fillWidth:true;Layout.minimumWidth:0;visible:!!pane.status;wrapMode:Text.WordWrap;color:colors.muted;text:pane.status}
-        SmoothComboBox{Layout.fillWidth:true;visible:pane.rows.length>0;enabled:!pane.busy;model:pane.rows.map(pane.rowLabel);currentIndex:pane.selected;onActivated:pane.select(currentIndex)}
+        SmoothComboBox{Layout.fillWidth:true;visible:pane.rows.length>0;enabled:!pane.busy;model:pane.rows.map(pane.rowLabel);syncIndex:pane.selected;onActivated:pane.select(currentIndex)}
         Text{Layout.fillWidth:true;Layout.minimumWidth:0;visible:!!pane.row&&!pane.row.editable;wrapMode:Text.WordWrap;color:colors.muted;text:i18n("Эта панель заблокирована или экран недоступен. Изменения отключены.")}
         ColumnLayout{
             visible:!!pane.row&&pane.row.editable;Layout.fillWidth:true;Layout.minimumWidth:0
             RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
                 Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;color:colors.fg;text:i18n("Сторона экрана")}
-                SmoothComboBox{id:edge;model:pane.edges;textRole:"label";valueRole:"key";currentIndex:model.findIndex(x=>x.key===pane.row?.edge);enabled:pane.editable}
+                SmoothComboBox{id:edge;model:pane.edges;textRole:"label";valueRole:"key";syncIndex:model.findIndex(x=>x.key===pane.draftEdge);enabled:pane.editable;onActivated:pane.draftEdge=currentValue}
                 GlassButton{text:i18n("Применить");enabled:pane.editable&&edge.currentValue!==pane.row?.edge&&edge.currentIndex>=0;onClicked:pane.apply("edge",edge.currentValue)}
             }
             RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
                 Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;color:colors.fg;text:i18n("Скрытие")}
-                SmoothComboBox{id:hide;model:pane.hides;textRole:"label";valueRole:"key";currentIndex:model.findIndex(x=>x.key===pane.row?.hide);enabled:pane.editable}
+                SmoothComboBox{id:hide;model:pane.hides;textRole:"label";valueRole:"key";syncIndex:model.findIndex(x=>x.key===pane.draftHide);enabled:pane.editable;onActivated:pane.draftHide=currentValue}
                 GlassButton{text:i18n("Применить");enabled:pane.editable&&hide.currentValue!==pane.row?.hide&&hide.currentIndex>=0;onClicked:pane.apply("hide",hide.currentValue)}
             }
             RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
                 Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;color:colors.fg;text:i18n("Длина панели")}
-                SmoothComboBox{id:length;model:pane.lengths;textRole:"label";valueRole:"key";currentIndex:model.findIndex(x=>x.key===pane.row?.length);enabled:pane.editable}
+                SmoothComboBox{id:length;model:pane.lengths;textRole:"label";valueRole:"key";syncIndex:model.findIndex(x=>x.key===pane.draftLength);enabled:pane.editable;onActivated:pane.draftLength=currentValue}
                 GlassButton{text:i18n("Применить");enabled:pane.editable&&length.currentValue!=="custom"&&length.currentValue!==pane.row?.length&&length.currentIndex>=0;onClicked:pane.apply("length",length.currentValue)}
             }
             Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;color:colors.muted;text:i18n("Ручной размер меняется в редакторе панели KDE.")}

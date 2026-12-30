@@ -16,6 +16,7 @@ mod quick_extra;
 mod connectivity;
 mod keyboard;
 mod ai_status;
+mod catalogs;
 mod ai_targets;
 mod tray;
 mod capsule;
@@ -61,6 +62,7 @@ fn main() -> ExitCode {
     let args: Vec<_> = env::args().skip(1).collect();
     let result = match args.iter().map(String::as_str).collect::<Vec<_>>().as_slice() {
         ["--metrics"] => println!("{}", metrics::sample().to_json()),
+        ["--metrics-panel",mask] => if let Some(s)=mask.parse::<u8>().ok().and_then(metrics::panel_sample){println!("{}",s.to_json())}else{return ExitCode::from(2)},
         ["--motion"] => {let m=motion::Motion::default(); println!(r#"{{"popover":{},"hop":{},"bloom":{},"content":{}}}"#,m.popover().as_millis(),m.hop().as_millis(),m.bloom().as_millis(),m.content_in().as_millis());},
         ["--alt-calendar",which,day]=>println!("{}",calendar_alt::grid(which,day)),
         ["--alt-calendar",which,day,week]=>println!("{}",calendar_alt::grid_with_week(which,day,week)),
@@ -146,6 +148,7 @@ fn main() -> ExitCode {
         ["--taskmanager-terminate",pid,start] => println!("{}",taskmanager::terminate(pid,start)),
         ["--startup-set",token,state] => println!("{}",taskmanager::startup_set(token,state)),
         ["--controls"] => println!("{}",controls::status()),
+        ["--controls-panel",mask] => if let Some(s)=mask.parse::<u8>().ok().and_then(controls::panel_status){println!("{}",s)}else{return ExitCode::from(2)},
         ["--alert",token] => if let Some(title)=apps::unhex(token){controls::alert(&title)}else{return ExitCode::from(2);},
         ["--alert",token,nonce] if nonce.len()==32&&nonce.bytes().all(|b|b.is_ascii_hexdigit()) => if let Some(title)=apps::unhex(token){controls::alert(&title)}else{return ExitCode::from(2);},
         ["--clipboard-history"] => println!("{}",desk::clipboard()),
@@ -181,7 +184,12 @@ fn main() -> ExitCode {
         ["--limits"] => println!("{}",controls::limits()),
         ["--action",a] => if let Err(e)=controls::action(a,None){eprintln!("{e}");return ExitCode::FAILURE;},
         ["--action",a,v] => if let Err(e)=controls::action(a,Some(v)){eprintln!("{e}");return ExitCode::FAILURE;},
+        ["--ai-discover",dir,nonce] if nonce.parse::<u32>().is_ok() => println!("{}",catalogs::ai_discover(dir)),
+        ["--ai-discovered-sample",dir,ids,nonce] if nonce.parse::<u32>().is_ok() => println!("{}",catalogs::ai_sample(dir,ids)),
+        ["--lyric-discover",dir,title,artist,len,nonce] if nonce.parse::<u32>().is_ok() => println!("{}",catalogs::lyric_discover(dir,title,artist,len)),
+        ["--lyric-catalog-load",dir,id,title,artist,len,nonce] if nonce.parse::<u32>().is_ok() => println!("{}",catalogs::lyric_load(dir,id,title,artist,len)),
         ["--lyrics",token] => println!("{}",media::lyrics(token)),
+        ["--lyrics",token,generation] if generation.len()<=10&&generation.parse::<u32>().is_ok() => println!("{}",media::lyrics(token)),
         ["--media-seek",value,player,owner,track] => if let Err(e)=media::target_seek(value,player,owner,track){eprintln!("{e}");return ExitCode::FAILURE;},
         ["--media-volume",value,player,owner] => if let Err(e)=media::target_volume(value,player,owner){eprintln!("{e}");return ExitCode::FAILURE;},
         ["--wave"] => println!("{}",wave::sample()),

@@ -39,6 +39,28 @@ stage="$(mktemp -d "$(dirname "$dst")/.smooth-switcher.XXXXXX")"
 backup=""
 trap 'test -z "$stage" || rm -rf -- "$stage"' EXIT HUP INT TERM
 cp -a "$src/." "$stage/"
+# Full source checkout: construct the immutable switcher locale assets locally.
+# A release bundle already includes the generated assets; no system/KWin edits.
+if [ ! -f "$stage/contents/ui/SwitcherLanguage.js" ]; then
+    project=$(CDPATH= cd -- "$(dirname "$src")/.." && pwd)
+    test -f "$project/Cargo.toml" && test -f "$project/scripts/generate_smooth_i18n.py" || { echo "Missing generated switcher translations. Use the complete release bundle or source checkout." >&2; exit 1; }
+    temp=$(mktemp -d "$stage/.switcher-i18n.XXXXXX")
+    python3 "$project/scripts/generate_smooth_i18n.py" --project "$project" --output "$temp/generated" >/dev/null
+    python3 - "$temp/generated" "$stage" <<'PYINNER'
+import hashlib,json,pathlib,shutil,sys
+g,stage=map(pathlib.Path,sys.argv[1:])
+manifest=json.loads((g/"switcher-manifest.json").read_text())
+prefix="switcher/online.zombold.smoothswitcher/contents/ui/"
+paths={prefix+"main.qml",prefix+"SwitcherLanguage.js"}
+assert manifest["format"]==1 and manifest["labels"]==6 and manifest["locales"]==40 and set(manifest["assets"])==paths
+assert hashlib.sha256((stage/"contents/ui/main.qml").read_bytes()).hexdigest()==manifest["source_sha256"]
+for name in paths:
+    p=g/"switcher-source"/name
+    assert not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest()==manifest["assets"][name]
+for name in paths:shutil.copy2(g/"switcher-source"/name,stage/"contents/ui"/pathlib.Path(name).name)
+PYINNER
+    rm -rf -- "$temp"
+fi
 printf '// SPDX-License-Identifier: GPL-3.0-or-later\n.pragma library\nvar placement = "%s"\nvar gap = %s\nvar selection = "%s"\n' "$placement" "$gap" "$selection" > "$stage/contents/ui/SwitcherPreferences.js"
 if [ -e "$dst" ] || [ -L "$dst" ]; then
     test -d "$dst" && test ! -L "$dst" && test -f "$dst/metadata.json" && test ! -L "$dst/metadata.json" && grep -Eq '"Id"[[:space:]]*:[[:space:]]*"online.zombold.smoothswitcher"' "$dst/metadata.json" || { echo "Existing path belongs to a different package; abort." >&2; exit 1; }

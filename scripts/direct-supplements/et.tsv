@@ -1,0 +1,790 @@
+lang	source	translation
+et	%1 · вклады: %2	%1 · panused: %2
+et	%1 · события: %2	%1 · sündmused: %2
+et	%1 КБ/с	%1 kB/s
+et	%1 МБ/с	%1 MB/s
+et	%1 активных, %2 профилей	%1 aktiivset, %2 profiili
+et	%1 д. 	%1 p 
+et	%1 ч %2 мин.	%1 t %2 min
+et	%1 ч. %2 мин.	%1 t %2 min
+et	%1ч %2м	%1t %2m
+et	+5 мин.	+5 min
+et	12 часов	12 tundi
+et	15 мин.	15 min
+et	24 часа	24 tundi
+et	25 мин.	25 min
+et	25 минут	25 minutit
+et	30 дней	30 päeva
+et	5 мин.	5 min
+et	60 мин.	60 min
+et	7 дней	7 päeva
+et	< 1 мин.	< 1 min
+et	<1м	<1min
+et	API раскладки KDE недоступен	KDE klaviatuuripaigutuse API pole saadaval
+et	AQI (EU)	AQI (EL)
+et	AQI (US)	AQI (USA)
+et	Bluetooth	Bluetooth
+et	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, akud, võrk ja kettad
+et	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopeerib valitud kirje ja sulgeb akna. Vajuta sihtaknas Ctrl+V.
+et	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU näitab DRM-kliendi suurimat täheldatud aktiivsust, mitte rakenduse kogusummat. Jagatud kliendid, toetamata draiverid ja puuduvad loendurid kuvatakse märgiga „—”. Ketas näitab ainult andmekandja lugemis- ja kirjutamisloendureid; protsessipõhised võrguandmed puuduvad.
+et	GPU: %1   Батарея: %2	GPU: %1   Aku: %2
+et	GitHub · %1 публичных событий	GitHub · %1 avalikku sündmust
+et	GitHub · вклады: %1	GitHub · panused: %1
+et	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS ja usaldatud avalik võti failist update.json. Automaatset allalaadimist ega paigaldamist ei toimu.
+et	KDE	KDE
+et	KDE отклонил изменение или дисплей отключён.	KDE lükkas muudatuse tagasi või kuvar ühendati lahti.
+et	KWallet	KWallet
+et	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet pole saadaval või on lukus; kinnitatud kirjed on peidetud. Ava SmoothClipboard käsitsi. Krüptimata salvestamist ei toimu.
+et	KWin: запрос живого размытия активен	KWin: reaalajas hägustamise taotlus aktiivne
+et	MPRIS недоступен	MPRIS pole saadaval
+et	NetworkManager недоступен	NetworkManager pole saadaval
+et	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager pole saadaval. Kasuta KDE võrguseadistusi.
+et	OCR изображения	Pildi tekstituvastus
+et	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR pole saadaval: vaja on Tesseracti ja keelepakette.
+et	OCR: выбрать сохранённый файл	OCR: vali salvestatud fail
+et	QR для текста или ссылки	Teksti või lingi QR-kood
+et	QR недоступен: запись изменилась или защищена.	QR-kood pole saadaval: kirje on muutunud või kaitstud.
+et	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 kontrollitud; paigalda eraldi kohaliku skriptiga, kui stabiilne paneel on välja lülitatud. Aktiivne testpaneel ei muutu.
+et	Smooth	Smooth
+et	Smooth %1	Smooth %1
+et	Spectacle	Spectacle
+et	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks pole saadaval. Kasuta Dolphini seadmevaadet või KDE enda seadmehaldurit.
+et	VPN / WireGuard	VPN / WireGuard
+et	VPN, точка доступа, ночной цвет	VPN, pääsupunkt, öövalgus
+et	Wi-Fi/WWAN включены	Wi-Fi/WWAN sisse lülitatud
+et	Wi-Fi/WWAN выключены	Wi-Fi/WWAN välja lülitatud
+et	Windows	Aknad
+et	Автоматически показывать устройства	Kuva seadmeid automaatselt
+et	Автоматически проверять подписанные обновления	Kontrolli automaatselt allkirjastatud uuendusi
+et	Аккаунт не указан	Kontot pole määratud
+et	Активен	Aktiivne
+et	Акцент из системной темы / обоев KDE	Rõhuvärv KDE süsteemiteemast või taustapildist
+et	Аудиосервис недоступен	Heliteenus pole saadaval
+et	А–Я / A–Z	А–Я / A–Z
+et	Баланс по экспорту: %1	Saldo ekspordi järgi: %1
+et	Батареи	Akud
+et	Батареи не обнаружены	Akusid ei tuvastatud
+et	Батарея одновременно с погодой	Aku ilmateate kõrval
+et	Батарея рядом с часами	Aku kella kõrval
+et	Без данных погоды показывается дата	Ilmaandmete puudumisel kuvatakse kuupäeva
+et	Без доп. столбца	Lisaveeruta
+et	Без рамки	Raamita
+et	Безопасно размонтировать выбранный раздел?	Lahutada valitud partitsioon turvaliselt?
+et	Белый	Valge
+et	Ближайшие сети (кэш)	Läheduses olevad võrgud (vahemälu)
+et	Больше	Rohkem
+et	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Muutub ainult lipp Hidden. Algfail säilitatakse privaatses varukoopias.
+et	Буфер и файлы	Lõikelaud ja failid
+et	Буфер обмена, QR и OCR	Lõikelaud, QR ja OCR
+et	Быстрые переключатели	Kiirlülitid
+et	В окне ИИ	Tehisintellekti paneelis
+et	В папку…	Lisa kausta…
+et	Введите не менее трёх символов	Sisesta vähemalt kolm märki
+et	Вернуть прежние обои	Taasta eelmine taustapilt
+et	Вероятность осадков	Sademete tõenäosus
+et	Вид меню Пуск	Start-menüü välimus
+et	Вид музыкальной капсулы, длительность и позиция уведомлений.	Muusikakapsli välimus, teavituste kestus ja asukoht.
+et	Вид островка	Saare välimus
+et	Вид показателей	Mõõdikute kuvamine
+et	Видеокарты	Graafikakaardid
+et	Видеокарты не обнаружены	Graafikakaarte ei tuvastatud
+et	Видимость, порядок и группы островков.	Saarte nähtavus, järjestus ja rühmad.
+et	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Pääsupunkti sisselülitamine võib katkestada praeguse Wi-Fi-ühenduse. Kas jätkata?
+et	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Lülitada Wi-Fi ja mobiilside sisse? Mõlemad raadioühendused lubatakse.
+et	Включить звук физического микрофона по умолчанию?	Lõpetada füüsilise vaikemikrofoni vaigistamine?
+et	Внешнее кольцо — короткий период, внутреннее — недельный.	Välimine rõngas: lühim periood; sisemine rõngas: lähim nädalaperiood.
+et	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	KDE heleduse juhtimise kinnitatud toega väliseid kuvareid ei leitud.
+et	Волна появления островков	Saarte ilmumise laine
+et	Волна при входе указателя (если KDE не сообщает о появлении)	Ilmumislaine kursori sisenemisel (kui KDE ilmumisest ei teavita)
+et	Воспроизвести или поставить на паузу	Esita või peata ajutiselt
+et	Восстановить прежние обои только на этом мониторе?	Taastada eelmine taustapilt ainult sellel kuvaril?
+et	Время показа уведомления (сек.)	Teavituse kuvamisaeg (sek)
+et	Время работы: %1	Tööaeg: %1
+et	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Loo KWalletManageris käsitsi eraldi mittetühja parooliga SmoothClipboardi rahakott ja ava see. Ära salvesta sinna muid andmeid: rakendus pääseb ligi kogu rahakotile. Kuni 20 kirjet / 64 KiB. Kui rahakott pole saadaval, ei salvestata midagi.
+et	Все плееры исключены	Kõik pleierid on välistatud
+et	Все по центру	Kõik keskel
+et	Все приложения — категории	Kõik rakendused — kategooriad
+et	Все приложения — по алфавиту	Kõik rakendused — tähestikulises järjekorras
+et	Все процессы	Kõik protsessid
+et	Всегда видна	Alati nähtav
+et	Встреча	Koosolek
+et	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Plasma sisseehitatud vidinaid seadistatakse eraldi süsteemisalve enda seadistustes.
+et	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Failide ja piltide sisseehitatud eelvaade pole saadaval. Kasuta Klipperit.
+et	Вся сторона экрана	Kogu ekraaniserv
+et	Второй календарь недоступен	Teisene kalender pole saadaval
+et	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Vali spetsiaalselt ettevalmistatud smooth-agent-targets-v1 JSON-fail, mis sisaldab üksnes kohalikke ID-sid ja olekuid. Smooth ei loe vestlusajalugu, kontosid ega projektide sisu.
+et	Выбор цвета	Värvivalija
+et	Выбранные	Valitud
+et	Выбранный плеер исключён	Valitud pleier on välistatud
+et	Выбранный плеер недоступен	Valitud pleier pole saadaval
+et	Выбрано	Valitud
+et	Выбрать другой рисунок	Vali teine pilt
+et	Выбрать изображение	Vali pilt
+et	Выбрать изображение для OCR	Vali pilt tekstituvastuseks
+et	Выбрать локальное изображение	Vali kohalik pilt
+et	Выбрать локальные обои	Vali kohalik taustapilt
+et	Выбрать локальный текст LRC	Vali kohalik LRC-fail
+et	Выбрать локальный экспорт задач ИИ	Vali kohalik tehisintellekti ülesannete eksport
+et	Выбрать медиаплеер	Vali meediapleier
+et	Выбрать рисунок кнопки Пуск	Vali Start-nupu pilt
+et	Выбрать шрифт Smooth	Vali Smoothi kirjatüüp
+et	Выбрать шрифт…	Vali kirjatüüp…
+et	Выбрать экспорт задач	Vali ülesannete eksport
+et	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Lülitada Wi-Fi ja mobiilside välja? Ühendus võib katkeda. Ethernet ja Bluetooth ei muutu.
+et	Выразительная	Selgem
+et	Выход приложения	Rakenduse väljund
+et	Где показывать аккаунт	Konto kuvamise asukoht
+et	Где показывать новые уведомления	Uute teavituste kuvamine
+et	ГиБ	GiB
+et	Горячие клавиши Smooth	Smoothi kiirklahvid
+et	Горячие клавиши: %1 активны, %2 недоступны	Kiirklahvid: %1 aktiivset, %2 pole saadaval
+et	Готово	Valmis
+et	Громкость плеера	Pleieri helitugevus
+et	Громкость приложения	Rakenduse helitugevus
+et	Громкость приложения недоступна	Rakenduse helitugevus pole saadaval
+et	Группа / процесс	Rühm / protsess
+et	Группировать аккаунты по сервису	Rühmita kontod teenuse järgi
+et	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Akende rühmitamine, hiireratas, töölaudade vahetamine ja prügikasti nähtavus.
+et	Группы приложений	Rakenduste rühmad
+et	Данные Bluetooth недоступны	Bluetoothi andmed pole saadaval
+et	Данные GPU недоступны	GPU andmed pole saadaval
+et	Данные батареи недоступны	Akuandmed pole saadaval
+et	Действие недоступно	Toiming pole saadaval
+et	Действие с экспортом задач не подтверждено	Ülesannete ekspordi toimingut ei kinnitatud
+et	Действия приложения	Rakenduse toimingud
+et	Действия с рабочими столами	Virtuaaltöölaudade toimingud
+et	День недели и число	Nädalapäev ja kuupäev
+et	Диск · запись	Ketas · kirjutamine
+et	Диск · чтение	Ketas · lugemine
+et	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Ketas: %1  ·  Aku: %2  ·  CPU: %3 °C
+et	Диск: свободно %1, занято %2	Ketas: %1 vaba, %2 kasutusel
+et	Длина панели	Paneeli pikkus
+et	Для CalDAV и редактирования используйте календарь KDE.	CalDAV-i ja muutmise jaoks kasuta KDE kalendrit.
+et	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Lahuta partitsioonid enne väljutamist. Kui nupp pole saadaval, kasuta süsteemi enda seadmehaldurit.
+et	Дней подряд	Päevi järjest
+et	Дней с данными: %1/%2	Andmetega päevi: %1/%2
+et	До полного заряда	Täislaadimiseni
+et	До разряда	Tühjenemiseni
+et	Добавить	Lisa
+et	Добавить рабочий стол	Lisa töölaud
+et	Добавить рабочий стол?	Lisada virtuaaltöölaud?
+et	Дополнительные горячие клавиши Smooth (только свободные)	Smoothi täiendavad kiirklahvid (ainult vabad)
+et	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Täiendavad kohalikud Codexi, Claude'i ja T3 ekspordid: ~/.config/smooth-plasma/ai-status.json. Ilma selgesõnaliselt valitud failita ei loeta midagi.
+et	Дополнительные плитки	Lisapaanid
+et	Дополнительные системные плитки	Süsteemi lisapaanid
+et	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWalleti piir täis: 20 kirjet / 64 KiB
+et	Доступен	Saadaval
+et	Другой провайдер	Muu teenusepakkuja
+et	Единицы температуры	Temperatuuriühikud
+et	Жесты сенсорного экрана	Puuteekraani žestid
+et	Живое размытие	Reaalajas hägustamine
+et	Живое размытие недоступно; используется локальный фон	Reaalajas hägustamine pole saadaval; kasutatakse kohalikku tausta
+et	Живой спектр только выходного звука (локально)	Ainult väljundheli reaalajas spekter (kohalik)
+et	Жёлтый	Kollane
+et	Завершения ИИ в капсуле	Lõpetatud tehisintellekti ülesanded kapslis
+et	Завершить выбранный процесс	Lõpeta valitud protsess
+et	Завершить процесс	Lõpeta protsess
+et	Заглушить физический микрофон по умолчанию?	Vaigistada füüsiline vaikemikrofon?
+et	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Laadida versioon %1 (%2 MB) kohalikku kausta ilma paigaldamata?
+et	Загрузить историю	Laadi ajalugu
+et	Загрузить старые записи	Laadi vanad kinnitatud kirjed
+et	Загрузка…	Laadimine…
+et	Задача %1	Ülesanne %1
+et	Закрепить	Kinnita
+et	Закрепить %1	Kinnita %1
+et	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Kinnitada valitud kirje Klipperisse? Ära kinnita konfidentsiaalseid andmeid. KDE võib kirje seansside vahel krüptimata säilitada.
+et	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Kinnitada valitud tekst eraldi avatud SmoothClipboardi rahakotti? Ära hoia seal muid andmeid; KWallet annab juurdepääsu kogu rahakotile. Juurdepääsuta ei salvestata midagi.
+et	Закрепить локальные файлы	Kinnita kohalikud failid
+et	Закрепление недоступно. Откройте Klipper.	Kinnitamine pole saadaval. Ava Klipper.
+et	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Failide ja piltide kinnitamiseks on vaja uuemat Klipperi versiooni. Kasuta KDE seadistusi.
+et	Закреплённые записи KWallet обновлены	KWalleti kinnitatud kirjed uuendatud
+et	Закреплённые записи обновлены	Kinnitatud kirjed uuendatud
+et	Закреплённые файлы	Kinnitatud failid
+et	Закрыть просмотр	Sulge eelvaade
+et	Закрыть уведомление	Sulge teavitus
+et	Записи изменились; обнови список KWallet	Kirjed on muutunud; värskenda KWalleti loendit
+et	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Kirje valiti Klipperis. Kleebi käsitsi (Ctrl+V).
+et	Запись есть	Kirje on olemas
+et	Запись изменилась или защищена	Kirje muutunud või kaitstud
+et	Запись на диск	Kettale kirjutamine
+et	Запись недоступна. Откройте Klipper.	Kirje pole saadaval. Ava Klipper.
+et	Запоминать выбор в поиске	Jäta otsinguvalikud meelde
+et	Запоминать выбранные приложения при поиске (локально)	Jäta otsingul valitud rakendused meelde (kohalik)
+et	Запрос выполнен	Taotlus täidetud
+et	Запрошено закрепление в Klipper.	Klipperis kinnitamist taotleti.
+et	Запрошено открытие в локальном приложении	Taotleti avamist kohalikus rakenduses
+et	Запрошено снятие закрепления в Klipper.	Klipperis kinnituse eemaldamist taotleti.
+et	Запусти любой MPRIS-плеер	Käivita mõni MPRIS-pleier
+et	Заряд Bluetooth и съёмные носители	Bluetoothi aku ja eemaldatavad andmekandjad
+et	Заряжена	Laetud
+et	Защита неизвестна	Turvalisus teadmata
+et	Защищённое копирование не подтверждено	Kaitstud kopeerimist ei kinnitatud
+et	Защищённое копирование недоступно; обычное копирование кода отключено.	Kaitstud kopeerimine pole saadaval; koodi tavaline kopeerimine on välja lülitatud.
+et	Знак Smooth	Smoothi sümbol
+et	Значки и числа	Sümbolid ja arvud
+et	Значок звука рядом с часами	Heliikoon kella kõrval
+et	Значок сети рядом с часами	Võrguikoon kella kõrval
+et	ИИ	Tehisintellekt
+et	ИИ · %1	AI · %1
+et	ИИ: завершили %1	AI: %1 lõpetatud
+et	ИИ: завершили %1, ошибок %2	AI: %1 lõpetatud, %2 nurjunud
+et	ИИ: ожидают ответа %1	AI: %1 ootab vastust
+et	Игры Steam	Steami mängud
+et	Извлечь размонтированное съёмное устройство?	Väljutada lahutatud eemaldatav seade?
+et	Изменение не подтверждено; проверьте настройки KDE	Muudatust ei kinnitatud; kontrolli KDE seadistusi
+et	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Muudatus kehtib ainult valitud kuvarile pärast nupu vajutamist.
+et	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Töölaua vahetamist ei kinnitatud. Kontrolli praegust olekut.
+et	Измените обои штатными средствами KDE.	Muuda taustapilti KDE enda töölauaseadistustes.
+et	Изображение из Klipper	Pilt Klipperist
+et	Изображение не удалось открыть	Pilti ei saanud avada
+et	Изображение недоступно	Pilt pole saadaval
+et	Изображение слишком велико или недоступно.	Pilt on liiga suur või pole saadaval.
+et	Израсходовано	Kasutatud
+et	Израсходовано %1%	%1% kasutatud
+et	Импорт настроек Smooth	Impordi Smoothi seadistused
+et	Импорт оформления	Impordi välimus
+et	Индикаторы микрофона и камеры	Mikrofoni ja kaamera näidikud
+et	Индикаторы панели и часы	Paneeli näidikud ja kell
+et	Исключения	Välistused
+et	Исключён	Välistatud
+et	Исключённые плееры	Välistatud pleierid
+et	Используется в локальном аудио/видеопотоке	Kasutusel kohalikus heli-/videovoos
+et	Используется история KDE; Smooth её не сохраняет.	Kasutatakse KDE ajalugu; Smooth ei salvesta seda.
+et	История выбора удалена	Valikuajalugu kustutatud
+et	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Ajalugu laaditakse ainult taotluse korral. Seda ei salvestata Smoothis; teadaolevate mustrite järgi tuvastatavad saladused ja koodid peidetakse.
+et	История изменилась или запись защищена	Ajalugu on muutunud või kirje kaitstud
+et	История изменилась. Выберите запись заново.	Ajalugu muutus. Vali kirje uuesti.
+et	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Ajalugu jääb Klipperisse. Failid ja pildid avatakse üksnes sinu valikul.
+et	Источники подписок не настроены или выключены.	Tellimuste allikad on seadistamata või välja lülitatud.
+et	Итог фокуса в уведомлении	Keskendumisperioodi kokkuvõtte teavitus
+et	Итоги сохранены без ID и путей	Kokkuvõte salvestatud ilma ID-de ja teedeta
+et	Как в Windows	Nagu Windowsis
+et	Как в системе	Süsteemi järgi
+et	Как сейчас	Nagu praegu
+et	Какой лимит показывать	Kuvatav piirang
+et	Календарь KDE	KDE kalender
+et	Календарь вкладов GitHub не настроен или недоступен.	GitHubi panuste kalender on seadistamata või pole saadaval.
+et	Календарь подключён	Kalender ühendatud
+et	Календарь, таймер, фокус	Kalender, taimer, keskendumine
+et	Камера рядом с часами (при использовании)	Kaamera kella kõrval (kasutamise ajal)
+et	Капсула:	Kapsel:
+et	Капсула: активные микрофон и камера	Kapsel: aktiivne mikrofon ja kaamera
+et	Капсула: изменение громкости	Kapsel: helitugevuse muutused
+et	Капсула: количество новых уведомлений	Kapsel: uute teavituste arv
+et	Капсула: управление музыкой при наведении	Kapsel: muusika juhtnupud kursori viimisel
+et	Капсула: ход воспроизведения	Kapsel: esitamise edenemine
+et	Квоты и задачи ИИ	Tehisintellekti kvoodid ja ülesanded
+et	Клик переключает окна группы	Klõps vahetab rühmitatud aknaid
+et	Клик текущего рабочего стола открывает обзор	Praeguse töölaua klõps avab ülevaate
+et	Кнопка Пуск	Start-nupp
+et	Кнопка Пуск и место открытия	Start-nupp ja avanemiskoht
+et	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Koodi saab kopeerida ainult 45 sekundi jooksul pärast valitud teavituse saamist. Klipper saab salajasuse märke koodi ajaloost väljajätmiseks; lõikelaua sünkroonimisteenused võivad koodi teistele seadmetele edastada.
+et	Код не найден	Koodi ei leitud
+et	Код подтверждения скрыт	Kinnituskood peidetud
+et	Код скопирован	Kood kopeeritud
+et	Колесо меняет громкость приложения	Hiireratas muudab rakenduse helitugevust
+et	Колесо над пустой частью панели	Hiireratas paneeli tühjal alal
+et	Колесо переключает окна группы	Hiireratas vahetab rühmitatud aknaid
+et	Колесо переключает рабочие столы	Hiireratas vahetab virtuaaltöölaudu
+et	Кольцо на аккаунт	Iga konto kohta üks rõngas
+et	Команда KWin недоступна. Откройте настройки.	KWini toiming pole saadaval. Ava seadistused.
+et	Команда выполнена. Проверяем состояние.	Käsk täidetud. Kontrollitakse olekut.
+et	Команда недоступна на этой системе	Käsk pole selles süsteemis saadaval
+et	Команда передана KWin; состояние обновляется.	Toiming saadeti KWinile; olekut värskendatakse.
+et	Компактный	Kompaktne
+et	Контрастное оформление	Suure kontrastsusega välimus
+et	Копировать код	Kopeeri kood
+et	Копия сохранена	Koopia salvestatud
+et	Корзина KDE недоступна	KDE prügikast pole saadaval
+et	Корзина в панели приложений	Prügikast dokis
+et	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Välimised rühmad paiknevad paneeli otstes, keskmine keskel. Ruumipuuduse korral rühmad lähenevad ja mõned kõrvalsaared peidetakse ajutiselt. Tavaline järjekord säilib.
+et	Красный	Punane
+et	Краткая дата	Lühike kuupäev
+et	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smoothi piirang: 64 kinnitatud Klipperi kirjet. Eemalda ühe kirje kinnitus.
+et	Лимиты Claude	Claude'i piirangud
+et	Лимиты Codex	Codexi piirangud
+et	Локальная навигация недоступна на этой системе.	Kohalik navigeerimine pole selles süsteemis saadaval.
+et	Локальная папка стабильных релизов не настроена	Stabiilsete väljalasete kohalik kaust pole seadistatud
+et	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Kohalik märguanne kursori lahkumisel. KDE otsustab, kas ja millal paneel peidetakse.
+et	Локальная статистика времени приложений (выключено по умолчанию)	Rakenduste kasutusaja kohalik statistika (vaikimisi väljas)
+et	Локальное обновление доступно	Kohalik uuendus on saadaval
+et	Локальные данные агентов	Agentide kohalikud andmed
+et	Локальные задачи ИИ	Kohalikud AI-ülesanded
+et	Локальные и подписанные обновления	Kohalikud ja allkirjastatud uuendused
+et	Локальные обновления Smooth	Smoothi kohalikud uuendused
+et	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Telegrami, Discordi ja WhatsAppi kohalikud loendurid; KDE enda loendurid on eelistatud.
+et	Локальные экспорты и прогноз	Kohalikud ekspordid ja prognoos
+et	Локальный аудиосервис недоступен	Kohalik heliteenus pole saadaval
+et	Локальный просмотр недоступен. Откройте запись в Klipper.	Kohalik eelvaade pole saadaval. Ava kirje Klipperis.
+et	Локальный релиз: %1	Kohalik väljalase: %1
+et	Лёгкая обратная волна в режиме автоскрытия	Õrn vastassuunaline laine automaatpeitmisel
+et	Медиаплеер	Meediapleier
+et	Менеджер программ	Tarkvarahaldur
+et	Меньше	Vähem
+et	Меню пусто	Menüü on tühi
+et	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Muudetakse ainult olemasolevaid eraldi Smoothi paneele. Paneeli lisamiseks või teisele kuvarile liigutamiseks kasuta KDE paneeliredaktorit.
+et	Место открытия Пуска	Start-menüü avanemiskoht
+et	Микрофон рядом с часами (при использовании)	Mikrofon kella kõrval (kasutamise ajal)
+et	Модель недавних файлов KDE недоступна	KDE hiljutiste failide mudel pole saadaval
+et	Модель неизвестна	Mudel teadmata
+et	Модуль поиска KDE недоступен	KDE otsingumoodul pole saadaval
+et	Мониторинг	Seire
+et	Музыка и капсула	Muusika ja kapsel
+et	На панели показываются до 4 выбранных устройств.	Paneelis kuvatakse kuni 4 valitud seadet.
+et	Наблюдение: %1	Täheldatud: %1
+et	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Vaikimisi näidatakse graafikakaartide suurimat koormust; mälu ja temperatuur käivad esimese kaardi kohta. „—” tähendab andmete puudumist.
+et	Нагрузка: %1 · VRAM: %2 / %3	Koormus: %1 · VRAM: %2 / %3
+et	Назад к истории	Tagasi ajalukku
+et	Названия и числа	Nimed ja arvud
+et	Найдены панели Smooth: %1	Leitud Smoothi paneele: %1
+et	Найти в истории…	Otsi ajaloost…
+et	Найти настройку…	Leia seadistus…
+et	Найти панели Smooth	Leia Smoothi paneelid
+et	Найти песню и текст в Spotify	Leia Spotifyst laul ja sõnad
+et	Найти приложение или посчитать выражение…	Leia rakendus või arvuta avaldis…
+et	Напоминания из подключённых календарей	Meeldetuletused ühendatud kalendritest
+et	Напомнить за (мин.)	Tuleta ette meelde (min)
+et	Настройки KDE	KDE seadistused
+et	Настройки Smooth	Smoothi seadistused
+et	Настройки выбранной панели применены	Valitud paneeli seadistused rakendatud
+et	Настройки дисплеев KDE	KDE kuvariseadistused
+et	Настройки истории Klipper	Klipperi ajalooseadistused
+et	Настройки меню	Start-menüü seadistused
+et	Настройки не найдены	Seadistusi ei leitud
+et	Настройки недоступны. Открой настройки Klipper в системном трее.	Seadistused pole saadaval. Ava Klipperi seadistused süsteemisalvest.
+et	Настройки ночного цвета KDE	KDE öövalguse seadistused
+et	Настройки рабочих столов KDE	KDE virtuaaltöölaudade seadistused
+et	Настройки раздела восстановлены	Jaotise seadistused taastatud
+et	Настройки сети KDE	KDE võrguseadistused
+et	Настройки уведомлений KDE	KDE teavituste seadistused
+et	Настройки хранения Klipper	Klipperi säilitusseadistused
+et	Настройки экрана	Kuvariseadistused
+et	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Süsteemi enda navigeerimist ei kinnitatud; avada saab ainult kontrollitud projektikausta.
+et	Не менее указанного числа дней: начало серии неизвестно.	Vähemalt see arv päevi: järjestuse algus pole teada.
+et	Не смонтирован	Lahutatud
+et	Не удалось восстановить настройки раздела	Jaotise seadistusi ei saanud taastada
+et	Не удалось добавить папку	Kausta ei saanud lisada
+et	Не удалось запустить безопасное обновление.	Turvalist uuendust ei õnnestunud käivitada.
+et	Не удалось изменить звук; обновите список	Heli ei saanud muuta; värskenda loendit
+et	Не удалось обновить подписки.	Tellimusi ei saanud värskendada.
+et	Не удалось открыть выбранный поиск KDE	Valitud KDE otsingut ei saanud avada
+et	Не удалось открыть или изменить закреплённые записи	Kinnitatud kirjeid ei saanud lugeda ega muuta
+et	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Ühendust ei saanud kinnitada. Kontrolli võrku KDE seadistustes.
+et	Не удалось проверить подписанный релиз.	Allkirjastatud väljalaset ei saanud kontrollida.
+et	Не удалось распознать длительность	Kestust ei saanud tuvastada
+et	Не удалось сохранить итоги; выбери новый JSON-файл	Kokkuvõtet ei saanud salvestada; vali uus JSON-fail
+et	Не удалось сохранить: выбери новое имя SVG	Salvestamine nurjus: vali uus SVG-failinimi
+et	Не удалось сохранить; выбери новый файл .json	Salvestamine nurjus; vali uus .json-fail
+et	Не удалось удалить историю	Ajalugu ei saanud kustutada
+et	Неактивно	Jõude
+et	Недавние приложения Smooth	Hiljutised Smoothi rakendused
+et	Недавние файлы KDE	Hiljutised KDE failid
+et	Недавние файлы недоступны	Hiljutised failid pole saadaval
+et	Недавние файлы этого приложения	Selle rakenduse hiljutised failid
+et	Неизвестно	Teadmata
+et	Некорректный ответ аудиосервиса	Vigane heliteenuse vastus
+et	Некорректный ответ ядра	Vigane tuuma vastus
+et	Некорректный файл лимитов	Vigane piirangute fail
+et	Некоторые значки временно недоступны	Mõned ikoonid on ajutiselt kättesaamatud
+et	Неполный календарь: неизвестные дни оставлены пустыми.	Mittetäielik kalender: teadmata päevad jäetakse tühjaks.
+et	Непрозрачность (%):	Läbipaistmatus (%):
+et	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Salvestamata andmed võivad kaotsi minna. Saadetakse ainult tavaline SIGTERM.
+et	Нет активных аудиопотоков	Aktiivseid helivooge pole
+et	Нет актуальных данных	Värsked andmed puuduvad
+et	Нет данных	Andmed puuduvad
+et	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Andmed puuduvad = „—”. Edastuskiiruse skaala kohandub automaatselt ajalooga.
+et	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Lisaikoone pole. Nende valimiseks klõpsa „Seadista”.
+et	Нет доступного плеера	Pleier pole saadaval
+et	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Vahemälus pole loendit. Otsi võrke KDE-s.
+et	Нет доступных действий KDE	KDE toiminguid pole saadaval
+et	Нет доступных плееров	Pleiereid pole saadaval
+et	Нет задач в экспорте	Ekspordis pole ülesandeid
+et	Нет закреплённых записей	Kinnitatud kirjeid pole
+et	Нет записей за этот день	Selle päeva kohta puuduvad kirjed
+et	Нет недавних файлов KDE	Hiljutisi KDE faile pole
+et	Нет отображаемых приложений	Kuvatavaid rakendusi pole
+et	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Ühendatud allikaid pole. Kohalik JSON: ~/.config/smooth-plasma/limits.json; API-võtmeid ega -päringuid ei kasutata.
+et	Нет подключённых устройств с данными о заряде.	Akuandmetega ühendatud seadmeid pole.
+et	Нет подходящих записей	Sobivaid kirjeid pole
+et	Нет подходящих процессов	Sobivaid protsesse pole
+et	Нет подходящих системных инструментов	Sobivaid süsteemitööriistu pole
+et	Нет приложений в этой категории	Selles kategoorias pole rakendusi
+et	Нет скрытых приложений	Peidetud rakendusi pole
+et	Нет сохранённых профилей Wi-Fi	Salvestatud Wi-Fi-profiile pole
+et	Нет съёмных носителей	Eemaldatavaid andmekandjaid pole
+et	Нет уведомлений KDE	KDE teavitusi pole
+et	Нет устройств с доступным зарядом	Aku taset teatavaid seadmeid pole
+et	Ничего не найдено в KDE	KDE-st ei leitud tulemusi
+et	Новая задача…	Uus ülesanne…
+et	Новые уведомления KDE	Uued KDE teavitused
+et	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Öövalgus: peata/jätka KWini enda toiminguga. Muud tõkendid võivad jääda aktiivseks.
+et	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+et	Оба приложения останутся закреплёнными.	Mõlemad rakendused jäävad kinnitatuks.
+et	Обзор	Ülevaade
+et	Обновить и перезапустить	Uuenda ja taaskäivita
+et	Обновление (сек):	Värskendus (sek):
+et	Обновление не прошло. Предыдущая версия восстановлена.	Uuendamine ebaõnnestus. Eelmine versioon taastati.
+et	Обновление подписок…	Tellimuste värskendamine…
+et	Обновления Smooth	Smoothi uuendused
+et	Обои изменены на этом мониторе	Selle kuvari taustapilt muudetud
+et	Обои или монитор изменились. Обновите список.	Taustapilt või kuvar muutus. Värskenda loendit.
+et	Обои этого монитора	Selle kuvari taustapilt
+et	Обычная	Tavaline
+et	Одиночные процессы	Üksikprotsessid
+et	Ожидает	Ootel
+et	Ожидание…	Ootamine…
+et	Окна под панелью	Aknad paneeli all
+et	Окна только с этого монитора	Ainult selle kuvari aknad
+et	Окна: %1	Aknad: %1
+et	Окно перемещено	Aken liigutatud
+et	Окно уже на экране	Aken on juba sellel kuvaril
+et	Операция выполнена	Toiming täidetud
+et	Операция не подтверждена	Toimingut ei kinnitatud
+et	Операция недоступна или её результат не подтверждён	Toiming pole saadaval või selle tulemust ei kinnitatud
+et	Основной	Esmane
+et	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Esmane ja teisene kalender, nädala esimene päev ja meeldetuletuse aeg. Sündmused säilivad.
+et	Основной календарь	Esmane kalender
+et	Основной календарь недоступен; показан григорианский	Esmane kalender pole saadaval; kuvatakse Gregoriuse kalendrit
+et	Осталось %1%	%1% alles
+et	Островки выбранной панели	Valitud paneeli saared
+et	Островки и их порядок	Saared ja nende järjestus
+et	Островок	Saar
+et	Отдельная иконка для каждого окна	Eraldi ikoon igale aknale
+et	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Need lülitid ei peida eraldi saari ega kapsli hoiatusi. Kitsal paneelil kuvatakse ainult mahtuvad ikoonid.
+et	Отдельные панели Smooth не найдены	Eraldi Smoothi paneele ei leitud
+et	Отключить профиль «%1»?	Katkestada profiili „%1” ühendus?
+et	Отключён	Ühendus katkestatud
+et	Отключённый экран	Lahti ühendatud kuvar
+et	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify avaneb. Edastatakse ainult pealkiri ja esitaja; laulusõnad sõltuvad nende saadavusest teenuses.
+et	Открытая сеть	Avatud võrk
+et	Открытие не подтверждено: обнови экспорт или проверь приложение	Avamist ei kinnitatud: värskenda eksporti või kontrolli rakendust
+et	Открыть Dolphin	Ava Dolphin
+et	Открыть Spotify	Ava Spotify
+et	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Avada valitud ülesanne rakenduses %1? Mudelipäringut ei saadeta.
+et	Открыть задачу	Ava ülesanne
+et	Открыть корзину	Ava prügikast
+et	Открыть корзину в файловом менеджере	Ava prügikast failihalduris
+et	Открыть локальную папку выбранного проекта?	Avada valitud projekti kohalik kaust?
+et	Открыть настройки автозапуска KDE	Ava KDE automaatkäivituse seadistused
+et	Открыть профиль GitHub: %1	Ava GitHubi profiil: %1
+et	Открыть системные настройки	Ava süsteemiseadistused
+et	Открыть этот поиск в KRunner	Ava see otsing KRunneris
+et	Отображение календаря и время напоминания	Kalendri kuvamine ja meeldetuletuse aeg
+et	Отображение лимитов ИИ	AI-kvootide kuvamine
+et	Отображение уведомлений и музыки	Teavituste ja muusika kuvamine
+et	Оформление и закрепления импортированы	Välimus ja kinnitused imporditud
+et	Очистить	Tühjenda
+et	Очистить недавние приложения	Tühjenda hiljutised rakendused
+et	Очистить недавние приложения Smooth?	Tühjendada hiljutised Smoothi rakendused?
+et	Очистить поиск	Tühjenda otsing
+et	Очистка и перемещение доступны в файловом менеджере.	Tühjendamine ja liigutamine on saadaval failihalduris.
+et	Ошибка	Viga
+et	Панели по мониторам	Paneelid kuvarite kaupa
+et	Панель KDE	KDE paneel
+et	Панель изменилась. Обновите список.	Paneel muutus. Värskenda loendit.
+et	Панель не найдена. Измените обои штатными средствами KDE.	Paneeli ei leitud. Muuda taustapilti KDE enda töölauaseadistustes.
+et	Папка закреплений	Kinnitatud rakenduste kaust
+et	Папка локальных экспортов лимитов ИИ	Kohalike AI-piirangute ekspordikaust
+et	Папка проекта	Projektikaust
+et	Папка снимков экрана	Ekraanipiltide kaust
+et	Первый	Esimene
+et	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Kasutajakirjete lülitid muudavad ainult lippu Hidden. Käivitumine sõltub ka muudest tingimustest. Süsteemikirjeid ja käivitusskripte hallatakse KDE enda redaktoris.
+et	Переместить на экран	Liiguta kuvarile
+et	Перемещение окна не подтверждено	Akna liigutamist ei kinnitatud
+et	Перерыв завершён	Paus lõppenud
+et	Переставить островки мышью	Järjesta saared hiirega ümber
+et	Перетащи файлы сюда	Lohista failid siia
+et	Перетащите на экран	Lohista kuvarile
+et	Период: %1 — %2	Periood: %1 — %2
+et	Плавные анимации	Sujuvad animatsioonid
+et	Плавные переходы	Sujuvad üleminekud
+et	Плитки	Paanid
+et	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Rakenduste paanid või loend, suurus ja tähestikurežiim. Peidetud rakendused ja hiljutised kirjed säilivad.
+et	По нажатию на часы — только календарь	Kellale klõpsamine avab ainult kalendri
+et	По островкам	Mahuta saarte järgi
+et	По расписанию	Ajastatud
+et	По убыванию	Kahanevalt
+et	По центру	Keskel
+et	По центру панели	Paneeli keskel
+et	Поведение окон и дока	Akende ja doki käitumine
+et	Погода рядом с часами	Ilm kella kõrval
+et	Подготовить обновление	Valmista uuendus ette
+et	Подготовка QR…	QR-koodi ettevalmistamine…
+et	Подключить .ics	Ühenda .ics
+et	Подключить локальный календарь iCalendar	Ühenda kohalik iCalendari kalender
+et	Подключить профиль «%1»?	Ühendada profiil „%1”?
+et	Подменю недоступно	Alammenüü pole saadaval
+et	Подписанное обновление выполняется…	Allkirjastatud uuendamine käib…
+et	Подписанные обновления Smooth	Smoothi allkirjastatud uuendused
+et	Подписки iCalendar (HTTPS)	iCalendari tellimused (HTTPS)
+et	Подписки ещё не проверены.	Tellimusi pole veel kontrollitud.
+et	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519 allkiri kontrollitud. Paketti pole veel alla laaditud.
+et	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Allkiri ja SHA-256 kontrollitud. Väljalase salvestatud, kuid paigaldamata.
+et	Поиск KDE не ответил	KDE otsing ei vastanud
+et	Поиск KDE…	KDE-st otsimine…
+et	Поиск в интернете	Veebiotsing
+et	Поиск по имени или PID…	Otsi nime või PID järgi…
+et	Поиск приложения…	Otsi rakendusi…
+et	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Otsitakse ainult valitud kausta failinimede hulgast. Kinnita iga ekspordi lugemine eraldi.
+et	Поиск файлов, настроек и веб — KRunner	Failide, seadistuste ja veebi otsing — KRunner
+et	Поисковая система и вид Пуска	Otsingumootor ja Start-menüü välimus
+et	Показаны не все данные. Откройте настройки KDE для полного списка.	Kõik andmed pole saadaval. Kogu loendi jaoks ava KDE seadistused.
+et	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Salvestatud profiilid ja võrgud NetworkManageri vahemälust. Uute võrkude, paroolide või profiilide eemaldamise jaoks ava KDE seadistused.
+et	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Kuvatakse ainult seotud seadmed. Ühendamine, lahtiühendamine ja sidumine toimub KDE Bluetoothi seadistustes.
+et	Показатели GPU, батарея и значки	GPU mõõdikud, aku ja ikoonid
+et	Показать все приложения (%1)	Kuva kõik rakendused (%1)
+et	Показать недавние файлы	Kuva hiljutised failid
+et	Показать файл .desktop	Kuva .desktop-fail
+et	Показать ярлык приложения	Kuva rakenduse otsetee
+et	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Kuva lõpetatud allalaadimised (kohalik, vaikimisi väljas)
+et	Показывать завершённые загрузки на панели	Kuva lõpetatud allalaadimised paneelis
+et	Показывать закреплённые	Kuva kinnitatud rakendused
+et	Показывать название приложения в капсуле	Kuva rakenduse nimi kapslis
+et	Показывать недавние файлы KDE	Kuva hiljutised KDE failid
+et	Показывать новые снимки из выбранной папки	Kuva uued ekraanipildid valitud kaustast
+et	Показывать установленные игры Steam (локально)	Kuva paigaldatud Steami mängud (kohalik)
+et	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Kuvatakse ainult kinnitatud kohalikud vood; näidiku puudumine ei tähenda, et seade on välja lülitatud.
+et	Полная дата	Täielik kuupäev
+et	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE pole täisekraanirežiimi kinnitanud. Kasutatakse kapsli tavareegleid.
+et	Полный	Täielik
+et	Полный просмотр недоступен: запись изменилась или защищена.	Täielik eelvaade pole saadaval: kirje on muutunud või kaitstud.
+et	Положение и скрытие панели	Paneeli asukoht ja peitmine
+et	Получать события из настроенных подписок	Hangi sündmused seadistatud tellimustest
+et	Порядок быстрых переключателей	Kiirlülitite järjestus
+et	Порядок и состав быстрых плиток.	Kiirpaanide järjestus ja valik.
+et	Почасовой прогноз	Tunniprognoos
+et	Правила	Reeglid
+et	Правила и отображение уведомлений	Teavituste reeglid ja kuvamine
+et	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Rakenduste reeglid kehtivad ainult Smoothi kapslis. KDE süsteemiteavitused ei muutu. Vali reegel teavituste loendis rakenduse kõrval.
+et	Прежние обои восстановлены	Eelmine taustapilt taastatud
+et	При 20% и ниже	20% ja vähem
+et	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Järgmisel avamisel paigutab KDE menüü valitud paneelielemendi kõrvale.
+et	При событии, музыке или таймере капсула появится снова	Kapsel ilmub uuesti sündmuse, muusika või taimeri korral
+et	Приблизительное активное время	Ligikaudne aktiivne aeg
+et	Приватность и статистика	Privaatsus ja statistika
+et	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Rakendus on peidetud ainult Start-menüüs. Otsing ja kinnitused säilivad.
+et	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Rakendused %1–%2 / %3 · vasakklõps edasi, paremklõps tagasi
+et	Приложения и Пуск	Rakendused ja Start
+et	Применить	Rakenda
+et	Применить к выбранному дисплею	Rakenda valitud kuvarile
+et	Примерное исчерпание: %1	Hinnanguline ammendumine: %1
+et	Приостановить / возобновить	Peata / jätka
+et	Присоединиться к встрече	Liitu koosolekuga
+et	Проверить	Kontrolli
+et	Проверка выбранного файла…	Valitud faili kontrollimine…
+et	Проверка или загрузка подписанного релиза…	Allkirjastatud väljalaske kontrollimine või allalaadimine…
+et	Проверь импортируемые настройки	Vaata imporditavad seadistused üle
+et	Проверять локальную папку релизов	Kontrolli kohalikku väljalaskekausta
+et	Проверяю запись…	Kirje kontrollimine…
+et	Прогноз на 7 дней	7 päeva prognoos
+et	Прогноз на выбранный день	Valitud päeva prognoos
+et	Прозрачное стекло (%):	Klaasi läbipaistvus (%):
+et	Прозрачный фон отдельной панели Smooth	Eraldi Smoothi paneeli läbipaistev taust
+et	Просмотр выбранной записи	Valitud kirje eelvaade
+et	Профиль Codex	Codexi profiil
+et	Процент батареи	Aku protsent
+et	Процессы	Protsessid
+et	Прочее	Muu
+et	Работают %1 · ожидают %2 · завершили %3	%1 töötab · %2 ootab · %3 lõpetatud
+et	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Virtuaaltöölaud „%1” eemaldatakse. Selle aknad võidakse liigutada teistele töölaudadele.
+et	Рабочий стол изменился. Повторите действие.	Töölaud muutus. Korda toimingut.
+et	Раздел	Partitsioon
+et	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Ajaloo suurus ja säilitamine seadistatakse Klipperis. Smoothi kinnitamine ei muuda neid seadistusi.
+et	Размер меню	Start-menüü suurus
+et	Размер меню, закреплённые и скрытые приложения	Menüü suurus, kinnitatud ja peidetud rakendused
+et	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Märkused tehakse ainult valitud failile. Salvestatakse uus iseseisev SVG-koopia; algfail ei muutu.
+et	Размещать островки по трём группам	Paiguta saared kolme rühma
+et	Разобрать	Parsi
+et	Разрешена	Lubatud
+et	Разрешить доступ к открытому SmoothClipboard	Luba juurdepääs avatud SmoothClipboardile
+et	Разрешить запись автозапуска	Luba automaatkäivituse kirje
+et	Рамка стекла	Klaasraam
+et	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Tuvasta selgesõnaliselt avatud teavitustest koodid (kopeeri ainult taotlusel)
+et	Режим пустой капсулы	Tühja kapsli režiim
+et	Релиз изменился. Проверьте обновления заново.	Väljalase muutus. Kontrolli uuendusi uuesti.
+et	Ресурсы	Ressursid
+et	Ресурсы системы	Süsteemiressursid
+et	Ручной размер	Kohandatud suurus
+et	Ручной размер меняется в редакторе панели KDE.	Muuda kohandatud pikkust KDE paneeliredaktoris.
+et	С данными GPU	GPU andmetega
+et	Самый израсходованный	Enim kasutatud
+et	Сброс: %1	Lähtestub: %1
+et	Сбросить настройки раздела «%1»?	Lähtestada jaotise „%1” seadistused?
+et	Сбросить раздел	Lähtesta jaotis
+et	Сведения Bluetooth недоступны	Bluetoothi teave pole saadaval
+et	Сведения недоступны	Teave pole saadaval
+et	Свернуть	Ahenda
+et	Свернуть список	Ahenda loend
+et	Сверху слева	Ülal vasakul
+et	Сверху справа	Ülal paremal
+et	Сводка Smooth	Smoothi kokkuvõte
+et	Свой рисунок	Oma pilt
+et	Свой текст	Oma tekst
+et	Свой текст капсулы	Kapsli oma tekst
+et	Своя	Kohandatud
+et	Свёрнуто	Ahendatud
+et	Сейчас играет	Praegu mängib
+et	Сеть · отправка	Võrk · saatmine
+et	Сеть · приём	Võrk · vastuvõtt
+et	Синий	Sinine
+et	Синхронизация подписок выключена.	Tellimuste sünkroonimine on välja lülitatud.
+et	Системные настройки	Süsteemiseadistused
+et	Системные настройки и диспетчер задач	Süsteemiseadistused ja tegumihaldur
+et	Системные показатели	Süsteemimõõdikud
+et	Системный или непроверенный процесс	Süsteemiprotsess või kontrollimata protsess
+et	Системный трей	Süsteemisalv
+et	Системный трей: %1 значков	Süsteemisalv: %1 ikooni
+et	Скачать проверенный пакет	Laadi alla kontrollitud pakett
+et	Скорость %1%/ч · прогноз к сбросу %2%	Tempo %1%/t · prognoos lähtestamisel %2%
+et	Скорость диска	Ketta kiirus
+et	Скругление углов (%)	Nurkade ümardus (%)
+et	Скрывать при касании окна	Peida akna puudutamisel
+et	Скрывать уведомления Smooth поверх полноэкранного окна	Peida Smoothi teavitused täisekraaniakna peal
+et	Скрыт	Peidetud
+et	Скрыта	Peidetud
+et	Скрытие	Peitmine
+et	Скрытые приложения	Peidetud rakendused
+et	Скрыть запись автозапуска	Peida automaatkäivituskanne
+et	Скрыть из меню приложений	Peida rakenduste menüüst
+et	Скрыть приложение в капсуле	Vaigista rakendus kapslis
+et	Скрыть текущее в капсуле	Sulge praegune kapsli teavitus
+et	Скрыть уведомления	Peida teavitused
+et	Следующие приложения	Järgmised rakendused
+et	Смена раскладки не подтверждена	Klaviatuuripaigutuse muutmist ei kinnitatud
+et	Сменить .ics	Vaheta .ics
+et	Смешанное состояние	Segaolek
+et	Смонтирован	Ühendatud
+et	Смонтировать и открыть выбранный съёмный раздел?	Ühendada ja avada valitud eemaldatav partitsioon?
+et	Снизу слева	All vasakul
+et	Снизу справа	All paremal
+et	Снимок профиля	Profiili hetkeseis
+et	Снять закрепление выбранной записи в Klipper?	Eemaldada Klipperis valitud kirje kinnitus?
+et	Событие…	Sündmus…
+et	События за выбранный период: %1	Sündmusi valitud perioodil: %1
+et	События: %1	Sündmused: %1
+et	Содержимое корзины будет удалено без возможности восстановления.	Prügikasti sisu kustutatakse jäädavalt.
+et	Содержимое:	Sisu:
+et	Создать новый рабочий стол в конце списка?	Luua loendi lõppu uus virtuaaltöölaud?
+et	Создать папку закреплений	Loo kinnitatud rakenduste kaust
+et	Состояние неизвестно	Olek teadmata
+et	Состояние профиля подтверждено	Profiili olek kinnitatud
+et	Состояние системы	Süsteemi olek
+et	Сохранено	Salvestatud
+et	Сохранить в KWallet	Salvesta KWalleti
+et	Сохранить итоги задач ИИ	Salvesta AI-ülesannete kokkuvõte
+et	Сохранить копию	Salvesta koopia
+et	Сохранить настройки Smooth	Salvesta Smoothi seadistused
+et	Сохранить новую размеченную копию SVG	Salvesta uus märgendatud SVG-koopia
+et	Сохранить островки выбранной панели	Salvesta valitud paneeli saared
+et	Сохранённые сети Wi-Fi	Salvestatud Wi-Fi-võrgud
+et	Список событий сокращён до 500 записей.	Sündmuste loendis on kuni 500 kirjet.
+et	Спокойные анимации без прыжков	Rahulikud animatsioonid ilma hüplemiseta
+et	Средняя кнопка закрывает окно	Keskmine hiirenupp sulgeb akna
+et	Ссылки	Lingid
+et	Старт	Start
+et	Старые локальные	Vanad kohalikud kirjed
+et	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Vanad krüptimata kohalikud kinnitused. Neid ei kanta automaatselt üle. Siin saab olemasolevaid kirjeid ainult vaadata, kopeerida või eemaldada.
+et	Статус устарел	Olek aegunud
+et	Стоматолог завтра в 15:30	Hambaarst homme kell 15.30
+et	Стоп	Peata
+et	Сторона экрана	Ekraaniserv
+et	Сумма по умолчанию	Vaikimisi kogusumma
+et	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Olemasolev StatusNotifierWatcher pole saadaval. Süsteemi enda süsteemisalv ei muutu.
+et	Существующих профилей нет. Создание доступно в настройках KDE.	Olemasolevaid profiile pole. Loo profiil KDE seadistustes.
+et	Счётчики сообщений по заголовкам приложений	Sõnumiloendurid rakenduste aknapealkirjade järgi
+et	Таймер: 1ч 30м, 90 сек…	Taimer: 1t 30min, 90 sek…
+et	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Rakendatakse ka failis sisalduvad saarerühmade, välimuse, Start-menüü, temperatuuriühikute ja nädala esimese päeva seadistused.
+et	Текст композиции	Laulusõnad
+et	Текст скрыт	Tekst peidetud
+et	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Praegune võrguühendus võib katkeda. NetworkManager haldab teisi salvestatud profiile.
+et	Текущие	Praegused
+et	Тема и прозрачность	Teema ja läbipaistvus
+et	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Teema, rõhuvärv, klaas, ümardus, raam, varjud, animatsioonid ja kirjatüüp.
+et	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Teema: %1, läbipaistvus: %2%. Kaustad ja kinnitused asendatakse. Isikuandmeid ja privaatseid lüliteid ei impordita.
+et	Температура CPU: %1	CPU temperatuur: %1
+et	Температура: %1	Temperatuur: %1
+et	Тени островков (%)	Saarte varjud (%)
+et	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Varjud on vaikimisi väljas. Suure kontrastsusega režiim säilitab loetava raami varjudeta.
+et	Тихий режим капсулы	Vaikne kapsel
+et	Тишина	Vaikus
+et	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Ainult Smoothi seadistused. Kinnitused, isikuandmed, privaatsed allikad ja KDE seadistused ei muutu.
+et	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Ainult saarte vahed. Ikoonide, avatud paneelide ja liugurite kohal toimib hiireratas nagu varem.
+et	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Ainult praeguse kasutaja protsessid. Kaitstud ja kontrollimata protsesse ei saa lõpetada. CPU näitab osa süsteemi koguvõimsusest; RAM võib sisaldada jagatud mälulehti.
+et	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Ainult eemaldatavad seadmed, mis pole süsteemiseadmed. Sunnitud väljutamist ega naaberketaste lahutamist ei toimu.
+et	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Ainult praegune taustapilt ja sinu valitud kohalik fail. Teised kuvarid ja klaasistiil ei muutu.
+et	Только уже сохранённые профили; ключи и пароли не читаются.	Ainult juba salvestatud profiilid; võtmeid ja paroole ei loeta.
+et	Тонировка стекла (%)	Klaasi toon (%)
+et	Точка	Punkt
+et	Требуется ручное восстановление пакета.	Pakett tuleb käsitsi taastada.
+et	Трей KDE недоступен	KDE süsteemisalv pole saadaval
+et	У кнопки Пуск	Start-nupu juures
+et	Уведомление изменилось или код устарел	Teavitus on muutunud või kood aegunud
+et	Уведомления · %1	Teavitused · %1
+et	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Nurgad kehtivad ainult avatud Smoothi paneelis selle enda kuvaril. Suletud paneeli korral jäävad teavitused kapslisse. Süsteemibännerite asukohta muuda KDE seadistustes.
+et	Удалится только локальный список Smooth, не история KDE.	Tühjendatakse ainult Smoothi kohalik loend, mitte KDE ajalugu.
+et	Удалить выбранную закреплённую запись?	Eemaldada valitud kinnitatud kirje?
+et	Удалить локальную статистику	Kustuta kohalik statistika
+et	Удалить рабочий стол?	Eemaldada virtuaaltöölaud?
+et	Удалить текущий рабочий стол	Eemalda praegune virtuaaltöölaud
+et	Удалённый источник обновлений не настроен или выключен.	Kauguuenduste allikas on seadistamata või välja lülitatud.
+et	Укажи название и время ЧЧ:ММ	Sisesta nimi ja kellaaeg HH:MM
+et	Управление музыкой в капсуле	Muusika juhtimine kapslis
+et	Управление панелями недоступно; используйте редактор KDE	Paneelide juhtimine pole saadaval; kasuta KDE paneeliredaktorit
+et	Установить выбранные обои только на этом мониторе?	Määrata valitud taustapilt ainult sellel kuvaril?
+et	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Kas paigaldada allkirjastatud versioon %1 ja taaskäivitada ainult Plasma kest? Tõrke korral taastatakse eelmine versioon.
+et	Установлена версия %1	Versioon %1 on paigaldatud
+et	Установлено %1 · релиз %2	Paigaldatud %1 · väljalase %2
+et	Устройств: %1	Seadmeid: %1
+et	Устройства Bluetooth KDE	KDE Bluetoothi seadmed
+et	Учитывать режим энергосбережения	Arvesta energiasäästurežiimiga
+et	Учтено за неделю: %1 · дней с данными: %2/7	Sel nädalal arvestatud: %1 · andmetega päevi: %2/7
+et	Учёт времени приложений (локально)	Rakenduste kasutusaja jälgimine (kohalik)
+et	Файл настроек не подходит	Vigane seadistuste fail
+et	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Faili kontrollimine nurjus. Vaja on uut kohalikku eksporti teadaolevate väljade ja ligipääsetavate projektikaustadega.
+et	Файлы добавлены в закладки	Failid lisatud järjehoidjatesse
+et	Файлы и изображения KDE	KDE failid ja pildid
+et	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper säilitab faile ja pilte. Seanssidevaheline säilitamine ja ajaloo piirang määratakse KDE-s; krüptimine pole tagatud.
+et	Файлы из Klipper	Failid Klipperist
+et	Файлы из индекса KDE	Failid KDE indeksist
+et	Физический источник по умолчанию	Füüsiline vaikeallikas
+et	Физический источник по умолчанию недоступен	Füüsiline vaikeallikas pole saadaval
+et	Фокус завершён: %1 мин.	Keskendumisperiood lõppes: %1 min
+et	Формат времени	Ajavorming
+et	Формат даты	Kuupäevavorming
+et	Формат часов, секунды и дата	Kellavorming, sekundid ja kuupäev
+et	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Kella, kuupäeva ja tühja kapsli vormingud. Oma tekst säilib.
+et	Цвет акцента	Rõhuvärv
+et	Цвет акцента (#RRGGBB):	Rõhuvärv (#RRGGBB):
+et	Цвет стекла по обоям	Klaasi värv taustapildi järgi
+et	Часть подписок недоступна. Показаны только полученные события.	Osa tellimusi pole saadaval. Kuvatakse ainult kättesaadud sündmused.
+et	Часть профилей не успела обновиться	Osa profiile ei värskendatud õigel ajal
+et	Часы и календарь	Kell ja kalender
+et	Часы и капсула	Kell ja kapsel
+et	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Suurem väärtus muudab klaasi läbipaistmatumaks. Saarte toon on piiratud vahemikuga 30–95%.
+et	Числа показывают	Arvud näitavad
+et	Читаю…	Lugemine…
+et	Чтение диска	Ketta lugemine
+et	Шрифт Inter (только Smooth)	Interi kirjatüüp (ainult Smoothis)
+et	Шрифт Smooth	Smoothi kirjatüüp
+et	Шрифт Smooth: %1	Smoothi kirjatüüp: %1
+et	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Kirjatüüp muutub ainult Smoothis; KDE süsteemikirjatüüp ei muutu.
+et	Экран Plasma %1	Plasma ekraan %1
+et	Экспорт и импорт оформления	Välimuse eksport ja import
+et	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Kokkuvõtte eksport sisaldab ainult ülesannete arve teenusepakkuja ja oleku järgi, ilma ID-de, teede ja pääsutõenditeta. Ülesande olemasolu teenusepakkuja juures kinnitab ainult valitud eksport.
+et	Экспорт оформления	Ekspordi välimus
+et	Экспорт только числа задач	Ekspordi ainult ülesannete arv
+et	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Eksport aegunud: toimingud pole saadaval. Valmista ette uus eksport.
+et	Эскиз недоступен	Pisipilt pole saadaval
+et	Эта панель заблокирована или экран недоступен. Изменения отключены.	See paneel on lukus või selle kuvar pole saadaval. Muudatused on keelatud.
+et	Это недавние публичные события, а не календарь вкладов.	Need on hiljutised avalikud sündmused, mitte panuste kalender.
+et	Эффекты рабочего стола	Töölauaefektid
+et	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Selgelt määratud allikad failist calendar-subscriptions.json. Ainult lugemine, kalendrisse ei kirjutata.
+et	Ядро не отвечает	Tuum ei vasta
+et	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Keel muudab ainult Smoothi kasutajaliidest. KDE süsteemidialoogid jäävad süsteemi keelde.
+et	Яркость внешних дисплеев	Väliste kuvarite heledus
+et	не показывать	ära kuva
+et	только число	ainult arv
+et	эта панель	see paneel
+et	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  otsimiseks kirjuta
+et	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — vali, tühik — eelvaade, Enter — kopeeri. Ctrl+P — kinnita. Kleebi käsitsi Ctrl+V abil soovitud rakendusse.
+et	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: vali; tühik: eelvaade; Enter: kopeeri ja sulge. Vajuta sihtaknas Ctrl+V.

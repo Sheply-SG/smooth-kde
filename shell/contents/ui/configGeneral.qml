@@ -1,7 +1,9 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
+import "SmoothLanguage.js" as SmoothLanguage
 Kirigami.FormLayout {
+ property string cfg_smoothLanguage:"auto"
  property string cfg_themeMode: "auto"
  onCfg_themeModeChanged:themeChoice.currentIndex=Math.max(0,themeChoice.indexOfValue(cfg_themeMode))
  property string cfg_appDisplayMode: "tiles"
@@ -18,6 +20,7 @@ Kirigami.FormLayout {
  property alias cfg_glassOpacity: opacitySpin.value
  property alias cfg_animate: animation.checked
  property alias cfg_pinList: pins.text
+ LanguageChoice{visible:SmoothLanguage.available;Kirigami.FormData.label:i18n("Язык Smooth");selectedKey:cfg_smoothLanguage;onChosen:v=>cfg_smoothLanguage=SmoothLanguage.mode(v)}
  SmoothComboBox{id:themeChoice;Kirigami.FormData.label:i18n("Тема:");textRole:"name";valueRole:"key";model:[{name:i18n("Как в системе"),key:"auto"},{name:i18n("Светлая"),key:"light"},{name:i18n("Тёмная"),key:"dark"}];onActivated:cfg_themeMode=currentValue}
  SmoothCheckBox{id:autoAccent;text:i18n("Акцент из системной темы / обоев KDE")}
  QQC2.TextField { id:accent;enabled:!autoAccent.checked; Kirigami.FormData.label:i18n("Акцент:"); validator:RegularExpressionValidator{regularExpression:/^#[0-9a-fA-F]{6}$/} }

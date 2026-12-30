@@ -3,7 +3,9 @@ import QtQuick
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.plasmoid
 import "VisualMath.js" as Visual
+import "SmoothLanguage.js" as SmoothLanguage
 QtObject {
+    id:palette
     readonly property string mode: Plasmoid.configuration.themeMode || "auto"
     readonly property bool contrast:Plasmoid.configuration.highContrast===true
     readonly property color backdrop: Kirigami.Theme.backgroundColor
@@ -36,7 +38,21 @@ QtObject {
         return Math.max(8,Math.min(preferred,fit))
     }
     readonly property string selectedFamily:typeof Plasmoid.configuration.smoothTypeface==="string"&&Plasmoid.configuration.smoothTypeface.length<=128&&!/[\x00-\x1f\x7f]/.test(Plasmoid.configuration.smoothTypeface)?Plasmoid.configuration.smoothTypeface.trim():""
-    readonly property string fontFamily:selectedFamily|| (Plasmoid.configuration.macTypography===true?"Inter Variable":systemFont.family)
+    readonly property string preferredFamily:selectedFamily|| (Plasmoid.configuration.macTypography===true?"Inter Variable":systemFont.family)
+    // Only Bengali/Korean select the bundled script font. The configured
+    // typeface remains unchanged and is restored when switching locale.
+    // FontLoader registers app-local font data, never installs system fonts.
+    readonly property string scriptLocale:SmoothLanguage.localeName(Plasmoid.configuration.smoothLanguage,Qt.locale().name).toLowerCase().split(/[-_]/)[0]
+    readonly property string scriptExpected:scriptLocale==="bn"?"Noto Sans Bengali":scriptLocale==="ko"?"Noto Sans KR":""
+    property FontLoader scriptFont:FontLoader {
+        source:palette.scriptLocale==="bn"?Qt.resolvedUrl("../fonts/NotoSansBengali.ttf"):palette.scriptLocale==="ko"?Qt.resolvedUrl("../fonts/NotoSansKR-Regular.otf"):""
+    }
+    property FontLoader scriptBoldFont:FontLoader {
+        source:palette.scriptLocale==="ko"?Qt.resolvedUrl("../fonts/NotoSansKR-Bold.otf"):""
+    }
+    readonly property bool scriptFontReady:scriptExpected.length>0&&scriptFont.status===FontLoader.Ready&&scriptFont.name.startsWith(scriptExpected)&&(scriptLocale!=="ko"||(scriptBoldFont.status===FontLoader.Ready&&scriptBoldFont.name.startsWith(scriptExpected)))
+    readonly property string fontFamily:scriptFontReady?scriptExpected:preferredFamily
+    readonly property bool headingBold:scriptLocale!=="bn"||scriptFontReady
     readonly property color fg: contrast ? Kirigami.Theme.textColor : light ? "#16161a" : "#f6f6f8"
     // Opaque secondary foreground: avoids compounding alpha over translucent glass.
     // Tested with the default popup glass opacity (62% setting + 12%).

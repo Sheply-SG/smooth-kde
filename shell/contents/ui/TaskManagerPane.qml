@@ -145,12 +145,12 @@ ColumnLayout {
             onTextChanged: root.updateRows(true)
         }
         RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true;Text{Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;font.family:colors.fontFamily;Layout.fillWidth:true;color:colors.muted;text:i18n("Сортировка")}
-          SmoothComboBox{Layout.minimumWidth:0;model:["CPU","RAM","GPU",i18n("Чтение диска"),i18n("Запись на диск"),"PID",i18n("Имя")];currentIndex:Math.max(0,root.sortKeys.indexOf(root.sortMode));onActivated:{root.sortMode=root.sortKeys[currentIndex];root.ascending=root.sortMode==="name"||root.sortMode==="pid";if(root.extraKeys.includes(root.sortMode))root.chooseExtra(root.sortMode);root.updateRows(true)}}
+          SmoothComboBox{Layout.minimumWidth:0;model:["CPU","RAM","GPU",i18n("Чтение диска"),i18n("Запись на диск"),"PID",i18n("Имя")];syncIndex:Math.max(0,root.sortKeys.indexOf(root.sortMode));onActivated:{root.sortMode=root.sortKeys[currentIndex];root.ascending=root.sortMode==="name"||root.sortMode==="pid";if(root.extraKeys.includes(root.sortMode))root.chooseExtra(root.sortMode);root.updateRows(true)}}
           GlassButton{text:root.ascending?"↑":"↓";QQC2.ToolTip.visible:hovered;QQC2.ToolTip.text:root.ascending?i18n("По возрастанию"):i18n("По убыванию");onClicked:{root.ascending=!root.ascending;root.updateRows(true)}}
         }
         RowLayout{Layout.minimumWidth:0;Layout.fillWidth:true
-          SmoothComboBox{Layout.minimumWidth:0;Layout.fillWidth:true;model:[i18n("Все процессы"),i18n("Группы приложений"),i18n("Одиночные процессы"),i18n("С данными GPU")];currentIndex:Math.max(0,["all","grouped","single","gpu"].indexOf(root.filterMode));onActivated:{root.filterMode=["all","grouped","single","gpu"][currentIndex];if(root.filterMode==="gpu")root.chooseExtra("gpu_peak");root.updateRows(true)}}
-          SmoothComboBox{Layout.minimumWidth:0;Layout.fillWidth:true;model:["GPU",i18n("Чтение диска"),i18n("Запись на диск"),i18n("Без доп. столбца")];currentIndex:Math.max(0,root.extraKeys.indexOf(root.extraMode));onActivated:root.chooseExtra(root.extraKeys[currentIndex])}
+          SmoothComboBox{Layout.minimumWidth:0;Layout.fillWidth:true;model:[i18n("Все процессы"),i18n("Группы приложений"),i18n("Одиночные процессы"),i18n("С данными GPU")];syncIndex:Math.max(0,["all","grouped","single","gpu"].indexOf(root.filterMode));onActivated:{root.filterMode=["all","grouped","single","gpu"][currentIndex];if(root.filterMode==="gpu")root.chooseExtra("gpu_peak");root.updateRows(true)}}
+          SmoothComboBox{Layout.minimumWidth:0;Layout.fillWidth:true;model:["GPU",i18n("Чтение диска"),i18n("Запись на диск"),i18n("Без доп. столбца")];syncIndex:Math.max(0,root.extraKeys.indexOf(root.extraMode));onActivated:root.chooseExtra(root.extraKeys[currentIndex])}
         }
         SmoothScrollView {
             id: processScroll

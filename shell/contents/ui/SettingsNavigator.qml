@@ -8,6 +8,7 @@ ColumnLayout {
     Layout.fillWidth:true;Layout.minimumWidth:0
     ThemePalette{id:colors}
     property string query:""
+    property string sectionKey:"appearance"
     property string resetGroup:"appearance"
     property string pendingReset:""
     signal navigate(string key)
@@ -64,7 +65,7 @@ ColumnLayout {
     function title(key){return (resetSections.find(x=>x.key===key)||sections.find(x=>x.key===key))?.label??""}
     function entry(key,label,section,aliases){return {key:key,label:label,section:title(section),aliases:aliases}}
     readonly property var entries:[
-        entry("appearance",i18n("Тема и прозрачность"),"appearance","theme dark light auto appearance glass tint opacity contrast corners radius border shadows фон стекло цвет скругление углы тени рамка тонировка прозрачное стекло"),
+        entry("appearance",i18n("Тема и прозрачность"),"appearance","theme dark light auto appearance glass tint opacity contrast corners radius border shadows language locale язык фон стекло цвет скругление углы тени рамка тонировка прозрачное стекло"),
         entry("typeface",i18n("Шрифт Smooth"),"appearance","font typeface typography system Inter гарнитура шрифты"),
         entry("animation",i18n("Скорость анимаций"),"appearance","animation motion speed calm power saver motion скорость эффекты"),
         entry("islands",i18n("Островки и их порядок"),"islands","islands bars order drag arrange layout groups left center right top bottom переставить расположение группы слева справа по центру"),
@@ -104,7 +105,7 @@ ColumnLayout {
     function cancelReset(){pendingReset="";resetCancelled()}
     function confirmReset(){const group=pendingReset;if(!SettingsSearch.defaults(group))return;pendingReset="";resetConfirmed(group)}
     function clear(){query="";pendingReset=""}
-    Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Настройки Smooth");font.family:colors.fontFamily;color:colors.fg;font.bold:true;font.pixelSize:colors.px(16)}
+    Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Настройки Smooth");font.family:colors.fontFamily;color:colors.fg;font.bold:colors.headingBold;font.pixelSize:colors.px(16)}
     RowLayout{
         Layout.fillWidth:true;Layout.minimumWidth:0
         GlassField{id:find;objectName:"settingsFind";Layout.fillWidth:true;fullHint:i18n("Найти настройку…");text:pane.query;onTextEdited:{pane.query=text;pane.pendingReset=""}onAccepted:if(pane.results.length)pane.go(pane.results[0].key)}
@@ -117,12 +118,12 @@ ColumnLayout {
     Text{Layout.fillWidth:true;Layout.minimumWidth:0;visible:!!pane.query.trim()&&!pane.results.length;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.muted;text:i18n("Настройки не найдены")}
     RowLayout{
         visible:!pane.query.trim();Layout.fillWidth:true;Layout.minimumWidth:0
-        SmoothComboBox{id:sectionPicker;Layout.fillWidth:true;textRole:"label";valueRole:"key";model:pane.sections;onActivated:pane.go(currentValue)}
+        SmoothComboBox{id:sectionPicker;Layout.fillWidth:true;textRole:"label";valueRole:"key";model:pane.sections;syncKey:pane.sectionKey;onActivated:{pane.sectionKey=currentValue;pane.go(currentValue)}}
         GlassButton{text:i18n("Перейти");onClicked:pane.go(sectionPicker.currentValue)}
     }
     RowLayout{
         visible:!pane.query.trim();Layout.fillWidth:true;Layout.minimumWidth:0
-        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:pane.resetSections;currentIndex:Math.max(0,indexOfValue(pane.resetGroup));onActivated:{pane.resetGroup=currentValue;pane.pendingReset=""}}
+        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:pane.resetSections;syncKey:pane.resetGroup;onActivated:{pane.resetGroup=currentValue;pane.pendingReset=""}}
         GlassButton{text:i18n("Сбросить раздел");onClicked:pane.beginReset(pane.resetGroup)}
     }
     Rectangle{

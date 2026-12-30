@@ -4,8 +4,8 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.plasma5support as Plasma5Support
 
-// Explicit manual network check and separately confirmed package preparation.
-// Never applies a release or displays raw remote errors. Scheduled check is separately opt-in.
+// Explicit signed check, separate preparation or explicitly confirmed managed restart.
+// Scheduled check never downloads or installs; managed worker survives shell restart.
 ColumnLayout {
     id: pane
     ThemePalette { id: colors }
@@ -19,6 +19,45 @@ ColumnLayout {
     property bool autoCheck: false
     property bool confirming: false
     property string activeCommand: ""
+    property bool confirmInstall: false
+    property bool managedBusy: false
+    property string managedCommand: ""
+    property string managedState: ""
+    property string managedVersion: ""
+    readonly property string managedBase: {
+        const path=decodeURIComponent(Qt.resolvedUrl("../tools/managed-update.py").toString().replace(/^file:\/\//,""))
+        return "/usr/bin/python3 '" + path.replace(/'/g,"'\\''") + "'"
+    }
+    function managedStatus() {
+        if(managedBusy)return
+        managedBusy=true;managedCommand=managedBase+" status"
+        managedExec.connectSource(managedCommand)
+    }
+    function installNow() {
+        if(busy||managedBusy||!confirmInstall||!candidate)return
+        confirmInstall=false;managedBusy=true;managedState="";managedVersion=String(info.release_version)
+        managedCommand=managedBase+" enqueue --confirm-restart --expect-version "+info.release_version+" --expect-sha256 "+info.release_sha256
+        managedExec.connectSource(managedCommand)
+    }
+    Component.onCompleted: managedStatus()
+    Plasma5Support.DataSource {
+        id:managedExec;engine:"executable";connectedSources:[]
+        onNewData:function(source,data) {
+            managedExec.disconnectSource(source)
+            if(source!==pane.managedCommand)return
+            const queued=source.includes(" enqueue ")
+            pane.managedBusy=false;pane.managedCommand=""
+            try {
+                const v=JSON.parse(data.stdout)
+                if(queued) {
+                    pane.managedState=v.ok===true&&v.queued===true&&pane.validVersion(v.version)?"queued":"failed"
+                    if(pane.validVersion(v.version))pane.managedVersion=v.version
+                } else if(v.available===true&&pane.validVersion(v.version)&&["preparing","installing","checking","installed","rolled_back","failed","recovery_required"].includes(v.state)) {
+                    pane.managedState=v.state;pane.managedVersion=v.version
+                }
+            }catch(_){if(queued)pane.managedState="failed"}
+        }
+    }
     readonly property string commandBase: {
         const path=decodeURIComponent(Qt.resolvedUrl("../tools/local-update.py").toString().replace(/^file:\/\//,""))
         return "/usr/bin/python3 '" + path.replace(/'/g,"'\\''") + "'"
@@ -32,7 +71,7 @@ ColumnLayout {
         validVersion(info.release_version) && validSha(info.release_sha256) && validSize(info.package_size)
     function check() {
         if(busy) return
-        confirming=false; issue=""; busy=true
+        confirming=false; confirmInstall=false; issue=""; busy=true
         activeCommand=commandBase+" check-remote-config"
         remoteExec.connectSource(activeCommand)
     }
@@ -49,7 +88,7 @@ ColumnLayout {
         running:pane.autoCheck
         repeat:true
         triggeredOnStart:false
-        onTriggered:if(!pane.busy&&!pane.confirming&&pane.info.package_downloaded!==true)pane.check()
+        onTriggered:if(!pane.busy&&!pane.confirming&&!pane.confirmInstall&&!pane.managedBusy&&pane.info.package_downloaded!==true)pane.check()
     }
     Plasma5Support.DataSource {
         id: remoteExec
@@ -83,7 +122,7 @@ ColumnLayout {
             font.family:colors.fontFamily;color:colors.fg;font.bold:true
             text:i18n("Подписанные обновления Smooth")
         }
-        GlassButton { text:i18n("Проверить");enabled:!pane.busy;onClicked:pane.check() }
+        GlassButton { text:i18n("Проверить");enabled:!pane.busy&&!pane.managedBusy;onClicked:pane.check() }
     }
     Text {
         Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.muted
@@ -106,8 +145,28 @@ ColumnLayout {
         text:i18n("Подпись Ed25519 проверена. Пакет ещё не загружен.")
     }
     GlassButton {
-        visible:!pane.busy&&pane.candidate&&!pane.confirming;Layout.fillWidth:true
+        visible:!pane.busy&&pane.candidate&&!pane.confirming&&!pane.confirmInstall;Layout.fillWidth:true
         text:i18n("Подготовить обновление");onClicked:pane.confirming=true
+    }
+    GlassButton {
+        visible:!pane.busy&&!pane.managedBusy&&pane.candidate&&!pane.confirming&&!pane.confirmInstall
+        Layout.fillWidth:true;text:i18n("Обновить сейчас");onClicked:pane.confirmInstall=true
+    }
+    Text {
+        visible:pane.confirmInstall&&pane.candidate;Layout.fillWidth:true;Layout.minimumWidth:0
+        wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg
+        text:i18n("Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.",String(pane.info.release_version??""))
+    }
+    RowLayout {
+        visible:pane.confirmInstall&&pane.candidate;Layout.fillWidth:true;Layout.minimumWidth:0
+        GlassButton {Layout.fillWidth:true;text:i18n("Обновить и перезапустить");onClicked:pane.installNow()}
+        GlassButton {text:i18n("Отмена");onClicked:pane.confirmInstall=false}
+    }
+    RowLayout {
+        visible:pane.managedState.length>0;Layout.fillWidth:true;Layout.minimumWidth:0
+        Text {Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.muted
+            text:pane.managedState==="installed"?i18n("Установлена версия %1",pane.managedVersion):pane.managedState==="rolled_back"?i18n("Обновление не прошло. Предыдущая версия восстановлена."):pane.managedState==="recovery_required"?i18n("Требуется ручное восстановление пакета."):pane.managedState==="failed"?i18n("Не удалось запустить безопасное обновление."):i18n("Подписанное обновление выполняется…")}
+        GlassButton {text:i18n("Проверить");enabled:!pane.managedBusy;onClicked:pane.managedStatus()}
     }
     Text {
         visible:pane.confirming&&pane.candidate;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg

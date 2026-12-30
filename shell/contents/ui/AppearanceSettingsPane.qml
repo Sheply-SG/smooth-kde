@@ -3,6 +3,7 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Dialogs as QD
 import org.kde.plasma.plasmoid
+import "SmoothLanguage.js" as SmoothLanguage
 
 ColumnLayout {
     id:pane
@@ -22,11 +23,17 @@ ColumnLayout {
         title:i18n("Выбрать шрифт Smooth")
         onAccepted:pane.useFamily(selectedFont.family)
     }
-    Text{Layout.fillWidth:true;font.family:colors.fontFamily;color:colors.fg;font.bold:true;text:i18n("Оформление")}
+    Text{Layout.fillWidth:true;font.family:colors.fontFamily;color:colors.fg;font.bold:colors.headingBold;text:i18n("Оформление")}
+    RowLayout{
+        visible:SmoothLanguage.available;Layout.fillWidth:true;Layout.minimumWidth:0
+        Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg;text:i18n("Язык Smooth")}
+        LanguageChoice{objectName:"smoothLanguageChoice";Layout.fillWidth:true;selectedKey:Plasmoid.configuration.smoothLanguage;onChosen:v=>Plasmoid.configuration.smoothLanguage=SmoothLanguage.mode(v)}
+    }
+    Text{visible:SmoothLanguage.available;Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);text:i18n("Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.")}
     RowLayout{
         Layout.fillWidth:true;Layout.minimumWidth:0
         Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg;text:i18n("Тема")}
-        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"auto",label:i18n("Как в системе")},{key:"light",label:i18n("Светлая")},{key:"dark",label:i18n("Тёмная")}];currentIndex:Math.max(0,indexOfValue(Plasmoid.configuration.themeMode));onActivated:Plasmoid.configuration.themeMode=currentValue}
+        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"auto",label:i18n("Как в системе")},{key:"light",label:i18n("Светлая")},{key:"dark",label:i18n("Тёмная")}];syncKey:Plasmoid.configuration.themeMode;onActivated:Plasmoid.configuration.themeMode=currentValue}
     }
     SmoothCheckBox{Layout.fillWidth:true;text:i18n("Акцент из системной темы / обоев KDE");checked:Plasmoid.configuration.autoAccent;onToggled:Plasmoid.configuration.autoAccent=checked}
     RowLayout{
@@ -49,7 +56,7 @@ ColumnLayout {
     RowLayout{
         Layout.fillWidth:true;Layout.minimumWidth:0
         Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;font.family:colors.fontFamily;color:colors.fg;text:i18n("Рамка стекла")}
-        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"normal",label:i18n("Обычная")},{key:"clear",label:i18n("Выразительная")},{key:"off",label:i18n("Без рамки")}];currentIndex:Math.max(0,indexOfValue(Plasmoid.configuration.glassBorderMode));onActivated:Plasmoid.configuration.glassBorderMode=currentValue}
+        SmoothComboBox{Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"normal",label:i18n("Обычная")},{key:"clear",label:i18n("Выразительная")},{key:"off",label:i18n("Без рамки")}];syncKey:Plasmoid.configuration.glassBorderMode;onActivated:Plasmoid.configuration.glassBorderMode=currentValue}
     }
     RowLayout{
         Layout.fillWidth:true;Layout.minimumWidth:0

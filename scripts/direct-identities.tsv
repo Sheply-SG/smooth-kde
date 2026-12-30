@@ -1,0 +1,585 @@
+lang	source	translation	reason
+da	Найти LRC	Find LRC	Danish cognate Find LRC; approved in baseline
+de	%1 КБ/с	%1 KB/s	International data transfer unit
+de	%1 МБ/с	%1 MB/s	International data transfer unit
+de	Bluetooth	Bluetooth	Bluetooth trademark
+de	KDE	KDE	KDE project name
+de	KWallet	KWallet	KWallet product name
+de	Smooth	Smooth	Smooth product name
+de	Smooth %1	Smooth %1	Smooth product name and version
+de	Spectacle	Spectacle	Spectacle product name
+de	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+de	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+de	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+de	Обычная	Normal	German Normal
+de	Раздел	Partition	German Partition
+de	Старт	Start	German Start
+es	%1 КБ/с	%1 KB/s	International data transfer unit
+es	%1 МБ/с	%1 MB/s	International data transfer unit
+es	%1 д. 	%1 d. 	Compact days unit d with preserved trailing separator
+es	%1ч %2м	%1h %2m	Compact h/m duration units
+es	<1м	<1m	Compact minute inequality
+es	Bluetooth	Bluetooth	Bluetooth trademark
+es	KDE	KDE	KDE project name
+es	KWallet	KWallet	KWallet product name
+es	Smooth	Smooth	Smooth product name
+es	Smooth %1	Smooth %1	Smooth product name and version
+es	Spectacle	Spectacle	Spectacle product name
+es	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+es	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+es	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+es	Обычная	Normal	Spanish normal
+fr	25 минут	25 minutes	French minutes
+fr	Bluetooth	Bluetooth	Bluetooth trademark
+fr	KDE	KDE	KDE project name
+fr	KWallet	KWallet	KWallet product name
+fr	Smooth	Smooth	Smooth product name
+fr	Smooth %1	Smooth %1	Smooth product name and version
+fr	Spectacle	Spectacle	Spectacle product name
+fr	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+fr	Батареи	Batteries	French batteries
+fr	Исключения	Exclusions	French exclusions
+fr	Компактный	Compact	French compact
+fr	Обычная	Normal	French normal
+fr	Раздел	Partition	French partition
+fr	Тишина	Silence	French silence
+fr	Уведомления · %1	Notifications · %1	French notifications
+it	%1 КБ/с	%1 KB/s	International data transfer unit
+it	%1 МБ/с	%1 MB/s	International data transfer unit
+it	%1ч %2м	%1h %2m	Compact h/m duration units
+it	Bluetooth	Bluetooth	Bluetooth trademark
+it	KDE	KDE	KDE project name
+it	KWallet	KWallet	KWallet product name
+it	Smooth	Smooth	Smooth product name
+it	Smooth %1	Smooth %1	Smooth product name and version
+it	Spectacle	Spectacle	Spectacle product name
+it	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+it	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+it	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+nl	%1 МБ/с	%1 MB/s	International data transfer unit
+nl	%1 д. 	%1 d. 	Compact days unit d with preserved trailing separator
+nl	+5 мин.	+5 min.	Compact minute unit min.
+nl	15 мин.	15 min.	Compact minute unit min.
+nl	25 мин.	25 min.	Compact minute unit min.
+nl	5 мин.	5 min.	Compact minute unit min.
+nl	60 мин.	60 min.	Compact minute unit min.
+nl	< 1 мин.	< 1 min.	Compact minute inequality
+nl	<1м	<1m	Compact minute inequality
+nl	AQI (EU)	AQI (EU)	AQI EU indicator abbreviation
+nl	Bluetooth	Bluetooth	Bluetooth trademark
+nl	KDE	KDE	KDE project name
+nl	KWallet	KWallet	KWallet product name
+nl	Smooth	Smooth	Smooth product name
+nl	Smooth %1	Smooth %1	Smooth product name and version
+nl	Spectacle	Spectacle	Spectacle product name
+nl	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+nl	ИИ	AI	International AI abbreviation in technical usage
+nl	ИИ · %1	AI · %1	International AI abbreviation in technical usage
+nl	Капсула:	Capsule:	Dutch capsule
+nl	Компактный	Compact	Dutch compact
+nl	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+nl	Ссылки	Links	Dutch links
+nl	Старт	Start	Dutch start
+pl	%1 МБ/с	%1 MB/s	International data transfer unit
+pl	Bluetooth	Bluetooth	Bluetooth trademark
+pl	KDE	KDE	KDE project name
+pl	KWallet	KWallet	KWallet product name
+pl	Smooth	Smooth	Smooth product name
+pl	Smooth %1	Smooth %1	Smooth product name and version
+pl	Spectacle	Spectacle	Spectacle product name
+pl	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+pl	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+pl	ИИ	AI	International AI abbreviation in technical usage
+pl	ИИ · %1	AI · %1	International AI abbreviation in technical usage
+pl	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+pl	Старт	Start	Polish start
+pt	%1 КБ/с	%1 KB/s	International data transfer unit
+pt	%1 МБ/с	%1 MB/s	International data transfer unit
+pt	%1 д. 	%1 d. 	Compact days unit d with preserved trailing separator
+pt	%1ч %2м	%1h %2m	Compact h/m duration units
+pt	<1м	<1m	Compact minute inequality
+pt	Bluetooth	Bluetooth	Bluetooth trademark
+pt	KDE	KDE	KDE project name
+pt	KWallet	KWallet	KWallet product name
+pt	Smooth	Smooth	Smooth product name
+pt	Smooth %1	Smooth %1	Smooth product name and version
+pt	Spectacle	Spectacle	Spectacle product name
+pt	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+pt	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+pt	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+pt	Обычная	Normal	Portuguese normal
+ro	%1 КБ/с	%1 KB/s	International data transfer unit
+ro	%1 МБ/с	%1 MB/s	International data transfer unit
+ro	%1ч %2м	%1h %2m	Compact h/m duration units
+ro	<1м	<1m	Compact minute inequality
+ro	Bluetooth	Bluetooth	Bluetooth trademark
+ro	KDE	KDE	KDE project name
+ro	KWallet	KWallet	KWallet product name
+ro	Smooth	Smooth	Smooth product name
+ro	Smooth %1	Smooth %1	Smooth product name and version
+ro	Spectacle	Spectacle	Spectacle product name
+ro	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+ro	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+ro	ГиБ	GiB	International GiB unit
+ro	Компактный	Compact	Romanian compact
+ro	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	International RAM/GB abbreviations
+ro	Обычная	Normal	Romanian normal
+ro	Старт	Start	Romanian start
+zh-cn	%1 КБ/с	%1 KB/s	International data transfer unit
+zh-cn	%1 МБ/с	%1 MB/s	International data transfer unit
+zh-cn	KDE	KDE	KDE project name
+zh-cn	KWallet	KWallet	KWallet product name
+zh-cn	Smooth	Smooth	Smooth product name
+zh-cn	Smooth %1	Smooth %1	Smooth product name and version
+zh-cn	Spectacle	Spectacle	Spectacle product name
+zh-cn	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+zh-cn	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+zh-cn	ИИ	AI	International AI abbreviation in technical usage
+zh-cn	ИИ · %1	AI · %1	International AI abbreviation in technical usage
+zh-tw	%1 КБ/с	%1 KB/s	International data transfer unit
+zh-tw	%1 МБ/с	%1 MB/s	International data transfer unit
+zh-tw	KDE	KDE	KDE project name
+zh-tw	KWallet	KWallet	KWallet product name
+zh-tw	Smooth	Smooth	Smooth product name
+zh-tw	Smooth %1	Smooth %1	Smooth product name and version
+zh-tw	Spectacle	Spectacle	Spectacle product name
+zh-tw	VPN / WireGuard	VPN / WireGuard	VPN abbreviation and WireGuard product name
+zh-tw	А–Я / A–Z	A–Z / А–Я	Alphabet ranges remain shared glyphs
+zh-tw	ИИ	AI	International AI abbreviation in technical usage
+zh-tw	ИИ · %1	AI · %1	International AI abbreviation in technical usage
+sv	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+sv	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+sv	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+sv	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+sv	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+sv	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+sv	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+sv	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+sv	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+sv	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+sv	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+sv	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+sv	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+sv	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+sv	Обычная	Normal	Swedish normal
+sv	Период: %1 — %2	Period: %1 — %2	Swedish period
+sv	Раздел	Partition	Swedish technical partition
+sv	Старт	Start	Swedish start
+ja	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+ja	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+ja	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+ja	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+ja	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+ja	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+ja	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+ja	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+ja	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+ja	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+ja	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+ja	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+ja	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+ja	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+cs	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+cs	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+cs	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+cs	%1ч %2м	%1h %2m	Reviewed invariant technical unit, name or abbreviation
+cs	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+cs	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+cs	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+cs	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+cs	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+cs	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+cs	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+cs	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+cs	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+cs	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+cs	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+cs	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+cs	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+cs	Старт	Start	Czech start
+uk	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+uk	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+uk	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+uk	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+uk	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+uk	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+uk	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+uk	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+uk	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+fi	AQI (EU)	AQI (EU)	Reviewed invariant technical name or abbreviation
+fi	Bluetooth	Bluetooth	Reviewed invariant technical name or abbreviation
+fi	KDE	KDE	Reviewed invariant technical name or abbreviation
+fi	KWallet	KWallet	Reviewed invariant technical name or abbreviation
+fi	Smooth	Smooth	Reviewed invariant technical name or abbreviation
+fi	Smooth %1	Smooth %1	Reviewed invariant technical name or abbreviation
+fi	Spectacle	Spectacle	Reviewed invariant technical name or abbreviation
+fi	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical name or abbreviation
+tr	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+tr	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+tr	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+tr	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+tr	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+tr	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+tr	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+tr	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+tr	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+tr	Обычная	Normal	Turkish normal
+sk	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+sk	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+sk	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+sk	%1ч %2м	%1h %2m	Reviewed invariant technical unit, name or abbreviation
+sk	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+sk	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+sk	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+sk	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+sk	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+sk	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+sk	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+sk	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+sk	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+sk	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+sk	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+sk	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+ko	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+ko	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+ko	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+ko	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+ko	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+ko	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+ko	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+ko	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+ko	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+ko	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+ko	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+ko	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+ko	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+bg	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+bg	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+bg	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+bg	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+bg	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+bg	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+bg	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+bg	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+bg	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+nb	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+nb	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+nb	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+nb	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+nb	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+nb	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+nb	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+nb	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+nb	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+nb	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+nb	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+nb	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+nb	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+nb	Старт	Start	Norwegian bokmål Start
+sl	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+sl	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+sl	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+sl	%1ч %2м	%1h %2m	Reviewed invariant technical unit, name or abbreviation
+sl	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+sl	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+sl	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+sl	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+sl	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+sl	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+sl	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+sl	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+sl	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+sl	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+sl	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+sl	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+sl	Старт	Start	Slovenian UI loan word Start
+ar	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+ar	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+ar	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+ar	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+ar	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+ar	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+da	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+da	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+da	+5 мин.	+5 min.	Reviewed invariant technical unit, name or abbreviation
+da	15 мин.	15 min.	Reviewed invariant technical unit, name or abbreviation
+da	25 мин.	25 min.	Reviewed invariant technical unit, name or abbreviation
+da	5 мин.	5 min.	Reviewed invariant technical unit, name or abbreviation
+da	60 мин.	60 min.	Reviewed invariant technical unit, name or abbreviation
+da	< 1 мин.	< 1 min.	Reviewed invariant technical unit, name or abbreviation
+da	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+da	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+da	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+da	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+da	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+da	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+da	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+da	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+da	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+da	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+da	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+da	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+da	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+da	Обычная	Normal	Danish normal
+da	Раздел	Partition	Danish technical partition
+da	Ссылки	Links	Danish links
+da	Старт	Start	Danish start
+vi	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+vi	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+vi	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+vi	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+vi	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+vi	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+vi	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+vi	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+vi	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+vi	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+vi	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+vi	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+vi	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+vi	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+vi	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+el	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+el	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+el	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+el	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+el	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+el	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+el	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+el	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+el	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+el	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+el	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+el	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+el	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+hr	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+hr	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+hr	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+hr	%1ч %2м	%1h %2m	Reviewed invariant technical unit, name or abbreviation
+hr	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+hr	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+hr	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+hr	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+hr	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+hr	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+hr	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+hr	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+hr	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+hr	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+hr	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+hr	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+hr	Старт	Start	Croatian UI loan word Start
+hr	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+id	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+id	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+id	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+id	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+id	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+id	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+id	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+id	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+id	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+id	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+id	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+id	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+id	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+id	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+id	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+id	Обычная	Normal	Indonesian normal
+fa	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+fa	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+fa	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+fa	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+fa	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+fa	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+et	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+et	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+et	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+et	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+et	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+et	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+et	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+et	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+et	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+et	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+et	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+et	Старт	Start	Estonian UI loan word Start
+ca	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+ca	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+ca	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+ca	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+ca	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+ca	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+ca	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+ca	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+ca	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+ca	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+ca	Исключения	Exclusions	Catalan exclusions
+ca	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+ca	Обычная	Normal	Catalan normal
+hu	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+hu	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+hu	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+hu	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+hu	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+hu	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+hu	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+hu	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+hu	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+hu	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+hu	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+hu	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+sr	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+sr	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+sr	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+sr	%1ч %2м	%1h %2m	Reviewed invariant technical unit, name or abbreviation
+sr	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+sr	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+sr	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+sr	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+sr	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+sr	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+sr	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+sr	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+sr	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+sr	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+sr	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+sr	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+sr	Период: %1 — %2	Period: %1 — %2	Serbian period
+sr	Старт	Start	Serbian UI loan word Start
+sr	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+th	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+th	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+th	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+th	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+th	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+th	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+th	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+th	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+th	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+th	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+th	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+th	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+th	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+th	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+th	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+th	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+hi	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+hi	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+hi	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+hi	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+hi	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+hi	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+hi	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+hi	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+hi	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+hi	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+hi	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+hi	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+hi	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+hi	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+hi	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+hi	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+lv	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+lv	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+lv	+5 мин.	+5 min.	Reviewed invariant technical unit, name or abbreviation
+lv	15 мин.	15 min.	Reviewed invariant technical unit, name or abbreviation
+lv	25 мин.	25 min.	Reviewed invariant technical unit, name or abbreviation
+lv	5 мин.	5 min.	Reviewed invariant technical unit, name or abbreviation
+lv	60 мин.	60 min.	Reviewed invariant technical unit, name or abbreviation
+lv	< 1 мин.	< 1 min.	Reviewed invariant technical unit, name or abbreviation
+lv	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+lv	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+lv	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+lv	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+lv	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+lv	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+lv	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+lv	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+lv	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+lt	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+lt	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+lt	%1 д. 	%1 d. 	Reviewed invariant technical unit, name or abbreviation
+lt	+5 мин.	+5 min.	Reviewed invariant technical unit, name or abbreviation
+lt	15 мин.	15 min.	Reviewed invariant technical unit, name or abbreviation
+lt	25 мин.	25 min.	Reviewed invariant technical unit, name or abbreviation
+lt	5 мин.	5 min.	Reviewed invariant technical unit, name or abbreviation
+lt	60 мин.	60 min.	Reviewed invariant technical unit, name or abbreviation
+lt	< 1 мин.	< 1 min.	Reviewed invariant technical unit, name or abbreviation
+lt	<1м	<1m	Reviewed invariant technical unit, name or abbreviation
+lt	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+lt	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+lt	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+lt	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+lt	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+lt	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+lt	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+lt	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+lt	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+lt	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+bn	%1 КБ/с	%1 KB/s	Reviewed invariant technical unit, name or abbreviation
+bn	%1 МБ/с	%1 MB/s	Reviewed invariant technical unit, name or abbreviation
+bn	AQI (EU)	AQI (EU)	Reviewed invariant technical unit, name or abbreviation
+bn	AQI (US)	AQI (US)	Reviewed invariant technical unit, name or abbreviation
+bn	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+bn	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+bn	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+bn	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+bn	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+bn	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+bn	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+bn	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+bn	ГиБ	GiB	Reviewed invariant technical unit, name or abbreviation
+bn	ИИ	AI	Reviewed invariant technical unit, name or abbreviation
+bn	ИИ · %1	AI · %1	Reviewed invariant technical unit, name or abbreviation
+bn	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB	Reviewed invariant technical unit, name or abbreviation
+kk	Bluetooth	Bluetooth	Reviewed invariant technical unit, name or abbreviation
+kk	KDE	KDE	Reviewed invariant technical unit, name or abbreviation
+kk	KWallet	KWallet	Reviewed invariant technical unit, name or abbreviation
+kk	Smooth	Smooth	Reviewed invariant technical unit, name or abbreviation
+kk	Smooth %1	Smooth %1	Reviewed invariant technical unit, name or abbreviation
+kk	Spectacle	Spectacle	Reviewed invariant technical unit, name or abbreviation
+kk	VPN / WireGuard	VPN / WireGuard	Reviewed invariant technical unit, name or abbreviation
+kk	А–Я / A–Z	A–Z / А–Я	Reviewed invariant technical unit, name or abbreviation
+ar	ГиБ	GiB	International IEC unit abbreviation
+ca	ГиБ	GiB	International standardized binary prefix and unit symbol
+ca	Категории	Categories	Standard Catalan plural noun, written without an accent
+ca	Обычный	Normal	Native customary label for the ordinary/default style
+cs	ГиБ	GiB	International IEC binary unit symbol GiB; this locale uses the same standard abbreviation.
+da	Обычный	Normal	Native customary label for the ordinary/default style
+da	Пауза	Pause	Native customary playback and timer pause command
+da	Система	System	Native customary noun for system
+da	Стоп	Stop	Native customary stop action
+de	ГиБ	GiB	International standardized binary prefix and unit symbol
+de	Имя	Name	Standard German noun for the displayed name
+de	Обычный	Normal	Native customary label for the ordinary/default style
+de	Пауза	Pause	Native customary playback and timer pause command
+de	Система	System	Native customary noun for system
+es	ГиБ	GiB	International standardized binary prefix and unit symbol
+es	Обычный	Normal	Native customary label for the ordinary/default style
+fi	ГиБ	GiB	International IEC unit abbreviation
+fr	Обычный	Normal	Native customary label for the ordinary/default style
+fr	Пауза	Pause	Native customary playback and timer pause command
+hu	ГиБ	GiB	International IEC unit abbreviation
+id	Обычный	Normal	Conventional loanword used in this locale; reviewed direct identity.
+it	ГиБ	GiB	International standardized binary prefix and unit symbol
+ko	ГиБ	GiB	International standard unit GiB, unchanged for this locale.
+lt	ГиБ	GiB	International IEC unit abbreviation
+nb	Обычный	Normal	Standard UI adjective in this language
+nb	Пауза	Pause	Standard UI action in Norwegian Bokmål
+nb	Система	System	Standard Norwegian noun for the operating system
+nl	ГиБ	GiB	International standardized binary prefix and unit symbol
+pl	ГиБ	GiB	International IEC binary unit symbol GiB; this locale uses the same standard abbreviation.
+pl	Система	System	Established local technical term or internationally used label; spelling is identical to English.
+pt	ГиБ	GiB	International standardized binary prefix and unit symbol
+pt	Обычный	Normal	Native customary label for the ordinary/default style
+ro	Обычный	Normal	Native customary label for the ordinary/default style
+sk	ГиБ	GiB	International IEC binary unit symbol GiB; this locale uses the same standard abbreviation.
+sl	ГиБ	GiB	International IEC binary unit symbol GiB; this locale uses the same standard abbreviation.
+sv	ГиБ	GiB	International standardized binary prefix and unit symbol
+sv	Обычный	Normal	Native customary label for the ordinary/default style
+sv	Система	System	Native customary noun for system
+tr	ГиБ	GiB	International IEC unit abbreviation
+tr	Обычный	Normal	Standard UI adjective in this language
+zh-cn	ГиБ	GiB	International standard unit GiB, unchanged for this locale.
+zh-tw	ГиБ	GiB	International standard unit GiB, unchanged for this locale.

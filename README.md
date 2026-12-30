@@ -1,56 +1,46 @@
-# smooth-kde
+# Smooth KDE
+**A native glass-style panel and dock for KDE Plasma 6.**
 
-**Smooth Shell for KDE Plasma 6 · 0.29.1**
+Smooth KDE brings configurable islands, an animated application dock, an integrated Start menu, and practical desktop tools into one optional Plasma panel. Built with Qt/QML, native KDE APIs, and a lightweight Rust backend. No replacement window manager, Wine, or Windows binaries.
 
-A user-local KDE/Wayland adaptation of [Smooth 0.7.1](https://github.com/fursonek/smooth/releases/tag/v0.7.1): translucent islands, a compact application dock and integrated desktop tools. Built with Qt/QML, native KDE APIs and a small dependency-free Rust backend. It is an independent GPLv3 project, not an official KDE or Smooth release.
+[Download the latest release](https://github.com/Sheply-SG/smooth-kde/releases/latest) · [Русская версия](README.ru.md) · [Installation](INSTALL.md) · [Build from source](BUILD-SOURCE.md) · [Credits and licenses](THIRD-PARTY-NOTICES.md)
 
-[Русская версия](README.ru.md) · [Installation](INSTALL.md) · [Build from source](BUILD-SOURCE.md) · [License and credits](THIRD-PARTY-NOTICES.md)
 
-## Screenshots
 
-Screenshots show isolated demonstrations with synthetic content, not a user's desktop or clipboard. The panel and Start views below are from the preceding 0.28 visual QA; the clipboard and settings views are from 0.29.
+[Release notes and verification](RELEASE-NOTES.md)
 
-| Dark panel (0.28) | Light panel (0.28) |
-| --- | --- |
-| ![Dark panel with grouped islands](docs/screenshots/dark-bar.png) | ![Light panel with grouped islands](docs/screenshots/light-bar.png) |
+## Interface
 
-| Start menu (0.28) | Image clipboard preview (0.29) |
-| --- | --- |
-| ![Start menu](docs/screenshots/dark-start-button.png) | ![Synthetic image preview](docs/screenshots/image-dark.png) |
+The screenshots were captured in an isolated native Plasma Viewer running development build 0.32.2 with synthetic app names, metrics and media. They demonstrate the UI retained by this public release, not a user's desktop or captures of 0.32.3.
 
-| File clipboard preview (0.29) | Panel wheel settings (0.29) |
-| --- | --- |
-| ![Synthetic file list](docs/screenshots/files-light.png) | ![Optional wheel actions](docs/screenshots/settings-dark.png) |
+![Dark panel with synthetic apps and system metrics](docs/screenshots/panel-dark.png)
+![Light panel](docs/screenshots/panel-light.png)
 
-## What it does
+| Start menu | Home tools |
+|---|---|
+| ![Dark Start menu](docs/screenshots/start-dark.png) | ![Light Home controls](docs/screenshots/home-light.png) |
 
-- Configurable glass-style islands, themes, accents, animated dock, application search, folders, window grouping, native thumbnails and virtual desktop controls.
-- Start, Home, System, AI and Clipboard flyouts: calendar, reminders, timer, media controls, CPU/RAM/GPU/network/disk/battery readings and local utilities.
-- Optional native KDE notifications and a separate KWin Alt+Tab theme; existing panels and shortcuts remain under KDE's control.
-- Optional weather, public GitHub activity, local AI quota summaries and calendar subscriptions; disabled by default.
-- In 0.29: typed image/file clipboard previews via supported Klipper APIs, optional wheel actions over empty panel space, and configurable placement and hover selection for the KWin switcher. Native support varies by KDE version.
+## Highlights
 
-No Windows binary, Wine or replacement window manager is involved. Optional integrations fail safely when their native KDE modules are unavailable; support for every hardware feature or exact Windows behavior is not claimed.
+- Glass-style panel islands, adaptive themes, dock and Start menu with app search, folders, and recent items.
+- Native Wayland window previews, including minimized windows when KWin supplies a frame; keyboard and touch interactions, workspace switching, optional Alt+Tab theme.
+- System meters, media controls, clock/calendar, focus timers, notifications, and clipboard utilities with native KDE integrations.
+- 40 app-interface languages and localized switcher strings. English and Russian are fully supported; additional translations have been checked for key/parameter coverage but are open to community language review. Bengali/Korean fallback fonts are bundled only for the application.
+- Optional local AI task and quota display, encrypted clipboard pins via a dedicated KWallet, and user-chosen calendar or other external sources. No account or API token required to use the core panel.
 
-## Install from source
+Native features depend on the Plasma/KWin, Qt/KF6 and hardware capabilities. Tested environment and known limits: see release notes. Smooth KDE is an independent GPLv3 project inspired by Smooth by fursonek and contributors; not an official KDE or Smooth product.
 
-Requirements: KDE Plasma 6, Qt 6, Rust/Cargo and Python 3.11+. Optional native modules require matching Qt/KF6 development libraries and CMake.
+## Quick install from source
 
-```sh
-./scripts/build.sh
-./scripts/build-native.sh    # optional
-./scripts/install-user.sh
-./switcher/install-local.sh # optional
-```
+Requirements: KDE Plasma 6 / Qt 6, compatible Rust/Cargo, Python 3.11+. Optional native modules need matching Qt/KF6 C++ development libraries.
 
-Open Plasma desktop edit mode and add the Smooth Shell panel or widget. **Keep the existing panel until you have tested the new one.** Select Smooth Glass manually in System Settings if you installed the optional switcher. Detailed prerequisites, limitations, upgrade and rollback instructions: [INSTALL.md](INSTALL.md), [BUILD-SOURCE.md](BUILD-SOURCE.md).
+    ./scripts/build.sh
+    ./scripts/install-user.sh
 
-## Privacy and optional features
+Open Plasma desktop edit mode → Add Panel → Smooth Shell. Keep your existing panel until the new one is tested. For optional local native modules, build them with ./scripts/build-native.sh before installation. For optional Alt+Tab, run ./switcher/install-local.sh and select Smooth Glass manually. Detailed prerequisites, upgrade, backup and rollback: [INSTALL.md](INSTALL.md), [BUILD-SOURCE.md](BUILD-SOURCE.md).
 
-The core uses local system APIs. Optional external sources require explicit settings; no API token is required by default. Clipboard previews and file/image actions operate on user-selected content and use native availability checks. The installer does not change global fonts, themes, KWin settings, existing panels or firewall settings. The native KDE notification applet may be added separately to provide notification banners.
+## Privacy
+The panel uses local native APIs. Optional data sources require explicit settings. Preview streams are requested only for the selected window and released when the preview closes. Clipboard history remains in KDE Klipper; pins and private data require explicit user actions. No global theme, font, KWin or existing panel setting is changed automatically by the installer.
 
-## Source release
-
-This source-only 0.29.1 edition derives from the 0.29.0 development build. It deliberately omits third-party logo contours and frozen imported KDE translation excerpts. Neutral provider initials and verified original Smooth dictionaries retain functionality; RU/EN are complete, other languages have explicit English fallback. The distinct immutable translation domain `smooth_kde_ui_v0_29_1` avoids replacing an existing catalog. No compiled native libraries, executable release binaries or personal data are included.
-
-See [PUBLIC-SCAN-REPORT.md](PUBLIC-SCAN-REPORT.md) for this candidate's verification, [PARITY.md](PARITY.md) for development history and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for licensing and upstream credit.
+## License
+GPL-3.0-only; original GPL, MIT/Apache component and KDE attribution plus OFL font notices are preserved in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Contributions, reproducible bugs and translation corrections are welcome.

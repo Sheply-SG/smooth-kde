@@ -1,0 +1,775 @@
+lang	source	translation
+ro	%1 · вклады: %2	%1 · contribuții: %2
+ro	%1 · события: %2	%1 · evenimente: %2
+ro	%1 КБ/с	%1 KB/s
+ro	%1 МБ/с	%1 MB/s
+ro	%1 активных, %2 профилей	%1 active, %2 profiluri
+ro	%1 д. 	%1 z. 
+ro	%1 ч %2 мин.	%1 h %2 min
+ro	%1 ч. %2 мин.	%1 h %2 min
+ro	%1ч %2м	%1h %2m
+ro	+5 мин.	+5 min
+ro	12 часов	12 ore
+ro	15 мин.	15 min
+ro	24 часа	24 de ore
+ro	25 мин.	25 min
+ro	25 минут	25 de minute
+ro	30 дней	30 de zile
+ro	5 мин.	5 min
+ro	60 мин.	60 min
+ro	7 дней	7 zile
+ro	< 1 мин.	< 1 min
+ro	<1м	<1m
+ro	API раскладки KDE недоступен	API-ul dispunerii tastaturii KDE nu este disponibil
+ro	AQI (EU)	ICA (UE)
+ro	AQI (US)	ICA (SUA)
+ro	Bluetooth	Bluetooth
+ro	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, baterii, rețea și discuri
+ro	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter copiază elementul selectat și închide fereastra. Apăsați Ctrl+V în fereastra de destinație.
+ro	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU: activitatea maximă observată a clientului DRM, nu totalul aplicației. Clienții partajați, driverele neacceptate și contoarele indisponibile sunt indicate prin „—”. Disc: numai contoarele de citire și scriere; datele de rețea pe proces nu sunt disponibile.
+ro	GPU: %1   Батарея: %2	GPU: %1   Baterie: %2
+ro	GitHub · %1 публичных событий	GitHub · %1 evenimente publice
+ro	GitHub · вклады: %1	GitHub · contribuții: %1
+ro	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS și o cheie publică de încredere din update.json. Nu există descărcări sau instalări automate.
+ro	KDE	KDE
+ro	KDE отклонил изменение или дисплей отключён.	KDE a respins modificarea sau ecranul a fost deconectat.
+ro	KWallet	KWallet
+ro	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet este indisponibil sau blocat; elementele fixate sunt ascunse. Deblochează manual SmoothClipboard. Nu se salvează nimic fără criptare.
+ro	KWin: запрос живого размытия активен	KWin: cerere activă de estompare în timp real
+ro	MPRIS недоступен	MPRIS indisponibil
+ro	NetworkManager недоступен	NetworkManager indisponibil
+ro	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager este indisponibil. Folosește configurările de rețea KDE.
+ro	OCR изображения	OCR imagine
+ro	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR indisponibil: sunt necesare Tesseract și pachetele de limbi.
+ro	OCR: выбрать сохранённый файл	OCR: alege un fișier salvat
+ro	QR для текста или ссылки	Cod QR pentru text sau legătură
+ro	QR недоступен: запись изменилась или защищена.	QR indisponibil: elementul s-a modificat sau este protejat.
+ro	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 verificat; instalează separat prin scriptul local, cu panoul stabil dezactivat. Panoul de test activ nu se modifică.
+ro	Smooth	Smooth
+ro	Smooth %1	Smooth %1
+ro	Spectacle	Spectacle
+ro	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks este indisponibil. Folosește Dispozitive în Dolphin sau gestionarul de dispozitive nativ KDE.
+ro	VPN / WireGuard	VPN / WireGuard
+ro	VPN, точка доступа, ночной цвет	VPN, punct de acces și lumină nocturnă
+ro	Wi-Fi/WWAN включены	Wi-Fi/WWAN activate
+ro	Wi-Fi/WWAN выключены	Wi-Fi/WWAN dezactivate
+ro	Windows	Ferestre
+ro	Автоматически показывать устройства	Afișează automat dispozitivele
+ro	Автоматически проверять подписанные обновления	Verifică automat actualizările semnate
+ro	Аккаунт не указан	Cont nespecificat
+ro	Активен	Activ
+ro	Акцент из системной темы / обоев KDE	Culoare de accent din tema KDE sau imaginea de fundal
+ro	Аудиосервис недоступен	Serviciu audio indisponibil
+ro	А–Я / A–Z	A–Z / А–Я
+ro	Баланс по экспорту: %1	Sold exportat: %1
+ro	Батареи	Baterii
+ro	Батареи не обнаружены	Nu s-au detectat baterii
+ro	Батарея одновременно с погодой	Baterie lângă meteo
+ro	Батарея рядом с часами	Baterie lângă ceas
+ro	Без данных погоды показывается дата	Data este afișată fără informații meteo
+ro	Без доп. столбца	Fără coloană suplimentară
+ro	Без рамки	Fără contur
+ro	Безопасно размонтировать выбранный раздел?	Demontezi în siguranță partiția selectată?
+ro	Белый	Alb
+ro	Ближайшие сети (кэш)	Rețele apropiate (în memoria cache)
+ro	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Se modifică doar marcajul Hidden. Fișierul original este păstrat într-o copie de rezervă privată.
+ro	Буфер и файлы	Clipboard și fișiere
+ro	Буфер обмена, QR и OCR	Clipboard, QR și OCR
+ro	Быстрые переключатели	Comutatoare rapide
+ro	В окне ИИ	În panoul IA
+ro	В папку…	Adaugă în dosar…
+ro	Введите не менее трёх символов	Introdu cel puțin trei caractere
+ro	Вернуть прежние обои	Restaurează imaginea de fundal anterioară
+ro	Вероятность осадков	Probabilitatea precipitațiilor
+ro	Вид меню Пуск	Aspectul meniului Start
+ro	Вид музыкальной капсулы, длительность и позиция уведомлений.	Aspectul capsulei muzicale, durata și poziția notificărilor.
+ro	Вид островка	Aspectul insulelor
+ro	Вид показателей	Afișarea indicatorilor
+ro	Видеокарты	Plăci grafice
+ro	Видеокарты не обнаружены	Nu s-au detectat plăci grafice
+ro	Видимость, порядок и группы островков.	Vizibilitatea, ordinea și grupurile insulelor.
+ro	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Activarea punctului de acces poate întrerupe conexiunea Wi-Fi actuală. Continui?
+ro	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Activezi Wi-Fi și accesul mobil de bandă largă? Ambele conexiuni radio vor fi activate.
+ro	Включить звук физического микрофона по умолчанию?	Reactivezi microfonul fizic implicit?
+ro	Внешнее кольцо — короткий период, внутреннее — недельный.	Inel exterior: perioada cea mai scurtă; inel interior: perioada săptămânală cea mai apropiată.
+ro	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Nu s-au găsit ecrane externe cu control KDE al luminozității verificat.
+ro	Волна появления островков	Val de apariție a insulelor
+ro	Волна при входе указателя (если KDE не сообщает о появлении)	Val la intrarea indicatorului (dacă KDE nu semnalează apariția)
+ro	Воспроизвести или поставить на паузу	Redare sau pauză
+ro	Восстановить прежние обои только на этом мониторе?	Restaurezi fundalul anterior doar pe acest monitor?
+ro	Время показа уведомления (сек.)	Durata afișării notificărilor (sec.)
+ro	Время работы: %1	Timp de funcționare: %1
+ro	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Creează manual un portofel dedicat SmoothClipboard, cu o parolă nevidă, în KWalletManager și deblochează-l. Nu stoca alte date în el: aplicația primește acces la întregul portofel. Cel mult 20 de elemente / 64 KiB. Nu se salvează nimic dacă este indisponibil.
+ro	Все плееры исключены	Toate playerele sunt excluse
+ro	Все по центру	Totul la centru
+ro	Все приложения — категории	Toate aplicațiile — pe categorii
+ro	Все приложения — по алфавиту	Toate aplicațiile — alfabetic
+ro	Все процессы	Toate procesele
+ro	Встреча	Întâlnire
+ro	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Widgeturile Plasma se configurează separat în configurările native ale zonei de notificare.
+ro	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Previzualizarea integrată a fișierelor și imaginilor este indisponibilă. Folosește Klipper.
+ro	Вся сторона экрана	Umple marginea ecranului
+ro	Второй календарь недоступен	Calendar secundar indisponibil
+ro	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Alege un JSON smooth-agent-targets-v1 pregătit special, numai cu ID-uri locale și stări. Smooth nu citește istoricul conversațiilor, conturile sau conținutul proiectelor.
+ro	Выбор цвета	Selector de culori
+ro	Выбранные	Selectat
+ro	Выбранный плеер исключён	Playerul selectat este exclus
+ro	Выбранный плеер недоступен	Playerul selectat este indisponibil
+ro	Выбрано	Selectat
+ro	Выбрать другой рисунок	Alege altă imagine
+ro	Выбрать изображение	Alege o imagine
+ro	Выбрать изображение для OCR	Alege o imagine pentru OCR
+ro	Выбрать локальное изображение	Alege o imagine locală
+ro	Выбрать локальные обои	Alege un fundal local
+ro	Выбрать локальный текст LRC	Alege un fișier LRC local
+ro	Выбрать локальный экспорт задач ИИ	Alege un export local al sarcinilor IA
+ro	Выбрать медиаплеер	Selectează playerul media
+ro	Выбрать рисунок кнопки Пуск	Alege imaginea butonului Start
+ro	Выбрать шрифт Smooth	Alege fontul Smooth
+ro	Выбрать шрифт…	Alege fontul…
+ro	Выбрать экспорт задач	Alege exportul sarcinilor
+ro	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Dezactivezi Wi-Fi și banda largă mobilă? Conexiunea se poate întrerupe. Ethernet și Bluetooth nu se modifică.
+ro	Выразительная	Mai transparent
+ro	Выход приложения	Ieșirea aplicației
+ro	Где показывать аккаунт	Unde se afișează contul
+ro	Где показывать новые уведомления	Afișează notificările noi
+ro	ГиБ	GiB
+ro	Горячие клавиши Smooth	Scurtături Smooth
+ro	Горячие клавиши: %1 активны, %2 недоступны	Scurtături: %1 active, %2 indisponibile
+ro	Громкость плеера	Volumul playerului
+ro	Громкость приложения	Volumul aplicației
+ro	Громкость приложения недоступна	Volumul aplicației indisponibil
+ro	Группа / процесс	Grup / proces
+ro	Группировать аккаунты по сервису	Grupează conturile după serviciu
+ro	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Gruparea ferestrelor, rotița mouse-ului, schimbarea biroului virtual și vizibilitatea coșului de gunoi.
+ro	Группы приложений	Grupuri de aplicații
+ro	Данные Bluetooth недоступны	Date Bluetooth indisponibile
+ro	Данные GPU недоступны	Date GPU indisponibile
+ro	Данные батареи недоступны	Date despre baterie indisponibile
+ro	Действие недоступно	Acțiune indisponibilă
+ro	Действие с экспортом задач не подтверждено	Acțiunea asupra exportului de sarcini nu a fost confirmată
+ro	Действия приложения	Acțiunile aplicației
+ro	Действия с рабочими столами	Acțiuni pentru birouri virtuale
+ro	День недели и число	Ziua săptămânii și ziua lunii
+ro	Диск · запись	Disc · scriere
+ro	Диск · чтение	Disc · citire
+ro	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disc: %1  ·  Baterie: %2  ·  CPU: %3 °C
+ro	Диск: свободно %1, занято %2	Disc: %1 liberi, %2 utilizați
+ro	Длина панели	Lungimea panoului
+ro	Для CalDAV и редактирования используйте календарь KDE.	Folosește calendarul KDE pentru CalDAV și editare.
+ro	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Demontează partițiile înainte de ejectare. Dacă butonul este indisponibil, folosește gestionarul nativ de dispozitive.
+ro	Дней подряд	Zile consecutive
+ro	Дней с данными: %1/%2	Zile cu date: %1/%2
+ro	До полного заряда	Până la încărcare completă
+ro	До разряда	Până la descărcare completă
+ro	Добавить рабочий стол	Adaugă birou virtual
+ro	Добавить рабочий стол?	Adaugi un birou virtual?
+ro	Дополнительные горячие клавиши Smooth (только свободные)	Scurtături Smooth suplimentare (numai neatribuite)
+ro	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Exporturi locale suplimentare Codex, Claude și T3: ~/.config/smooth-plasma/ai-status.json. Nimic nu este citit fără selectarea explicită a unui fișier.
+ro	Дополнительные плитки	Dale suplimentare
+ro	Дополнительные системные плитки	Dale de sistem suplimentare
+ro	Достигнут лимит KWallet: 20 записей / 64 КиБ	S-a atins limita KWallet: 20 de elemente / 64 KiB
+ro	Доступен	Disponibil
+ro	Другой провайдер	Alt furnizor
+ro	Единицы температуры	Unități de temperatură
+ro	Жесты сенсорного экрана	Gesturi pe ecranul tactil
+ro	Живое размытие	Estompare în timp real
+ro	Живое размытие недоступно; используется локальный фон	Estomparea în timp real este indisponibilă; se folosește fundalul local
+ro	Живой спектр только выходного звука (локально)	Spectrul în timp real numai al ieșirii audio (local)
+ro	Жёлтый	Galben
+ro	Завершения ИИ в капсуле	Sarcini IA finalizate în capsulă
+ro	Завершить выбранный процесс	Termină procesul selectat
+ro	Завершить процесс	Termină procesul
+ro	Заглушить физический микрофон по умолчанию?	Dezactivezi sunetul microfonului fizic implicit?
+ro	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Descarci versiunea %1 (%2 MB) într-un dosar local fără instalare?
+ro	Загрузить историю	Încarcă istoricul
+ro	Загрузить старые записи	Încarcă elementele fixate vechi
+ro	Загрузка…	Se încarcă…
+ro	Задача %1	Sarcină %1
+ro	Закрепить %1	Fixează %1
+ro	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Fixezi elementul selectat în Klipper? Nu fixa date confidențiale. KDE îl poate păstra între sesiuni fără criptare.
+ro	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Fixezi textul selectat în portofelul dedicat SmoothClipboard deblocat? Nu stoca alte date în acesta; KWallet oferă acces la întregul portofel. Fără acces nu se salvează nimic.
+ro	Закрепить локальные файлы	Fixează fișiere locale
+ro	Закрепление недоступно. Откройте Klipper.	Fixarea este indisponibilă. Deschide Klipper.
+ro	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Fixarea fișierelor și imaginilor necesită o versiune mai recentă a Klipper. Folosește configurările KDE.
+ro	Закреплённые записи KWallet обновлены	Elementele fixate în KWallet au fost actualizate
+ro	Закреплённые записи обновлены	Elemente fixate actualizate
+ro	Закреплённые файлы	Fișiere fixate
+ro	Закрыть просмотр	Închide previzualizarea
+ro	Закрыть уведомление	Respinge notificarea
+ro	Записи изменились; обнови список KWallet	Elementele fixate s-au modificat; actualizează lista KWallet
+ro	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Element selectat în Klipper. Lipește manual (Ctrl+V).
+ro	Запись есть	Intrarea există deja
+ro	Запись изменилась или защищена	Elementul s-a modificat sau este protejat
+ro	Запись на диск	Scriere pe disc
+ro	Запись недоступна. Откройте Klipper.	Element indisponibil. Deschide Klipper.
+ro	Запоминать выбор в поиске	Reține selecțiile din căutare
+ro	Запоминать выбранные приложения при поиске (локально)	Reține aplicațiile selectate în căutare (local)
+ro	Запрос выполнен	Cerere finalizată
+ro	Запрошено закрепление в Klipper.	S-a solicitat fixarea în Klipper.
+ro	Запрошено открытие в локальном приложении	S-a solicitat deschiderea într-o aplicație locală
+ro	Запрошено снятие закрепления в Klipper.	S-a solicitat anularea fixării în Klipper.
+ro	Запусти любой MPRIS-плеер	Pornește orice player MPRIS
+ro	Заряд Bluetooth и съёмные носители	Baterie Bluetooth și stocare amovibilă
+ro	Заряжена	Încărcat
+ro	Защита неизвестна	Securitate necunoscută
+ro	Защищённое копирование не подтверждено	Copierea protejată nu a putut fi confirmată
+ro	Защищённое копирование недоступно; обычное копирование кода отключено.	Copierea protejată este indisponibilă; copierea obișnuită a codului este dezactivată.
+ro	Знак Smooth	Simbolul Smooth
+ro	Значки и числа	Simboluri și numere
+ro	Значок звука рядом с часами	Pictograma sunetului lângă ceas
+ro	Значок сети рядом с часами	Pictograma rețelei lângă ceas
+ro	ИИ	IA
+ro	ИИ · %1	IA · %1
+ro	ИИ: завершили %1	IA: %1 sarcini finalizate
+ro	ИИ: завершили %1, ошибок %2	IA: %1 finalizate, %2 nereușite
+ro	ИИ: ожидают ответа %1	IA: %1 așteaptă răspuns
+ro	Игры Steam	Jocuri Steam
+ro	Извлечь размонтированное съёмное устройство?	Ejectezi dispozitivul amovibil demontat?
+ro	Изменение не подтверждено; проверьте настройки KDE	Modificarea nu a fost confirmată; verifică configurările KDE
+ro	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Modificările se aplică numai ecranului selectat după apăsarea butonului.
+ro	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Schimbarea biroului nu a fost confirmată. Verifică starea actuală.
+ro	Измените обои штатными средствами KDE.	Schimbă fundalul din configurările native ale biroului KDE.
+ro	Изображение из Klipper	Imagine din Klipper
+ro	Изображение не удалось открыть	Imaginea nu a putut fi deschisă
+ro	Изображение недоступно	Imagine indisponibilă
+ro	Изображение слишком велико или недоступно.	Imaginea este prea mare sau indisponibilă.
+ro	Израсходовано	Utilizat
+ro	Израсходовано %1%	%1% utilizat
+ro	Импорт настроек Smooth	Importă configurări Smooth
+ro	Импорт оформления	Importă aspectul
+ro	Индикаторы микрофона и камеры	Indicatori pentru microfon și cameră
+ro	Индикаторы панели и часы	Indicatorii panoului și ceasul
+ro	Исключения	Excluderi
+ro	Исключён	Exclus
+ro	Исключённые плееры	Playere excluse
+ro	Используется в локальном аудио/видеопотоке	Utilizat într-un flux audio/video local
+ro	Используется история KDE; Smooth её не сохраняет.	Folosește istoricul KDE; Smooth nu îl stochează.
+ro	История выбора удалена	Istoricul selecțiilor a fost șters
+ro	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Istoricul se încarcă numai la cerere. Smooth nu îl stochează; tiparele cunoscute de secrete și coduri sunt ascunse.
+ro	История изменилась или запись защищена	Istoricul s-a modificat sau intrarea este protejată
+ro	История изменилась. Выберите запись заново.	Istoricul s-a modificat. Selectează din nou elementul.
+ro	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Istoricul rămâne în Klipper. Fișierele și imaginile se deschid numai la cerere.
+ro	Источники подписок не настроены или выключены.	Sursele de abonamente nu sunt configurate sau sunt dezactivate.
+ro	Итог фокуса в уведомлении	Notificare cu rezumatul concentrării
+ro	Итоги сохранены без ID и путей	Rezumat salvat fără ID-uri și căi
+ro	Как в Windows	Ca în Windows
+ro	Как в системе	Urmează sistemul
+ro	Как сейчас	Ca acum
+ro	Какой лимит показывать	Ce limită să se afișeze
+ro	Календарь KDE	Calendar KDE
+ro	Календарь вкладов GitHub не настроен или недоступен.	Calendarul contribuțiilor GitHub nu este configurat sau este indisponibil.
+ro	Календарь подключён	Calendar conectat
+ro	Календарь, таймер, фокус	Calendar, cronometru și concentrare
+ro	Камера рядом с часами (при использовании)	Cameră lângă ceas (când este utilizată)
+ro	Капсула:	Capsulă:
+ro	Капсула: активные микрофон и камера	Capsulă: microfon și cameră active
+ro	Капсула: изменение громкости	Capsulă: modificările volumului
+ro	Капсула: количество новых уведомлений	Capsulă: numărul notificărilor necitite
+ro	Капсула: управление музыкой при наведении	Capsulă: comenzi media la trecerea indicatorului
+ro	Капсула: ход воспроизведения	Capsulă: progresul redării
+ro	Квоты и задачи ИИ	Cote și sarcini IA
+ro	Клик переключает окна группы	Clicul parcurge ferestrele grupate
+ro	Клик текущего рабочего стола открывает обзор	Clic pe biroul actual deschide prezentarea generală
+ro	Кнопка Пуск	Buton Start
+ro	Кнопка Пуск и место открытия	Butonul Start și poziția
+ro	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Codul notificării selectate poate fi copiat numai în primele 45 de secunde de la primire. Klipper primește un marcaj de secret pentru excluderea din istoric; serviciile de sincronizare a clipboardului îl pot partaja cu alte dispozitive.
+ro	Код не найден	Cod negăsit
+ro	Код подтверждения скрыт	Cod de verificare ascuns
+ro	Код скопирован	Cod copiat
+ro	Колесо меняет громкость приложения	Rotița modifică volumul aplicației
+ro	Колесо над пустой частью панели	Rotița mouse-ului peste spațiul gol al panoului
+ro	Колесо переключает окна группы	Rotița parcurge ferestrele grupate
+ro	Колесо переключает рабочие столы	Rotița schimbă birourile virtuale
+ro	Кольцо на аккаунт	Un inel per cont
+ro	Команда KWin недоступна. Откройте настройки.	Acțiune KWin indisponibilă. Deschide configurările.
+ro	Команда выполнена. Проверяем состояние.	Comandă finalizată. Se verifică starea.
+ro	Команда недоступна на этой системе	Comandă indisponibilă pe acest sistem
+ro	Команда передана KWin; состояние обновляется.	Acțiune trimisă către KWin; se actualizează starea.
+ro	Компактный	Compact
+ro	Контрастное оформление	Aspect cu contrast ridicat
+ro	Копировать код	Copiază codul
+ro	Копия сохранена	Copie salvată
+ro	Корзина KDE недоступна	Coșul de gunoi KDE este indisponibil
+ro	Корзина в панели приложений	Coș de gunoi în dock
+ro	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Grupurile exterioare rămân la marginile panoului, iar grupul central rămâne centrat. Când spațiul este redus, grupurile se apropie și unele insule secundare se ascund temporar. Ordinea obișnuită se păstrează.
+ro	Красный	Roșu
+ro	Краткая дата	Dată scurtă
+ro	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Limită Smooth: 64 de intrări fixate în Klipper. Anulează fixarea uneia.
+ro	Лимиты Claude	Limite Claude
+ro	Лимиты Codex	Limite Codex
+ro	Локальная навигация недоступна на этой системе.	Navigarea locală este indisponibilă pe acest sistem.
+ro	Локальная папка стабильных релизов не настроена	Dosarul local al versiunilor stabile nu este configurat
+ro	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Indiciu local la ieșirea indicatorului. KDE decide dacă și când se ascunde panoul.
+ro	Локальная статистика времени приложений (выключено по умолчанию)	Statistici locale privind timpul de utilizare a aplicațiilor (dezactivate implicit)
+ro	Локальное обновление доступно	Este disponibilă o actualizare locală
+ro	Локальные данные агентов	Date locale ale agenților
+ro	Локальные задачи ИИ	Sarcini IA locale
+ro	Локальные и подписанные обновления	Actualizări locale și semnate
+ro	Локальные обновления Smooth	Actualizări locale Smooth
+ro	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Insigne locale Telegram, Discord și WhatsApp; cele native KDE au prioritate.
+ro	Локальные экспорты и прогноз	Exporturi locale și prognoză
+ro	Локальный аудиосервис недоступен	Serviciu audio local indisponibil
+ro	Локальный просмотр недоступен. Откройте запись в Klipper.	Previzualizare locală indisponibilă. Deschide elementul în Klipper.
+ro	Локальный релиз: %1	Versiune locală: %1
+ro	Лёгкая обратная волна в режиме автоскрытия	Val invers discret în modul de ascundere automată
+ro	Медиаплеер	Player media
+ro	Менеджер программ	Gestionar de programe
+ro	Меньше	Mai puțin
+ro	Меню пусто	Meniul este gol
+ro	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Se modifică numai panourile dedicate Smooth existente. Adaugă sau mută un panou pe alt monitor din editorul de panouri KDE.
+ro	Место открытия Пуска	Poziția meniului Start
+ro	Микрофон рядом с часами (при использовании)	Microfon lângă ceas (când este utilizat)
+ro	Модель недавних файлов KDE недоступна	Modelul fișierelor recente KDE este indisponibil
+ro	Модель неизвестна	Model necunoscut
+ro	Модуль поиска KDE недоступен	Modul de căutare KDE indisponibil
+ro	Мониторинг	Monitorizare
+ro	Музыка и капсула	Muzică și capsulă
+ro	На панели показываются до 4 выбранных устройств.	Pe panou apar până la 4 dispozitive selectate.
+ro	Наблюдение: %1	Observat: %1
+ro	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Sarcina implicită este maximul dintre plăcile grafice; memoria și temperatura folosesc prima placă. „—” indică date indisponibile.
+ro	Нагрузка: %1 · VRAM: %2 / %3	Sarcină: %1 · VRAM: %2 / %3
+ro	Назад к истории	Înapoi la istoric
+ro	Названия и числа	Nume și numere
+ro	Найдены панели Smooth: %1	Panouri Smooth găsite: %1
+ro	Найти в истории…	Caută în istoric…
+ro	Найти настройку…	Caută o configurare…
+ro	Найти панели Smooth	Caută panouri Smooth
+ro	Найти песню и текст в Spotify	Caută melodia și versurile în Spotify
+ro	Найти приложение или посчитать выражение…	Caută o aplicație sau calculează o expresie…
+ro	Напоминания из подключённых календарей	Mementouri din calendarele conectate
+ro	Напомнить за (мин.)	Avertizează înainte (min)
+ro	Настройки KDE	Configurări KDE
+ro	Настройки Smooth	Configurări Smooth
+ro	Настройки выбранной панели применены	Configurările panoului selectat au fost aplicate
+ro	Настройки дисплеев KDE	Configurări ecrane KDE
+ro	Настройки звука	Configurări sunet
+ro	Настройки истории Klipper	Configurările istoricului Klipper
+ro	Настройки меню	Configurările meniului Start
+ro	Настройки не найдены	Nu s-au găsit configurări
+ro	Настройки недоступны. Открой настройки Klipper в системном трее.	Configurări indisponibile. Deschide configurările Klipper din zona de notificare.
+ro	Настройки ночного цвета KDE	Configurările luminii nocturne KDE
+ro	Настройки рабочих столов KDE	Configurările birourilor virtuale KDE
+ro	Настройки раздела восстановлены	Configurările secțiunii restaurate
+ro	Настройки сети KDE	Configurări de rețea KDE
+ro	Настройки уведомлений KDE	Configurări notificări KDE
+ro	Настройки хранения Klipper	Configurările păstrării datelor în Klipper
+ro	Настройки экрана	Configurări ecran
+ro	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Navigarea nativă nu este verificată; poate fi deschis numai dosarul de lucru verificat.
+ro	Не менее указанного числа дней: начало серии неизвестно.	Cel puțin atâtea zile: începutul seriei este necunoscut.
+ro	Не смонтирован	Demontat
+ro	Не удалось восстановить настройки раздела	Configurările secțiunii nu au putut fi restaurate
+ro	Не удалось добавить папку	Dosarul nu a putut fi adăugat
+ro	Не удалось запустить безопасное обновление.	Actualizarea sigură nu a putut fi pornită.
+ro	Не удалось изменить звук; обновите список	Sunetul nu a putut fi modificat; actualizează lista
+ro	Не удалось обновить подписки.	Abonamentele nu au putut fi actualizate.
+ro	Не удалось открыть выбранный поиск KDE	Căutarea KDE selectată nu a putut fi deschisă
+ro	Не удалось открыть или изменить закреплённые записи	Elementele fixate nu au putut fi citite sau modificate
+ro	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Conexiunea nu a putut fi confirmată. Verifică rețeaua în configurările KDE.
+ro	Не удалось проверить подписанный релиз.	Versiunea semnată nu a putut fi verificată.
+ro	Не удалось распознать длительность	Durata nu a putut fi recunoscută
+ro	Не удалось сохранить итоги; выбери новый JSON-файл	Rezumatul nu a putut fi salvat; alege un fișier JSON nou
+ro	Не удалось сохранить: выбери новое имя SVG	Salvarea a eșuat: alege un nume nou de fișier SVG
+ro	Не удалось сохранить; выбери новый файл .json	Salvarea a eșuat; alege un fișier .json nou
+ro	Не удалось удалить историю	Istoricul nu a putut fi șters
+ro	Неактивно	Inactiv
+ro	Недавние приложения Smooth	Aplicații recente Smooth
+ro	Недавние файлы KDE	Fișiere recente KDE
+ro	Недавние файлы недоступны	Fișiere recente indisponibile
+ro	Недавние файлы этого приложения	Fișiere recente ale acestei aplicații
+ro	Некорректный ответ аудиосервиса	Răspuns nevalid al serviciului audio
+ro	Некорректный ответ ядра	Răspuns nevalid al nucleului
+ro	Некорректный файл лимитов	Fișier de limite nevalid
+ro	Некоторые значки временно недоступны	Unele pictograme sunt temporar indisponibile
+ro	Неполный календарь: неизвестные дни оставлены пустыми.	Calendar incomplet: zilele necunoscute rămân necompletate.
+ro	Непрозрачность (%):	Opacitate (%):
+ro	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Datele nesalvate se pot pierde. Se trimite numai un semnal SIGTERM pentru închidere ordonată.
+ro	Нет активных аудиопотоков	Niciun flux audio activ
+ro	Нет актуальных данных	Nu există date actuale
+ro	Нет данных	Fără date
+ro	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Fără date = „—”. Scările vitezei de transfer se adaptează automat istoricului.
+ro	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Nu există pictograme suplimentare. Selectează Configurează pentru a le alege.
+ro	Нет доступного плеера	Niciun player disponibil
+ro	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Nicio listă în cache. Caută rețele în KDE.
+ro	Нет доступных действий KDE	Nicio acțiune KDE disponibilă
+ro	Нет доступных плееров	Niciun player disponibil
+ro	Нет задач в экспорте	Nicio sarcină în export
+ro	Нет закреплённых записей	Niciun element fixat
+ro	Нет записей за этот день	Nimic înregistrat în acea zi
+ro	Нет недавних файлов KDE	Niciun fișier recent KDE
+ro	Нет отображаемых приложений	Nicio aplicație vizibilă
+ro	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Nicio sursă conectată. JSON local: ~/.config/smooth-plasma/limits.json; nu sunt utilizate chei API sau cereri.
+ro	Нет подключённых устройств с данными о заряде.	Niciun dispozitiv conectat cu date despre baterie.
+ro	Нет подходящих записей	Nicio intrare corespunzătoare
+ro	Нет подходящих процессов	Niciun proces corespunzător
+ro	Нет подходящих системных инструментов	Niciun instrument de sistem corespunzător
+ro	Нет приложений в этой категории	Nicio aplicație în această categorie
+ro	Нет скрытых приложений	Nicio aplicație ascunsă
+ro	Нет сохранённых профилей Wi-Fi	Niciun profil Wi-Fi salvat
+ro	Нет съёмных носителей	Niciun mediu de stocare amovibil
+ro	Нет уведомлений KDE	Nicio notificare KDE
+ro	Нет устройств с доступным зарядом	Niciun dispozitiv nu raportează nivelul bateriei
+ro	Ничего не найдено в KDE	Nu s-au găsit rezultate KDE
+ro	Новая задача…	Sarcină nouă…
+ro	Новые уведомления KDE	Notificări KDE noi
+ro	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Lumină nocturnă: suspendare/reluare prin acțiunea nativă KWin. Alți inhibitori pot rămâne activi.
+ro	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+ro	Оба приложения останутся закреплёнными.	Ambele aplicații vor rămâne fixate.
+ro	Обновить и перезапустить	Actualizează și repornește
+ro	Обновление (сек):	Actualizare (sec.):
+ro	Обновление не прошло. Предыдущая версия восстановлена.	Actualizarea a eșuat. Versiunea anterioară a fost restaurată.
+ro	Обновление подписок…	Se actualizează abonamentele…
+ro	Обновления Smooth	Actualizări Smooth
+ro	Обои изменены на этом мониторе	Fundal modificat pe acest monitor
+ro	Обои или монитор изменились. Обновите список.	Fundalul sau monitorul s-a modificat. Actualizează lista.
+ro	Обои этого монитора	Fundalul acestui monitor
+ro	Обычная	Normal
+ro	Одиночные процессы	Procese individuale
+ro	Ожидает	În așteptare
+ro	Ожидание…	Se așteaptă…
+ro	Окна под панелью	Ferestre sub panou
+ro	Окна только с этого монитора	Numai ferestrele de pe acest monitor
+ro	Окна: %1	Ferestre: %1
+ro	Окно перемещено	Fereastră mutată
+ro	Окно уже на экране	Fereastra se află deja pe acest ecran
+ro	Операция выполнена	Operațiune finalizată
+ro	Операция не подтверждена	Operațiune neconfirmată
+ro	Операция недоступна или её результат не подтверждён	Operațiune indisponibilă sau rezultat neconfirmat
+ro	Основной	Primar
+ro	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Calendare primar și secundar, prima zi a săptămânii și timpul de avertizare al mementourilor. Evenimentele sunt păstrate.
+ro	Основной календарь	Calendar primar
+ro	Основной календарь недоступен; показан григорианский	Calendarul primar este indisponibil; se afișează calendarul gregorian
+ro	Осталось %1%	%1% rămas
+ro	Островки выбранной панели	Insulele panoului selectat
+ro	Островки и их порядок	Insule și ordinea lor
+ro	Островок	Insulă
+ro	Отдельная иконка для каждого окна	Pictogramă separată pentru fiecare fereastră
+ro	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Aceste comutatoare nu ascund insulele separate sau alertele capsulei. Pe panourile înguste se afișează numai pictogramele care încap.
+ro	Отдельные панели Smooth не найдены	Nu s-au găsit panouri dedicate Smooth
+ro	Отключить профиль «%1»?	Deconectezi profilul „%1”?
+ro	Отключён	Deconectat
+ro	Отключённый экран	Ecran deconectat
+ro	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Se va deschide Spotify. Sunt transmise doar titlul și artistul; versurile depind de disponibilitatea în serviciu.
+ro	Открытая сеть	Deschide rețeaua
+ro	Открытие не подтверждено: обнови экспорт или проверь приложение	Navigare neconfirmată: actualizează exportul sau verifică aplicația
+ro	Открыть Dolphin	Deschide Dolphin
+ro	Открыть Spotify	Deschide Spotify
+ro	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Deschizi sarcina selectată în %1? Nu se trimite nicio cerere către model.
+ro	Открыть задачу	Deschide sarcina
+ro	Открыть корзину	Deschide coșul de gunoi
+ro	Открыть корзину в файловом менеджере	Deschide coșul de gunoi în gestionarul de fișiere
+ro	Открыть локальную папку выбранного проекта?	Deschizi dosarul de lucru local al proiectului selectat?
+ro	Открыть настройки автозапуска KDE	Deschide configurările de pornire KDE
+ro	Открыть профиль GitHub: %1	Deschide profilul GitHub: %1
+ro	Открыть системные настройки	Deschide configurările sistemului
+ro	Открыть этот поиск в KRunner	Deschide această căutare în KRunner
+ro	Отображение календаря и время напоминания	Afișarea calendarului și anticiparea mementourilor
+ro	Отображение лимитов ИИ	Afișarea cotelor IA
+ro	Отображение уведомлений и музыки	Afișarea notificărilor și a muzicii
+ro	Оформление и закрепления импортированы	Aspectul și elementele fixate au fost importate
+ro	Очистить	Șterge
+ro	Очистить недавние приложения	Șterge aplicațiile recente
+ro	Очистить недавние приложения Smooth?	Ștergi aplicațiile recente Smooth?
+ro	Очистка и перемещение доступны в файловом менеджере.	Golirea și mutarea fișierelor sunt disponibile în gestionarul de fișiere.
+ro	Ошибка	Nereușit
+ro	Панели по мониторам	Panouri după monitor
+ro	Панель KDE	Panou KDE
+ro	Панель изменилась. Обновите список.	Panoul s-a modificat. Actualizează lista.
+ro	Панель не найдена. Измените обои штатными средствами KDE.	Panou negăsit. Schimbă fundalul în configurările native ale biroului KDE.
+ro	Папка закреплений	Dosar cu aplicații fixate
+ro	Папка локальных экспортов лимитов ИИ	Dosar de export local al limitelor IA
+ro	Папка проекта	Dosar de lucru
+ro	Папка снимков экрана	Dosar cu capturi de ecran
+ro	Первый	Primul
+ro	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Comutatoarele intrărilor utilizatorului modifică doar marcajul Hidden. Pornirea depinde și de alte condiții. Gestionează intrările sistemului și scripturile de pornire în editorul nativ KDE.
+ro	Переместить на экран	Mută pe ecran
+ro	Перемещение окна не подтверждено	Mutarea ferestrei nu a fost confirmată
+ro	Перерыв завершён	Pauză încheiată
+ro	Переставить островки мышью	Reordonează insulele cu mouse-ul
+ro	Перетащи файлы сюда	Plasează fișierele aici
+ro	Перетащите на экран	Trage pe ecran
+ro	Период: %1 — %2	Perioadă: %1 — %2
+ro	Плавные анимации	Animații Smooth
+ro	Плавные переходы	Tranziții Smooth
+ro	Плитки	Dale
+ro	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Dale sau listă de aplicații, dimensiune și mod alfabetic. Aplicațiile ascunse și înregistrările recente sunt păstrate.
+ro	По нажатию на часы — только календарь	Ceasul deschide numai calendarul
+ro	По островкам	Potrivește la insule
+ro	По расписанию	Programat
+ro	По центру	Centru
+ro	По центру панели	În centrul panoului
+ro	Поведение окон и дока	Comportamentul ferestrelor și al dockului
+ro	Погода рядом с часами	Meteo lângă ceas
+ro	Подготовить обновление	Pregătește actualizarea
+ro	Подготовка QR…	Se pregătește codul QR…
+ro	Подключить .ics	Conectează .ics
+ro	Подключить локальный календарь iCalendar	Conectează un iCalendar local
+ro	Подключить профиль «%1»?	Conectezi profilul „%1”?
+ro	Подменю недоступно	Submeniul este indisponibil
+ro	Подписанное обновление выполняется…	Actualizare semnată în curs…
+ro	Подписанные обновления Smooth	Actualizări Smooth semnate
+ro	Подписки iCalendar (HTTPS)	Abonamente iCalendar (HTTPS)
+ro	Подписки ещё не проверены.	Abonamentele nu au fost încă verificate.
+ro	Подпись Ed25519 проверена. Пакет ещё не загружен.	Semnătura Ed25519 a fost verificată. Pachetul nu a fost încă descărcat.
+ro	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Semnătura și SHA-256 verificate. Versiunea a fost salvată, dar nu instalată.
+ro	Подтвердить	Confirmă
+ro	Поиск KDE не ответил	Căutarea KDE nu a răspuns
+ro	Поиск KDE…	Se caută în KDE…
+ro	Поиск в интернете	Căutare pe web
+ro	Поиск по имени или PID…	Caută după nume sau PID…
+ro	Поиск приложения…	Caută aplicații…
+ro	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Caută numai numele fișierelor din dosarul selectat. Autorizează separat citirea fiecărui export.
+ro	Поиск файлов, настроек и веб — KRunner	Caută fișiere, configurări și pe web — KRunner
+ro	Поисковая система и вид Пуска	Motor de căutare și aspect Start
+ro	Показаны не все данные. Откройте настройки KDE для полного списка.	Unele date sunt indisponibile. Deschide configurările KDE pentru lista completă.
+ro	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Profiluri salvate și rețele din memoria cache NetworkManager. Deschide configurările KDE pentru rețele noi, parole sau eliminarea profilurilor.
+ro	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Sunt afișate numai dispozitivele asociate. Conectează, deconectează și asociază din configurările Bluetooth KDE.
+ro	Показатели GPU, батарея и значки	Indicatori GPU, baterie și pictograme
+ro	Показать все приложения (%1)	Afișează toate aplicațiile (%1)
+ro	Показать недавние файлы	Afișează fișierele recente
+ro	Показать файл .desktop	Afișează fișierul .desktop
+ro	Показать ярлык приложения	Afișează scurtătura aplicației
+ro	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Afișează descărcările finalizate (local, dezactivat implicit)
+ro	Показывать завершённые загрузки на панели	Afișează descărcările finalizate pe panou
+ro	Показывать закреплённые	Afișează aplicațiile fixate
+ro	Показывать название приложения в капсуле	Afișează numele aplicației în capsulă
+ro	Показывать недавние файлы KDE	Afișează fișierele recente KDE
+ro	Показывать новые снимки из выбранной папки	Afișează capturile noi din dosarul selectat
+ro	Показывать установленные игры Steam (локально)	Afișează jocurile Steam instalate (local)
+ro	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Sunt afișate numai fluxurile locale confirmate; lipsa indicatorului nu înseamnă că dispozitivul este oprit.
+ro	Полная дата	Dată completă
+ro	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE nu a confirmat modul ecran complet. Se aplică regulile obișnuite ale capsulei.
+ro	Полный	Complet
+ro	Полный просмотр недоступен: запись изменилась или защищена.	Previzualizarea completă este indisponibilă: elementul s-a modificat sau este protejat.
+ro	Положение и скрытие панели	Poziția și ascunderea panoului
+ro	Получать события из настроенных подписок	Preia evenimentele din abonamentele configurate
+ro	Порядок быстрых переключателей	Ordinea comutatoarelor rapide
+ro	Порядок и состав быстрых плиток.	Ordinea și selecția dalelor rapide.
+ro	Почасовой прогноз	Prognoză pe ore
+ro	Правила	Reguli
+ro	Правила и отображение уведомлений	Reguli și afișarea notificărilor
+ro	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Regulile aplicațiilor afectează numai capsula Smooth. Notificările sistemului KDE nu se modifică. Alege o regulă lângă o aplicație din istoricul notificărilor.
+ro	Прежние обои восстановлены	Fundalul anterior restaurat
+ro	При 20% и ниже	La 20% sau mai puțin
+ro	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	La următoarea deschidere, KDE va poziționa meniul lângă elementul selectat al panoului.
+ro	При событии, музыке или таймере капсула появится снова	Capsula revine pentru evenimente, muzică sau temporizatoare
+ro	Приблизительное активное время	Timp activ aproximativ
+ro	Приватность и статистика	Confidențialitate și statistici
+ro	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Aplicația este ascunsă numai din Start. Căutarea și fixările nu se modifică.
+ro	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplicații %1–%2 din %3 · clic stânga înainte, clic dreapta înapoi
+ro	Приложения и Пуск	Aplicații și Start
+ro	Применить к выбранному дисплею	Aplică pe ecranul selectat
+ro	Примерное исчерпание: %1	Epuizare estimată: %1
+ro	Приостановить / возобновить	Suspendă / reia
+ro	Присоединиться к встрече	Participă la întâlnire
+ro	Проверить	Verifică
+ro	Проверка выбранного файла…	Se validează fișierul selectat…
+ro	Проверка или загрузка подписанного релиза…	Se verifică sau se descarcă versiunea semnată…
+ro	Проверь импортируемые настройки	Examinează configurările de importat
+ro	Проверять локальную папку релизов	Verifică dosarul versiunilor locale
+ro	Проверяю запись…	Se verifică elementul…
+ro	Прогноз на 7 дней	Prognoză pe 7 zile
+ro	Прогноз на выбранный день	Prognoza pentru ziua selectată
+ro	Прозрачное стекло (%):	Transparența sticlei (%):
+ro	Прозрачный фон отдельной панели Smooth	Fundal transparent al panoului separat Smooth
+ro	Просмотр выбранной записи	Previzualizează elementul selectat
+ro	Профиль Codex	Profil Codex
+ro	Процент батареи	Procentul bateriei
+ro	Процессы	Procese
+ro	Работают %1 · ожидают %2 · завершили %3	%1 în execuție · %2 în așteptare · %3 finalizate
+ro	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Biroul virtual „%1” va fi eliminat. Ferestrele sale pot fi mutate pe alte birouri.
+ro	Рабочий стол изменился. Повторите действие.	Biroul s-a modificat. Repetă acțiunea.
+ro	Раздел	Partiție
+ro	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Configurează dimensiunea și păstrarea istoricului în Klipper. Fixarea Smooth nu modifică aceste configurări.
+ro	Размер меню	Dimensiunea meniului Start
+ro	Размер меню, закреплённые и скрытые приложения	Dimensiunea meniului, aplicații fixate și ascunse
+ro	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Adnotările se aplică numai fișierului selectat. Se salvează o copie SVG autonomă nouă; originalul nu se modifică.
+ro	Размещать островки по трём группам	Așază insulele în trei grupuri
+ro	Разобрать	Interpretează
+ro	Разрешена	Activat
+ro	Разрешить доступ к открытому SmoothClipboard	Permite accesul la SmoothClipboard deblocat
+ro	Разрешить запись автозапуска	Activează intrarea de pornire
+ro	Рамка стекла	Conturul sticlei
+ro	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Recunoaște coduri în notificările deschise explicit (copiere numai la cerere)
+ro	Режим пустой капсулы	Modul capsulei în repaus
+ro	Релиз изменился. Проверьте обновления заново.	Versiunea s-a modificat. Verifică actualizările din nou.
+ro	Ресурсы системы	Resursele sistemului
+ro	Ручной размер	Dimensiune particularizată
+ro	Ручной размер меняется в редакторе панели KDE.	Modifică lungimea particularizată în editorul de panouri KDE.
+ro	С данными GPU	Cu date GPU
+ro	Самый израсходованный	Cele mai utilizate
+ro	Сброс: %1	Se resetează: %1
+ro	Сбросить настройки раздела «%1»?	Resetezi configurările din „%1”?
+ro	Сбросить раздел	Resetează secțiunea
+ro	Сведения Bluetooth недоступны	Informații Bluetooth indisponibile
+ro	Сведения недоступны	Informații indisponibile
+ro	Свернуть список	Restrânge lista
+ro	Сверху слева	Stânga sus
+ro	Сверху справа	Dreapta sus
+ro	Сводка Smooth	Rezumat Smooth
+ro	Свой рисунок	Imagine particularizată
+ro	Свой текст	Text particularizat
+ro	Свой текст капсулы	Text particularizat al capsulei
+ro	Своя	Particularizat
+ro	Свёрнуто	Restrâns
+ro	Сейчас играет	Se redă acum
+ro	Сеть · отправка	Rețea · transmitere
+ro	Сеть · приём	Rețea · recepție
+ro	Синий	Albastru
+ro	Синхронизация подписок выключена.	Sincronizarea abonamentelor este dezactivată.
+ro	Системные настройки	Configurările sistemului
+ro	Системные настройки и диспетчер задач	Configurările sistemului și gestionarul de sarcini
+ro	Системные показатели	Metrici ale sistemului
+ro	Системный или непроверенный процесс	Proces de sistem sau neverificat
+ro	Системный трей	Zonă de notificare
+ro	Системный трей: %1 значков	Zonă de notificare: %1 pictograme
+ro	Скачать проверенный пакет	Descarcă pachetul verificat
+ro	Скорость %1%/ч · прогноз к сбросу %2%	Ritm %1%/h · prognoză la resetare %2%
+ro	Скорость диска	Viteza discului
+ro	Скругление углов (%)	Rotunjirea colțurilor (%)
+ro	Скрывать уведомления Smooth поверх полноэкранного окна	Ascunde notificările Smooth peste o fereastră în ecran complet
+ro	Скрыт	Ascuns
+ro	Скрыта	Ascuns
+ro	Скрытые приложения	Aplicații ascunse
+ro	Скрыть запись автозапуска	Ascunde intrarea de pornire
+ro	Скрыть из меню приложений	Ascunde din Start
+ro	Скрыть приложение в капсуле	Dezactivează notificările aplicației în Smooth
+ro	Скрыть текущее в капсуле	Respinge notificarea Smooth actuală
+ro	Скрыть уведомления	Ascunde notificările
+ro	Следующие приложения	Aplicațiile următoare
+ro	Смена раскладки не подтверждена	Schimbarea dispunerii tastaturii nu a fost confirmată
+ro	Сменить .ics	Schimbă .ics
+ro	Смешанное состояние	Stare mixtă
+ro	Смонтирован	Montat
+ro	Смонтировать и открыть выбранный съёмный раздел?	Montezi și deschizi partiția amovibilă selectată?
+ro	Снизу слева	Stânga jos
+ro	Снизу справа	Dreapta jos
+ro	Снимок профиля	Instantaneu al profilului
+ro	Снять закрепление выбранной записи в Klipper?	Anulezi fixarea elementului selectat în Klipper?
+ro	Событие…	Eveniment…
+ro	События за выбранный период: %1	Evenimente în perioada selectată: %1
+ro	События: %1	Evenimente: %1
+ro	Содержимое корзины будет удалено без возможности восстановления.	Conținutul coșului de gunoi va fi șters definitiv.
+ro	Содержимое:	Conținut:
+ro	Создать новый рабочий стол в конце списка?	Creezi un birou virtual la sfârșitul listei?
+ro	Создать папку закреплений	Creează un dosar cu aplicații fixate
+ro	Состояние неизвестно	Stare necunoscută
+ro	Состояние профиля подтверждено	Starea profilului confirmată
+ro	Состояние системы	Starea sistemului
+ro	Сохранить в KWallet	Salvează în KWallet
+ro	Сохранить итоги задач ИИ	Salvează rezumatul sarcinilor IA
+ro	Сохранить копию	Salvează o copie
+ro	Сохранить настройки Smooth	Salvează configurările Smooth
+ro	Сохранить новую размеченную копию SVG	Salvează o copie SVG nouă cu adnotări
+ro	Сохранить островки выбранной панели	Salvează insulele panoului selectat
+ro	Сохранённые сети Wi-Fi	Rețele Wi-Fi salvate
+ro	Список событий сокращён до 500 записей.	Lista de evenimente este limitată la 500 de intrări.
+ro	Спокойные анимации без прыжков	Animații calme fără salturi
+ro	Средняя кнопка закрывает окно	Clicul mijlociu închide fereastra
+ro	Ссылки	Legături
+ro	Старт	Start
+ro	Старые локальные	Local vechi
+ro	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Elemente fixate locale vechi necriptate. Nu sunt migrate automat. Aici poți numai să vizualizezi, copiezi sau elimini elementele existente.
+ro	Статус устарел	Stare neactualizată
+ro	Стоматолог завтра в 15:30	Dentist mâine la 15:30
+ro	Сторона экрана	Marginea ecranului
+ro	Сумма по умолчанию	Total implicit
+ro	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	StatusNotifierWatcher existent indisponibil. Zona de notificare nativă nu se modifică.
+ro	Существующих профилей нет. Создание доступно в настройках KDE.	Nu există profiluri. Creează unul din configurările KDE.
+ro	Счётчики сообщений по заголовкам приложений	Insigne de mesaje din titlurile ferestrelor aplicațiilor
+ro	Таймер: 1ч 30м, 90 сек…	Temporizator: 1h 30m, 90 sec…
+ro	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Se vor aplica și configurările de grupuri ale insulelor, aspect, meniu Start, unități de temperatură și prima zi a săptămânii incluse în fișier.
+ro	Текст композиции	Versuri
+ro	Текст скрыт	Text ascuns
+ro	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Conexiunea de rețea actuală se poate întrerupe. NetworkManager gestionează celelalte profiluri salvate.
+ro	Текущие	Actual
+ro	Тема и прозрачность	Temă și transparență
+ro	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Temă, accent, sticlă, colțuri, contur, umbre, animații și font.
+ro	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Temă: %1, transparență: %2%. Dosarele și elementele fixate vor fi înlocuite. Datele personale și comutatoarele private nu vor fi importate.
+ro	Температура CPU: %1	Temperatura CPU: %1
+ro	Температура: %1	Temperatură: %1
+ro	Тени островков (%)	Umbrele insulelor (%)
+ro	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Umbrele sunt dezactivate implicit. Contrastul ridicat păstrează un contur lizibil fără umbre.
+ro	Тихий режим капсулы	Capsulă silențioasă
+ro	Тишина	Liniște
+ro	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Numai configurările Smooth. Elementele fixate, datele personale, sursele private și configurările KDE nu se modifică.
+ro	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Numai spațiile dintre insule. Derularea peste pictograme, panouri deschise și glisoare funcționează ca înainte.
+ro	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Numai procesele utilizatorului actual. Procesele protejate și neverificate nu pot fi terminate. CPU este o fracțiune din capacitatea totală a sistemului; memoria RAM poate include pagini partajate.
+ro	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Numai dispozitive amovibile care nu aparțin sistemului. Fără ejectare forțată sau deconectarea discurilor vecine.
+ro	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Numai fundalul actual și fișierul local ales. Celelalte ecrane și stilul sticlei nu se modifică.
+ro	Только уже сохранённые профили; ключи и пароли не читаются.	Numai profilurile salvate existente; cheile și parolele nu sunt citite.
+ro	Тонировка стекла (%)	Nuanța sticlei (%)
+ro	Точка	Punct
+ro	Требуется ручное восстановление пакета.	Este necesară restaurarea manuală a pachetului.
+ro	Трей KDE недоступен	Zona de notificare KDE indisponibilă
+ro	У кнопки Пуск	La butonul Start
+ro	Уведомление изменилось или код устарел	Notificarea s-a modificat sau codul a expirat
+ro	Уведомления · %1	Notificări · %1
+ro	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Colțurile se aplică numai în panoul Smooth deschis, pe propriul ecran. Când este închis, notificările rămân în capsulă. Folosește configurările KDE pentru poziția bannerelor de sistem.
+ro	Удалится только локальный список Smooth, не история KDE.	Se va șterge numai lista locală Smooth, nu istoricul KDE.
+ro	Удалить выбранную закреплённую запись?	Elimini elementul fixat selectat?
+ro	Удалить локальную статистику	Șterge statisticile locale
+ro	Удалить рабочий стол?	Elimini biroul virtual?
+ro	Удалить текущий рабочий стол	Elimină biroul virtual actual
+ro	Удалённый источник обновлений не настроен или выключен.	Sursa de actualizări la distanță nu este configurată sau este dezactivată.
+ro	Укажи название и время ЧЧ:ММ	Introdu un nume și ora HH:MM
+ro	Управление музыкой в капсуле	Comenzi muzicale în capsulă
+ro	Управление панелями недоступно; используйте редактор KDE	Comenzile panoului sunt indisponibile; folosește editorul de panouri KDE
+ro	Установить выбранные обои только на этом мониторе?	Setezi fundalul selectat numai pe acest monitor?
+ro	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Instalați versiunea semnată %1 și reporniți doar interfața Plasma? În caz de eroare, versiunea anterioară va fi restaurată.
+ro	Установлена версия %1	Versiunea %1 instalată
+ro	Установлено %1 · релиз %2	Instalat %1 · versiune %2
+ro	Устройств: %1	Dispozitive: %1
+ro	Устройства Bluetooth KDE	Dispozitive Bluetooth KDE
+ro	Учитывать режим энергосбережения	Respectă modul de economisire a energiei
+ro	Учтено за неделю: %1 · дней с данными: %2/7	Înregistrat săptămâna aceasta: %1 · zile cu date: %2/7
+ro	Учёт времени приложений (локально)	Monitorizarea utilizării aplicațiilor (local)
+ro	Файл настроек не подходит	Fișier de configurări nevalid
+ro	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Validarea fișierului a eșuat. Este necesar un export local nou, cu câmpuri cunoscute și dosare de lucru disponibile.
+ro	Файлы добавлены в закладки	Fișiere adăugate la semne de carte
+ro	Файлы и изображения KDE	Fișiere și imagini KDE
+ro	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper stochează fișiere și imagini. Configurează păstrarea între sesiuni și limita istoricului în KDE; criptarea nu este garantată.
+ro	Файлы из Klipper	Fișiere din Klipper
+ro	Файлы из индекса KDE	Fișiere din indexul KDE
+ro	Физический источник по умолчанию	Sursă fizică implicită
+ro	Физический источник по умолчанию недоступен	Sursă fizică implicită indisponibilă
+ro	Фокус завершён: %1 мин.	Concentrare încheiată: %1 min
+ro	Формат времени	Formatul orei
+ro	Формат даты	Formatul datei
+ro	Формат часов, секунды и дата	Formatul ceasului, secunde și dată
+ro	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Formatele ceasului, datei și capsulei în repaus. Textul particularizat se păstrează.
+ro	Цвет акцента	Culoare de accent
+ro	Цвет акцента (#RRGGBB):	Culoare de accent (#RRGGBB):
+ro	Цвет стекла по обоям	Culoarea sticlei din fundal
+ro	Часть подписок недоступна. Показаны только полученные события.	Unele abonamente sunt indisponibile. Sunt afișate numai evenimentele preluate.
+ro	Часть профилей не успела обновиться	Unele profiluri nu s-au actualizat la timp
+ro	Часы и календарь	Ceas și calendar
+ro	Часы и капсула	Ceas și capsulă
+ro	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Valorile mai mari fac sticla mai opacă. Nuanța insulelor este limitată la 30–95%.
+ro	Числа показывают	Numerele afișează
+ro	Читаю…	Se citește…
+ro	Чтение диска	Citire de pe disc
+ro	Шрифт Inter (только Smooth)	Font Inter (numai Smooth)
+ro	Шрифт Smooth	Fontul Smooth
+ro	Шрифт Smooth: %1	Fontul Smooth: %1
+ro	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Fontul se schimbă numai în Smooth; fontul de sistem KDE rămâne neschimbat.
+ro	Экран Plasma %1	Ecran Plasma %1
+ro	Экспорт и импорт оформления	Exportă și importă aspectul
+ro	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Exportul rezumatului conține numai numărul de sarcini după furnizor și stare, fără ID-uri, căi sau tokenuri. Existența sarcinilor este indicată exclusiv de exportul selectat.
+ro	Экспорт оформления	Exportă aspectul
+ro	Экспорт только числа задач	Exportă numai numărul sarcinilor
+ro	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Exportul este neactualizat: acțiunile sunt indisponibile. Pregătește un export nou.
+ro	Эскиз недоступен	Miniatură indisponibilă
+ro	Эта панель заблокирована или экран недоступен. Изменения отключены.	Acest panou este blocat sau ecranul său este indisponibil. Modificările sunt dezactivate.
+ro	Это недавние публичные события, а не календарь вкладов.	Acestea sunt evenimente publice recente, nu un calendar al contribuțiilor.
+ro	Эффекты рабочего стола	Efecte de birou
+ro	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Surse explicite din calendar-subscriptions.json. Numai citire; nu se scrie în calendar.
+ro	Ядро не отвечает	Nucleul nu răspunde
+ro	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Limba modifică numai interfața Smooth. Dialogurile native KDE păstrează limba sistemului.
+ro	Яркость внешних дисплеев	Luminozitatea ecranului extern
+ro	не показывать	silențios
+ro	только число	numai număr
+ro	эта панель	acest panou
+ro	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  tastați pentru a căuta
+ro	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — selectare, Spațiu — previzualizare, Enter — copiere. Ctrl+P — fixare. Lipește manual cu Ctrl+V în aplicația dorită.
+ro	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: selectare; spațiu: previzualizare; Enter: copiere și închidere. Apăsați Ctrl+V în fereastra de destinație.

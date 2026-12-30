@@ -959,3 +959,52 @@ Windows	Windows
 Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Built-in file and image preview unavailable. Use Klipper.
 История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	History stays in Klipper. Files and images are opened only at your request.
 Изображение	Image
+Уведомление изменилось или код устарел	The notification changed or the code expired
+Защищённое копирование не подтверждено	Protected copy could not be confirmed
+Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	The selected notification's code can be copied only within 45 seconds of receipt. Klipper receives a secret marker to exclude it from history; clipboard sync services may share it with other devices.
+Защищённое копирование недоступно; обычное копирование кода отключено.	Protected copying is unavailable; ordinary code copying is disabled.
+Язык Smooth	Smooth language
+Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	The language only changes the Smooth interface. Native KDE dialogs keep the system language.
+Папка локальных экспортов лимитов ИИ	Local AI limit export folder
+Папка локальных LRC	Local LRC folder
+Найти LRC	Find LRC
+Отключить папку	Disconnect folder
+Автопоиск локальных LRC	Automatic local LRC lookup
+Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Searches filenames only in the selected folder. Approve reading each export separately.
+Найти экспорты	Find exports
+Открыть в приложении	Open in application
+Уведомление изменилось или действие недоступно	Notification changed or action is unavailable
+Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth limit: 64 pinned Klipper entries. Unpin one item.
+Изображение слишком велико или недоступно.	Image is too large or unavailable.
+Закрепление недоступно. Откройте Klipper.	Pinning is unavailable. Open Klipper.
+Запрошено закрепление в Klipper.	Requested pinning in Klipper.
+Запрошено снятие закрепления в Klipper.	Requested unpinning in Klipper.
+Содержимое открывается только по вашему выбору. Enter выбирает запись и закрывает окно; для вставки нажмите Ctrl+V.	Content opens only when selected. Enter chooses an item and closes the popup; press Ctrl+V to paste.
+Только закреплённые	Pinned only
+Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper stores files and images. Configure retention across sessions and the history limit in KDE; encryption is not guaranteed.
+Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Pinning files and images needs a newer Klipper version. Use KDE settings.
+Настройки хранения Klipper	Klipper retention settings
+Копировать и закрыть	Copy and close
+Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Pin the selected item in Klipper? Do not pin confidential data. KDE may retain the item across sessions without encryption.
+Снять закрепление выбранной записи в Klipper?	Unpin the selected item in Klipper?
+Профиль Codex	Codex profile
+Лимиты Codex	Codex limits
+Лимиты Claude	Claude limits
+Сводка Smooth	Smooth summary
+Аккаунт не указан	Account not specified
+Снимок профиля	Profile snapshot
+Найти песню и текст в Spotify	Find song and lyrics in Spotify
+Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify opens. Only the title and artist are shared; lyrics depend on availability in the service.
+Открыть Spotify	Open Spotify
+↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: select; Space: preview; Enter: copy and close. Press Ctrl+V in the target window.
+Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter copies the selected item and closes the popup. Press Ctrl+V in the target window.
+Эффекты рабочего стола	Desktop Effects
+Жесты сенсорного экрана	Touchscreen Gestures
+Обновить сейчас	Update now
+Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Install signed version %1 and restart only the Plasma shell? The previous version will be restored if it fails.
+Обновить и перезапустить	Update and restart
+Установлена версия %1	Version %1 installed
+Обновление не прошло. Предыдущая версия восстановлена.	Update failed. The previous version was restored.
+Требуется ручное восстановление пакета.	Manual package recovery is required.
+Не удалось запустить безопасное обновление.	Could not start the safe update.
+Подписанное обновление выполняется…	Signed update in progress…

@@ -13,6 +13,19 @@ import "SwitcherPlacement.js" as Placement
 
 KWin.TabBoxSwitcher {
     id: switcher
+    // KWin owns its own process and system locale; load only the matching
+    // app-local script font. Other locales retain native font bindings.
+    readonly property string scriptLocale:Qt.locale().name.toLowerCase().split(/[-_]/)[0]
+    readonly property string scriptExpected:scriptLocale==="bn"?"Noto Sans Bengali":scriptLocale==="ko"?"Noto Sans KR":""
+    readonly property bool scriptFontReady:scriptExpected.length>0&&scriptFont.status===FontLoader.Ready&&scriptFont.name.startsWith(scriptExpected)&&(scriptLocale!=="ko"||(scriptBoldFont.status===FontLoader.Ready&&scriptBoldFont.name.startsWith(scriptExpected)))
+    FontLoader {
+        id:scriptFont
+        source:switcher.scriptLocale==="bn"?Qt.resolvedUrl("../fonts/NotoSansBengali.ttf"):switcher.scriptLocale==="ko"?Qt.resolvedUrl("../fonts/NotoSansKR-Regular.otf"):""
+    }
+    FontLoader {
+        id:scriptBoldFont
+        source:switcher.scriptLocale==="ko"?Qt.resolvedUrl("../fonts/NotoSansKR-Bold.otf"):""
+    }
 
     Instantiator {
         active: switcher.visible
@@ -63,9 +76,32 @@ KWin.TabBoxSwitcher {
                         if (item && matches(item.title)) {grid.currentIndex=row;return}
                     }
                 }
-                function closeIndex(row) {
+                function matchingEdge(reverse) {
+                    for (let i=0; i<searchRows.count; ++i) {
+                        const row=reverse?searchRows.count-1-i:i
+                        const item=searchRows.objectAt(row)
+                        if(item&&matches(item.title)){grid.currentIndex=row;return true}
+                    }
+                    return false
+                }
+                function matchingRow(row,expectedId) {
+                    if(!Number.isInteger(row)||row<0||row>=grid.count)return null
                     const item=searchRows.objectAt(row)
-                    if (item && item.closeable && typeof switcher.model.close === "function") switcher.model.close(row)
+                    if(!item||!matches(item.title))return null
+                    if(expectedId!==undefined&&String(item.windowId)!==String(expectedId))return null
+                    return item
+                }
+                function activateIndex(row,expectedId) {
+                    if(!matchingRow(row,expectedId)||typeof switcher.model.activate!=="function")return false
+                    grid.currentIndex=row
+                    switcher.model.activate(row);return true
+                }
+                function closeIndex(row,expectedId) {
+                    const item=matchingRow(row,expectedId)
+                    if(item&&item.closeable&&typeof switcher.model.close==="function"){
+                        switcher.model.close(row);return true
+                    }
+                    return false
                 }
                 Instantiator {
                     id: searchRows
@@ -74,6 +110,7 @@ KWin.TabBoxSwitcher {
                         required property var model
                         readonly property string title: model.caption || ""
                         readonly property bool closeable: model.closeable === true
+                        readonly property var windowId: model.windowId
                     }
                     onObjectAdded: panel.updateSearch(false)
                     onObjectRemoved: Qt.callLater(function() {panel.updateSearch(false)})
@@ -101,6 +138,8 @@ KWin.TabBoxSwitcher {
                 }
 
                 Text {
+
+                    Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                     anchors.left: parent.left
                     anchors.leftMargin: panel.inset + 8
                     anchors.top: parent.top
@@ -114,6 +153,7 @@ KWin.TabBoxSwitcher {
                     font.weight: Font.DemiBold
                 }
                 Text {
+                    Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                     anchors.right: parent.right
                     anchors.rightMargin: panel.inset + 8
                     anchors.top: parent.top
@@ -166,7 +206,7 @@ KWin.TabBoxSwitcher {
                             panel.closeIndex(currentIndex)
                         } else if (!panel.searchText.length && event.key >= Qt.Key_1 && event.key <= Qt.Key_9) {
                             const row=event.key-Qt.Key_1
-                            if (row < count) {currentIndex=row;switcher.model.activate(row)}
+                            if (row < count) panel.activateIndex(row)
                         } else if (event.key === Qt.Key_Left) {
                             if (panel.searchText.length) panel.nextMatch(-1); else moveCurrentIndexLeft()
                         } else if (event.key === Qt.Key_Right) {
@@ -175,11 +215,10 @@ KWin.TabBoxSwitcher {
                             if (panel.searchText.length) panel.nextMatch(-1); else moveCurrentIndexUp()
                         } else if (event.key === Qt.Key_Down) {
                             if (panel.searchText.length) panel.nextMatch(1); else moveCurrentIndexDown()
-                        } else if (event.key === Qt.Key_Home && count > 0) currentIndex = 0
-                        else if (event.key === Qt.Key_End && count > 0) currentIndex = count - 1
+                        } else if (event.key === Qt.Key_Home && count > 0) panel.matchingEdge(false)
+                        else if (event.key === Qt.Key_End && count > 0) panel.matchingEdge(true)
                         else if ((event.key === Qt.Key_Return || event.key === Qt.Key_Enter) && currentIndex >= 0) {
-                            const selected=searchRows.objectAt(currentIndex)
-                            if (selected && panel.matches(selected.title)) switcher.model.activate(currentIndex)
+                            panel.activateIndex(currentIndex)
                         } else if (event.text && event.text.length && !/[\x00-\x1f\x7f]/.test(event.text) && !(event.modifiers & Qt.ControlModifier)) {
                             if (panel.searchText.length < 80) panel.searchText += event.text
                             panel.updateSearch(true)
@@ -243,6 +282,8 @@ KWin.TabBoxSwitcher {
                                 }
 
                                 Text {
+
+                                    Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                                     width: Math.max(0, caption.width - 53)
                                     anchors.verticalCenter: parent.verticalCenter
                                     text: entry.model.caption
@@ -265,11 +306,12 @@ KWin.TabBoxSwitcher {
                                     panel.hoverIndex(entry.index, entry.model.caption, mouse.mapToItem(panel,event.x,event.y), event.buttons, containsMouse)
                                 }
                                 onClicked: function(event) {
-                                    if (event.button === Qt.MiddleButton) panel.closeIndex(entry.index)
-                                    else switcher.model.activate(entry.index)
+                                    if (event.button === Qt.MiddleButton) panel.closeIndex(entry.index,entry.model.windowId)
+                                    else panel.activateIndex(entry.index,entry.model.windowId)
                                 }
                             }
                             Text {
+                                Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                                 anchors.right: parent.right
                                 anchors.bottom: parent.bottom
                                 anchors.margins: 11
@@ -285,9 +327,9 @@ KWin.TabBoxSwitcher {
                                 anchors.margins: 8
                                 width: 25
                                 height: 25
-                                visible: entry.model.closeable === true && (mouse.containsMouse || hovered || entry.GridView.isCurrentItem)
+                                visible: panel.matches(entry.model.caption) && entry.model.closeable === true && (mouse.containsMouse || hovered || entry.GridView.isCurrentItem)
                                 icon.name: "window-close-symbolic"
-                                onClicked: panel.closeIndex(entry.index)
+                                onClicked: panel.closeIndex(entry.index,entry.model.windowId)
                                 Accessible.name: qsTr("Закрыть окно")
                             }
                         }
@@ -295,6 +337,8 @@ KWin.TabBoxSwitcher {
                 }
 
                 Text {
+
+                    Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                     anchors.centerIn: grid
                     visible: grid.count === 0 || (panel.searchText.length > 0 && panel.matchedCount === 0)
                     text: grid.count === 0 ? qsTr("Нет окон") : qsTr("Ничего не найдено")
@@ -302,6 +346,7 @@ KWin.TabBoxSwitcher {
                     font.pixelSize: 14
                 }
                 Text {
+                    Binding on font.family { when:switcher.scriptFontReady; value:switcher.scriptExpected; restoreMode:Binding.RestoreBindingOrValue }
                     anchors.bottom: parent.bottom
                     anchors.bottomMargin: 8
                     anchors.horizontalCenter: parent.horizontalCenter

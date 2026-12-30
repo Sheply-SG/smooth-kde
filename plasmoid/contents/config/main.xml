@@ -2,6 +2,7 @@
 <kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
   <kcfgfile name=""/>
   <group name="General">
+    <entry name="smoothLanguage" type="String"><default>auto</default></entry>
     <entry name="islandType" type="Int"><default>0</default></entry>
     <entry name="refreshSeconds" type="Int"><default>2</default></entry>
     <entry name="tint" type="String"><default>#a88bff</default></entry>

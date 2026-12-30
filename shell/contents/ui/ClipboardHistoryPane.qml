@@ -6,6 +6,7 @@ import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 ColumnLayout {
     id: root
+    property int filterChoice:0
     property bool hostActive: false
     property bool typedOpen: false
     onHostActiveChanged:if(!hostActive)typedOpen=false
@@ -32,6 +33,8 @@ ColumnLayout {
     signal nativeRequested()
     signal typedPreviewRevealed(var item)
     signal copyRequested(int index, string fingerprint)
+    signal copyCloseRequested(int index, string fingerprint)
+    signal typedCopyCloseRequested()
     signal previewRequested(int index,string fingerprint,int serial)
     signal selectionQrRequested(int index,string fingerprint,int serial)
     signal nativeOcrRequested()
@@ -88,7 +91,7 @@ ColumnLayout {
     property bool configLoad: false
     property bool configUnavailable: false
     function walletClosed(){if(pinProposal?.encrypted===true)pinProposal=null}
-    function clear() { typedOpen=false;clearPreview();query.text = ""; filter.currentIndex = 0; rows.currentIndex = -1; configLoad = false; configUnavailable = false; showingPins=false;pinProposal=null;walletMode=true }
+    function clear() { typedOpen=false;clearPreview();query.text = ""; root.filterChoice=0;filter.queueSelectionSync(); rows.currentIndex = -1; configLoad = false; configUnavailable = false; showingPins=false;pinProposal=null;walletMode=true }
     function kind(row) { return row && ["text","link","color","files","image"].includes(row.kind) ? row.kind : "text" }
     function label(row) {
         if (kind(row) === "files") return i18n("Файлы из Klipper")
@@ -118,19 +121,26 @@ ColumnLayout {
         (filter.currentIndex === 0 || kind(x) === ["","text","link","color","files","image"][filter.currentIndex]))
     function proposePin(row) { if (row && row.can_pin===true && row.native!==true && Number.isInteger(row.index) && row.index>=0 && /^[0-9a-f]{16}$/.test(String(row.fingerprint))) pinProposal={row:row, removing:false, encrypted:true} }
     function proposeUnpin(row) { if (row && /^[0-9a-f]{16}$/.test(String(row.id))) pinProposal={row:row, removing:true, encrypted:walletMode} }
-    function select(delta) {
-        if (!available || !matches.length) return
-        rows.currentIndex = Math.max(0, Math.min(matches.length-1, rows.currentIndex + delta))
-        rows.positionViewAtIndex(rows.currentIndex, ListView.Contain)
-        Qt.callLater(()=>{if(rows.currentItem)rows.currentItem.forceActiveFocus()})
+    function sameTextSelection(a,b) {
+        if(!a||!b)return false
+        if(a.native===true||b.native===true)return a.native===true&&b.native===true&&a.index===b.index&&a.kind===b.kind
+        return validRow(a)&&validRow(b)&&a.index===b.index&&a.fingerprint===b.fingerprint
     }
-    function choose(row) {
+    function selectIndex(index) {
+        if (!hostActive || typedOpen || showingPins || !available || !matches.length || !Number.isInteger(index)) return
+        rows.currentIndex = Math.max(0,Math.min(matches.length-1,index))
+        rows.positionViewAtIndex(rows.currentIndex,ListView.Contain)
+        const selected=selectedRow
+        Qt.callLater(()=>{if(hostActive&&!typedOpen&&!showingPins&&sameTextSelection(selectedRow,selected)&&rows.currentItem)rows.currentItem.forceActiveFocus()})
+    }
+    function select(delta) {selectIndex(rows.currentIndex+delta)}
+    function choose(row,closeAfter) {
         if (!available || !row) return
         if (row.native === true) { nativeRequested(); return }
         if (Number.isInteger(row.index) && row.index >= 0 && /^[0-9a-f]{16}$/.test(String(row.fingerprint)))
-            copyRequested(row.index,row.fingerprint)
+            if(closeAfter===true)copyCloseRequested(row.index,row.fingerprint);else copyRequested(row.index,row.fingerprint)
     }
-    function chooseCurrent() { if (matches.length) choose(matches[Math.max(0,rows.currentIndex)]) }
+    function chooseCurrent() { if (hostActive&&!typedOpen&&!showingPins&&selectedRow&&!pinProposal)choose(selectedRow,true) }
     function resetSelection() { rows.currentIndex = matches.length > 0 ? 0 : -1 }
     onMatchesChanged:{clearPreview();resetSelection()}
     onAvailableChanged:{clearPreview();if(available){resetSelection();query.forceActiveFocus()}}
@@ -151,6 +161,11 @@ ColumnLayout {
             item.nativeRequested.connect(()=>{root.closeTyped();root.nativeRequested()})
             item.closeRequested.connect(()=>root.closeTyped())
             item.previewRevealed.connect(item=>root.typedPreviewRevealed(item))
+            item.copyCloseRequested.connect(()=>root.typedCopyCloseRequested())
+            item.retentionSettingsRequested.connect(()=>{root.configUnavailable=false;root.configLoad=true})
+            // Only explicit openTyped loads this component. Never focus any
+            // previous application or synthesize input when history changes.
+            Qt.callLater(()=>{if(root.hostActive&&root.typedOpen&&nativeTypedLoader.item===item)item.focusKeyboard()})
         }
     }
     ColumnLayout{
@@ -175,16 +190,18 @@ ColumnLayout {
             Keys.priority: Keys.BeforeItem
             Keys.onUpPressed: event=> {root.select(-1);event.accepted=true}
             Keys.onDownPressed: event=> {root.select(1);event.accepted=true}
-            Keys.onReturnPressed: event=> {root.chooseCurrent();event.accepted=true}
-            Keys.onEnterPressed: event=> {root.chooseCurrent();event.accepted=true}
+            Keys.onReturnPressed: event=> {if(!event.isAutoRepeat)root.chooseCurrent();event.accepted=true}
+            Keys.onEnterPressed: event=> {if(!event.isAutoRepeat)root.chooseCurrent();event.accepted=true}
             Keys.onPressed: event=> {if(event.key===Qt.Key_P && (event.modifiers&Qt.ControlModifier)){root.proposePin(root.matches[Math.max(0,rows.currentIndex)]);event.accepted=true}else if(event.key===Qt.Key_Space&&!text.length&&!(event.modifiers&(Qt.ControlModifier|Qt.AltModifier|Qt.MetaModifier))){root.previewCurrent();event.accepted=true}}
             Keys.onEscapePressed: event=> {if(root.previewStatus.length){root.clearPreview();event.accepted=true}else if (text.length){text="";event.accepted=true}else event.accepted=false}
         }
         SmoothComboBox { id: filter; objectName:"clipFilter"
             model: [i18n("Все"), i18n("Текст"), i18n("Ссылки"), i18n("Цвета"), i18n("Файлы"), i18n("Изображения")]
-            onActivated: query.forceActiveFocus()
+            syncIndex:root.filterChoice
+            onActivated:{root.filterChoice=currentIndex;query.forceActiveFocus()}
         }
     }
+    Text{visible:!root.typedOpen&&root.available&&!root.showingPins;Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.");font.family:colors.fontFamily;color:colors.muted;font.pixelSize:colors.px(11);wrapMode:Text.WrapAtWordBoundaryOrAnywhere}
     ListView {
         id:rows; objectName:"clipRows"
         Layout.fillWidth: true; Layout.minimumWidth:0
@@ -233,15 +250,16 @@ ColumnLayout {
             onClicked:{rows.currentIndex=index;root.choose(modelData)}
             Keys.priority:Keys.BeforeItem
             Keys.onPressed: event=> {
-                if(event.key===Qt.Key_P && (event.modifiers&Qt.ControlModifier)){root.proposePin(modelData);event.accepted=true}
+                if((event.key===Qt.Key_Home||event.key===Qt.Key_End)&&!(event.modifiers&(Qt.ControlModifier|Qt.AltModifier|Qt.MetaModifier|Qt.ShiftModifier))){root.selectIndex(event.key===Qt.Key_Home?0:root.matches.length-1);event.accepted=true}
+                else if(event.key===Qt.Key_P && (event.modifiers&Qt.ControlModifier)){root.proposePin(modelData);event.accepted=true}
                 else if(event.key===Qt.Key_Space&&!(event.modifiers&(Qt.ControlModifier|Qt.AltModifier|Qt.MetaModifier))){root.previewCurrent();event.accepted=true}
                 else if(event.text&&event.text.charCodeAt(0)>=32&&event.text.charCodeAt(0)!==127&&!(event.modifiers&(Qt.ControlModifier|Qt.AltModifier|Qt.MetaModifier))&&event.key!==Qt.Key_Return&&event.key!==Qt.Key_Enter){query.forceActiveFocus();query.text+=event.text;event.accepted=true}
             }
             Keys.onEscapePressed:event=>{root.clearPreview();query.forceActiveFocus();event.accepted=true}
             Keys.onUpPressed: event=> {root.select(-1);event.accepted=true}
             Keys.onDownPressed: event=> {root.select(1);event.accepted=true}
-            Keys.onReturnPressed: event=> {root.choose(modelData);event.accepted=true}
-            Keys.onEnterPressed: event=> {root.choose(modelData);event.accepted=true}
+            Keys.onReturnPressed: event=> {if(!event.isAutoRepeat&&root.sameTextSelection(root.selectedRow,modelData))root.chooseCurrent();event.accepted=true}
+            Keys.onEnterPressed: event=> {if(!event.isAutoRepeat&&root.sameTextSelection(root.selectedRow,modelData))root.chooseCurrent();event.accepted=true}
         }
     }
     ActionFlow {
@@ -275,6 +293,7 @@ ColumnLayout {
             ActionFlow{
                 visible:root.previewStatus==="ready";Layout.fillWidth:true
                 ActionButton{text:i18n("Копировать");onClicked:root.choose(root.selectedRow)}
+                ActionButton{text:i18n("Копировать и закрыть");onClicked:root.choose(root.selectedRow,true)}
                 ActionButton{visible:root.previewValue?.can_qr===true;text:"QR";enabled:!root.previewQrBusy;onClicked:root.previewSelectionQr()}
                 ActionButton{text:i18n("Закрыть");onClicked:{root.clearPreview();query.forceActiveFocus()}}
             }
@@ -352,7 +371,7 @@ ColumnLayout {
             }
         }
     }
-    GlassButton {text:i18n("Настройки истории Klipper");Layout.fillWidth:true;onClicked:{root.configUnavailable=false;root.configLoad=true}}
+    GlassButton {visible:!root.typedOpen||nativeTypedLoader.status!==Loader.Ready;text:i18n("Настройки истории Klipper");Layout.fillWidth:true;onClicked:{root.configUnavailable=false;root.configLoad=true}}
     Loader {
         id: nativeConfig; active:root.configLoad; source:"NativeClipboardSettings.qml"
         onLoaded:{item.openSettings();Qt.callLater(()=>root.configLoad=false)}
@@ -361,7 +380,7 @@ ColumnLayout {
     Text {Layout.minimumWidth:0;Layout.fillWidth:true;visible:root.configUnavailable;color:colors.muted;font.family:colors.fontFamily;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap
         text:i18n("Настройки недоступны. Открой настройки Klipper в системном трее.")
     }
-    Text {Layout.minimumWidth:0;Layout.fillWidth:true;color:colors.muted;font.family:colors.fontFamily;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap
+    Text {visible:!root.typedOpen||nativeTypedLoader.status!==Loader.Ready;Layout.minimumWidth:0;Layout.fillWidth:true;color:colors.muted;font.family:colors.fontFamily;font.pixelSize:colors.px(11);wrapMode:Text.WordWrap
         text:i18n("Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.")
     }
 }

@@ -1,0 +1,764 @@
+lang	source	translation
+es	%1 · вклады: %2	%1 · contribuciones: %2
+es	%1 · события: %2	%1 · eventos: %2
+es	%1 КБ/с	%1 KB/s
+es	%1 МБ/с	%1 MB/s
+es	%1 активных, %2 профилей	%1 activos, %2 perfiles
+es	%1 д. 	%1 d. 
+es	%1 ч %2 мин.	%1 h %2 min
+es	%1 ч. %2 мин.	%1 h %2 min
+es	%1ч %2м	%1h %2m
+es	+5 мин.	+5 min
+es	12 часов	12 horas
+es	15 мин.	15 min
+es	24 часа	24 horas
+es	25 мин.	25 min
+es	25 минут	25 minutos
+es	30 дней	30 días
+es	5 мин.	5 min
+es	60 мин.	60 min
+es	7 дней	7 días
+es	< 1 мин.	< 1 min
+es	<1м	<1m
+es	API раскладки KDE недоступен	API de distribución del teclado de KDE no disponible
+es	AQI (EU)	ICA (UE)
+es	AQI (US)	ICA (EE. UU.)
+es	Bluetooth	Bluetooth
+es	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, baterías, red y discos
+es	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Intro copia la entrada seleccionada y cierra la ventana. Pulsa Ctrl+V en la ventana de destino.
+es	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU: actividad máxima observada del cliente DRM, no el total de la aplicación. Los clientes compartidos, los controladores incompatibles y los contadores no disponibles se indican con «—». Disco: solo contadores de lectura y escritura; no hay datos de red por proceso.
+es	GPU: %1   Батарея: %2	GPU: %1   Batería: %2
+es	GitHub · %1 публичных событий	GitHub · %1 eventos públicos
+es	GitHub · вклады: %1	GitHub · contribuciones: %1
+es	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS y una clave pública de confianza de update.json. No hay descargas ni instalaciones automáticas.
+es	KDE	KDE
+es	KDE отклонил изменение или дисплей отключён.	KDE ha rechazado el cambio o la pantalla se ha desconectado.
+es	KWallet	KWallet
+es	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet no está disponible o está bloqueado; los elementos fijados están ocultos. Desbloquea SmoothClipboard manualmente. No se guarda nada sin cifrar.
+es	KWin: запрос живого размытия активен	KWin: solicitud de desenfoque en tiempo real activa
+es	MPRIS недоступен	MPRIS no disponible
+es	NetworkManager недоступен	NetworkManager no disponible
+es	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager no está disponible. Usa la configuración de red de KDE.
+es	OCR изображения	OCR de imagen
+es	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR no disponible: se necesitan Tesseract y los paquetes de idioma.
+es	OCR: выбрать сохранённый файл	OCR: elige un archivo guardado
+es	QR для текста или ссылки	Código QR para texto o enlace
+es	QR недоступен: запись изменилась или защищена.	QR no disponible: el elemento ha cambiado o está protegido.
+es	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 verificado; instala por separado mediante el script local con el panel estable desactivado. El panel de pruebas activo no cambia.
+es	Smooth	Smooth
+es	Smooth %1	Smooth %1
+es	Spectacle	Spectacle
+es	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks no está disponible. Usa Dispositivos en Dolphin o el gestor de dispositivos de KDE.
+es	VPN / WireGuard	VPN / WireGuard
+es	VPN, точка доступа, ночной цвет	VPN, punto de acceso y luz nocturna
+es	Wi-Fi/WWAN включены	Wi-Fi/WWAN activados
+es	Wi-Fi/WWAN выключены	Wi-Fi/WWAN desactivados
+es	Windows	Ventanas
+es	Автоматически показывать устройства	Mostrar dispositivos automáticamente
+es	Автоматически проверять подписанные обновления	Buscar actualizaciones firmadas automáticamente
+es	Аккаунт не указан	Cuenta no especificada
+es	Активен	Activo
+es	Акцент из системной темы / обоев KDE	Color de acento del tema de KDE o del fondo de pantalla
+es	Аудиосервис недоступен	Servicio de audio no disponible
+es	А–Я / A–Z	A–Z / А–Я
+es	Баланс по экспорту: %1	Saldo exportado: %1
+es	Батареи	Baterías
+es	Батареи не обнаружены	No se han detectado baterías
+es	Батарея одновременно с погодой	Batería junto al tiempo
+es	Батарея рядом с часами	Batería junto al reloj
+es	Без данных погоды показывается дата	Se muestra la fecha sin datos meteorológicos
+es	Без доп. столбца	Sin columna adicional
+es	Без рамки	Sin borde
+es	Безопасно размонтировать выбранный раздел?	¿Desmontar de forma segura la partición seleccionada?
+es	Белый	Blanco
+es	Ближайшие сети (кэш)	Redes cercanas (en caché)
+es	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Solo cambia la marca Hidden. El archivo original se guarda en una copia de seguridad privada.
+es	Буфер и файлы	Portapapeles y archivos
+es	Буфер обмена, QR и OCR	Portapapeles, QR y OCR
+es	Быстрые переключатели	Controles rápidos
+es	В окне ИИ	En el panel de IA
+es	В папку…	Añadir a carpeta…
+es	Введите не менее трёх символов	Introduce al menos tres caracteres
+es	Вернуть прежние обои	Restaurar el fondo de pantalla anterior
+es	Вероятность осадков	Probabilidad de precipitación
+es	Вид меню Пуск	Aspecto del menú Inicio
+es	Вид музыкальной капсулы, длительность и позиция уведомлений.	Aspecto de la cápsula de música, duración y posición de las notificaciones.
+es	Вид островка	Aspecto de las islas
+es	Вид показателей	Visualización de medidores
+es	Видеокарты	Tarjetas gráficas
+es	Видеокарты не обнаружены	No se han detectado tarjetas gráficas
+es	Видимость, порядок и группы островков.	Visibilidad, orden y grupos de islas.
+es	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Activar el punto de acceso puede desconectar la conexión Wi-Fi actual. ¿Continuar?
+es	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	¿Activar Wi-Fi y banda ancha móvil? Se activarán ambas conexiones de radio.
+es	Включить звук физического микрофона по умолчанию?	¿Reactivar el micrófono físico predeterminado?
+es	Внешнее кольцо — короткий период, внутреннее — недельный.	Anillo exterior: período más corto; anillo interior: período semanal más próximo.
+es	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	No se han encontrado pantallas externas con control de brillo de KDE verificado.
+es	Волна появления островков	Onda de aparición de islas
+es	Волна при входе указателя (если KDE не сообщает о появлении)	Onda al entrar el puntero (si KDE no indica la aparición)
+es	Воспроизвести или поставить на паузу	Reproducir o pausar
+es	Восстановить прежние обои только на этом мониторе?	¿Restaurar el fondo anterior solo en este monitor?
+es	Время показа уведомления (сек.)	Tiempo de visualización de notificaciones (s)
+es	Время работы: %1	Tiempo de actividad: %1
+es	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Crea manualmente una cartera SmoothClipboard exclusiva con una contraseña no vacía en KWalletManager y desbloquéala. No guardes otros datos en ella: la aplicación tendrá acceso a toda la cartera. Hasta 20 elementos / 64 KiB. No se guarda nada si no está disponible.
+es	Все плееры исключены	Todos los reproductores están excluidos
+es	Все по центру	Todo en el centro
+es	Все приложения — категории	Todas las aplicaciones — por categorías
+es	Все приложения — по алфавиту	Todas las aplicaciones — por orden alfabético
+es	Все процессы	Todos los procesos
+es	Встреча	Reunión
+es	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Los widgets de Plasma se configuran por separado en los ajustes nativos de la bandeja del sistema.
+es	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Vista previa integrada de archivos e imágenes no disponible. Usa Klipper.
+es	Вся сторона экрана	Ocupar el borde de la pantalla
+es	Второй календарь недоступен	Calendario secundario no disponible
+es	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Elige un JSON smooth-agent-targets-v1 preparado expresamente, solo con ID locales y estados. Smooth no lee el historial de conversaciones, cuentas ni contenidos de proyectos.
+es	Выбор цвета	Selector de color
+es	Выбранные	Seleccionado
+es	Выбранный плеер исключён	El reproductor seleccionado está excluido
+es	Выбранный плеер недоступен	El reproductor seleccionado no está disponible
+es	Выбрано	Seleccionado
+es	Выбрать другой рисунок	Elegir otra imagen
+es	Выбрать изображение	Elegir una imagen
+es	Выбрать изображение для OCR	Elegir una imagen para OCR
+es	Выбрать локальное изображение	Elegir una imagen local
+es	Выбрать локальные обои	Elegir un fondo de pantalla local
+es	Выбрать локальный текст LRC	Elegir un archivo LRC local
+es	Выбрать локальный экспорт задач ИИ	Elegir una exportación local de tareas de IA
+es	Выбрать медиаплеер	Seleccionar reproductor multimedia
+es	Выбрать рисунок кнопки Пуск	Elegir imagen del botón Inicio
+es	Выбрать шрифт Smooth	Elegir tipografía de Smooth
+es	Выбрать шрифт…	Elegir tipografía…
+es	Выбрать экспорт задач	Elegir exportación de tareas
+es	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	¿Desactivar Wi-Fi y banda ancha móvil? La conexión podría interrumpirse. Ethernet y Bluetooth no cambiarán.
+es	Выразительная	Más transparente
+es	Выход приложения	Salida de la aplicación
+es	Где показывать аккаунт	Dónde mostrar la cuenta
+es	Где показывать новые уведомления	Mostrar notificaciones nuevas
+es	Горячие клавиши Smooth	Atajos de Smooth
+es	Горячие клавиши: %1 активны, %2 недоступны	Atajos: %1 activos, %2 no disponibles
+es	Громкость плеера	Volumen del reproductor
+es	Громкость приложения	Volumen de la aplicación
+es	Громкость приложения недоступна	Volumen de la aplicación no disponible
+es	Группа / процесс	Grupo / proceso
+es	Группировать аккаунты по сервису	Agrupar cuentas por servicio
+es	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Agrupación de ventanas, rueda del ratón, cambio de escritorio y visibilidad de la papelera.
+es	Группы приложений	Grupos de aplicaciones
+es	Данные Bluetooth недоступны	Datos de Bluetooth no disponibles
+es	Данные GPU недоступны	Datos de GPU no disponibles
+es	Данные батареи недоступны	Datos de batería no disponibles
+es	Действие недоступно	Acción no disponible
+es	Действие с экспортом задач не подтверждено	Acción sobre la exportación de tareas no confirmada
+es	Действия приложения	Acciones de la aplicación
+es	Действия с рабочими столами	Acciones de escritorio virtual
+es	День недели и число	Día de la semana y día del mes
+es	Диск · запись	Disco · escritura
+es	Диск · чтение	Disco · lectura
+es	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disco: %1  ·  Batería: %2  ·  CPU: %3 °C
+es	Диск: свободно %1, занято %2	Disco: %1 libres, %2 usados
+es	Длина панели	Longitud del panel
+es	Для CalDAV и редактирования используйте календарь KDE.	Usa el calendario de KDE para CalDAV y edición.
+es	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Desmonta las particiones antes de expulsar el dispositivo. Si el botón no está disponible, usa el gestor de dispositivos nativo.
+es	Дней подряд	Días consecutivos
+es	Дней с данными: %1/%2	Días con datos: %1/%2
+es	До полного заряда	Hasta la carga completa
+es	До разряда	Hasta la descarga completa
+es	Добавить рабочий стол?	¿Añadir un escritorio virtual?
+es	Дополнительные горячие клавиши Smooth (только свободные)	Atajos adicionales de Smooth (solo sin asignar)
+es	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Exportaciones locales adicionales de Codex, Claude y T3: ~/.config/smooth-plasma/ai-status.json. No se lee nada sin seleccionar expresamente un archivo.
+es	Дополнительные плитки	Mosaicos adicionales
+es	Дополнительные системные плитки	Controles adicionales del sistema
+es	Достигнут лимит KWallet: 20 записей / 64 КиБ	Límite de KWallet alcanzado: 20 elementos / 64 KiB
+es	Доступен	Disponible
+es	Другой провайдер	Otro proveedor
+es	Единицы температуры	Unidades de temperatura
+es	Жесты сенсорного экрана	Gestos de pantalla táctil
+es	Живое размытие	Desenfoque en tiempo real
+es	Живое размытие недоступно; используется локальный фон	Desenfoque en tiempo real no disponible; se usa el fondo de pantalla local
+es	Живой спектр только выходного звука (локально)	Espectro en tiempo real solo de la salida de audio (local)
+es	Жёлтый	Amarillo
+es	Завершения ИИ в капсуле	Tareas de IA finalizadas en la cápsula
+es	Завершить выбранный процесс	Terminar proceso seleccionado
+es	Завершить процесс	Terminar proceso
+es	Заглушить физический микрофон по умолчанию?	¿Silenciar el micrófono físico predeterminado?
+es	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	¿Descargar la versión %1 (%2 MB) en una carpeta local sin instalarla?
+es	Загрузить историю	Cargar historial
+es	Загрузить старые записи	Cargar elementos fijados antiguos
+es	Загрузка…	Cargando…
+es	Задача %1	Tarea %1
+es	Закрепить %1	Fijar %1
+es	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	¿Fijar el elemento seleccionado en Klipper? No fijes datos confidenciales. KDE puede conservarlo entre sesiones sin cifrar.
+es	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	¿Fijar el texto seleccionado en la cartera exclusiva SmoothClipboard desbloqueada? No guardes otros datos en ella; KWallet concede acceso a toda la cartera. Sin acceso no se guarda nada.
+es	Закрепить локальные файлы	Fijar archivos locales
+es	Закрепление недоступно. Откройте Klipper.	No se puede fijar. Abre Klipper.
+es	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Para fijar archivos e imágenes se necesita una versión más reciente de Klipper. Usa los ajustes de KDE.
+es	Закреплённые записи KWallet обновлены	Elementos fijados en KWallet actualizados
+es	Закреплённые записи обновлены	Elementos fijados actualizados
+es	Закреплённые файлы	Archivos fijados
+es	Закрыть просмотр	Cerrar vista previa
+es	Закрыть уведомление	Descartar notificación
+es	Записи изменились; обнови список KWallet	Los elementos fijados han cambiado; actualiza la lista de KWallet
+es	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Elemento seleccionado en Klipper. Pega manualmente (Ctrl+V).
+es	Запись есть	La entrada ya existe
+es	Запись изменилась или защищена	El elemento ha cambiado o está protegido
+es	Запись на диск	Escritura en disco
+es	Запись недоступна. Откройте Klipper.	Elemento no disponible. Abre Klipper.
+es	Запоминать выбор в поиске	Recordar selecciones de búsqueda
+es	Запоминать выбранные приложения при поиске (локально)	Recordar aplicaciones seleccionadas en la búsqueda (local)
+es	Запрос выполнен	Solicitud completada
+es	Запрошено закрепление в Klipper.	Se ha solicitado fijar el elemento en Klipper.
+es	Запрошено открытие в локальном приложении	Se ha solicitado abrirlo en una aplicación local
+es	Запрошено снятие закрепления в Klipper.	Se ha solicitado desfijar el elemento en Klipper.
+es	Запусти любой MPRIS-плеер	Iniciar cualquier reproductor MPRIS
+es	Заряд Bluetooth и съёмные носители	Batería Bluetooth y almacenamiento extraíble
+es	Заряжена	Cargado
+es	Защита неизвестна	Seguridad desconocida
+es	Защищённое копирование не подтверждено	No se pudo confirmar la copia protegida
+es	Защищённое копирование недоступно; обычное копирование кода отключено.	La copia protegida no está disponible; la copia normal del código está desactivada.
+es	Знак Smooth	Símbolo de Smooth
+es	Значки и числа	Símbolos y números
+es	Значок звука рядом с часами	Icono de sonido junto al reloj
+es	Значок сети рядом с часами	Icono de red junto al reloj
+es	ИИ	IA
+es	ИИ · %1	IA · %1
+es	ИИ: завершили %1	IA: %1 tareas completadas
+es	ИИ: завершили %1, ошибок %2	IA: %1 completadas, %2 fallidas
+es	ИИ: ожидают ответа %1	IA: %1 en espera de respuesta
+es	Игры Steam	Juegos de Steam
+es	Извлечь размонтированное съёмное устройство?	¿Expulsar el dispositivo extraíble desmontado?
+es	Изменение не подтверждено; проверьте настройки KDE	El cambio no se ha confirmado; revisa los ajustes de KDE
+es	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Los cambios se aplican solo a la pantalla seleccionada tras pulsar el botón.
+es	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	No se ha confirmado el cambio de escritorio. Comprueba su estado actual.
+es	Измените обои штатными средствами KDE.	Cambia el fondo en los ajustes nativos del escritorio KDE.
+es	Изображение из Klipper	Imagen de Klipper
+es	Изображение не удалось открыть	No se pudo abrir la imagen
+es	Изображение недоступно	Imagen no disponible
+es	Изображение слишком велико или недоступно.	La imagen es demasiado grande o no está disponible.
+es	Израсходовано	Usado
+es	Израсходовано %1%	%1% usado
+es	Импорт настроек Smooth	Importar ajustes de Smooth
+es	Импорт оформления	Importar aspecto
+es	Индикаторы микрофона и камеры	Indicadores de micrófono y cámara
+es	Индикаторы панели и часы	Indicadores del panel y reloj
+es	Исключения	Exclusiones
+es	Исключён	Excluido
+es	Исключённые плееры	Reproductores excluidos
+es	Используется в локальном аудио/видеопотоке	En uso en un flujo de audio o vídeo local
+es	Используется история KDE; Smooth её не сохраняет.	Usa el historial de KDE; Smooth no lo almacena.
+es	История выбора удалена	Historial de selección eliminado
+es	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	El historial se carga solo a petición. Smooth no lo almacena; se ocultan los patrones conocidos de secretos y códigos.
+es	История изменилась или запись защищена	El historial ha cambiado o la entrada está protegida
+es	История изменилась. Выберите запись заново.	El historial ha cambiado. Selecciona de nuevo el elemento.
+es	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	El historial permanece en Klipper. Los archivos e imágenes solo se abren a petición.
+es	Источники подписок не настроены или выключены.	Las fuentes de suscripción no están configuradas o están desactivadas.
+es	Итог фокуса в уведомлении	Notificación de resumen de concentración
+es	Итоги сохранены без ID и путей	Resumen guardado sin ID ni rutas
+es	Как в Windows	Como en Windows
+es	Как в системе	Seguir al sistema
+es	Как сейчас	Como ahora
+es	Какой лимит показывать	Qué límite mostrar
+es	Календарь KDE	Calendario de KDE
+es	Календарь вкладов GitHub не настроен или недоступен.	El calendario de contribuciones de GitHub no está configurado o no está disponible.
+es	Календарь подключён	Calendario conectado
+es	Календарь, таймер, фокус	Calendario, temporizador y concentración
+es	Камера рядом с часами (при использовании)	Cámara junto al reloj (cuando está en uso)
+es	Капсула:	Cápsula:
+es	Капсула: активные микрофон и камера	Cápsula: micrófono y cámara activos
+es	Капсула: изменение громкости	Cápsula: cambios de volumen
+es	Капсула: количество новых уведомлений	Cápsula: número de notificaciones sin leer
+es	Капсула: управление музыкой при наведении	Cápsula: controles multimedia al pasar el puntero
+es	Капсула: ход воспроизведения	Cápsula: progreso de reproducción
+es	Квоты и задачи ИИ	Cuotas y tareas de IA
+es	Клик переключает окна группы	El clic recorre las ventanas agrupadas
+es	Клик текущего рабочего стола открывает обзор	Al pulsar el escritorio actual se abre la vista general
+es	Кнопка Пуск	Botón Inicio
+es	Кнопка Пуск и место открытия	Botón Inicio y posición
+es	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	El código de una notificación seleccionada solo se puede copiar durante los 45 segundos posteriores a su recepción. Klipper recibe una marca de secreto para excluirlo del historial; los servicios de sincronización del portapapeles podrían compartirlo con otros dispositivos.
+es	Код не найден	Código no encontrado
+es	Код подтверждения скрыт	Código de verificación oculto
+es	Код скопирован	Código copiado
+es	Колесо меняет громкость приложения	La rueda cambia el volumen de la aplicación
+es	Колесо над пустой частью панели	Rueda sobre el espacio vacío del panel
+es	Колесо переключает окна группы	La rueda recorre las ventanas agrupadas
+es	Колесо переключает рабочие столы	La rueda cambia de escritorio virtual
+es	Кольцо на аккаунт	Un anillo por cuenta
+es	Команда KWin недоступна. Откройте настройки.	Acción de KWin no disponible. Abre los ajustes.
+es	Команда выполнена. Проверяем состояние.	Comando completado. Comprobando el estado.
+es	Команда недоступна на этой системе	Comando no disponible en este sistema
+es	Команда передана KWin; состояние обновляется.	Acción enviada a KWin; actualizando el estado.
+es	Компактный	Compacto
+es	Контрастное оформление	Aspecto de alto contraste
+es	Копировать код	Copiar código
+es	Копия сохранена	Copia guardada
+es	Корзина KDE недоступна	Papelera de KDE no disponible
+es	Корзина в панели приложений	Papelera en el dock
+es	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Los grupos exteriores permanecen en los extremos del panel y el grupo central queda centrado. Si falta espacio, se acercan los grupos y algunas islas secundarias se ocultan temporalmente. Se conserva el orden habitual.
+es	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Límite de Smooth: 64 elementos fijados en Klipper. Desfija uno.
+es	Лимиты Claude	Límites de Claude
+es	Лимиты Codex	Límites de Codex
+es	Локальная навигация недоступна на этой системе.	Navegación local no disponible en este sistema.
+es	Локальная папка стабильных релизов не настроена	La carpeta local de versiones estables no está configurada
+es	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Aviso local al salir el puntero. KDE decide si ocultar el panel y cuándo.
+es	Локальная статистика времени приложений (выключено по умолчанию)	Estadísticas locales de tiempo de uso de aplicaciones (desactivadas por defecto)
+es	Локальное обновление доступно	Hay una actualización local disponible
+es	Локальные данные агентов	Datos de agentes locales
+es	Локальные задачи ИИ	Tareas locales de IA
+es	Локальные и подписанные обновления	Actualizaciones locales y firmadas
+es	Локальные обновления Smooth	Actualizaciones locales de Smooth
+es	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Contadores locales de Telegram, Discord y WhatsApp; tienen prioridad los contadores nativos de KDE.
+es	Локальные экспорты и прогноз	Exportaciones locales y previsión
+es	Локальный аудиосервис недоступен	Servicio de audio local no disponible
+es	Локальный просмотр недоступен. Откройте запись в Klipper.	Vista previa local no disponible. Abre el elemento en Klipper.
+es	Локальный релиз: %1	Versión local: %1
+es	Лёгкая обратная волна в режиме автоскрытия	Onda inversa sutil en el modo de ocultación automática
+es	Медиаплеер	Reproductor multimedia
+es	Менеджер программ	Gestor de software
+es	Меньше	Menos
+es	Меню пусто	El menú está vacío
+es	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Solo se cambian los paneles exclusivos de Smooth ya existentes. Añade o mueve un panel a otro monitor con el editor de paneles de KDE.
+es	Место открытия Пуска	Posición del menú Inicio
+es	Микрофон рядом с часами (при использовании)	Micrófono junto al reloj (cuando está en uso)
+es	Модель недавних файлов KDE недоступна	Modelo de archivos recientes de KDE no disponible
+es	Модель неизвестна	Modelo desconocido
+es	Модуль поиска KDE недоступен	Módulo de búsqueda de KDE no disponible
+es	Мониторинг	Monitorización
+es	Музыка и капсула	Música y cápsula
+es	На панели показываются до 4 выбранных устройств.	En el panel aparecen hasta 4 dispositivos seleccionados.
+es	Наблюдение: %1	Observado: %1
+es	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	La carga predeterminada es la máxima de todas las tarjetas gráficas; la memoria y la temperatura corresponden a la primera. «—» significa que no hay datos.
+es	Нагрузка: %1 · VRAM: %2 / %3	Carga: %1 · VRAM: %2 / %3
+es	Назад к истории	Volver al historial
+es	Названия и числа	Nombres y números
+es	Найдены панели Smooth: %1	Paneles de Smooth encontrados: %1
+es	Найти в истории…	Buscar en el historial…
+es	Найти настройку…	Buscar un ajuste…
+es	Найти панели Smooth	Buscar paneles de Smooth
+es	Найти песню и текст в Spotify	Buscar canción y letra en Spotify
+es	Найти приложение или посчитать выражение…	Buscar una aplicación o calcular una expresión…
+es	Напоминания из подключённых календарей	Recordatorios de calendarios conectados
+es	Напомнить за (мин.)	Avisar con antelación (min)
+es	Настройки KDE	Ajustes de KDE
+es	Настройки Smooth	Ajustes de Smooth
+es	Настройки выбранной панели применены	Ajustes del panel seleccionado aplicados
+es	Настройки дисплеев KDE	Ajustes de pantallas de KDE
+es	Настройки истории Klipper	Ajustes del historial de Klipper
+es	Настройки меню	Ajustes del menú Inicio
+es	Настройки не найдены	No se han encontrado ajustes
+es	Настройки недоступны. Открой настройки Klipper в системном трее.	Ajustes no disponibles. Abre los ajustes de Klipper desde la bandeja del sistema.
+es	Настройки ночного цвета KDE	Ajustes de luz nocturna de KDE
+es	Настройки рабочих столов KDE	Ajustes de escritorios virtuales de KDE
+es	Настройки раздела восстановлены	Ajustes de la sección restaurados
+es	Настройки сети KDE	Ajustes de red de KDE
+es	Настройки уведомлений KDE	Ajustes de notificaciones de KDE
+es	Настройки хранения Klipper	Ajustes de conservación de Klipper
+es	Настройки экрана	Ajustes de pantalla
+es	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	La navegación nativa no está verificada; solo se puede abrir la carpeta de trabajo comprobada.
+es	Не менее указанного числа дней: начало серии неизвестно.	Al menos estos días: se desconoce el inicio de la racha.
+es	Не смонтирован	Desmontado
+es	Не удалось восстановить настройки раздела	No se pudieron restaurar los ajustes de la sección
+es	Не удалось добавить папку	No se pudo añadir la carpeta
+es	Не удалось запустить безопасное обновление.	No se pudo iniciar la actualización segura.
+es	Не удалось изменить звук; обновите список	No se pudo cambiar el audio; actualiza la lista
+es	Не удалось обновить подписки.	No se pudieron actualizar las suscripciones.
+es	Не удалось открыть выбранный поиск KDE	No se pudo abrir la búsqueda de KDE seleccionada
+es	Не удалось открыть или изменить закреплённые записи	No se pudieron leer ni cambiar los elementos fijados
+es	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	No se pudo confirmar la conexión. Comprueba la red en los ajustes de KDE.
+es	Не удалось проверить подписанный релиз.	No se pudo verificar la versión firmada.
+es	Не удалось распознать длительность	No se pudo reconocer la duración
+es	Не удалось сохранить итоги; выбери новый JSON-файл	No se pudo guardar el resumen; elige un archivo JSON nuevo
+es	Не удалось сохранить: выбери новое имя SVG	No se pudo guardar: elige un nombre de archivo SVG nuevo
+es	Не удалось сохранить; выбери новый файл .json	No se pudo guardar; elige un archivo .json nuevo
+es	Не удалось удалить историю	No se pudo eliminar el historial
+es	Неактивно	En reposo
+es	Недавние приложения Smooth	Aplicaciones recientes de Smooth
+es	Недавние файлы KDE	Archivos recientes de KDE
+es	Недавние файлы недоступны	Archivos recientes no disponibles
+es	Недавние файлы этого приложения	Archivos recientes de esta aplicación
+es	Некорректный ответ аудиосервиса	Respuesta del servicio de audio no válida
+es	Некорректный ответ ядра	Respuesta del núcleo no válida
+es	Некорректный файл лимитов	Archivo de límites no válido
+es	Некоторые значки временно недоступны	Algunos iconos no están disponibles temporalmente
+es	Неполный календарь: неизвестные дни оставлены пустыми.	Calendario incompleto: los días desconocidos quedan en blanco.
+es	Непрозрачность (%):	Opacidad (%):
+es	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Puede perderse información no guardada. Solo se envía una señal SIGTERM de cierre ordenado.
+es	Нет активных аудиопотоков	No hay flujos de audio activos
+es	Нет актуальных данных	No hay datos actuales
+es	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Sin datos = «—». Las escalas de velocidad de transferencia se ajustan automáticamente al historial.
+es	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	No hay iconos adicionales. Pulsa Configurar para elegirlos.
+es	Нет доступного плеера	No hay reproductores disponibles
+es	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	No hay lista en caché. Busca redes en KDE.
+es	Нет доступных действий KDE	No hay acciones de KDE disponibles
+es	Нет доступных плееров	No hay reproductores disponibles
+es	Нет задач в экспорте	No hay tareas en la exportación
+es	Нет закреплённых записей	No hay elementos fijados
+es	Нет записей за этот день	No hay registros de ese día
+es	Нет недавних файлов KDE	No hay archivos recientes de KDE
+es	Нет отображаемых приложений	No hay aplicaciones visibles
+es	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	No hay fuentes conectadas. JSON local: ~/.config/smooth-plasma/limits.json; no se usan claves de API ni peticiones.
+es	Нет подключённых устройств с данными о заряде.	No hay dispositivos conectados con datos de batería.
+es	Нет подходящих записей	No hay entradas coincidentes
+es	Нет подходящих процессов	No hay procesos coincidentes
+es	Нет подходящих системных инструментов	No hay herramientas del sistema coincidentes
+es	Нет приложений в этой категории	No hay aplicaciones en esta categoría
+es	Нет скрытых приложений	No hay aplicaciones ocultas
+es	Нет сохранённых профилей Wi-Fi	No hay perfiles Wi-Fi guardados
+es	Нет съёмных носителей	No hay medios extraíbles
+es	Нет уведомлений KDE	No hay notificaciones de KDE
+es	Нет устройств с доступным зарядом	Ningún dispositivo informa del nivel de batería
+es	Ничего не найдено в KDE	No se han encontrado resultados de KDE
+es	Новая задача…	Nueva tarea…
+es	Новые уведомления KDE	Notificaciones nuevas de KDE
+es	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Luz nocturna: suspender o reanudar mediante la acción nativa de KWin. Otros inhibidores pueden seguir activos.
+es	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+es	Оба приложения останутся закреплёнными.	Ambas aplicaciones permanecerán fijadas.
+es	Обновить и перезапустить	Actualizar y reiniciar
+es	Обновление (сек):	Actualizar (s):
+es	Обновление не прошло. Предыдущая версия восстановлена.	La actualización ha fallado. Se ha restaurado la versión anterior.
+es	Обновление подписок…	Actualizando suscripciones…
+es	Обновления Smooth	Actualizaciones de Smooth
+es	Обои изменены на этом мониторе	Fondo de pantalla cambiado en este monitor
+es	Обои или монитор изменились. Обновите список.	El fondo o el monitor ha cambiado. Actualiza la lista.
+es	Обои этого монитора	Fondo de pantalla de este monitor
+es	Обычная	Normal
+es	Одиночные процессы	Procesos individuales
+es	Ожидает	En espera
+es	Ожидание…	Esperando…
+es	Окна только с этого монитора	Solo ventanas de este monitor
+es	Окна: %1	Ventanas: %1
+es	Окно перемещено	Ventana movida
+es	Окно уже на экране	La ventana ya está en esta pantalla
+es	Операция выполнена	Operación completada
+es	Операция не подтверждена	Operación no confirmada
+es	Операция недоступна или её результат не подтверждён	Operación no disponible o resultado sin confirmar
+es	Основной	Primario
+es	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Calendarios primario y secundario, primer día de la semana y antelación de los recordatorios. Se conservan los eventos.
+es	Основной календарь	Calendario primario
+es	Основной календарь недоступен; показан григорианский	Calendario primario no disponible; se muestra el gregoriano
+es	Осталось %1%	%1% restante
+es	Островки выбранной панели	Islas del panel seleccionado
+es	Островки и их порядок	Islas y su orden
+es	Островок	Isla
+es	Отдельная иконка для каждого окна	Icono independiente para cada ventana
+es	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Estos interruptores no ocultan islas independientes ni avisos de la cápsula. En paneles estrechos solo aparecen los iconos que caben.
+es	Отдельные панели Smooth не найдены	No se han encontrado paneles exclusivos de Smooth
+es	Отключить профиль «%1»?	¿Desconectar el perfil «%1»?
+es	Отключён	Desconectado
+es	Отключённый экран	Pantalla desconectada
+es	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Se abrirá Spotify. Solo se envían el título y el artista; la letra depende de su disponibilidad en el servicio.
+es	Открытая сеть	Abrir red
+es	Открытие не подтверждено: обнови экспорт или проверь приложение	Navegación no confirmada: actualiza la exportación o comprueba la aplicación
+es	Открыть Dolphin	Abrir Dolphin
+es	Открыть Spotify	Abrir Spotify
+es	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	¿Abrir la tarea seleccionada en %1? No se envía ninguna solicitud al modelo.
+es	Открыть задачу	Abrir tarea
+es	Открыть корзину	Abrir papelera
+es	Открыть корзину в файловом менеджере	Abrir la papelera en el gestor de archivos
+es	Открыть локальную папку выбранного проекта?	¿Abrir la carpeta de trabajo local del proyecto seleccionado?
+es	Открыть настройки автозапуска KDE	Abrir ajustes de inicio automático de KDE
+es	Открыть профиль GitHub: %1	Abrir perfil de GitHub: %1
+es	Открыть системные настройки	Abrir ajustes del sistema
+es	Открыть этот поиск в KRunner	Abrir esta búsqueda en KRunner
+es	Отображение календаря и время напоминания	Visualización del calendario y antelación de recordatorios
+es	Отображение лимитов ИИ	Visualización de cuotas de IA
+es	Отображение уведомлений и музыки	Visualización de notificaciones y música
+es	Оформление и закрепления импортированы	Aspecto y elementos fijados importados
+es	Очистить недавние приложения	Borrar aplicaciones recientes
+es	Очистить недавние приложения Smooth?	¿Borrar aplicaciones recientes de Smooth?
+es	Очистка и перемещение доступны в файловом менеджере.	Se pueden vaciar y mover archivos en el gestor de archivos.
+es	Ошибка	Error
+es	Панели по мониторам	Paneles por monitor
+es	Панель KDE	Panel de KDE
+es	Панель изменилась. Обновите список.	El panel ha cambiado. Actualiza la lista.
+es	Панель не найдена. Измените обои штатными средствами KDE.	Panel no encontrado. Cambia el fondo en los ajustes nativos del escritorio KDE.
+es	Папка закреплений	Carpeta de aplicaciones fijadas
+es	Папка локальных экспортов лимитов ИИ	Carpeta de exportaciones locales de límites de IA
+es	Папка проекта	Carpeta de trabajo
+es	Папка снимков экрана	Carpeta de capturas de pantalla
+es	Первый	Primero
+es	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Los interruptores de entradas de usuario solo cambian la marca Hidden. El inicio también depende de otras condiciones. Gestiona las entradas del sistema y los scripts de inicio en el editor nativo de KDE.
+es	Переместить на экран	Mover a pantalla
+es	Перемещение окна не подтверждено	Movimiento de ventana no confirmado
+es	Перерыв завершён	Pausa finalizada
+es	Переставить островки мышью	Reordenar islas con el ratón
+es	Перетащи файлы сюда	Suelta archivos aquí
+es	Перетащите на экран	Arrastrar a pantalla
+es	Период: %1 — %2	Período: %1 — %2
+es	Плавные анимации	Animaciones de Smooth
+es	Плавные переходы	Transiciones de Smooth
+es	Плитки	Mosaicos
+es	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Mosaicos o lista de aplicaciones, tamaño y modo alfabético. Se conservan las aplicaciones ocultas y las entradas recientes.
+es	По нажатию на часы — только календарь	El reloj solo abre el calendario
+es	По островкам	Ajustar a las islas
+es	По расписанию	Programado
+es	По центру	Centro
+es	По центру панели	En el centro del panel
+es	Поведение окон и дока	Comportamiento de ventanas y dock
+es	Погода рядом с часами	Tiempo junto al reloj
+es	Подготовить обновление	Preparar actualización
+es	Подготовка QR…	Preparando QR…
+es	Подключить .ics	Conectar .ics
+es	Подключить локальный календарь iCalendar	Conectar un iCalendar local
+es	Подключить профиль «%1»?	¿Conectar el perfil «%1»?
+es	Подменю недоступно	Submenú no disponible
+es	Подписанное обновление выполняется…	Actualización firmada en curso…
+es	Подписанные обновления Smooth	Actualizaciones firmadas de Smooth
+es	Подписки iCalendar (HTTPS)	Suscripciones iCalendar (HTTPS)
+es	Подписки ещё не проверены.	Aún no se han comprobado las suscripciones.
+es	Подпись Ed25519 проверена. Пакет ещё не загружен.	Firma Ed25519 verificada. El paquete aún no se ha descargado.
+es	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Firma y SHA-256 verificados. La versión se ha guardado, pero no instalado.
+es	Поиск KDE не ответил	La búsqueda de KDE no ha respondido
+es	Поиск KDE…	Buscando en KDE…
+es	Поиск в интернете	Búsqueda web
+es	Поиск по имени или PID…	Buscar por nombre o PID…
+es	Поиск приложения…	Buscar aplicaciones…
+es	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Solo busca nombres de archivos en la carpeta seleccionada. Autoriza la lectura de cada exportación por separado.
+es	Поиск файлов, настроек и веб — KRunner	Buscar archivos, ajustes y en la web — KRunner
+es	Поисковая система и вид Пуска	Motor de búsqueda y aspecto de Inicio
+es	Показаны не все данные. Откройте настройки KDE для полного списка.	Algunos datos no están disponibles. Abre los ajustes de KDE para consultar la lista completa.
+es	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Perfiles guardados y redes en caché de NetworkManager. Abre los ajustes de KDE para añadir redes, introducir contraseñas o eliminar perfiles.
+es	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Solo se muestran los dispositivos emparejados. Conecta, desconecta y empareja en los ajustes de Bluetooth de KDE.
+es	Показатели GPU, батарея и значки	Medidores de GPU, batería e iconos
+es	Показать все приложения (%1)	Mostrar todas las aplicaciones (%1)
+es	Показать недавние файлы	Mostrar archivos recientes
+es	Показать файл .desktop	Mostrar archivo .desktop
+es	Показать ярлык приложения	Mostrar acceso directo de la aplicación
+es	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Mostrar descargas completadas (local, desactivado por defecto)
+es	Показывать завершённые загрузки на панели	Mostrar descargas completadas en el panel
+es	Показывать закреплённые	Mostrar aplicaciones fijadas
+es	Показывать название приложения в капсуле	Mostrar nombre de la aplicación en la cápsula
+es	Показывать недавние файлы KDE	Mostrar archivos recientes de KDE
+es	Показывать новые снимки из выбранной папки	Mostrar capturas nuevas de la carpeta seleccionada
+es	Показывать установленные игры Steam (локально)	Mostrar juegos de Steam instalados (local)
+es	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Solo se muestran los flujos locales confirmados; la ausencia de indicador no significa que el dispositivo esté apagado.
+es	Полная дата	Fecha completa
+es	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE no ha confirmado el modo de pantalla completa. Se aplican las reglas habituales de la cápsula.
+es	Полный	Completo
+es	Полный просмотр недоступен: запись изменилась или защищена.	Vista previa completa no disponible: el elemento ha cambiado o está protegido.
+es	Положение и скрытие панели	Posición y ocultación del panel
+es	Получать события из настроенных подписок	Obtener eventos de las suscripciones configuradas
+es	Порядок быстрых переключателей	Orden de los controles rápidos
+es	Порядок и состав быстрых плиток.	Orden y selección de los mosaicos rápidos.
+es	Почасовой прогноз	Previsión por horas
+es	Правила	Reglas
+es	Правила и отображение уведомлений	Reglas y visualización de notificaciones
+es	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Las reglas por aplicación solo afectan a la cápsula de Smooth. Las notificaciones del sistema KDE no cambian. Elige una regla junto a una aplicación en el historial de notificaciones.
+es	Прежние обои восстановлены	Fondo de pantalla anterior restaurado
+es	При 20% и ниже	Al 20% o menos
+es	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	La próxima vez que se abra, KDE colocará el menú junto al elemento del panel seleccionado.
+es	При событии, музыке или таймере капсула появится снова	La cápsula reaparece para eventos, música o temporizadores
+es	Приблизительное активное время	Tiempo de actividad aproximado
+es	Приватность и статистика	Privacidad y estadísticas
+es	Приложение скрыто только в меню. Поиск и закрепления сохранены.	La aplicación solo se oculta en Inicio. La búsqueda y las fijaciones no cambian.
+es	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplicaciones %1–%2 de %3 · clic izquierdo para avanzar, derecho para retroceder
+es	Приложения и Пуск	Aplicaciones e Inicio
+es	Применить к выбранному дисплею	Aplicar a la pantalla seleccionada
+es	Примерное исчерпание: %1	Agotamiento estimado: %1
+es	Приостановить / возобновить	Suspender / reanudar
+es	Присоединиться к встрече	Unirse a la reunión
+es	Проверить	Comprobar
+es	Проверка выбранного файла…	Validando archivo seleccionado…
+es	Проверка или загрузка подписанного релиза…	Comprobando o descargando la versión firmada…
+es	Проверь импортируемые настройки	Revisar los ajustes que se van a importar
+es	Проверять локальную папку релизов	Comprobar la carpeta de versiones locales
+es	Проверяю запись…	Comprobando elemento…
+es	Прогноз на 7 дней	Previsión de 7 días
+es	Прогноз на выбранный день	Previsión del día seleccionado
+es	Прозрачное стекло (%):	Transparencia del vidrio (%):
+es	Прозрачный фон отдельной панели Smooth	Fondo transparente del panel independiente de Smooth
+es	Просмотр выбранной записи	Vista previa del elemento seleccionado
+es	Профиль Codex	Perfil de Codex
+es	Процент батареи	Porcentaje de batería
+es	Процессы	Procesos
+es	Работают %1 · ожидают %2 · завершили %3	%1 en ejecución · %2 en espera · %3 completados
+es	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Se eliminará el escritorio virtual «%1». Sus ventanas podrían trasladarse a otros escritorios.
+es	Рабочий стол изменился. Повторите действие.	El escritorio ha cambiado. Repite la acción.
+es	Раздел	Partición
+es	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Configura el tamaño y la persistencia del historial en Klipper. Las fijaciones de Smooth no cambian esos ajustes.
+es	Размер меню	Tamaño del menú Inicio
+es	Размер меню, закреплённые и скрытые приложения	Tamaño del menú, aplicaciones fijadas y ocultas
+es	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Las anotaciones solo se aplican al archivo seleccionado. Se guarda una nueva copia SVG autónoma; el original no cambia.
+es	Размещать островки по трём группам	Colocar islas en tres grupos
+es	Разобрать	Interpretar
+es	Разрешена	Activado
+es	Разрешить доступ к открытому SmoothClipboard	Permitir acceso a SmoothClipboard desbloqueada
+es	Разрешить запись автозапуска	Activar entrada de inicio automático
+es	Рамка стекла	Borde del vidrio
+es	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Reconocer códigos en notificaciones abiertas expresamente (copiar solo a petición)
+es	Режим пустой капсулы	Modo de cápsula en reposo
+es	Релиз изменился. Проверьте обновления заново.	La versión ha cambiado. Comprueba las actualizaciones de nuevo.
+es	Ресурсы системы	Recursos del sistema
+es	Ручной размер	Tamaño personalizado
+es	Ручной размер меняется в редакторе панели KDE.	Cambia la longitud personalizada en el editor de paneles de KDE.
+es	С данными GPU	Con datos de GPU
+es	Самый израсходованный	Más usados
+es	Сброс: %1	Se reinicia: %1
+es	Сбросить настройки раздела «%1»?	¿Restablecer los ajustes de «%1»?
+es	Сбросить раздел	Restablecer sección
+es	Сведения Bluetooth недоступны	Información de Bluetooth no disponible
+es	Сведения недоступны	Información no disponible
+es	Свернуть список	Contraer lista
+es	Сверху слева	Arriba a la izquierda
+es	Сверху справа	Arriba a la derecha
+es	Сводка Smooth	Resumen de Smooth
+es	Свой рисунок	Imagen personalizada
+es	Свой текст	Texto personalizado
+es	Свой текст капсулы	Texto personalizado de la cápsula
+es	Своя	Personalizado
+es	Свёрнуто	Contraído
+es	Сейчас играет	En reproducción
+es	Сеть · отправка	Red · envío
+es	Сеть · приём	Red · recepción
+es	Синхронизация подписок выключена.	La sincronización de suscripciones está desactivada.
+es	Системные настройки	Ajustes del sistema
+es	Системные настройки и диспетчер задач	Ajustes del sistema y gestor de tareas
+es	Системные показатели	Métricas del sistema
+es	Системный или непроверенный процесс	Proceso del sistema o no verificado
+es	Системный трей	Bandeja del sistema
+es	Системный трей: %1 значков	Bandeja del sistema: %1 iconos
+es	Скачать проверенный пакет	Descargar paquete verificado
+es	Скорость %1%/ч · прогноз к сбросу %2%	Ritmo %1%/h · previsión al reinicio %2%
+es	Скорость диска	Velocidad del disco
+es	Скругление углов (%)	Redondeo de esquinas (%)
+es	Скрывать уведомления Smooth поверх полноэкранного окна	Ocultar notificaciones de Smooth sobre ventanas a pantalla completa
+es	Скрыт	Oculto
+es	Скрыта	Oculto
+es	Скрытые приложения	Aplicaciones ocultas
+es	Скрыть запись автозапуска	Ocultar entrada de inicio automático
+es	Скрыть из меню приложений	Ocultar de Inicio
+es	Скрыть приложение в капсуле	Silenciar aplicación en Smooth
+es	Скрыть текущее в капсуле	Descartar la notificación actual de Smooth
+es	Скрыть уведомления	Ocultar notificaciones
+es	Следующие приложения	Aplicaciones siguientes
+es	Смена раскладки не подтверждена	Cambio de distribución del teclado no confirmado
+es	Сменить .ics	Cambiar .ics
+es	Смешанное состояние	Estado mixto
+es	Смонтирован	Montado
+es	Смонтировать и открыть выбранный съёмный раздел?	¿Montar y abrir la partición extraíble seleccionada?
+es	Снизу слева	Abajo a la izquierda
+es	Снизу справа	Abajo a la derecha
+es	Снимок профиля	Instantánea del perfil
+es	Снять закрепление выбранной записи в Klipper?	¿Desfijar el elemento seleccionado en Klipper?
+es	Событие…	Evento…
+es	События за выбранный период: %1	Eventos del período seleccionado: %1
+es	События: %1	Eventos: %1
+es	Содержимое корзины будет удалено без возможности восстановления.	El contenido de la papelera se eliminará permanentemente.
+es	Содержимое:	Contenido:
+es	Создать новый рабочий стол в конце списка?	¿Crear un escritorio virtual al final de la lista?
+es	Создать папку закреплений	Crear carpeta de aplicaciones fijadas
+es	Состояние неизвестно	Estado desconocido
+es	Состояние профиля подтверждено	Estado del perfil confirmado
+es	Состояние системы	Estado del sistema
+es	Сохранить в KWallet	Guardar en KWallet
+es	Сохранить итоги задач ИИ	Guardar resumen de tareas de IA
+es	Сохранить копию	Guardar una copia
+es	Сохранить настройки Smooth	Guardar ajustes de Smooth
+es	Сохранить новую размеченную копию SVG	Guardar una copia SVG nueva con anotaciones
+es	Сохранить островки выбранной панели	Guardar islas del panel seleccionado
+es	Сохранённые сети Wi-Fi	Redes Wi-Fi guardadas
+es	Список событий сокращён до 500 записей.	La lista de eventos tiene un límite de 500 entradas.
+es	Спокойные анимации без прыжков	Animaciones suaves sin rebotes
+es	Средняя кнопка закрывает окно	El clic central cierra la ventana
+es	Ссылки	Enlaces
+es	Старт	Inicio
+es	Старые локальные	Local antiguo
+es	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Elementos fijados locales antiguos sin cifrar. No se migran automáticamente. Aquí solo puedes ver, copiar o eliminar elementos existentes.
+es	Статус устарел	Estado desactualizado
+es	Стоматолог завтра в 15:30	Dentista mañana a las 15:30
+es	Сторона экрана	Borde de la pantalla
+es	Сумма по умолчанию	Total por defecto
+es	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	StatusNotifierWatcher existente no disponible. La bandeja nativa no cambia.
+es	Существующих профилей нет. Создание доступно в настройках KDE.	No hay perfiles existentes. Crea uno en los ajustes de KDE.
+es	Счётчики сообщений по заголовкам приложений	Contadores de mensajes a partir de los títulos de ventanas
+es	Таймер: 1ч 30м, 90 сек…	Temporizador: 1h 30m, 90 s…
+es	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	También se aplicarán los ajustes de grupos de islas, aspecto, menú Inicio, unidades de temperatura y primer día de la semana incluidos en el archivo.
+es	Текст композиции	Letra de la canción
+es	Текст скрыт	Texto oculto
+es	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	La conexión de red actual podría interrumpirse. NetworkManager gestiona los demás perfiles guardados.
+es	Текущие	Actual
+es	Тема и прозрачность	Tema y transparencia
+es	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, acento, vidrio, esquinas, borde, sombras, animaciones y tipografía.
+es	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, transparencia: %2%. Se reemplazarán las carpetas y los elementos fijados. No se importarán datos personales ni interruptores privados.
+es	Температура CPU: %1	Temperatura de CPU: %1
+es	Температура: %1	Temperatura: %1
+es	Тени островков (%)	Sombras de las islas (%)
+es	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Las sombras están desactivadas por defecto. El alto contraste mantiene un borde legible sin sombras.
+es	Тихий режим капсулы	Cápsula silenciosa
+es	Тишина	Silencio
+es	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Solo ajustes de Smooth. Las fijaciones, los datos personales, las fuentes privadas y los ajustes de KDE no cambian.
+es	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Solo espacios entre islas. El desplazamiento sobre iconos, paneles abiertos y deslizadores funciona como antes.
+es	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Solo procesos del usuario actual. No se pueden terminar procesos protegidos o no verificados. CPU es una fracción de la capacidad total del sistema; la RAM puede incluir páginas compartidas.
+es	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Solo dispositivos extraíbles ajenos al sistema. No se fuerza la expulsión ni se desconectan discos vecinos.
+es	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Solo el fondo actual y el archivo local elegido. Las demás pantallas y el estilo del vidrio no cambian.
+es	Только уже сохранённые профили; ключи и пароли не читаются.	Solo perfiles guardados existentes; no se leen claves ni contraseñas.
+es	Тонировка стекла (%)	Tinte del vidrio (%)
+es	Точка	Punto
+es	Требуется ручное восстановление пакета.	Es necesario restaurar el paquete manualmente.
+es	Трей KDE недоступен	Bandeja de KDE no disponible
+es	У кнопки Пуск	En el botón Inicio
+es	Уведомление изменилось или код устарел	La notificación ha cambiado o el código ha caducado
+es	Уведомления · %1	Notificaciones · %1
+es	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Las esquinas solo se aplican dentro del panel abierto de Smooth en su propia pantalla. Cuando se cierra, las notificaciones permanecen en la cápsula. Usa los ajustes de KDE para colocar los avisos del sistema.
+es	Удалится только локальный список Smooth, не история KDE.	Solo se borrará la lista local de Smooth, no el historial de KDE.
+es	Удалить выбранную закреплённую запись?	¿Eliminar el elemento fijado seleccionado?
+es	Удалить локальную статистику	Eliminar estadísticas locales
+es	Удалить рабочий стол?	¿Eliminar escritorio virtual?
+es	Удалить текущий рабочий стол	Eliminar escritorio virtual actual
+es	Удалённый источник обновлений не настроен или выключен.	La fuente de actualizaciones remotas no está configurada o está desactivada.
+es	Укажи название и время ЧЧ:ММ	Introduce un nombre y una hora HH:MM
+es	Управление музыкой в капсуле	Controles de música en la cápsula
+es	Управление панелями недоступно; используйте редактор KDE	Controles del panel no disponibles; usa el editor de paneles de KDE
+es	Установить выбранные обои только на этом мониторе?	¿Establecer el fondo seleccionado solo en este monitor?
+es	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	¿Instalar la versión firmada %1 y reiniciar solo la interfaz de Plasma? Si falla, se restaurará la versión anterior.
+es	Установлена версия %1	Versión %1 instalada
+es	Установлено %1 · релиз %2	Instalado %1 · versión %2
+es	Устройств: %1	Dispositivos: %1
+es	Устройства Bluetooth KDE	Dispositivos Bluetooth de KDE
+es	Учитывать режим энергосбережения	Respetar el modo de ahorro de energía
+es	Учтено за неделю: %1 · дней с данными: %2/7	Registrado esta semana: %1 · días con datos: %2/7
+es	Учёт времени приложений (локально)	Seguimiento del uso de aplicaciones (local)
+es	Файл настроек не подходит	Archivo de ajustes no válido
+es	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	La validación del archivo ha fallado. Se necesita una exportación local nueva con campos conocidos y carpetas de trabajo disponibles.
+es	Файлы добавлены в закладки	Archivos añadidos a marcadores
+es	Файлы и изображения KDE	Archivos e imágenes de KDE
+es	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper almacena archivos e imágenes. Configura su conservación entre sesiones y el límite del historial en KDE; no se garantiza el cifrado.
+es	Файлы из Klipper	Archivos de Klipper
+es	Файлы из индекса KDE	Archivos del índice de KDE
+es	Физический источник по умолчанию	Fuente física predeterminada
+es	Физический источник по умолчанию недоступен	Fuente física predeterminada no disponible
+es	Фокус завершён: %1 мин.	Concentración finalizada: %1 min
+es	Формат времени	Formato de hora
+es	Формат часов, секунды и дата	Formato del reloj, segundos y fecha
+es	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Formatos del reloj, fecha y cápsula en reposo. Se conserva el texto personalizado.
+es	Цвет акцента	Color de acento
+es	Цвет акцента (#RRGGBB):	Color de acento (#RRGGBB):
+es	Цвет стекла по обоям	Color del vidrio a partir del fondo
+es	Часть подписок недоступна. Показаны только полученные события.	Algunas suscripciones no están disponibles. Solo se muestran los eventos obtenidos.
+es	Часть профилей не успела обновиться	Algunos perfiles no se han actualizado a tiempo
+es	Часы и календарь	Reloj y calendario
+es	Часы и капсула	Reloj y cápsula
+es	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Los valores más altos hacen el vidrio más opaco. El tinte de las islas está limitado al 30–95%.
+es	Числа показывают	Los números muestran
+es	Читаю…	Leyendo…
+es	Чтение диска	Lectura de disco
+es	Шрифт Inter (только Smooth)	Tipografía Inter (solo Smooth)
+es	Шрифт Smooth	Tipografía de Smooth
+es	Шрифт Smooth: %1	Tipografía de Smooth: %1
+es	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	La tipografía solo cambia en Smooth; la del sistema KDE no cambia.
+es	Экран Plasma %1	Pantalla de Plasma %1
+es	Экспорт и импорт оформления	Exportar e importar aspecto
+es	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	La exportación de resumen solo contiene recuentos de tareas por proveedor y estado, sin ID, rutas ni tokens. La existencia de tareas se basa únicamente en la exportación seleccionada.
+es	Экспорт оформления	Exportar aspecto
+es	Экспорт только числа задач	Exportar solo el recuento de tareas
+es	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	La exportación está desactualizada: no hay acciones disponibles. Prepara una exportación nueva.
+es	Эскиз недоступен	Miniatura no disponible
+es	Эта панель заблокирована или экран недоступен. Изменения отключены.	Este panel está bloqueado o su pantalla no está disponible. Los cambios están desactivados.
+es	Это недавние публичные события, а не календарь вкладов.	Estos son eventos públicos recientes, no un calendario de contribuciones.
+es	Эффекты рабочего стола	Efectos de escritorio
+es	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Fuentes explícitas de calendar-subscriptions.json. Solo lectura; no se escribe en el calendario.
+es	Ядро не отвечает	El núcleo no responde
+es	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	El idioma solo cambia la interfaz de Smooth. Los diálogos nativos de KDE conservan el idioma del sistema.
+es	Яркость внешних дисплеев	Brillo de pantalla externa
+es	не показывать	silenciado
+es	только число	solo recuento
+es	эта панель	este panel
+es	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Intro  ·  1–9  ·  Supr  ·  escribe para buscar
+es	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — seleccionar, Espacio — vista previa, Intro — copiar. Ctrl+P — fijar. Pega manualmente con Ctrl+V en la aplicación que quieras.
+es	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Inicio/Fin: seleccionar; espacio: vista previa; Intro: copiar y cerrar. Pulsa Ctrl+V en la ventana de destino.

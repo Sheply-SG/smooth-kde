@@ -1,0 +1,764 @@
+lang	source	translation
+cs	%1 · вклады: %2	%1 · příspěvky: %2
+cs	%1 · события: %2	%1 · události: %2
+cs	%1 КБ/с	%1 KB/s
+cs	%1 МБ/с	%1 MB/s
+cs	%1 активных, %2 профилей	%1 aktivních, %2 profilů
+cs	%1 д. 	%1 d. 
+cs	%1 ч %2 мин.	%1 h %2 min
+cs	%1 ч. %2 мин.	%1 h %2 min
+cs	%1ч %2м	%1h %2m
+cs	+5 мин.	+5 min
+cs	12 часов	12 hodin
+cs	15 мин.	15 min
+cs	24 часа	24 hodin
+cs	25 мин.	25 min
+cs	25 минут	25 minut
+cs	30 дней	30 dní
+cs	5 мин.	5 min
+cs	60 мин.	60 min
+cs	7 дней	7 dní
+cs	< 1 мин.	< 1 min
+cs	<1м	<1m
+cs	API раскладки KDE недоступен	API rozložení klávesnice KDE není dostupné
+cs	AQI (EU)	AQI (EU)
+cs	AQI (US)	AQI (USA)
+cs	Bluetooth	Bluetooth
+cs	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, baterie, síť a disky
+cs	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter zkopíruje vybranou položku a zavře okno. V cílovém okně stiskněte Ctrl+V.
+cs	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU: nejvyšší pozorovaná aktivita klienta DRM, nikoli součet za aplikaci. Sdílení klienti, nepodporované ovladače a nedostupná počítadla se zobrazují jako „—“. Disk: pouze počítadla čtení a zápisu; síťová data za jednotlivé procesy nejsou dostupná.
+cs	GPU: %1   Батарея: %2	GPU: %1   Baterie: %2
+cs	GitHub · %1 публичных событий	GitHub · %1 veřejných událostí
+cs	GitHub · вклады: %1	GitHub · příspěvky: %1
+cs	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS a důvěryhodný veřejný klíč z update.json. Žádné automatické stahování ani instalace.
+cs	KDE	KDE
+cs	KDE отклонил изменение или дисплей отключён.	KDE změnu zamítlo nebo byl displej odpojen.
+cs	KWallet	KWallet
+cs	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet není dostupná nebo je uzamčena; připnuté položky jsou skryté. Odemkněte SmoothClipboard ručně. Bez šifrování se nic neukládá.
+cs	KWin: запрос живого размытия активен	KWin: aktivní požadavek na živé rozostření
+cs	MPRIS недоступен	MPRIS není dostupné
+cs	NetworkManager недоступен	NetworkManager není dostupný
+cs	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager není dostupný. Použijte nastavení sítě KDE.
+cs	OCR изображения	OCR obrázku
+cs	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR není dostupné: je vyžadován Tesseract a jazykové balíčky.
+cs	OCR: выбрать сохранённый файл	OCR: vyberte uložený soubor
+cs	QR для текста или ссылки	QR kód pro text nebo odkaz
+cs	QR недоступен: запись изменилась или защищена.	QR není dostupné: položka se změnila nebo je chráněná.
+cs	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 ověřeno; instalujte zvlášť pomocí místního skriptu při deaktivovaném stabilním panelu. Aktivní testovací panel se nezmění.
+cs	Smooth	Smooth
+cs	Smooth %1	Smooth %1
+cs	Spectacle	Spectacle
+cs	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks není dostupné. Použijte Zařízení v Dolphinu nebo nativní správce zařízení KDE.
+cs	VPN / WireGuard	VPN / WireGuard
+cs	VPN, точка доступа, ночной цвет	VPN, přístupový bod a noční světlo
+cs	Wi-Fi/WWAN включены	Wi-Fi/WWAN zapnuto
+cs	Wi-Fi/WWAN выключены	Wi-Fi/WWAN vypnuto
+cs	Windows	Okna
+cs	Автоматически показывать устройства	Automaticky zobrazovat zařízení
+cs	Автоматически проверять подписанные обновления	Automaticky kontrolovat podepsané aktualizace
+cs	Аккаунт не указан	Účet není uveden
+cs	Активен	Aktivní
+cs	Акцент из системной темы / обоев KDE	Barva zvýraznění z motivu KDE nebo tapety
+cs	Аудиосервис недоступен	Zvuková služba není dostupná
+cs	А–Я / A–Z	A–Z / А–Я
+cs	Баланс по экспорту: %1	Exportovaný zůstatek: %1
+cs	Батареи	Baterie
+cs	Батареи не обнаружены	Nebyly nalezeny žádné baterie
+cs	Батарея одновременно с погодой	Baterie vedle počasí
+cs	Батарея рядом с часами	Baterie vedle hodin
+cs	Без данных погоды показывается дата	Datum se zobrazuje bez údajů o počasí
+cs	Без доп. столбца	Bez dalšího sloupce
+cs	Без рамки	Bez okraje
+cs	Безопасно размонтировать выбранный раздел?	Bezpečně odpojit vybraný oddíl?
+cs	Белый	Bílá
+cs	Ближайшие сети (кэш)	Okolní sítě (z mezipaměti)
+cs	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Mění se pouze příznak Hidden. Původní soubor je uložen do soukromé zálohy.
+cs	Буфер и файлы	Schránka a soubory
+cs	Буфер обмена, QR и OCR	Schránka, QR a OCR
+cs	Быстрые переключатели	Rychlé přepínače
+cs	В окне ИИ	V panelu AI
+cs	В папку…	Přidat do složky…
+cs	Введите не менее трёх символов	Zadejte alespoň tři znaky
+cs	Вернуть прежние обои	Obnovit předchozí tapetu
+cs	Вероятность осадков	Pravděpodobnost srážek
+cs	Вид меню Пуск	Vzhled nabídky Start
+cs	Вид музыкальной капсулы, длительность и позиция уведомлений.	Vzhled hudební kapsle, délka a umístění oznámení.
+cs	Вид островка	Vzhled ostrůvků
+cs	Вид показателей	Zobrazení ukazatelů
+cs	Видеокарты	Grafické karty
+cs	Видеокарты не обнаружены	Nebyly nalezeny žádné grafické karty
+cs	Видимость, порядок и группы островков.	Viditelnost, pořadí a skupiny ostrůvků.
+cs	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Zapnutí přístupového bodu může přerušit aktuální Wi-Fi připojení. Pokračovat?
+cs	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Zapnout Wi-Fi a mobilní širokopásmové připojení? Zapnou se obě rádiová rozhraní.
+cs	Включить звук физического микрофона по умолчанию?	Zrušit ztlumení výchozího fyzického mikrofonu?
+cs	Внешнее кольцо — короткий период, внутреннее — недельный.	Vnější kruh: nejkratší období; vnitřní kruh: nejbližší týdenní období.
+cs	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Nebyly nalezeny externí displeje s ověřeným ovládáním jasu KDE.
+cs	Волна появления островков	Vlna zobrazení ostrůvků
+cs	Волна при входе указателя (если KDE не сообщает о появлении)	Vlna při vstupu ukazatele (pokud KDE neoznámí zobrazení)
+cs	Воспроизвести или поставить на паузу	Přehrát nebo pozastavit
+cs	Восстановить прежние обои только на этом мониторе?	Obnovit předchozí tapetu pouze na tomto monitoru?
+cs	Время показа уведомления (сек.)	Doba zobrazení oznámení (s)
+cs	Время работы: %1	Doba provozu: %1
+cs	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Vytvořte ručně samostatnou peněženku SmoothClipboard s neprázdným heslem v KWalletManager a odemkněte ji. Neukládejte do ní jiná data: aplikace získá přístup k celé peněžence. Nejvýše 20 položek / 64 KiB. Je-li nedostupná, nic se neuloží.
+cs	Все плееры исключены	Všechny přehrávače jsou vyloučeny
+cs	Все по центру	Vše uprostřed
+cs	Все приложения — категории	Všechny aplikace — podle kategorií
+cs	Все приложения — по алфавиту	Všechny aplikace — abecedně
+cs	Все процессы	Všechny procesy
+cs	Встреча	Schůzka
+cs	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Vestavěné prvky Plasma se nastavují zvlášť v nativním nastavení systémové oblasti.
+cs	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Vestavěný náhled souborů a obrázků není dostupný. Použijte Klipper.
+cs	Вся сторона экрана	Vyplnit okraj obrazovky
+cs	Второй календарь недоступен	Sekundární kalendář není dostupný
+cs	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Vyberte speciálně připravený JSON smooth-agent-targets-v1 pouze s místními ID a stavy. Smooth nečte historii konverzací, účty ani obsah projektů.
+cs	Выбор цвета	Kapátko
+cs	Выбранные	Vybráno
+cs	Выбранный плеер исключён	Vybraný přehrávač je vyloučen
+cs	Выбранный плеер недоступен	Vybraný přehrávač není dostupný
+cs	Выбрано	Vybráno
+cs	Выбрать другой рисунок	Vybrat jiný obrázek
+cs	Выбрать изображение	Vybrat obrázek
+cs	Выбрать изображение для OCR	Vybrat obrázek pro OCR
+cs	Выбрать локальное изображение	Vybrat místní obrázek
+cs	Выбрать локальные обои	Vybrat místní tapetu
+cs	Выбрать локальный текст LRC	Vybrat místní soubor LRC
+cs	Выбрать локальный экспорт задач ИИ	Vybrat místní export úloh AI
+cs	Выбрать медиаплеер	Vybrat multimediální přehrávač
+cs	Выбрать рисунок кнопки Пуск	Vybrat obrázek tlačítka Start
+cs	Выбрать шрифт Smooth	Vybrat písmo Smooth
+cs	Выбрать шрифт…	Vybrat písmo…
+cs	Выбрать экспорт задач	Vybrat export úloh
+cs	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Vypnout Wi-Fi a mobilní širokopásmové připojení? Připojení může být přerušeno. Ethernet ani Bluetooth se nezmění.
+cs	Выразительная	Průhlednější
+cs	Выход приложения	Výstup aplikace
+cs	Где показывать аккаунт	Kde zobrazit účet
+cs	Где показывать новые уведомления	Zobrazovat nová oznámení
+cs	Горячие клавиши Smooth	Zkratky Smooth
+cs	Горячие клавиши: %1 активны, %2 недоступны	Zkratky: %1 aktivních, %2 nedostupných
+cs	Громкость плеера	Hlasitost přehrávače
+cs	Громкость приложения	Hlasitost aplikace
+cs	Громкость приложения недоступна	Hlasitost aplikace není dostupná
+cs	Группа / процесс	Skupina / proces
+cs	Группировать аккаунты по сервису	Seskupit účty podle služby
+cs	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Seskupování oken, kolečko myši, přepínání ploch a viditelnost koše.
+cs	Группы приложений	Skupiny aplikací
+cs	Данные Bluetooth недоступны	Data Bluetooth nejsou dostupná
+cs	Данные GPU недоступны	Data GPU nejsou dostupná
+cs	Данные батареи недоступны	Data baterie nejsou dostupná
+cs	Действие недоступно	Akce není dostupná
+cs	Действие с экспортом задач не подтверждено	Akce s exportem úloh nebyla potvrzena
+cs	Действия приложения	Akce aplikace
+cs	Действия с рабочими столами	Akce virtuální plochy
+cs	День недели и число	Den v týdnu a den v měsíci
+cs	Диск · запись	Disk · zápis
+cs	Диск · чтение	Disk · čtení
+cs	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disk: %1  ·  Baterie: %2  ·  CPU: %3 °C
+cs	Диск: свободно %1, занято %2	Disk: %1 volných, %2 využitých
+cs	Длина панели	Délka panelu
+cs	Для CalDAV и редактирования используйте календарь KDE.	Pro CalDAV a úpravy použijte kalendář KDE.
+cs	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Před vysunutím odpojte oddíly. Pokud tlačítko není dostupné, použijte nativního správce zařízení.
+cs	Дней подряд	Po sobě jdoucí dny
+cs	Дней с данными: %1/%2	Dny s daty: %1/%2
+cs	До полного заряда	Do plného nabití
+cs	До разряда	Do vybití
+cs	Добавить рабочий стол?	Přidat virtuální plochu?
+cs	Дополнительные горячие клавиши Smooth (только свободные)	Další zkratky Smooth (pouze nepřiřazené)
+cs	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Další místní exporty Codex, Claude a T3: ~/.config/smooth-plasma/ai-status.json. Bez výslovného výběru souboru se nic nečte.
+cs	Дополнительные плитки	Další dlaždice
+cs	Дополнительные системные плитки	Další systémové dlaždice
+cs	Достигнут лимит KWallet: 20 записей / 64 КиБ	Dosažen limit KWallet: 20 položek / 64 KiB
+cs	Доступен	Dostupné
+cs	Другой провайдер	Jiný poskytovatel
+cs	Единицы температуры	Jednotky teploty
+cs	Жесты сенсорного экрана	Gesta dotykové obrazovky
+cs	Живое размытие	Živé rozostření
+cs	Живое размытие недоступно; используется локальный фон	Živé rozostření není dostupné; používá se místní tapeta
+cs	Живой спектр только выходного звука (локально)	Živé spektrum pouze zvukového výstupu (místní)
+cs	Жёлтый	Žlutá
+cs	Завершения ИИ в капсуле	Dokončené úlohy AI v kapsli
+cs	Завершить выбранный процесс	Ukončit vybraný proces
+cs	Завершить процесс	Ukončit proces
+cs	Заглушить физический микрофон по умолчанию?	Ztlumit výchozí fyzický mikrofon?
+cs	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Stáhnout verzi %1 (%2 MB) do místní složky bez instalace?
+cs	Загрузить историю	Načíst historii
+cs	Загрузить старые записи	Načíst staré připnuté položky
+cs	Загрузка…	Načítání…
+cs	Задача %1	Úloha %1
+cs	Закрепить %1	Připnout %1
+cs	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Připnout vybranou položku v Klipperu? Nepřipínejte důvěrná data. KDE může položku uchovat mezi relacemi bez šifrování.
+cs	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Připnout vybraný text v samostatné odemčené peněžence SmoothClipboard? Neukládejte do ní jiná data; KWallet poskytuje přístup k celé peněžence. Bez přístupu se nic neuloží.
+cs	Закрепить локальные файлы	Připnout místní soubory
+cs	Закрепление недоступно. Откройте Klipper.	Připnutí není dostupné. Otevřete Klipper.
+cs	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Připínání souborů a obrázků vyžaduje novější verzi Klipperu. Použijte nastavení KDE.
+cs	Закреплённые записи KWallet обновлены	Připnuté položky KWallet aktualizovány
+cs	Закреплённые записи обновлены	Připnuté položky obnoveny
+cs	Закреплённые файлы	Připnuté soubory
+cs	Закрыть просмотр	Zavřít náhled
+cs	Закрыть уведомление	Zavřít oznámení
+cs	Записи изменились; обнови список KWallet	Připnuté položky se změnily; obnovte seznam KWallet
+cs	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Položka vybrána v Klipperu. Vložte ručně (Ctrl+V).
+cs	Запись есть	Položka již existuje
+cs	Запись изменилась или защищена	Položka se změnila nebo je chráněná
+cs	Запись на диск	Zápis na disk
+cs	Запись недоступна. Откройте Klipper.	Položka není dostupná. Otevřete Klipper.
+cs	Запоминать выбор в поиске	Pamatovat si výběry při hledání
+cs	Запоминать выбранные приложения при поиске (локально)	Pamatovat si vybrané aplikace při hledání (místní)
+cs	Запрос выполнен	Požadavek dokončen
+cs	Запрошено закрепление в Klipper.	Vyžádáno připnutí v Klipperu.
+cs	Запрошено открытие в локальном приложении	Vyžádáno otevření v místní aplikaci
+cs	Запрошено снятие закрепления в Klipper.	Vyžádáno odepnutí v Klipperu.
+cs	Запусти любой MPRIS-плеер	Spustit libovolný přehrávač MPRIS
+cs	Заряд Bluetooth и съёмные носители	Baterie Bluetooth a vyměnitelná úložiště
+cs	Заряжена	Nabito
+cs	Защита неизвестна	Neznámé zabezpečení
+cs	Защищённое копирование не подтверждено	Chráněné kopírování se nepodařilo potvrdit
+cs	Защищённое копирование недоступно; обычное копирование кода отключено.	Chráněné kopírování není dostupné; běžné kopírování kódu je vypnuto.
+cs	Знак Smooth	Značka Smooth
+cs	Значки и числа	Symboly a čísla
+cs	Значок звука рядом с часами	Ikona zvuku vedle hodin
+cs	Значок сети рядом с часами	Ikona sítě vedle hodin
+cs	ИИ	AI
+cs	ИИ · %1	AI · %1
+cs	ИИ: завершили %1	AI: %1 dokončených úloh
+cs	ИИ: завершили %1, ошибок %2	AI: %1 dokončeno, %2 selhalo
+cs	ИИ: ожидают ответа %1	AI: %1 čeká na odpověď
+cs	Игры Steam	Hry Steam
+cs	Извлечь размонтированное съёмное устройство?	Vysunout odpojené vyměnitelné zařízení?
+cs	Изменение не подтверждено; проверьте настройки KDE	Změna nebyla potvrzena; zkontrolujte nastavení KDE
+cs	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Změny se použijí pouze na vybraný displej po stisku tlačítka.
+cs	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Změna plochy nebyla potvrzena. Zkontrolujte její aktuální stav.
+cs	Измените обои штатными средствами KDE.	Změňte tapetu v nativním nastavení plochy KDE.
+cs	Изображение из Klipper	Obrázek z Klipperu
+cs	Изображение не удалось открыть	Obrázek se nepodařilo otevřít
+cs	Изображение недоступно	Obrázek není dostupný
+cs	Изображение слишком велико или недоступно.	Obrázek je příliš velký nebo není dostupný.
+cs	Израсходовано	Využito
+cs	Израсходовано %1%	%1% využito
+cs	Импорт настроек Smooth	Importovat nastavení Smooth
+cs	Импорт оформления	Importovat vzhled
+cs	Индикаторы микрофона и камеры	Indikátory mikrofonu a kamery
+cs	Индикаторы панели и часы	Indikátory panelu a hodiny
+cs	Исключения	Výjimky
+cs	Исключён	Vyloučeno
+cs	Исключённые плееры	Vyloučené přehrávače
+cs	Используется в локальном аудио/видеопотоке	Používá se v místním zvukovém nebo obrazovém proudu
+cs	Используется история KDE; Smooth её не сохраняет.	Používá historii KDE; Smooth ji neukládá.
+cs	История выбора удалена	Historie výběru smazána
+cs	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Historie se načítá pouze na vyžádání. Smooth ji neukládá; známé vzory tajných údajů a kódů jsou skryty.
+cs	История изменилась или запись защищена	Historie se změnila nebo je položka chráněná
+cs	История изменилась. Выберите запись заново.	Historie se změnila. Vyberte položku znovu.
+cs	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Historie zůstává v Klipperu. Soubory a obrázky se otevírají pouze na vyžádání.
+cs	Источники подписок не настроены или выключены.	Zdroje odběrů nejsou nastaveny nebo jsou vypnuty.
+cs	Итог фокуса в уведомлении	Oznámení se souhrnem soustředění
+cs	Итоги сохранены без ID и путей	Souhrn uložen bez ID a cest
+cs	Как в Windows	Jako ve Windows
+cs	Как в системе	Podle systému
+cs	Как сейчас	Jako nyní
+cs	Какой лимит показывать	Který limit zobrazit
+cs	Календарь KDE	Kalendář KDE
+cs	Календарь вкладов GitHub не настроен или недоступен.	Kalendář příspěvků GitHub není nastaven nebo není dostupný.
+cs	Календарь подключён	Kalendář připojen
+cs	Календарь, таймер, фокус	Kalendář, časovač a soustředění
+cs	Камера рядом с часами (при использовании)	Kamera vedle hodin (při použití)
+cs	Капсула:	Kapsle:
+cs	Капсула: активные микрофон и камера	Kapsle: aktivní mikrofon a kamera
+cs	Капсула: изменение громкости	Kapsle: změna hlasitosti
+cs	Капсула: количество новых уведомлений	Kapsle: počet nepřečtených oznámení
+cs	Капсула: управление музыкой при наведении	Kapsle: ovládací prvky médií při najetí
+cs	Капсула: ход воспроизведения	Kapsle: průběh přehrávání
+cs	Квоты и задачи ИИ	Limity a úlohy AI
+cs	Клик переключает окна группы	Kliknutí prochází seskupená okna
+cs	Клик текущего рабочего стола открывает обзор	Kliknutí na aktuální plochu otevře přehled
+cs	Кнопка Пуск	Tlačítko Start
+cs	Кнопка Пуск и место открытия	Tlačítko Start a umístění
+cs	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Kód vybraného oznámení lze zkopírovat pouze do 45 sekund od přijetí. Klipper obdrží příznak tajného údaje pro vyloučení z historie; služby synchronizace schránky jej mohou sdílet s dalšími zařízeními.
+cs	Код не найден	Kód nenalezen
+cs	Код подтверждения скрыт	Ověřovací kód je skrytý
+cs	Код скопирован	Kód zkopírován
+cs	Колесо меняет громкость приложения	Kolečko mění hlasitost aplikace
+cs	Колесо над пустой частью панели	Kolečko myši nad prázdným místem panelu
+cs	Колесо переключает окна группы	Kolečko prochází seskupená okna
+cs	Колесо переключает рабочие столы	Kolečko přepíná virtuální plochy
+cs	Кольцо на аккаунт	Jeden kruh na účet
+cs	Команда KWin недоступна. Откройте настройки.	Akce KWin není dostupná. Otevřete nastavení.
+cs	Команда выполнена. Проверяем состояние.	Příkaz dokončen. Kontroluje se stav.
+cs	Команда недоступна на этой системе	Příkaz není na tomto systému dostupný
+cs	Команда передана KWin; состояние обновляется.	Akce odeslána do KWin; stav se obnovuje.
+cs	Компактный	Kompaktní
+cs	Контрастное оформление	Vzhled s vysokým kontrastem
+cs	Копировать код	Zkopírovat kód
+cs	Копия сохранена	Kopie uložena
+cs	Корзина KDE недоступна	Koš KDE není dostupný
+cs	Корзина в панели приложений	Koš v docku
+cs	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Vnější skupiny zůstávají na okrajích panelu a střední skupina uprostřed. Při nedostatku místa se skupiny přiblíží a některé vedlejší ostrůvky se dočasně skryjí. Běžné pořadí zůstává zachováno.
+cs	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Limit Smooth: 64 připnutých položek Klipperu. Odepněte jednu.
+cs	Лимиты Claude	Limity Claude
+cs	Лимиты Codex	Limity Codex
+cs	Локальная навигация недоступна на этой системе.	Místní navigace není na tomto systému dostupná.
+cs	Локальная папка стабильных релизов не настроена	Místní složka stabilních vydání není nastavena
+cs	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Místní efekt při odchodu ukazatele. KDE určuje, zda a kdy se panel skryje.
+cs	Локальная статистика времени приложений (выключено по умолчанию)	Místní statistiky doby používání aplikací (ve výchozím stavu vypnuté)
+cs	Локальное обновление доступно	Místní aktualizace je dostupná
+cs	Локальные данные агентов	Místní data agentů
+cs	Локальные задачи ИИ	Místní úlohy AI
+cs	Локальные и подписанные обновления	Místní a podepsané aktualizace
+cs	Локальные обновления Smooth	Místní aktualizace Smooth
+cs	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Místní odznaky Telegramu, Discordu a WhatsAppu; nativní odznaky KDE mají přednost.
+cs	Локальные экспорты и прогноз	Místní exporty a předpověď
+cs	Локальный аудиосервис недоступен	Místní zvuková služba není dostupná
+cs	Локальный просмотр недоступен. Откройте запись в Klipper.	Místní náhled není dostupný. Otevřete položku v Klipperu.
+cs	Локальный релиз: %1	Místní vydání: %1
+cs	Лёгкая обратная волна в режиме автоскрытия	Jemná opačná vlna v režimu automatického skrývání
+cs	Медиаплеер	Multimediální přehrávač
+cs	Менеджер программ	Správce softwaru
+cs	Меньше	Méně
+cs	Меню пусто	Nabídka je prázdná
+cs	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Mění se pouze existující samostatné panely Smooth. Přidání nebo přesun panelu na jiný monitor proveďte v editoru panelů KDE.
+cs	Место открытия Пуска	Umístění nabídky Start
+cs	Микрофон рядом с часами (при использовании)	Mikrofon vedle hodin (při použití)
+cs	Модель недавних файлов KDE недоступна	Model nedávných souborů KDE není dostupný
+cs	Модель неизвестна	Neznámý model
+cs	Модуль поиска KDE недоступен	Modul hledání KDE není dostupný
+cs	Мониторинг	Monitorování
+cs	Музыка и капсула	Hudba a kapsle
+cs	На панели показываются до 4 выбранных устройств.	Na panelu se zobrazí až 4 vybraná zařízení.
+cs	Наблюдение: %1	Pozorováno: %1
+cs	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Výchozí zatížení je maximum ze všech grafických karet; paměť a teplota se vztahují k první kartě. „—“ znamená nedostupná data.
+cs	Нагрузка: %1 · VRAM: %2 / %3	Zatížení: %1 · VRAM: %2 / %3
+cs	Назад к истории	Zpět do historie
+cs	Названия и числа	Názvy a čísla
+cs	Найдены панели Smooth: %1	Nalezené panely Smooth: %1
+cs	Найти в истории…	Hledat v historii…
+cs	Найти настройку…	Najít nastavení…
+cs	Найти панели Smooth	Najít panely Smooth
+cs	Найти песню и текст в Spotify	Najít skladbu a text ve Spotify
+cs	Найти приложение или посчитать выражение…	Najít aplikaci nebo vypočítat výraz…
+cs	Напоминания из подключённых календарей	Připomínky z připojených kalendářů
+cs	Напомнить за (мин.)	Připomenout předem (min)
+cs	Настройки KDE	Nastavení KDE
+cs	Настройки Smooth	Nastavení Smooth
+cs	Настройки выбранной панели применены	Nastavení vybraného panelu použito
+cs	Настройки дисплеев KDE	Nastavení displejů KDE
+cs	Настройки истории Klipper	Nastavení historie Klipperu
+cs	Настройки меню	Nastavení nabídky Start
+cs	Настройки не найдены	Nenalezeno žádné nastavení
+cs	Настройки недоступны. Открой настройки Klipper в системном трее.	Nastavení není dostupné. Otevřete nastavení Klipperu ze systémové oblasti.
+cs	Настройки ночного цвета KDE	Nastavení nočního světla KDE
+cs	Настройки рабочих столов KDE	Nastavení virtuálních ploch KDE
+cs	Настройки раздела восстановлены	Nastavení oddílu obnoveno
+cs	Настройки сети KDE	Nastavení sítě KDE
+cs	Настройки уведомлений KDE	Nastavení oznámení KDE
+cs	Настройки хранения Klipper	Nastavení uchovávání historie Klipperu
+cs	Настройки экрана	Nastavení displeje
+cs	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Nativní navigace není ověřena; otevřít lze pouze ověřenou složku pracovního prostoru.
+cs	Не менее указанного числа дней: начало серии неизвестно.	Přinejmenším tolik dní: začátek série není znám.
+cs	Не смонтирован	Odpojeno
+cs	Не удалось восстановить настройки раздела	Nastavení oddílu se nepodařilo obnovit
+cs	Не удалось добавить папку	Složku se nepodařilo přidat
+cs	Не удалось запустить безопасное обновление.	Bezpečnou aktualizaci se nepodařilo spustit.
+cs	Не удалось изменить звук; обновите список	Zvuk se nepodařilo změnit; obnovte seznam
+cs	Не удалось обновить подписки.	Odběry se nepodařilo obnovit.
+cs	Не удалось открыть выбранный поиск KDE	Vybrané hledání KDE se nepodařilo otevřít
+cs	Не удалось открыть или изменить закреплённые записи	Připnuté položky se nepodařilo načíst nebo změnit
+cs	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Připojení se nepodařilo potvrdit. Zkontrolujte síť v nastavení KDE.
+cs	Не удалось проверить подписанный релиз.	Podepsané vydání se nepodařilo ověřit.
+cs	Не удалось распознать длительность	Délku se nepodařilo rozpoznat
+cs	Не удалось сохранить итоги; выбери новый JSON-файл	Souhrn se nepodařilo uložit; vyberte nový soubor JSON
+cs	Не удалось сохранить: выбери новое имя SVG	Uložení selhalo: vyberte nový název souboru SVG
+cs	Не удалось сохранить; выбери новый файл .json	Uložení selhalo; vyberte nový soubor .json
+cs	Не удалось удалить историю	Historii se nepodařilo smazat
+cs	Неактивно	Nečinné
+cs	Недавние приложения Smooth	Nedávné aplikace Smooth
+cs	Недавние файлы KDE	Nedávné soubory KDE
+cs	Недавние файлы недоступны	Nedávné soubory nejsou dostupné
+cs	Недавние файлы этого приложения	Nedávné soubory této aplikace
+cs	Некорректный ответ аудиосервиса	Neplatná odpověď zvukové služby
+cs	Некорректный ответ ядра	Neplatná odpověď jádra
+cs	Некорректный файл лимитов	Neplatný soubor limitů
+cs	Некоторые значки временно недоступны	Některé ikony jsou dočasně nedostupné
+cs	Неполный календарь: неизвестные дни оставлены пустыми.	Neúplný kalendář: neznámé dny zůstávají prázdné.
+cs	Непрозрачность (%):	Neprůhlednost (%):
+cs	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Neuložená data mohou být ztracena. Odešle se pouze signál SIGTERM pro řádné ukončení.
+cs	Нет активных аудиопотоков	Žádné aktivní zvukové proudy
+cs	Нет актуальных данных	Žádná aktuální data
+cs	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Bez dat = „—“. Měřítka rychlosti přenosu se automaticky přizpůsobují historii.
+cs	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Žádné další ikony. Vyberte Nastavit pro jejich výběr.
+cs	Нет доступного плеера	Žádný dostupný přehrávač
+cs	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Žádný seznam v mezipaměti. Vyhledejte sítě v KDE.
+cs	Нет доступных действий KDE	Žádné dostupné akce KDE
+cs	Нет доступных плееров	Žádné dostupné přehrávače
+cs	Нет задач в экспорте	Žádné úlohy v exportu
+cs	Нет закреплённых записей	Žádné připnuté položky
+cs	Нет записей за этот день	Pro tento den nic nezaznamenáno
+cs	Нет недавних файлов KDE	Žádné nedávné soubory KDE
+cs	Нет отображаемых приложений	Žádné viditelné aplikace
+cs	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Žádné připojené zdroje. Místní JSON: ~/.config/smooth-plasma/limits.json; nepoužívají se žádné klíče API ani požadavky.
+cs	Нет подключённых устройств с данными о заряде.	Žádná připojená zařízení s údaji o baterii.
+cs	Нет подходящих записей	Žádné odpovídající položky
+cs	Нет подходящих процессов	Žádné odpovídající procesy
+cs	Нет подходящих системных инструментов	Žádné odpovídající systémové nástroje
+cs	Нет приложений в этой категории	V této kategorii nejsou žádné aplikace
+cs	Нет скрытых приложений	Žádné skryté aplikace
+cs	Нет сохранённых профилей Wi-Fi	Žádné uložené profily Wi-Fi
+cs	Нет съёмных носителей	Žádná vyměnitelná média
+cs	Нет уведомлений KDE	Žádná oznámení KDE
+cs	Нет устройств с доступным зарядом	Žádné zařízení nehlásí úroveň baterie
+cs	Ничего не найдено в KDE	Nenalezeny žádné výsledky KDE
+cs	Новая задача…	Nová úloha…
+cs	Новые уведомления KDE	Nová oznámení KDE
+cs	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Noční světlo: pozastavit/obnovit prostřednictvím nativní akce KWin. Další blokování mohou zůstat aktivní.
+cs	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+cs	Оба приложения останутся закреплёнными.	Obě aplikace zůstanou připnuté.
+cs	Обновить и перезапустить	Aktualizovat a restartovat
+cs	Обновление (сек):	Obnova (s):
+cs	Обновление не прошло. Предыдущая версия восстановлена.	Aktualizace se nezdařila. Předchozí verze byla obnovena.
+cs	Обновление подписок…	Obnovují se odběry…
+cs	Обновления Smooth	Aktualizace Smooth
+cs	Обои изменены на этом мониторе	Tapeta na tomto monitoru změněna
+cs	Обои или монитор изменились. Обновите список.	Tapeta nebo monitor se změnily. Obnovte seznam.
+cs	Обои этого монитора	Tapeta tohoto monitoru
+cs	Обычная	Normální
+cs	Одиночные процессы	Jednotlivé procesy
+cs	Ожидает	Čeká
+cs	Ожидание…	Čekání…
+cs	Окна только с этого монитора	Pouze okna na tomto monitoru
+cs	Окна: %1	Okna: %1
+cs	Окно перемещено	Okno přesunuto
+cs	Окно уже на экране	Okno již je na této obrazovce
+cs	Операция выполнена	Operace dokončena
+cs	Операция не подтверждена	Operace nepotvrzena
+cs	Операция недоступна или её результат не подтверждён	Operace není dostupná nebo její výsledek nebyl potvrzen
+cs	Основной	Primární
+cs	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primární a sekundární kalendáře, první den týdne a předstih připomínek. Události zůstanou zachovány.
+cs	Основной календарь	Primární kalendář
+cs	Основной календарь недоступен; показан григорианский	Primární kalendář není dostupný; zobrazuje se gregoriánský kalendář
+cs	Осталось %1%	%1% zbývá
+cs	Островки выбранной панели	Ostrůvky vybraného panelu
+cs	Островки и их порядок	Ostrůvky a jejich pořadí
+cs	Островок	Ostrůvek
+cs	Отдельная иконка для каждого окна	Samostatná ikona pro každé okno
+cs	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Tyto přepínače neskrývají samostatné ostrůvky ani výstrahy kapsle. Na úzkých panelech se zobrazují pouze ikony, které se vejdou.
+cs	Отдельные панели Smooth не найдены	Nenalezeny žádné samostatné panely Smooth
+cs	Отключить профиль «%1»?	Odpojit profil „%1“?
+cs	Отключён	Odpojeno
+cs	Отключённый экран	Odpojený displej
+cs	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Otevře se Spotify. Odesílá se pouze název skladby a interpret; text závisí na dostupnosti ve službě.
+cs	Открытая сеть	Otevřít síť
+cs	Открытие не подтверждено: обнови экспорт или проверь приложение	Navigace nebyla potvrzena: obnovte export nebo zkontrolujte aplikaci
+cs	Открыть Dolphin	Otevřít Dolphin
+cs	Открыть Spotify	Otevřít Spotify
+cs	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Otevřít vybranou úlohu v %1? Modelu nebude odeslán žádný požadavek.
+cs	Открыть задачу	Otevřít úlohu
+cs	Открыть корзину	Otevřít koš
+cs	Открыть корзину в файловом менеджере	Otevřít koš ve správci souborů
+cs	Открыть локальную папку выбранного проекта?	Otevřít místní složku pracovního prostoru vybraného projektu?
+cs	Открыть настройки автозапуска KDE	Otevřít nastavení spouštění KDE
+cs	Открыть профиль GitHub: %1	Otevřít profil GitHub: %1
+cs	Открыть системные настройки	Otevřít nastavení systému
+cs	Открыть этот поиск в KRunner	Otevřít toto hledání v KRunneru
+cs	Отображение календаря и время напоминания	Zobrazení kalendáře a načasování připomínek
+cs	Отображение лимитов ИИ	Zobrazení limitů AI
+cs	Отображение уведомлений и музыки	Zobrazení oznámení a hudby
+cs	Оформление и закрепления импортированы	Vzhled a připnutí importovány
+cs	Очистить недавние приложения	Vymazat nedávné aplikace
+cs	Очистить недавние приложения Smooth?	Vymazat nedávné aplikace Smooth?
+cs	Очистка и перемещение доступны в файловом менеджере.	Vysypání a přesun souborů jsou k dispozici ve správci souborů.
+cs	Ошибка	Selhalo
+cs	Панели по мониторам	Panely podle monitoru
+cs	Панель KDE	Panel KDE
+cs	Панель изменилась. Обновите список.	Panel se změnil. Obnovte seznam.
+cs	Панель не найдена. Измените обои штатными средствами KDE.	Panel nenalezen. Změňte tapetu v nativním nastavení plochy KDE.
+cs	Папка закреплений	Složka připnutých aplikací
+cs	Папка локальных экспортов лимитов ИИ	Složka místního exportu limitů AI
+cs	Папка проекта	Složka pracovního prostoru
+cs	Папка снимков экрана	Složka snímků obrazovky
+cs	Первый	První
+cs	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Přepínače uživatelských položek mění pouze příznak Hidden. Spuštění závisí i na dalších podmínkách. Systémové položky a spouštěcí skripty spravujte v nativním editoru KDE.
+cs	Переместить на экран	Přesunout na obrazovku
+cs	Перемещение окна не подтверждено	Přesun okna nepotvrzen
+cs	Перерыв завершён	Přestávka skončila
+cs	Переставить островки мышью	Měnit pořadí ostrůvků myší
+cs	Перетащи файлы сюда	Přetáhněte sem soubory
+cs	Перетащите на экран	Přetáhnout na obrazovku
+cs	Период: %1 — %2	Období: %1 — %2
+cs	Плавные анимации	Animace Smooth
+cs	Плавные переходы	Přechody Smooth
+cs	Плитки	Dlaždice
+cs	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Dlaždice nebo seznam aplikací, velikost a abecední režim. Skryté aplikace a nedávné záznamy zůstávají zachovány.
+cs	По нажатию на часы — только календарь	Hodiny otevírají pouze kalendář
+cs	По островкам	Přizpůsobit ostrůvkům
+cs	По расписанию	Naplánováno
+cs	По центру	Střed
+cs	По центру панели	Uprostřed panelu
+cs	Поведение окон и дока	Chování oken a docku
+cs	Погода рядом с часами	Počasí vedle hodin
+cs	Подготовить обновление	Připravit aktualizaci
+cs	Подготовка QR…	Příprava QR…
+cs	Подключить .ics	Připojit .ics
+cs	Подключить локальный календарь iCalendar	Připojit místní iCalendar
+cs	Подключить профиль «%1»?	Připojit profil „%1“?
+cs	Подменю недоступно	Podnabídka není dostupná
+cs	Подписанное обновление выполняется…	Probíhá podepsaná aktualizace…
+cs	Подписанные обновления Smooth	Podepsané aktualizace Smooth
+cs	Подписки iCalendar (HTTPS)	Odběry iCalendar (HTTPS)
+cs	Подписки ещё не проверены.	Odběry zatím nebyly zkontrolovány.
+cs	Подпись Ed25519 проверена. Пакет ещё не загружен.	Podpis Ed25519 ověřen. Balíček zatím nebyl stažen.
+cs	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Podpis a SHA-256 ověřeny. Vydání je uloženo, ale není nainstalováno.
+cs	Поиск KDE не ответил	Hledání KDE neodpovědělo
+cs	Поиск KDE…	Hledání v KDE…
+cs	Поиск в интернете	Hledání na webu
+cs	Поиск по имени или PID…	Hledat podle názvu nebo PID…
+cs	Поиск приложения…	Hledat aplikace…
+cs	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Hledají se pouze názvy souborů ve vybrané složce. Čtení každého exportu povolte zvlášť.
+cs	Поиск файлов, настроек и веб — KRunner	Hledat soubory, nastavení a na webu — KRunner
+cs	Поисковая система и вид Пуска	Vyhledávač a vzhled nabídky Start
+cs	Показаны не все данные. Откройте настройки KDE для полного списка.	Některá data nejsou dostupná. Úplný seznam najdete v nastavení KDE.
+cs	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Uložené profily a sítě v mezipaměti NetworkManageru. Pro nové sítě, hesla nebo odstranění profilů otevřete nastavení KDE.
+cs	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Zobrazují se pouze spárovaná zařízení. Připojujte, odpojujte a párujte v nastavení Bluetooth KDE.
+cs	Показатели GPU, батарея и значки	Ukazatele GPU, baterie a ikony
+cs	Показать все приложения (%1)	Zobrazit všechny aplikace (%1)
+cs	Показать недавние файлы	Zobrazit nedávné soubory
+cs	Показать файл .desktop	Zobrazit soubor .desktop
+cs	Показать ярлык приложения	Zobrazit zástupce aplikace
+cs	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Zobrazovat dokončená stahování (místní, ve výchozím stavu vypnuto)
+cs	Показывать завершённые загрузки на панели	Zobrazovat dokončená stahování na panelu
+cs	Показывать закреплённые	Zobrazovat připnuté aplikace
+cs	Показывать название приложения в капсуле	Zobrazovat název aplikace v kapsli
+cs	Показывать недавние файлы KDE	Zobrazovat nedávné soubory KDE
+cs	Показывать новые снимки из выбранной папки	Zobrazovat nové snímky z vybrané složky
+cs	Показывать установленные игры Steam (локально)	Zobrazovat nainstalované hry Steam (místní)
+cs	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Zobrazují se pouze potvrzené místní proudy; chybějící indikátor neznamená, že je zařízení vypnuto.
+cs	Полная дата	Úplné datum
+cs	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE nepotvrdilo celoobrazovkový režim. Použijí se běžná pravidla kapsle.
+cs	Полный	Úplné
+cs	Полный просмотр недоступен: запись изменилась или защищена.	Úplný náhled není dostupný: položka se změnila nebo je chráněná.
+cs	Положение и скрытие панели	Umístění a skrývání panelu
+cs	Получать события из настроенных подписок	Načíst události z nastavených odběrů
+cs	Порядок быстрых переключателей	Pořadí rychlých přepínačů
+cs	Порядок и состав быстрых плиток.	Pořadí a výběr rychlých dlaždic.
+cs	Почасовой прогноз	Hodinová předpověď
+cs	Правила	Pravidla
+cs	Правила и отображение уведомлений	Pravidla a zobrazení oznámení
+cs	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Pravidla aplikací ovlivňují pouze kapsli Smooth. Systémová oznámení KDE se nemění. Vyberte pravidlo vedle aplikace v historii oznámení.
+cs	Прежние обои восстановлены	Předchozí tapeta obnovena
+cs	При 20% и ниже	Při 20% nebo méně
+cs	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Při příštím otevření umístí KDE nabídku poblíž vybraného prvku panelu.
+cs	При событии, музыке или таймере капсула появится снова	Kapsle se vrátí při událostech, hudbě nebo časovačích
+cs	Приблизительное активное время	Přibližná doba aktivity
+cs	Приватность и статистика	Soukromí a statistiky
+cs	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Aplikace je skryta pouze v nabídce Start. Hledání a připnutí se nemění.
+cs	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplikace %1–%2 z %3 · levým kliknutím vpřed, pravým zpět
+cs	Приложения и Пуск	Aplikace a Start
+cs	Применить к выбранному дисплею	Použít na vybraném displeji
+cs	Примерное исчерпание: %1	Odhad vyčerpání: %1
+cs	Приостановить / возобновить	Pozastavit / obnovit
+cs	Присоединиться к встрече	Připojit se ke schůzce
+cs	Проверить	Zkontrolovat
+cs	Проверка выбранного файла…	Ověřuje se vybraný soubor…
+cs	Проверка или загрузка подписанного релиза…	Kontroluje se nebo stahuje podepsané vydání…
+cs	Проверь импортируемые настройки	Zkontrolujte nastavení k importu
+cs	Проверять локальную папку релизов	Zkontrolovat místní složku vydání
+cs	Проверяю запись…	Kontroluje se položka…
+cs	Прогноз на 7 дней	Předpověď na 7 dní
+cs	Прогноз на выбранный день	Předpověď pro vybraný den
+cs	Прозрачное стекло (%):	Průhlednost skla (%):
+cs	Прозрачный фон отдельной панели Smooth	Průhledné pozadí samostatného panelu Smooth
+cs	Просмотр выбранной записи	Náhled vybrané položky
+cs	Профиль Codex	Profil Codex
+cs	Процент батареи	Procenta baterie
+cs	Процессы	Procesy
+cs	Работают %1 · ожидают %2 · завершили %3	%1 běží · %2 čeká · %3 dokončeno
+cs	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Virtuální plocha „%1“ bude odstraněna. Její okna se mohou přesunout na jiné plochy.
+cs	Рабочий стол изменился. Повторите действие.	Plocha se změnila. Opakujte akci.
+cs	Раздел	Oddíl
+cs	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Velikost historie a její uchovávání nastavte v Klipperu. Připínání Smooth tato nastavení nemění.
+cs	Размер меню	Velikost nabídky Start
+cs	Размер меню, закреплённые и скрытые приложения	Velikost nabídky, připnuté a skryté aplikace
+cs	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Anotace se používají pouze na vybraný soubor. Uloží se nová samostatná kopie SVG; originál se nezmění.
+cs	Размещать островки по трём группам	Umístit ostrůvky do tří skupin
+cs	Разобрать	Zpracovat
+cs	Разрешена	Zapnuto
+cs	Разрешить доступ к открытому SmoothClipboard	Povolit přístup k odemčené SmoothClipboard
+cs	Разрешить запись автозапуска	Povolit položku spouštění
+cs	Рамка стекла	Okraj skla
+cs	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Rozpoznávat kódy ve výslovně otevřených oznámeních (kopírovat pouze na vyžádání)
+cs	Режим пустой капсулы	Režim nečinné kapsle
+cs	Релиз изменился. Проверьте обновления заново.	Vydání se změnilo. Zkontrolujte aktualizace znovu.
+cs	Ресурсы системы	Systémové prostředky
+cs	Ручной размер	Vlastní velikost
+cs	Ручной размер меняется в редакторе панели KDE.	Vlastní délku změňte v editoru panelů KDE.
+cs	С данными GPU	S údaji GPU
+cs	Самый израсходованный	Nejpoužívanější
+cs	Сброс: %1	Obnovuje se: %1
+cs	Сбросить настройки раздела «%1»?	Obnovit výchozí nastavení v „%1“?
+cs	Сбросить раздел	Obnovit oddíl
+cs	Сведения Bluetooth недоступны	Informace Bluetooth nejsou dostupné
+cs	Сведения недоступны	Informace nejsou dostupné
+cs	Свернуть список	Sbalit seznam
+cs	Сверху слева	Vlevo nahoře
+cs	Сверху справа	Vpravo nahoře
+cs	Сводка Smooth	Přehled Smooth
+cs	Свой рисунок	Vlastní obrázek
+cs	Свой текст	Vlastní text
+cs	Свой текст капсулы	Vlastní text kapsle
+cs	Своя	Vlastní
+cs	Свёрнуто	Sbaleno
+cs	Сейчас играет	Právě se přehrává
+cs	Сеть · отправка	Síť · odesílání
+cs	Сеть · приём	Síť · příjem
+cs	Синхронизация подписок выключена.	Synchronizace odběrů je vypnutá.
+cs	Системные настройки	Nastavení systému
+cs	Системные настройки и диспетчер задач	Nastavení systému a správce úloh
+cs	Системные показатели	Systémové ukazatele
+cs	Системный или непроверенный процесс	Systémový nebo neověřený proces
+cs	Системный трей	Systémová oblast
+cs	Системный трей: %1 значков	Systémová oblast: %1 ikon
+cs	Скачать проверенный пакет	Stáhnout ověřený balíček
+cs	Скорость %1%/ч · прогноз к сбросу %2%	Tempo %1%/h · předpověď při obnovení %2%
+cs	Скорость диска	Rychlost disku
+cs	Скругление углов (%)	Zaoblení rohů (%)
+cs	Скрывать уведомления Smooth поверх полноэкранного окна	Skrýt oznámení Smooth nad celoobrazovkovým oknem
+cs	Скрыт	Skryto
+cs	Скрыта	Skryto
+cs	Скрытые приложения	Skryté aplikace
+cs	Скрыть запись автозапуска	Skrýt položku spouštění
+cs	Скрыть из меню приложений	Skrýt z nabídky Start
+cs	Скрыть приложение в капсуле	Ztišit aplikaci ve Smooth
+cs	Скрыть текущее в капсуле	Zavřít aktuální oznámení Smooth
+cs	Скрыть уведомления	Skrýt oznámení
+cs	Следующие приложения	Další aplikace
+cs	Смена раскладки не подтверждена	Změna rozložení klávesnice nepotvrzena
+cs	Сменить .ics	Změnit .ics
+cs	Смешанное состояние	Smíšený stav
+cs	Смонтирован	Připojeno
+cs	Смонтировать и открыть выбранный съёмный раздел?	Připojit a otevřít vybraný vyměnitelný oddíl?
+cs	Снизу слева	Vlevo dole
+cs	Снизу справа	Vpravo dole
+cs	Снимок профиля	Snímek profilu
+cs	Снять закрепление выбранной записи в Klipper?	Odepnout vybranou položku v Klipperu?
+cs	Событие…	Událost…
+cs	События за выбранный период: %1	Události ve vybraném období: %1
+cs	События: %1	Události: %1
+cs	Содержимое корзины будет удалено без возможности восстановления.	Obsah koše bude trvale smazán.
+cs	Содержимое:	Obsah:
+cs	Создать новый рабочий стол в конце списка?	Vytvořit virtuální plochu na konci seznamu?
+cs	Создать папку закреплений	Vytvořit složku připnutých aplikací
+cs	Состояние неизвестно	Neznámý stav
+cs	Состояние профиля подтверждено	Stav profilu potvrzen
+cs	Состояние системы	Stav systému
+cs	Сохранить в KWallet	Uložit do KWallet
+cs	Сохранить итоги задач ИИ	Uložit souhrn úloh AI
+cs	Сохранить копию	Uložit kopii
+cs	Сохранить настройки Smooth	Uložit nastavení Smooth
+cs	Сохранить новую размеченную копию SVG	Uložit novou anotovanou kopii SVG
+cs	Сохранить островки выбранной панели	Uložit ostrůvky vybraného panelu
+cs	Сохранённые сети Wi-Fi	Uložené sítě Wi-Fi
+cs	Список событий сокращён до 500 записей.	Seznam událostí je omezen na 500 položek.
+cs	Спокойные анимации без прыжков	Klidné animace bez odskoků
+cs	Средняя кнопка закрывает окно	Prostřední kliknutí zavře okno
+cs	Ссылки	Odkazy
+cs	Старт	Start
+cs	Старые локальные	Staré místní
+cs	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Staré místní nešifrované připnuté položky. Nemigrují se automaticky. Zde můžete existující položky pouze prohlížet, kopírovat nebo odstranit.
+cs	Статус устарел	Stav je zastaralý
+cs	Стоматолог завтра в 15:30	Zubař zítra v 15:30
+cs	Сторона экрана	Okraj obrazovky
+cs	Сумма по умолчанию	Výchozí součet
+cs	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Existující StatusNotifierWatcher není dostupný. Nativní systémová oblast se nemění.
+cs	Существующих профилей нет. Создание доступно в настройках KDE.	Žádné existující profily. Vytvořte profil v nastavení KDE.
+cs	Счётчики сообщений по заголовкам приложений	Odznaky zpráv z názvů oken aplikací
+cs	Таймер: 1ч 30м, 90 сек…	Časovač: 1h 30m, 90 s…
+cs	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Použijí se také nastavení skupin ostrůvků, vzhledu, nabídky Start, jednotek teploty a prvního dne týdne obsažená v souboru.
+cs	Текст композиции	Text písně
+cs	Текст скрыт	Text skrytý
+cs	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Aktuální síťové připojení může být přerušeno. Ostatní uložené profily spravuje NetworkManager.
+cs	Текущие	Aktuální
+cs	Тема и прозрачность	Motiv a průhlednost
+cs	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Motiv, zvýraznění, sklo, rohy, okraj, stíny, animace a písmo.
+cs	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Motiv: %1, průhlednost: %2%. Složky a připnuté položky budou nahrazeny. Osobní data a soukromé přepínače se neimportují.
+cs	Температура CPU: %1	Teplota CPU: %1
+cs	Температура: %1	Teplota: %1
+cs	Тени островков (%)	Stíny ostrůvků (%)
+cs	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Stíny jsou ve výchozím stavu vypnuty. Vysoký kontrast zachovává čitelný okraj bez stínů.
+cs	Тихий режим капсулы	Tichá kapsle
+cs	Тишина	Ticho
+cs	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Pouze nastavení Smooth. Připnutí, osobní data, soukromé zdroje a nastavení KDE se nemění.
+cs	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Pouze mezery mezi ostrůvky. Posouvání nad ikonami, otevřenými panely a posuvníky funguje jako dříve.
+cs	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Pouze procesy aktuálního uživatele. Chráněné a neověřené procesy nelze ukončit. CPU je podíl celkové kapacity systému; RAM může zahrnovat sdílené stránky.
+cs	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Pouze vyměnitelná nesystémová zařízení. Žádné vynucené vysunutí ani odpojení sousedních disků.
+cs	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Pouze aktuální tapeta a vámi vybraný místní soubor. Ostatní obrazovky a styl skla se nemění.
+cs	Только уже сохранённые профили; ключи и пароли не читаются.	Pouze existující uložené profily; klíče a hesla se nečtou.
+cs	Тонировка стекла (%)	Odstín skla (%)
+cs	Точка	Tečka
+cs	Требуется ручное восстановление пакета.	Je nutné ruční obnovení balíčku.
+cs	Трей KDE недоступен	Systémová oblast KDE není dostupná
+cs	У кнопки Пуск	U tlačítka Start
+cs	Уведомление изменилось или код устарел	Oznámení se změnilo nebo platnost kódu vypršela
+cs	Уведомления · %1	Oznámení · %1
+cs	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Rohy se uplatní pouze uvnitř otevřeného panelu Smooth na jeho vlastní obrazovce. Po zavření zůstanou oznámení v kapsli. Umístění systémových bannerů nastavte v KDE.
+cs	Удалится только локальный список Smooth, не история KDE.	Vymaže se pouze místní seznam Smooth, nikoli historie KDE.
+cs	Удалить выбранную закреплённую запись?	Odstranit vybranou připnutou položku?
+cs	Удалить локальную статистику	Smazat místní statistiky
+cs	Удалить рабочий стол?	Odstranit virtuální plochu?
+cs	Удалить текущий рабочий стол	Odstranit aktuální virtuální plochu
+cs	Удалённый источник обновлений не настроен или выключен.	Zdroj vzdálených aktualizací není nastaven nebo je vypnutý.
+cs	Укажи название и время ЧЧ:ММ	Zadejte název a čas HH:MM
+cs	Управление музыкой в капсуле	Ovládání hudby v kapsli
+cs	Управление панелями недоступно; используйте редактор KDE	Ovládací prvky panelu nejsou dostupné; použijte editor panelů KDE
+cs	Установить выбранные обои только на этом мониторе?	Nastavit vybranou tapetu pouze na tomto monitoru?
+cs	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Nainstalovat podepsanou verzi %1 a restartovat pouze prostředí Plasma? Při selhání bude obnovena předchozí verze.
+cs	Установлена версия %1	Verze %1 nainstalována
+cs	Установлено %1 · релиз %2	Nainstalováno %1 · vydání %2
+cs	Устройств: %1	Zařízení: %1
+cs	Устройства Bluetooth KDE	Zařízení Bluetooth KDE
+cs	Учитывать режим энергосбережения	Respektovat režim úspory energie
+cs	Учтено за неделю: %1 · дней с данными: %2/7	Zaznamenáno tento týden: %1 · dny s daty: %2/7
+cs	Учёт времени приложений (локально)	Sledování používání aplikací (místní)
+cs	Файл настроек не подходит	Neplatný soubor nastavení
+cs	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Ověření souboru selhalo. Vyžaduje se nový místní export se známými poli a dostupnými složkami pracovního prostoru.
+cs	Файлы добавлены в закладки	Soubory přidány do záložek
+cs	Файлы и изображения KDE	Soubory a obrázky KDE
+cs	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper ukládá soubory a obrázky. Uchovávání mezi relacemi a limit historie nastavte v KDE; šifrování není zaručeno.
+cs	Файлы из Klipper	Soubory z Klipperu
+cs	Файлы из индекса KDE	Soubory z indexu KDE
+cs	Физический источник по умолчанию	Výchozí fyzický zdroj
+cs	Физический источник по умолчанию недоступен	Výchozí fyzický zdroj není dostupný
+cs	Фокус завершён: %1 мин.	Soustředění dokončeno: %1 min
+cs	Формат времени	Formát času
+cs	Формат часов, секунды и дата	Formát hodin, sekundy a datum
+cs	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Formáty hodin, data a nečinné kapsle. Vlastní text zůstává zachován.
+cs	Цвет акцента	Barva zvýraznění
+cs	Цвет акцента (#RRGGBB):	Barva zvýraznění (#RRGGBB):
+cs	Цвет стекла по обоям	Barva skla z tapety
+cs	Часть подписок недоступна. Показаны только полученные события.	Některé odběry nejsou dostupné. Zobrazují se pouze načtené události.
+cs	Часть профилей не успела обновиться	Některé profily se včas neaktualizovaly
+cs	Часы и календарь	Hodiny a kalendář
+cs	Часы и капсула	Hodiny a kapsle
+cs	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Vyšší hodnoty zvyšují neprůhlednost skla. Odstín ostrůvků je omezen na 30–95%.
+cs	Числа показывают	Čísla zobrazují
+cs	Читаю…	Čtení…
+cs	Чтение диска	Čtení disku
+cs	Шрифт Inter (только Smooth)	Písmo Inter (pouze Smooth)
+cs	Шрифт Smooth	Písmo Smooth
+cs	Шрифт Smooth: %1	Písmo Smooth: %1
+cs	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Písmo se mění pouze ve Smooth; systémové písmo KDE zůstává beze změny.
+cs	Экран Plasma %1	Obrazovka Plasma %1
+cs	Экспорт и импорт оформления	Export a import vzhledu
+cs	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Export souhrnu obsahuje pouze počty úloh podle poskytovatele a stavu, bez ID, cest nebo tokenů. Existenci úloh uvádí pouze vybraný export.
+cs	Экспорт оформления	Exportovat vzhled
+cs	Экспорт только числа задач	Exportovat pouze počty úloh
+cs	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Export je zastaralý: akce nejsou dostupné. Připravte nový export.
+cs	Эскиз недоступен	Miniatura není dostupná
+cs	Эта панель заблокирована или экран недоступен. Изменения отключены.	Tento panel je uzamčen nebo jeho obrazovka není dostupná. Změny jsou zakázány.
+cs	Это недавние публичные события, а не календарь вкладов.	Jde o nedávné veřejné události, nikoli kalendář příspěvků.
+cs	Эффекты рабочего стола	Efekty pracovní plochy
+cs	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Výslovně určené zdroje z calendar-subscriptions.json. Pouze čtení; žádný zápis do kalendáře.
+cs	Ядро не отвечает	Jádro neodpovídá
+cs	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Jazyk mění pouze rozhraní Smooth. Nativní dialogy KDE zachovávají jazyk systému.
+cs	Яркость внешних дисплеев	Jas externího displeje
+cs	не показывать	ztlumeno
+cs	только число	pouze počet
+cs	эта панель	tento panel
+cs	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  pište pro vyhledávání
+cs	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — vybrat, mezerník — náhled, Enter — zkopírovat. Ctrl+P — připnout. Vložte ručně pomocí Ctrl+V v požadované aplikaci.
+cs	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: vybrat; mezera: náhled; Enter: zkopírovat a zavřít. V cílovém okně stiskněte Ctrl+V.

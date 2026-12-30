@@ -28,7 +28,7 @@ ColumnLayout {
             Text{Layout.fillWidth:true;Layout.minimumWidth:0;wrapMode:Text.WordWrap;text:pane.catalog.find(x=>x.key===modelData)?.label??modelData;font.family:colors.fontFamily;color:colors.fg}
             SmoothComboBox{
                 Layout.fillWidth:true;textRole:"label";valueRole:"key";model:[{key:"start",label:pane.vertical?i18n("Сверху"):i18n("Слева")},{key:"middle",label:i18n("По центру")},{key:"end",label:pane.vertical?i18n("Снизу"):i18n("Справа")}]
-                currentIndex:Math.max(0,indexOfValue(Groups.zone(pane.groups,modelData)))
+                syncKey:Groups.zone(pane.groups,modelData)
                 onActivated:pane.groupChangedByUser(modelData,currentValue)
             }
         }

@@ -1,0 +1,770 @@
+lang	source	translation
+da	%1 · вклады: %2	%1 · bidrag: %2
+da	%1 · события: %2	%1 · hændelser: %2
+da	%1 КБ/с	%1 kB/s
+da	%1 МБ/с	%1 MB/s
+da	%1 активных, %2 профилей	%1 aktive, %2 profiler
+da	%1 д. 	%1 d. 
+da	%1 ч %2 мин.	%1 t %2 min.
+da	%1 ч. %2 мин.	%1 t. %2 min.
+da	%1ч %2м	%1t %2m
+da	+5 мин.	+5 min.
+da	12 часов	12 timer
+da	15 мин.	15 min.
+da	24 часа	24 timer
+da	25 мин.	25 min.
+da	25 минут	25 minutter
+da	30 дней	30 dage
+da	5 мин.	5 min.
+da	60 мин.	60 min.
+da	7 дней	7 dage
+da	< 1 мин.	< 1 min.
+da	<1м	<1m
+da	API раскладки KDE недоступен	API til KDE-tastaturlayout er ikke tilgængelig
+da	AQI (EU)	AQI (EU)
+da	AQI (US)	AQI (USA)
+da	Bluetooth	Bluetooth
+da	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, batterier, netværk og diske
+da	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopierer det valgte element og lukker vinduet. Tryk på Ctrl+V i målvinduet.
+da	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU viser den højeste observerede aktivitet for DRM-klienten, ikke summen for programmet. Delte klienter, ikke-understøttede drivere og utilgængelige tællere vises som »—«. Disk viser kun lagerets læse- og skrivetællere; netværksdata pr. proces er ikke tilgængelige.
+da	GPU: %1   Батарея: %2	GPU: %1   Batteri: %2
+da	GitHub · %1 публичных событий	GitHub · %1 offentlige hændelser
+da	GitHub · вклады: %1	GitHub · bidrag: %1
+da	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS og en betroet offentlig nøgle fra update.json. Ingen automatisk download eller installation.
+da	KDE	KDE
+da	KDE отклонил изменение или дисплей отключён.	KDE afviste ændringen, eller skærmen blev frakoblet.
+da	KWallet	KWallet
+da	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet er utilgængelig eller låst; fastgjorte elementer er skjult. Lås SmoothClipboard op manuelt. Der gemmes intet ukrypteret.
+da	KWin: запрос живого размытия активен	KWin: anmodning om dynamisk sløring aktiv
+da	MPRIS недоступен	MPRIS er ikke tilgængelig
+da	NetworkManager недоступен	NetworkManager er ikke tilgængelig
+da	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager er ikke tilgængelig. Brug KDE's netværksindstillinger.
+da	OCR изображения	OCR af billede
+da	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR er ikke tilgængelig: Tesseract og sprogpakker kræves.
+da	OCR: выбрать сохранённый файл	OCR: vælg gemt fil
+da	QR для текста или ссылки	QR-kode til tekst eller link
+da	QR недоступен: запись изменилась или защищена.	QR-koden er ikke tilgængelig: elementet er ændret eller beskyttet.
+da	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 verificeret; installér separat med det lokale script, mens det stabile panel er deaktiveret. Det aktive testpanel ændres ikke.
+da	Smooth	Smooth
+da	Smooth %1	Smooth %1
+da	Spectacle	Spectacle
+da	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks er ikke tilgængelig. Brug Enheder i Dolphin eller KDE's indbyggede enhedshåndtering.
+da	VPN / WireGuard	VPN / WireGuard
+da	VPN, точка доступа, ночной цвет	VPN, hotspot, natlys
+da	Wi-Fi/WWAN включены	Wi-Fi/WWAN aktiveret
+da	Wi-Fi/WWAN выключены	Wi-Fi/WWAN deaktiveret
+da	Windows	Vinduer
+da	Автоматически показывать устройства	Vis enheder automatisk
+da	Автоматически проверять подписанные обновления	Søg automatisk efter signerede opdateringer
+da	Аккаунт не указан	Ingen konto angivet
+da	Активен	Aktiv
+da	Акцент из системной темы / обоев KDE	Accentfarve fra KDE's systemtema eller baggrund
+da	Аудиосервис недоступен	Lydtjenesten er ikke tilgængelig
+da	А–Я / A–Z	А–Я / A–Z
+da	Баланс по экспорту: %1	Saldo fra eksport: %1
+da	Батареи	Batterier
+da	Батареи не обнаружены	Ingen batterier fundet
+da	Батарея одновременно с погодой	Batteri sammen med vejret
+da	Батарея рядом с часами	Batteri ved siden af uret
+da	Без данных погоды показывается дата	Dato vises ved manglende vejrdata
+da	Без доп. столбца	Ingen ekstra kolonne
+da	Без рамки	Ingen ramme
+da	Безопасно размонтировать выбранный раздел?	Afmontér den valgte partition sikkert?
+da	Белый	Hvid
+da	Ближайшие сети (кэш)	Netværk i nærheden (cache)
+da	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Kun flaget Hidden ændres. Den oprindelige fil gemmes i en privat sikkerhedskopi.
+da	Буфер и файлы	Udklipsholder og filer
+da	Буфер обмена, QR и OCR	Udklipsholder, QR og OCR
+da	Быстрые переключатели	Hurtigkontakter
+da	В окне ИИ	I AI-panelet
+da	В папку…	Tilføj til mappe…
+da	Введите не менее трёх символов	Indtast mindst tre tegn
+da	Вернуть прежние обои	Gendan den tidligere baggrund
+da	Вероятность осадков	Sandsynlighed for nedbør
+da	Вид меню Пуск	Startmenuens udseende
+da	Вид музыкальной капсулы, длительность и позиция уведомлений.	Musikkapslens udseende, notifikationernes varighed og placering.
+da	Вид островка	Øens udseende
+da	Вид показателей	Målervisning
+da	Видеокарты	Grafikkort
+da	Видеокарты не обнаружены	Ingen grafikkort fundet
+da	Видимость, порядок и группы островков.	Synlighed, rækkefølge og grupper af øer.
+da	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Aktivering af hotspot kan afbryde den nuværende Wi-Fi-forbindelse. Fortsæt?
+da	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Aktivér Wi-Fi og mobilnet? Begge radioforbindelser tillades.
+da	Включить звук физического микрофона по умолчанию?	Slå lyden til på den fysiske standardmikrofon?
+da	Внешнее кольцо — короткий период, внутреннее — недельный.	Ydre ring: korteste periode; indre ring: nærmeste ugeperiode.
+da	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Ingen eksterne skærme med bekræftet KDE-lysstyrkestyring fundet.
+da	Волна появления островков	Bølge ved visning af øer
+da	Волна при входе указателя (если KDE не сообщает о появлении)	Bølge når markøren kommer ind (hvis KDE ikke signalerer visning)
+da	Воспроизвести или поставить на паузу	Afspil eller sæt på pause
+da	Восстановить прежние обои только на этом мониторе?	Gendan den tidligere baggrund udelukkende på denne skærm?
+da	Время	Tid
+da	Время показа уведомления (сек.)	Visningstid for notifikationer (sek.)
+da	Время работы: %1	Oppetid: %1
+da	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Opret manuelt en separat SmoothClipboard-tegnebog med en ikke-tom adgangskode i KWalletManager, og lås den op. Gem ikke andre data i den: programmet får adgang til hele tegnebogen. Op til 20 elementer / 64 KiB. Intet gemmes, hvis tegnebogen er utilgængelig.
+da	Все плееры исключены	Alle afspillere er udeladt
+da	Все по центру	Alt i midten
+da	Все приложения — категории	Alle programmer — kategorier
+da	Все приложения — по алфавиту	Alle programmer — alfabetisk
+da	Все процессы	Alle processer
+da	Встреча	Møde
+da	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Indbyggede Plasma-widgets konfigureres særskilt via indstillingerne for den almindelige statusbakke.
+da	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Indbygget forhåndsvisning af filer og billeder er ikke tilgængelig. Brug Klipper.
+da	Вся сторона экрана	Hele skærmkanten
+da	Второй календарь недоступен	Sekundær kalender er ikke tilgængelig
+da	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Vælg en særligt forberedt smooth-agent-targets-v1-JSON-fil med kun lokale ID'er og statusser. Smooth læser ikke samtalehistorik, konti eller projektindhold.
+da	Выбор цвета	Farvevælger
+da	Выбранные	Valgte
+da	Выбранный плеер исключён	Valgt afspiller er udeladt
+da	Выбранный плеер недоступен	Valgt afspiller er ikke tilgængelig
+da	Выбрано	Valgt
+da	Выбрать другой рисунок	Vælg et andet billede
+da	Выбрать изображение	Vælg et billede
+da	Выбрать изображение для OCR	Vælg et billede til OCR
+da	Выбрать локальное изображение	Vælg et lokalt billede
+da	Выбрать локальные обои	Vælg lokal baggrund
+da	Выбрать локальный текст LRC	Vælg en lokal LRC-fil
+da	Выбрать локальный экспорт задач ИИ	Vælg lokal eksport af AI-opgaver
+da	Выбрать медиаплеер	Vælg medieafspiller
+da	Выбрать рисунок кнопки Пуск	Vælg billede til startknappen
+da	Выбрать шрифт Smooth	Vælg Smooth-skrifttype
+da	Выбрать шрифт…	Vælg skrifttype…
+da	Выбрать экспорт задач	Vælg opgaveeksport
+da	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Deaktivér Wi-Fi og mobilnet? Forbindelsen kan blive afbrudt. Ethernet og Bluetooth ændres ikke.
+da	Выразительная	Tydeligere
+da	Выход приложения	Programudgang
+da	Где показывать аккаунт	Hvor kontoen vises
+da	Где показывать новые уведомления	Vis nye notifikationer
+da	ГиБ	GiB
+da	Горячие клавиши Smooth	Smooth-genvejstaster
+da	Горячие клавиши: %1 активны, %2 недоступны	Genvejstaster: %1 aktive, %2 utilgængelige
+da	Громкость плеера	Afspillerens lydstyrke
+da	Громкость приложения	Programmets lydstyrke
+da	Громкость приложения недоступна	Programmets lydstyrke er ikke tilgængelig
+da	Группа / процесс	Gruppe / proces
+da	Группировать аккаунты по сервису	Gruppér konti efter tjeneste
+da	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Vinduesgruppering, musehjul, skift af skrivebord og papirkurvens synlighed.
+da	Группы приложений	Programgrupper
+da	Данные Bluetooth недоступны	Bluetooth-data er ikke tilgængelige
+da	Данные GPU недоступны	GPU-data er ikke tilgængelige
+da	Данные батареи недоступны	Batteridata er ikke tilgængelige
+da	Действие недоступно	Handlingen er ikke tilgængelig
+da	Действие с экспортом задач не подтверждено	Handling på opgaveeksport ikke bekræftet
+da	Действия приложения	Programhandlinger
+da	Действия с рабочими столами	Handlinger for virtuelle skriveborde
+da	День недели и число	Ugedag og dato
+da	Диск · запись	Disk · skrivning
+da	Диск · чтение	Disk · læsning
+da	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disk: %1  ·  Batteri: %2  ·  CPU: %3 °C
+da	Диск: свободно %1, занято %2	Disk: %1 ledig, %2 brugt
+da	Длина панели	Panellængde
+da	Для CalDAV и редактирования используйте календарь KDE.	Brug KDE-kalenderen til CalDAV og redigering.
+da	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Afmontér partitioner inden udskubning. Brug indbygget enhedshåndtering, hvis knappen er utilgængelig.
+da	Дней подряд	Dage i træk
+da	Дней с данными: %1/%2	Dage med data: %1/%2
+da	До полного заряда	Til fuldt opladet
+da	До разряда	Til afladet
+da	Добавить рабочий стол?	Tilføj et virtuelt skrivebord?
+da	Дополнительные горячие клавиши Smooth (только свободные)	Yderligere Smooth-genvejstaster (kun ledige)
+da	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Yderligere lokale eksporter fra Codex, Claude og T3: ~/.config/smooth-plasma/ai-status.json. Der læses intet uden en udtrykkeligt valgt fil.
+da	Дополнительные плитки	Yderligere fliser
+da	Дополнительные системные плитки	Yderligere systemfliser
+da	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet-grænse nået: 20 elementer / 64 KiB
+da	Доступен	Tilgængelig
+da	Другой провайдер	Anden udbyder
+da	Единицы температуры	Temperaturenheder
+da	Жесты сенсорного экрана	Bevægelser på berøringsskærmen
+da	Живое размытие	Dynamisk sløring
+da	Живое размытие недоступно; используется локальный фон	Dynamisk sløring er ikke tilgængelig; lokal baggrund bruges
+da	Живой спектр только выходного звука (локально)	Realtidsspektrum kun for udgående lyd (lokalt)
+da	Жёлтый	Gul
+da	Завершения ИИ в капсуле	Afsluttede AI-opgaver i kapslen
+da	Завершить выбранный процесс	Afslut valgt proces
+da	Завершить процесс	Afslut proces
+da	Заглушить физический микрофон по умолчанию?	Slå lyden fra på den fysiske standardmikrofon?
+da	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Download version %1 (%2 MB) til en lokal mappe uden installation?
+da	Загрузить историю	Indlæs historik
+da	Загрузить старые записи	Indlæs ældre fastgjorte elementer
+da	Загрузка…	Indlæser…
+da	Задача %1	Opgave %1
+da	Закрепить %1	Fastgør %1
+da	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Fastgør det valgte element i Klipper? Fastgør ikke fortrolige data. KDE kan gemme elementet ukrypteret mellem sessioner.
+da	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Fastgør den valgte tekst i den separate, oplåste SmoothClipboard-tegnebog? Gem ikke andre data deri; KWallet giver adgang til hele tegnebogen. Uden adgang gemmes intet.
+da	Закрепить локальные файлы	Fastgør lokale filer
+da	Закрепление недоступно. Откройте Klipper.	Fastgørelse er ikke tilgængelig. Åbn Klipper.
+da	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Fastgørelse af filer og billeder kræver en nyere Klipper-version. Brug KDE-indstillingerne.
+da	Закреплённые записи KWallet обновлены	Fastgjorte KWallet-elementer opdateret
+da	Закреплённые записи обновлены	Fastgjorte elementer opdateret
+da	Закреплённые файлы	Fastgjorte filer
+da	Закрыть просмотр	Luk forhåndsvisning
+da	Закрыть уведомление	Luk notifikation
+da	Записи изменились; обнови список KWallet	Elementer er ændret; opdatér KWallet-listen
+da	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Element valgt i Klipper. Indsæt manuelt (Ctrl+V).
+da	Запись есть	Element findes
+da	Запись изменилась или защищена	Elementet er ændret eller beskyttet
+da	Запись на диск	Skrivning til disk
+da	Запись недоступна. Откройте Klipper.	Elementet er ikke tilgængeligt. Åbn Klipper.
+da	Запоминать выбор в поиске	Husk søgevalg
+da	Запоминать выбранные приложения при поиске (локально)	Husk valgte programmer ved søgning (lokalt)
+da	Запрос выполнен	Anmodning gennemført
+da	Запрошено закрепление в Klipper.	Fastgørelse anmodet i Klipper.
+da	Запрошено открытие в локальном приложении	Åbning i lokalt program anmodet
+da	Запрошено снятие закрепления в Klipper.	Frigørelse i Klipper anmodet.
+da	Запусти любой MPRIS-плеер	Start en MPRIS-afspiller
+da	Заряд Bluetooth и съёмные носители	Bluetooth-batteri og flytbare medier
+da	Заряжена	Opladet
+da	Защита неизвестна	Sikkerhed ukendt
+da	Защищённое копирование не подтверждено	Beskyttet kopiering ikke bekræftet
+da	Защищённое копирование недоступно; обычное копирование кода отключено.	Beskyttet kopiering er ikke tilgængelig; almindelig kopiering af koden er deaktiveret.
+da	Знак Smooth	Smooth-symbol
+da	Значки и числа	Symboler og tal
+da	Значок звука рядом с часами	Lydikon ved uret
+da	Значок сети рядом с часами	Netværksikon ved uret
+da	ИИ	AI
+da	ИИ · %1	AI · %1
+da	ИИ: завершили %1	AI: %1 afsluttet
+da	ИИ: завершили %1, ошибок %2	AI: %1 afsluttet, %2 mislykkedes
+da	ИИ: ожидают ответа %1	AI: %1 afventer svar
+da	Игры Steam	Steam-spil
+da	Извлечь размонтированное съёмное устройство?	Skub den afmonterede flytbare enhed ud?
+da	Изменение не подтверждено; проверьте настройки KDE	Ændringen blev ikke bekræftet; kontrollér KDE-indstillingerne
+da	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Ændringen gælder kun den valgte skærm, efter at knappen er trykket.
+da	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Skift af skrivebord blev ikke bekræftet. Kontrollér den aktuelle tilstand.
+da	Измените обои штатными средствами KDE.	Skift baggrund via KDE's indbyggede skrivebordsindstillinger.
+da	Изображение из Klipper	Billede fra Klipper
+da	Изображение не удалось открыть	Billedet kunne ikke åbnes
+da	Изображение недоступно	Billedet er ikke tilgængeligt
+da	Изображение слишком велико или недоступно.	Billedet er for stort eller utilgængeligt.
+da	Израсходовано	Brugt
+da	Израсходовано %1%	%1% brugt
+da	Импорт настроек Smooth	Importér Smooth-indstillinger
+da	Импорт оформления	Importér udseende
+da	Имя	Navn
+da	Индикаторы микрофона и камеры	Mikrofon- og kameraindikatorer
+da	Индикаторы панели и часы	Panelindikatorer og ur
+da	Исключения	Undtagelser
+da	Исключён	Udeladt
+da	Исключённые плееры	Udeladte afspillere
+da	Используется в локальном аудио/видеопотоке	Bruges i en lokal lyd-/videostrøm
+da	Используется история KDE; Smooth её не сохраняет.	KDE-historik bruges; Smooth gemmer den ikke.
+da	История выбора удалена	Valghistorik slettet
+da	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Historikken indlæses kun efter anmodning. Smooth gemmer den ikke; hemmeligheder og koder med kendte mønstre skjules.
+da	История изменилась или запись защищена	Historikken er ændret, eller elementet er beskyttet
+da	История изменилась. Выберите запись заново.	Historikken er ændret. Vælg elementet igen.
+da	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Historikken forbliver i Klipper. Filer og billeder åbnes kun efter anmodning.
+da	Источники подписок не настроены или выключены.	Abonnementskilder er ikke konfigureret eller er deaktiveret.
+da	Итог фокуса в уведомлении	Notifikation med fokusoversigt
+da	Итоги сохранены без ID и путей	Oversigt gemt uden ID'er og stier
+da	Как в Windows	Som i Windows
+da	Как в системе	Følg systemet
+da	Как сейчас	Som nu
+da	Какой лимит показывать	Hvilken grænse skal vises
+da	Календарь KDE	KDE-kalender
+da	Календарь вкладов GitHub не настроен или недоступен.	GitHubs bidragskalender er ikke konfigureret eller er utilgængelig.
+da	Календарь подключён	Kalender tilsluttet
+da	Календарь, таймер, фокус	Kalender, timer, fokus
+da	Камера рядом с часами (при использовании)	Kamera ved uret (under brug)
+da	Капсула:	Kapsel:
+da	Капсула: активные микрофон и камера	Kapsel: aktiv mikrofon og kamera
+da	Капсула: изменение громкости	Kapsel: ændringer i lydstyrke
+da	Капсула: количество новых уведомлений	Kapsel: antal nye notifikationer
+da	Капсула: управление музыкой при наведении	Kapsel: musikstyring ved markøren
+da	Капсула: ход воспроизведения	Kapsel: afspilningsforløb
+da	Квоты и задачи ИИ	AI-kvoter og opgaver
+da	Клик переключает окна группы	Klik skifter mellem gruppens vinduer
+da	Клик текущего рабочего стола открывает обзор	Klik på aktuelt skrivebord åbner oversigten
+da	Кнопка Пуск	Startknap
+da	Кнопка Пуск и место открытия	Startknap og åbningsplacering
+da	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Koden kan kun kopieres inden for 45 sekunder efter modtagelse af den valgte notifikation. Klipper får en hemmelighedsmarkering for at udelade koden fra historikken; tjenester til synkronisering af udklipsholderen kan overføre den til andre enheder.
+da	Код не найден	Kode ikke fundet
+da	Код подтверждения скрыт	Bekræftelseskode skjult
+da	Код скопирован	Kode kopieret
+da	Колесо меняет громкость приложения	Musehjulet ændrer programmets lydstyrke
+da	Колесо над пустой частью панели	Musehjul over ledig panelplads
+da	Колесо переключает окна группы	Musehjulet skifter mellem gruppens vinduer
+da	Колесо переключает рабочие столы	Musehjulet skifter mellem virtuelle skriveborde
+da	Кольцо на аккаунт	En ring pr. konto
+da	Команда KWin недоступна. Откройте настройки.	KWin-handling utilgængelig. Åbn indstillingerne.
+da	Команда выполнена. Проверяем состояние.	Kommando udført. Kontrollerer tilstand.
+da	Команда недоступна на этой системе	Kommando utilgængelig på dette system
+da	Команда передана KWin; состояние обновляется.	Handling sendt til KWin; opdaterer tilstand.
+da	Компактный	Kompakt
+da	Контрастное оформление	Udseende med høj kontrast
+da	Копировать код	Kopiér kode
+da	Копия сохранена	Kopi gemt
+da	Корзина KDE недоступна	KDE-papirkurven er ikke tilgængelig
+da	Корзина в панели приложений	Papirkurv i programdocken
+da	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	De yderste grupper ligger ved panelkanterne, og den midterste ligger i midten. Ved pladsmangel rykker grupperne sammen, og nogle sekundære øer skjules midlertidigt. Den normale rækkefølge bevares.
+da	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth-grænse: 64 fastgjorte Klipper-elementer. Frigør ét element.
+da	Лимиты Claude	Claude-grænser
+da	Лимиты Codex	Codex-grænser
+da	Локальная навигация недоступна на этой системе.	Lokal navigation er ikke tilgængelig på dette system.
+da	Локальная папка стабильных релизов не настроена	Lokal mappe til stabile udgivelser er ikke konfigureret
+da	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Lokalt signal når markøren forlader panelet. KDE afgør, om og hvornår panelet skjules.
+da	Локальная статистика времени приложений (выключено по умолчанию)	Lokal statistik over programmers brugstid (fra som standard)
+da	Локальное обновление доступно	Lokal opdatering tilgængelig
+da	Локальные данные агентов	Lokale agentdata
+da	Локальные задачи ИИ	Lokale AI-opgaver
+da	Локальные и подписанные обновления	Lokale og signerede opdateringer
+da	Локальные обновления Smooth	Lokale Smooth-opdateringer
+da	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Lokale tællere for Telegram, Discord og WhatsApp; KDE's indbyggede tællere har forrang.
+da	Локальные экспорты и прогноз	Lokale eksporter og prognose
+da	Локальный аудиосервис недоступен	Lokal lydtjeneste er utilgængelig
+da	Локальный просмотр недоступен. Откройте запись в Klipper.	Lokal forhåndsvisning er utilgængelig. Åbn elementet i Klipper.
+da	Локальный релиз: %1	Lokal udgivelse: %1
+da	Лёгкая обратная волна в режиме автоскрытия	Diskret omvendt bølge ved automatisk skjul
+da	Медиаплеер	Medieafspiller
+da	Менеджер программ	Programhåndtering
+da	Меньше	Mindre
+da	Меню пусто	Menuen er tom
+da	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Kun eksisterende separate Smooth-paneler ændres. Tilføj et panel eller flyt det til en anden skærm i KDE's panelredigering.
+da	Место открытия Пуска	Startmenuens placering
+da	Микрофон рядом с часами (при использовании)	Mikrofon ved uret (under brug)
+da	Модель недавних файлов KDE недоступна	KDE's model for seneste filer er utilgængelig
+da	Модель неизвестна	Model ukendt
+da	Модуль поиска KDE недоступен	KDE's søgemodul er utilgængeligt
+da	Мониторинг	Overvågning
+da	Музыка и капсула	Musik og kapsel
+da	На панели показываются до 4 выбранных устройств.	Op til 4 valgte enheder vises på panelet.
+da	Наблюдение: %1	Observeret: %1
+da	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Standardbelastningen er det højeste niveau blandt grafikkortene; hukommelse og temperatur gælder det første kort. »—« betyder, at data mangler.
+da	Нагрузка: %1 · VRAM: %2 / %3	Belastning: %1 · VRAM: %2 / %3
+da	Назад к истории	Tilbage til historikken
+da	Названия и числа	Navne og tal
+da	Найдены панели Smooth: %1	Smooth-paneler fundet: %1
+da	Найти в истории…	Søg i historikken…
+da	Найти настройку…	Find en indstilling…
+da	Найти панели Smooth	Find Smooth-paneler
+da	Найти песню и текст в Spotify	Find sang og sangtekst i Spotify
+da	Найти приложение или посчитать выражение…	Find et program eller beregn et udtryk…
+da	Напоминания из подключённых календарей	Påmindelser fra tilsluttede kalendere
+da	Напомнить за (мин.)	Påmind på forhånd (min.)
+da	Настройки KDE	KDE-indstillinger
+da	Настройки Smooth	Smooth-indstillinger
+da	Настройки выбранной панели применены	Indstillinger for valgt panel anvendt
+da	Настройки дисплеев KDE	KDE's skærmindstillinger
+da	Настройки истории Klipper	Klippers historikindstillinger
+da	Настройки меню	Startmenuens indstillinger
+da	Настройки не найдены	Ingen indstillinger fundet
+da	Настройки недоступны. Открой настройки Klipper в системном трее.	Indstillinger er utilgængelige. Åbn Klipper-indstillingerne fra statusbakken.
+da	Настройки ночного цвета KDE	KDE-indstillinger for natlys
+da	Настройки рабочих столов KDE	KDE-indstillinger for virtuelle skriveborde
+da	Настройки раздела восстановлены	Afsnittets indstillinger gendannet
+da	Настройки сети KDE	KDE's netværksindstillinger
+da	Настройки уведомлений KDE	KDE's notifikationsindstillinger
+da	Настройки хранения Klipper	Klippers lagringsindstillinger
+da	Настройки экрана	Skærmindstillinger
+da	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Indbygget navigation er ikke bekræftet; kun den kontrollerede projektmappe kan åbnes.
+da	Не менее указанного числа дней: начало серии неизвестно.	Mindst så mange dage: starten på rækken er ukendt.
+da	Не смонтирован	Afmonteret
+da	Не удалось восстановить настройки раздела	Kunne ikke gendanne afsnittets indstillinger
+da	Не удалось добавить папку	Kunne ikke tilføje mappen
+da	Не удалось запустить безопасное обновление.	Den sikre opdatering kunne ikke startes.
+da	Не удалось изменить звук; обновите список	Kunne ikke ændre lyden; opdatér listen
+da	Не удалось обновить подписки.	Kunne ikke opdatere abonnementer.
+da	Не удалось открыть выбранный поиск KDE	Kunne ikke åbne den valgte KDE-søgning
+da	Не удалось открыть или изменить закреплённые записи	Kunne ikke læse eller ændre fastgjorte elementer
+da	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Kunne ikke bekræfte forbindelsen. Kontrollér netværket i KDE-indstillingerne.
+da	Не удалось проверить подписанный релиз.	Kunne ikke verificere den signerede udgivelse.
+da	Не удалось распознать длительность	Kunne ikke genkende varigheden
+da	Не удалось сохранить итоги; выбери новый JSON-файл	Kunne ikke gemme oversigten; vælg en ny JSON-fil
+da	Не удалось сохранить: выбери новое имя SVG	Kunne ikke gemme: vælg et nyt SVG-filnavn
+da	Не удалось сохранить; выбери новый файл .json	Kunne ikke gemme; vælg en ny .json-fil
+da	Не удалось удалить историю	Kunne ikke slette historikken
+da	Неактивно	Inaktiv
+da	Недавние приложения Smooth	Seneste Smooth-programmer
+da	Недавние файлы KDE	Seneste KDE-filer
+da	Недавние файлы недоступны	Seneste filer er ikke tilgængelige
+da	Недавние файлы этого приложения	Seneste filer for dette program
+da	Неизвестно	Ukendt
+da	Некорректный ответ аудиосервиса	Ugyldigt svar fra lydtjenesten
+da	Некорректный ответ ядра	Ugyldigt svar fra kernen
+da	Некорректный файл лимитов	Ugyldig grænsefil
+da	Некоторые значки временно недоступны	Nogle ikoner er midlertidigt utilgængelige
+da	Неполный календарь: неизвестные дни оставлены пустыми.	Ufuldstændig kalender: ukendte dage står tomme.
+da	Непрозрачность (%):	Uigennemsigtighed (%):
+da	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Ikke-gemte data kan gå tabt. Kun et normalt SIGTERM sendes.
+da	Нет активных аудиопотоков	Ingen aktive lydstrømme
+da	Нет актуальных данных	Ingen aktuelle data
+da	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Ingen data = »—«. Overførselshastighedens skala tilpasses automatisk efter historikken.
+da	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Ingen ekstra ikoner. Vælg »Indstil« for at vælge dem.
+da	Нет доступного плеера	Ingen afspiller tilgængelig
+da	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Ingen liste i cache. Søg efter netværk i KDE.
+da	Нет доступных действий KDE	Ingen tilgængelige KDE-handlinger
+da	Нет доступных плееров	Ingen tilgængelige afspillere
+da	Нет задач в экспорте	Ingen opgaver i eksporten
+da	Нет закреплённых записей	Ingen fastgjorte elementer
+da	Нет записей за этот день	Intet registreret på denne dag
+da	Нет недавних файлов KDE	Ingen seneste KDE-filer
+da	Нет отображаемых приложений	Ingen synlige programmer
+da	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Ingen tilsluttede kilder. Lokal JSON: ~/.config/smooth-plasma/limits.json; API-nøgler eller API-anmodninger bruges ikke.
+da	Нет подключённых устройств с данными о заряде.	Ingen tilsluttede enheder med batteridata.
+da	Нет подходящих записей	Ingen matchende elementer
+da	Нет подходящих процессов	Ingen matchende processer
+da	Нет подходящих системных инструментов	Ingen matchende systemværktøjer
+da	Нет приложений в этой категории	Ingen programmer i denne kategori
+da	Нет скрытых приложений	Ingen skjulte programmer
+da	Нет сохранённых профилей Wi-Fi	Ingen gemte Wi-Fi-profiler
+da	Нет съёмных носителей	Ingen flytbare medier
+da	Нет уведомлений KDE	Ingen KDE-notifikationer
+da	Нет устройств с доступным зарядом	Ingen enheder rapporterer batteriniveau
+da	Ничего не найдено в KDE	Ingen KDE-resultater fundet
+da	Новая задача…	Ny opgave…
+da	Новые уведомления KDE	Nye KDE-notifikationer
+da	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Natlys: pause/genoptag via den indbyggede KWin-handling. Andre blokeringer kan forblive aktive.
+da	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+da	Оба приложения останутся закреплёнными.	Begge programmer forbliver fastgjort.
+da	Обновить и перезапустить	Opdater og genstart
+da	Обновление (сек):	Opdatering (sek.):
+da	Обновление не прошло. Предыдущая версия восстановлена.	Opdateringen mislykkedes. Den tidligere version er gendannet.
+da	Обновление подписок…	Opdaterer abonnementer…
+da	Обновления Smooth	Smooth-opdateringer
+da	Обои изменены на этом мониторе	Baggrund ændret på denne skærm
+da	Обои или монитор изменились. Обновите список.	Baggrund eller skærm er ændret. Opdatér listen.
+da	Обои этого монитора	Baggrund på denne skærm
+da	Обычная	Normal
+da	Одиночные процессы	Enkeltprocesser
+da	Ожидает	Venter
+da	Ожидание…	Venter…
+da	Окна под панелью	Vinduer under panelet
+da	Окна только с этого монитора	Kun vinduer på denne skærm
+da	Окна: %1	Vinduer: %1
+da	Окно перемещено	Vindue flyttet
+da	Окно уже на экране	Vinduet er allerede på denne skærm
+da	Операция выполнена	Handling udført
+da	Операция не подтверждена	Handling ikke bekræftet
+da	Операция недоступна или её результат не подтверждён	Handlingen er utilgængelig, eller resultatet er ikke bekræftet
+da	Основной	Primær
+da	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primær og sekundær kalender, ugens første dag og påmindelsestid. Hændelserne bevares.
+da	Основной календарь	Primær kalender
+da	Основной календарь недоступен; показан григорианский	Primær kalender utilgængelig; gregoriansk kalender vises
+da	Осталось %1%	%1% tilbage
+da	Островки выбранной панели	Øer på det valgte panel
+da	Островки и их порядок	Øer og deres rækkefølge
+da	Островок	Ø
+da	Отдельная иконка для каждого окна	Separat ikon for hvert vindue
+da	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Disse kontakter skjuler ikke separate øer eller kapseladvarsler. På smalle paneler vises kun ikoner, der er plads til.
+da	Отдельные панели Smooth не найдены	Ingen separate Smooth-paneler fundet
+da	Отключить профиль «%1»?	Afbryd forbindelsen til profilen »%1«?
+da	Отключён	Frakoblet
+da	Отключённый экран	Frakoblet skærm
+da	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify åbnes. Kun sangens titel og kunstner sendes; sangteksten afhænger af tilgængeligheden i tjenesten.
+da	Открытая сеть	Åbent netværk
+da	Открытие не подтверждено: обнови экспорт или проверь приложение	Åbning ikke bekræftet: opdatér eksporten, eller kontrollér programmet
+da	Открыть Dolphin	Åbn Dolphin
+da	Открыть Spotify	Åbn Spotify
+da	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Åbn den valgte opgave i %1? Ingen modelforespørgsel sendes.
+da	Открыть задачу	Åbn opgave
+da	Открыть корзину	Åbn papirkurv
+da	Открыть корзину в файловом менеджере	Åbn papirkurven i filhåndteringen
+da	Открыть локальную папку выбранного проекта?	Åbn den lokale mappe for det valgte projekt?
+da	Открыть настройки автозапуска KDE	Åbn KDE's autostartindstillinger
+da	Открыть профиль GitHub: %1	Åbn GitHub-profil: %1
+da	Открыть системные настройки	Åbn systemindstillinger
+da	Открыть этот поиск в KRunner	Åbn denne søgning i KRunner
+da	Отображение календаря и время напоминания	Kalendervisning og påmindelsestid
+da	Отображение лимитов ИИ	Visning af AI-kvoter
+da	Отображение уведомлений и музыки	Visning af notifikationer og musik
+da	Оформление и закрепления импортированы	Udseende og fastgjorte elementer importeret
+da	Очистить	Ryd
+da	Очистить недавние приложения	Ryd seneste programmer
+da	Очистить недавние приложения Smooth?	Ryd seneste Smooth-programmer?
+da	Очистка и перемещение доступны в файловом менеджере.	Tømning og flytning kan udføres i filhåndteringen.
+da	Ошибка	Fejl
+da	Панели по мониторам	Paneler pr. skærm
+da	Панель KDE	KDE-panel
+da	Панель изменилась. Обновите список.	Panelet er ændret. Opdatér listen.
+da	Панель не найдена. Измените обои штатными средствами KDE.	Panelet blev ikke fundet. Skift baggrund via KDE's indbyggede skrivebordsindstillinger.
+da	Папка закреплений	Mappe til fastgjorte programmer
+da	Папка локальных экспортов лимитов ИИ	Mappe til lokale eksporter af AI-grænser
+da	Папка проекта	Projektmappe
+da	Папка снимков экрана	Mappe med skærmbilleder
+da	Первый	Første
+da	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Kontakter til brugerposter ændrer kun flaget Hidden. Start afhænger også af andre betingelser. Håndtér systemposter og startscript i KDE's indbyggede redigering.
+da	Переместить на экран	Flyt til skærm
+da	Перемещение окна не подтверждено	Vinduesflytning ikke bekræftet
+da	Перерыв завершён	Pause afsluttet
+da	Переставить островки мышью	Omarrangér øer med musen
+da	Перетащи файлы сюда	Slip filer her
+da	Перетащите на экран	Træk til skærm
+da	Период: %1 — %2	Periode: %1 — %2
+da	Плавные анимации	Flydende animationer
+da	Плавные переходы	Flydende overgange
+da	Плитки	Fliser
+da	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Programfliser eller liste, størrelse og alfabettilstand. Skjulte programmer og seneste poster bevares.
+da	По нажатию на часы — только календарь	Klik på uret åbner kun kalenderen
+da	По островкам	Tilpas til øerne
+da	По расписанию	Planlagt
+da	По центру	Midten
+da	По центру панели	Midt på panelet
+da	Поведение окон и дока	Vindues- og dockadfærd
+da	Погода рядом с часами	Vejr ved uret
+da	Подготовить обновление	Forbered opdatering
+da	Подготовка QR…	Forbereder QR-kode…
+da	Подключить .ics	Tilslut .ics
+da	Подключить локальный календарь iCalendar	Tilslut lokal iCalendar-kalender
+da	Подключить профиль «%1»?	Tilslut profilen »%1«?
+da	Подменю недоступно	Undermenu utilgængelig
+da	Подписанное обновление выполняется…	Signeret opdatering i gang…
+da	Подписанные обновления Smooth	Signerede Smooth-opdateringer
+da	Подписки iCalendar (HTTPS)	iCalendar-abonnementer (HTTPS)
+da	Подписки ещё не проверены.	Abonnementer er endnu ikke kontrolleret.
+da	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519-signatur verificeret. Pakken er endnu ikke downloadet.
+da	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Signatur og SHA-256 verificeret. Udgivelsen er gemt, men ikke installeret.
+da	Поиск KDE не ответил	KDE-søgningen svarede ikke
+da	Поиск KDE…	Søger i KDE…
+da	Поиск в интернете	Søg på nettet
+da	Поиск по имени или PID…	Søg efter navn eller PID…
+da	Поиск приложения…	Søg efter programmer…
+da	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Søger kun i filnavne i den valgte mappe. Godkend læsning af hver eksport separat.
+da	Поиск файлов, настроек и веб — KRunner	Søg i filer, indstillinger og på nettet — KRunner
+da	Поисковая система и вид Пуска	Søgemaskine og startmenuens udseende
+da	Показаны не все данные. Откройте настройки KDE для полного списка.	Nogle data er utilgængelige. Åbn KDE-indstillingerne for den fulde liste.
+da	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Gemte profiler og netværk i NetworkManager-cachen. Åbn KDE-indstillingerne for nye netværk, adgangskoder eller fjernelse af profiler.
+da	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Kun parrede enheder vises. Tilslutning, afbrydelse og parring udføres i KDE's Bluetooth-indstillinger.
+da	Показатели GPU, батарея и значки	GPU-målere, batteri og ikoner
+da	Показать все приложения (%1)	Vis alle programmer (%1)
+da	Показать недавние файлы	Vis seneste filer
+da	Показать файл .desktop	Vis .desktop-fil
+da	Показать ярлык приложения	Vis programgenvej
+da	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Vis fuldførte downloads (lokalt, fra som standard)
+da	Показывать завершённые загрузки на панели	Vis fuldførte downloads på panelet
+da	Показывать закреплённые	Vis fastgjorte programmer
+da	Показывать название приложения в капсуле	Vis programnavn i kapslen
+da	Показывать недавние файлы KDE	Vis seneste KDE-filer
+da	Показывать новые снимки из выбранной папки	Vis nye skærmbilleder fra valgt mappe
+da	Показывать установленные игры Steam (локально)	Vis installerede Steam-spil (lokalt)
+da	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Kun bekræftede lokale strømme vises; manglende indikator betyder ikke, at enheden er slukket.
+da	Полная дата	Fuld dato
+da	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	Fuldskærmstilstand er ikke bekræftet af KDE. De almindelige kapselregler anvendes.
+da	Полный	Fuld
+da	Полный просмотр недоступен: запись изменилась или защищена.	Fuld forhåndsvisning er utilgængelig: elementet er ændret eller beskyttet.
+da	Положение и скрытие панели	Panelets placering og skjul
+da	Получать события из настроенных подписок	Hent hændelser fra konfigurerede abonnementer
+da	Порядок быстрых переключателей	Rækkefølge af hurtigkontakter
+da	Порядок и состав быстрых плиток.	Rækkefølge og udvalg af hurtigfliser.
+da	Почасовой прогноз	Timeprognose
+da	Правила	Regler
+da	Правила и отображение уведомлений	Notifikationsregler og visning
+da	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Programregler gælder kun i Smooth-kapslen. KDE-systemnotifikationer ændres ikke. Vælg en regel ved siden af et program på notifikationslisten.
+da	Прежние обои восстановлены	Tidligere baggrund gendannet
+da	При 20% и ниже	Ved 20% eller lavere
+da	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Næste gang menuen åbnes, placerer KDE den ved siden af det valgte panelelement.
+da	При событии, музыке или таймере капсула появится снова	Kapslen vises igen ved en hændelse, musik eller en timer
+da	Приблизительное активное время	Omtrentlig aktiv tid
+da	Приватность и статистика	Privatliv og statistik
+da	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Programmet er kun skjult i Start. Søgning og fastgjorte elementer ændres ikke.
+da	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Programmer %1–%2 af %3 · venstreklik frem, højreklik tilbage
+da	Приложения и Пуск	Programmer og Start
+da	Применить к выбранному дисплею	Anvend på valgt skærm
+da	Примерное исчерпание: %1	Anslået opbrugt: %1
+da	Приостановить / возобновить	Sæt på pause / genoptag
+da	Присоединиться к встрече	Deltag i møde
+da	Проверить	Kontrollér
+da	Проверка выбранного файла…	Kontrollerer valgt fil…
+da	Проверка или загрузка подписанного релиза…	Kontrollerer eller downloader signeret udgivelse…
+da	Проверь импортируемые настройки	Gennemgå indstillingerne, der skal importeres
+da	Проверять локальную папку релизов	Kontrollér lokal udgivelsesmappe
+da	Проверяю запись…	Kontrollerer element…
+da	Прогноз на 7 дней	7-dagesprognose
+da	Прогноз на выбранный день	Prognose for valgt dag
+da	Прозрачное стекло (%):	Glassets gennemsigtighed (%):
+da	Прозрачный фон отдельной панели Smooth	Gennemsigtig baggrund for separat Smooth-panel
+da	Просмотр выбранной записи	Forhåndsvisning af valgt element
+da	Профиль Codex	Codex-profil
+da	Процент батареи	Batteriprocent
+da	Процессы	Processer
+da	Работают %1 · ожидают %2 · завершили %3	%1 kører · %2 venter · %3 afsluttet
+da	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Det virtuelle skrivebord »%1« fjernes. Dets vinduer kan flyttes til andre skriveborde.
+da	Рабочий стол изменился. Повторите действие.	Skrivebordet er ændret. Gentag handlingen.
+da	Раздел	Partition
+da	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Historikkens størrelse og opbevaring konfigureres i Klipper. Fastgørelse i Smooth ændrer ikke disse indstillinger.
+da	Размер меню	Startmenuens størrelse
+da	Размер меню, закреплённые и скрытые приложения	Menustørrelse, fastgjorte og skjulte programmer
+da	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Markeringer foretages kun på den valgte fil. En ny selvstændig SVG-kopi gemmes; originalen ændres ikke.
+da	Размещать островки по трём группам	Placér øer i tre grupper
+da	Разобрать	Fortolk
+da	Разрешена	Tilladt
+da	Разрешить доступ к открытому SmoothClipboard	Tillad adgang til oplåst SmoothClipboard
+da	Разрешить запись автозапуска	Aktivér autostartpost
+da	Рамка стекла	Glasramme
+da	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Genkend koder i udtrykkeligt åbnede notifikationer (kopiér kun efter anmodning)
+da	Режим пустой капсулы	Tilstand for tom kapsel
+da	Релиз изменился. Проверьте обновления заново.	Udgivelsen er ændret. Søg efter opdateringer igen.
+da	Ресурсы системы	Systemressourcer
+da	Ручной размер	Brugerdefineret størrelse
+da	Ручной размер меняется в редакторе панели KDE.	Skift den brugerdefinerede længde i KDE's panelredigering.
+da	С данными GPU	Med GPU-data
+da	Самый израсходованный	Mest brugt
+da	Сброс: %1	Nulstilles: %1
+da	Сбросить настройки раздела «%1»?	Nulstil indstillingerne i »%1«?
+da	Сбросить раздел	Nulstil afsnit
+da	Сведения Bluetooth недоступны	Bluetooth-oplysninger er ikke tilgængelige
+da	Сведения недоступны	Oplysninger er ikke tilgængelige
+da	Свернуть список	Fold listen sammen
+da	Сверху слева	Øverst til venstre
+da	Сверху справа	Øverst til højre
+da	Сводка Smooth	Smooth-oversigt
+da	Свой рисунок	Eget billede
+da	Свой текст	Egen tekst
+da	Свой текст капсулы	Egen kapseltekst
+da	Своя	Brugerdefineret
+da	Свёрнуто	Sammenfoldet
+da	Сейчас играет	Afspilles nu
+da	Сеть · отправка	Netværk · afsendelse
+da	Сеть · приём	Netværk · modtagelse
+da	Синхронизация подписок выключена.	Abonnementssynkronisering er deaktiveret.
+da	Системные настройки	Systemindstillinger
+da	Системные настройки и диспетчер задач	Systemindstillinger og opgavehåndtering
+da	Системные показатели	Systemmålere
+da	Системный или непроверенный процесс	Systemproces eller ubekræftet proces
+da	Системный трей	Statusbakke
+da	Системный трей: %1 значков	Statusbakke: %1 ikoner
+da	Скачать проверенный пакет	Download verificeret pakke
+da	Скорость %1%/ч · прогноз к сбросу %2%	Hastighed %1%/t · prognose ved nulstilling %2%
+da	Скорость диска	Diskhastighed
+da	Скругление углов (%)	Hjørneafrunding (%)
+da	Скрывать уведомления Smooth поверх полноэкранного окна	Skjul Smooth-notifikationer oven på et fuldskærmsvindue
+da	Скрыт	Skjult
+da	Скрыта	Skjult
+da	Скрытые приложения	Skjulte programmer
+da	Скрыть запись автозапуска	Skjul autostartpost
+da	Скрыть из меню приложений	Skjul fra programmenuen
+da	Скрыть приложение в капсуле	Slå notifikationer fra programmet fra i kapslen
+da	Скрыть текущее в капсуле	Luk den aktuelle notifikation i kapslen
+da	Скрыть уведомления	Skjul notifikationer
+da	Следующие приложения	Næste programmer
+da	Смена раскладки не подтверждена	Skift af tastaturlayout ikke bekræftet
+da	Сменить .ics	Skift .ics
+da	Смешанное состояние	Blandet tilstand
+da	Смонтирован	Monteret
+da	Смонтировать и открыть выбранный съёмный раздел?	Montér og åbn den valgte flytbare partition?
+da	Снизу слева	Nederst til venstre
+da	Снизу справа	Nederst til højre
+da	Снимок профиля	Øjebliksbillede af profil
+da	Снять закрепление выбранной записи в Klipper?	Frigør det valgte element i Klipper?
+da	Событие…	Hændelse…
+da	События за выбранный период: %1	Hændelser i den valgte periode: %1
+da	События: %1	Hændelser: %1
+da	Содержимое корзины будет удалено без возможности восстановления.	Papirkurvens indhold slettes permanent.
+da	Содержимое:	Indhold:
+da	Создать новый рабочий стол в конце списка?	Opret et nyt virtuelt skrivebord sidst på listen?
+da	Создать папку закреплений	Opret mappe til fastgjorte programmer
+da	Состояние неизвестно	Tilstand ukendt
+da	Состояние профиля подтверждено	Profiltilstand bekræftet
+da	Состояние системы	Systemstatus
+da	Сохранить в KWallet	Gem i KWallet
+da	Сохранить итоги задач ИИ	Gem oversigt over AI-opgaver
+da	Сохранить копию	Gem en kopi
+da	Сохранить настройки Smooth	Gem Smooth-indstillinger
+da	Сохранить новую размеченную копию SVG	Gem en ny SVG-kopi med markeringer
+da	Сохранить островки выбранной панели	Gem øer for valgt panel
+da	Сохранённые сети Wi-Fi	Gemte Wi-Fi-netværk
+da	Список событий сокращён до 500 записей.	Hændelseslisten er begrænset til 500 poster.
+da	Спокойные анимации без прыжков	Rolige animationer uden hop
+da	Средняя кнопка закрывает окно	Midterklik lukker vinduet
+da	Ссылки	Links
+da	Старт	Start
+da	Старые локальные	Ældre lokale
+da	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Ældre lokale fastgjorte elementer uden kryptering. De overføres ikke automatisk. Her kan du kun se, kopiere eller slette eksisterende elementer.
+da	Статус устарел	Status forældet
+da	Стоматолог завтра в 15:30	Tandlæge i morgen kl. 15.30
+da	Сторона экрана	Skærmkant
+da	Сумма по умолчанию	Samlet som standard
+da	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Eksisterende StatusNotifierWatcher er utilgængelig. Den indbyggede statusbakke ændres ikke.
+da	Существующих профилей нет. Создание доступно в настройках KDE.	Ingen eksisterende profiler. Opret én i KDE-indstillingerne.
+da	Счётчики сообщений по заголовкам приложений	Beskedtællere fra programmers vinduestitler
+da	Таймер: 1ч 30м, 90 сек…	Timer: 1t 30m, 90 sek…
+da	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Indstillinger for øgrupper, udseende, Start, temperaturenheder og ugens første dag i filen anvendes også.
+da	Текст композиции	Sangtekst
+da	Текст скрыт	Tekst skjult
+da	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Den nuværende netværksforbindelse kan blive afbrudt. NetworkManager håndterer de øvrige gemte profiler.
+da	Текущие	Aktuelle
+da	Тема и прозрачность	Tema og gennemsigtighed
+da	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, accentfarve, glas, afrunding, ramme, skygger, animationer og skrifttype.
+da	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, gennemsigtighed: %2%. Mapper og fastgjorte elementer erstattes. Personlige data og private indstillinger importeres ikke.
+da	Температура CPU: %1	CPU-temperatur: %1
+da	Температура: %1	Temperatur: %1
+da	Тени островков (%)	Øskygger (%)
+da	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Skygger er slået fra som standard. Højkontrasttilstand bevarer en læsbar ramme uden skygger.
+da	Тихий режим капсулы	Lydløs kapsel
+da	Тишина	Stilhed
+da	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Kun Smooth-indstillinger. Fastgjorte elementer, personlige data, private kilder og KDE-indstillinger ændres ikke.
+da	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Kun mellemrummene mellem øerne. Rulning over ikoner, åbne paneler og skydere virker som før.
+da	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Kun den aktuelle brugers processer. Beskyttede og ubekræftede processer kan ikke afsluttes. CPU er andel af systemets samlede kapacitet; RAM kan indeholde delte sider.
+da	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Kun flytbare enheder, som ikke er systemenheder. Ingen tvungen udskubning eller frakobling af andre diske.
+da	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Kun den aktuelle baggrund og den lokale fil, du har valgt. Andre skærme og glasstilen ændres ikke.
+da	Только уже сохранённые профили; ключи и пароли не читаются.	Kun allerede gemte profiler; nøgler og adgangskoder læses ikke.
+da	Тонировка стекла (%)	Glasfarvetone (%)
+da	Точка	Prik
+da	Требуется ручное восстановление пакета.	Pakken skal gendannes manuelt.
+da	Трей KDE недоступен	KDE-statusbakke er ikke tilgængelig
+da	У кнопки Пуск	Ved startknappen
+da	Уведомление изменилось или код устарел	Notifikationen er ændret, eller koden er udløbet
+da	Уведомления · %1	Notifikationer · %1
+da	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Hjørnerne gælder kun i det åbne Smooth-panel på dets egen skærm. Når panelet er lukket, forbliver notifikationer i kapslen. Placering af systembannere ændres i KDE-indstillingerne.
+da	Удалится только локальный список Smooth, не история KDE.	Kun den lokale Smooth-liste ryddes, ikke KDE-historikken.
+da	Удалить выбранную закреплённую запись?	Slet det valgte fastgjorte element?
+da	Удалить локальную статистику	Slet lokal statistik
+da	Удалить рабочий стол?	Fjern virtuelt skrivebord?
+da	Удалить текущий рабочий стол	Fjern det aktuelle virtuelle skrivebord
+da	Удалённый источник обновлений не настроен или выключен.	Ekstern opdateringskilde er ikke konfigureret eller er deaktiveret.
+da	Укажи название и время ЧЧ:ММ	Indtast navn og klokkeslæt TT:MM
+da	Управление музыкой в капсуле	Musikstyring i kapslen
+da	Управление панелями недоступно; используйте редактор KDE	Panelstyring er utilgængelig; brug KDE's panelredigering
+da	Установить выбранные обои только на этом мониторе?	Anvend den valgte baggrund kun på denne skærm?
+da	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Installér den signerede version %1 og genstart kun Plasma-skallen? Ved fejl gendannes den tidligere version.
+da	Установлена версия %1	Version %1 installeret
+da	Установлено %1 · релиз %2	Installeret %1 · udgivelse %2
+da	Устройств: %1	Enheder: %1
+da	Устройства Bluetooth KDE	KDE-Bluetooth-enheder
+da	Учитывать режим энергосбережения	Tag hensyn til strømsparetilstand
+da	Учтено за неделю: %1 · дней с данными: %2/7	Registreret denne uge: %1 · dage med data: %2/7
+da	Учёт времени приложений (локально)	Registrering af programmers brugstid (lokalt)
+da	Файл настроек не подходит	Ugyldig indstillingsfil
+da	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Filkontrol mislykkedes. En ny lokal eksport med kendte felter og tilgængelige projektmapper kræves.
+da	Файлы добавлены в закладки	Filer tilføjet til bogmærker
+da	Файлы и изображения KDE	KDE-filer og billeder
+da	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper gemmer filer og billeder. Konfigurér opbevaring mellem sessioner og historikgrænsen i KDE; kryptering er ikke garanteret.
+da	Файлы из Klipper	Filer fra Klipper
+da	Файлы из индекса KDE	Filer fra KDE-indekset
+da	Физический источник по умолчанию	Fysisk standardkilde
+da	Физический источник по умолчанию недоступен	Fysisk standardkilde er utilgængelig
+da	Фокус завершён: %1 мин.	Fokus afsluttet: %1 min.
+da	Формат времени	Tidsformat
+da	Формат часов, секунды и дата	Urformat, sekunder og dato
+da	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Formater for ur, dato og tom kapsel. Egen tekst bevares.
+da	Цвет акцента	Accentfarve
+da	Цвет акцента (#RRGGBB):	Accentfarve (#RRGGBB):
+da	Цвет стекла по обоям	Glasfarve fra baggrund
+da	Часть подписок недоступна. Показаны только полученные события.	Nogle abonnementer er utilgængelige. Kun hentede hændelser vises.
+da	Часть профилей не успела обновиться	Nogle profiler blev ikke opdateret rettidigt
+da	Часы и календарь	Ur og kalender
+da	Часы и капсула	Ur og kapsel
+da	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Højere værdier gør glasset mere uigennemsigtigt. Øernes farvetone er begrænset til 30–95%.
+da	Числа показывают	Tal viser
+da	Читаю…	Læser…
+da	Чтение диска	Disklæsning
+da	Шрифт Inter (только Smooth)	Inter-skrifttype (kun Smooth)
+da	Шрифт Smooth	Smooth-skrifttype
+da	Шрифт Smooth: %1	Smooth-skrifttype: %1
+da	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Skrifttypen ændres kun i Smooth; KDE's systemskrifttype ændres ikke.
+da	Экран Plasma %1	Plasma-skærm %1
+da	Экспорт и импорт оформления	Eksport og import af udseende
+da	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Oversigtseksport indeholder kun antal opgaver efter udbyder og status, uden ID'er, stier eller tokens. En opgaves eksistens hos udbyderen bekræftes kun af den valgte eksport.
+da	Экспорт оформления	Eksportér udseende
+da	Экспорт только числа задач	Eksportér kun antal opgaver
+da	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Eksport forældet: handlinger er utilgængelige. Forbered en ny eksport.
+da	Эскиз недоступен	Miniaturebillede utilgængeligt
+da	Эта панель заблокирована или экран недоступен. Изменения отключены.	Panelet er låst, eller skærmen er utilgængelig. Ændringer er deaktiveret.
+da	Это недавние публичные события, а не календарь вкладов.	Dette er nylige offentlige hændelser, ikke en bidragskalender.
+da	Эффекты рабочего стола	Skrivebordseffekter
+da	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Udtrykkeligt angivne kilder fra calendar-subscriptions.json. Kun læsning; der skrives ikke i kalenderen.
+da	Ядро не отвечает	Kernen svarer ikke
+da	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Sproget ændrer kun Smooth-grænsefladen. KDE's systemdialoger bevarer systemsproget.
+da	Яркость внешних дисплеев	Lysstyrke for eksterne skærme
+da	не показывать	vis ikke
+da	только число	kun antal
+da	эта панель	dette panel
+da	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  skriv for at søge
+da	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — vælg, Mellemrum — forhåndsvisning, Enter — kopiér. Ctrl+P — fastgør. Indsæt manuelt med Ctrl+V i det ønskede program.
+da	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: vælg; mellemrum: forhåndsvis; Enter: kopiér og luk. Tryk på Ctrl+V i målvinduet.

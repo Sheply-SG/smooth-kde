@@ -1,0 +1,762 @@
+lang	source	translation
+ca	%1 · вклады: %2	%1 · contribucions: %2
+ca	%1 · события: %2	%1 · esdeveniments: %2
+ca	%1 КБ/с	%1 kB/s
+ca	%1 МБ/с	%1 MB/s
+ca	%1 активных, %2 профилей	%1 actius, %2 perfils
+ca	%1 д. 	%1 d. 
+ca	%1 ч %2 мин.	%1 h %2 min
+ca	%1 ч. %2 мин.	%1 h i %2 min
+ca	%1ч %2м	%1 h %2 min
+ca	+5 мин.	+5 min
+ca	12 часов	12 hores
+ca	15 мин.	15 min
+ca	24 часа	24 hores
+ca	25 мин.	25 min
+ca	25 минут	25 minuts
+ca	30 дней	30 dies
+ca	5 мин.	5 min
+ca	60 мин.	60 min
+ca	7 дней	7 dies
+ca	< 1 мин.	< 1 min
+ca	<1м	<1 min
+ca	API раскладки KDE недоступен	L’API de distribució del teclat del KDE no està disponible
+ca	AQI (EU)	IQA (UE)
+ca	AQI (US)	IQA (EUA)
+ca	Bluetooth	Bluetooth
+ca	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, bateries, xarxa i discs
+ca	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Retorn copia l’element seleccionat i tanca la finestra. Premeu Ctrl+V a la finestra de destinació.
+ca	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	La GPU mostra el pic d’activitat observada del client DRM, no la suma de l’aplicació. Els clients compartits, els controladors no compatibles i els comptadors no disponibles mostren «—». El disc només mostra els comptadors de lectura i escriptura de l’emmagatzematge; les dades de xarxa per procés no estan disponibles.
+ca	GPU: %1   Батарея: %2	GPU: %1   Bateria: %2
+ca	GitHub · %1 публичных событий	GitHub · %1 esdeveniments públics
+ca	GitHub · вклады: %1	GitHub · contribucions: %1
+ca	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS i una clau pública de confiança d’update.json. No hi ha baixada ni instal·lació automàtiques.
+ca	KDE	KDE
+ca	KDE отклонил изменение или дисплей отключён.	El KDE ha rebutjat el canvi o s’ha desconnectat la pantalla.
+ca	KWallet	KWallet
+ca	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	El KWallet no està disponible o està tancat; els elements fixats s’oculten. Obriu SmoothClipboard manualment. No es desen dades sense xifratge.
+ca	KWin: запрос живого размытия активен	KWin: sol·licitud de difuminat en directe activa
+ca	MPRIS недоступен	MPRIS no disponible
+ca	NetworkManager недоступен	NetworkManager no disponible
+ca	NetworkManager недоступен. Используйте настройки сети KDE.	El NetworkManager no està disponible. Feu servir la configuració de xarxa del KDE.
+ca	OCR изображения	OCR d’imatge
+ca	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR no disponible: cal Tesseract amb els paquets d’idioma.
+ca	OCR: выбрать сохранённый файл	OCR: trieu un fitxer desat
+ca	QR для текста или ссылки	Codi QR per a text o un enllaç
+ca	QR недоступен: запись изменилась или защищена.	QR no disponible: l’element ha canviat o està protegit.
+ca	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	S’ha verificat el SHA-256; instal·leu-lo per separat amb l’script local i amb el plafó estable desactivat. El plafó de proves actiu no es modifica.
+ca	Smooth	Smooth
+ca	Smooth %1	Smooth %1
+ca	Spectacle	Spectacle
+ca	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks no disponible. Feu servir Dispositius al Dolphin o el gestor de dispositius natiu del KDE.
+ca	VPN / WireGuard	VPN / WireGuard
+ca	VPN, точка доступа, ночной цвет	VPN, punt d’accés i llum nocturna
+ca	Wi-Fi/WWAN включены	Wi-Fi/WWAN activades
+ca	Wi-Fi/WWAN выключены	Wi-Fi/WWAN desactivades
+ca	Windows	Finestres
+ca	Автоматически показывать устройства	Mostra els dispositius automàticament
+ca	Автоматически проверять подписанные обновления	Comprova automàticament les actualitzacions signades
+ca	Аккаунт не указан	Compte no especificat
+ca	Активен	Actiu
+ca	Акцент из системной темы / обоев KDE	Accent del tema del sistema o del fons de pantalla del KDE
+ca	Аудиосервис недоступен	Servei d’àudio no disponible
+ca	А–Я / A–Z	A–Z / А–Я
+ca	Баланс по экспорту: %1	Saldo segons l’exportació: %1
+ca	Батареи	Bateries
+ca	Батареи не обнаружены	No s’han detectat bateries
+ca	Батарея одновременно с погодой	Bateria juntament amb la meteorologia
+ca	Батарея рядом с часами	Bateria al costat del rellotge
+ca	Без данных погоды показывается дата	Sense dades meteorològiques es mostra la data
+ca	Без доп. столбца	Sense columna addicional
+ca	Без рамки	Sense vora
+ca	Безопасно размонтировать выбранный раздел?	Voleu desmuntar de manera segura la partició seleccionada?
+ca	Ближайшие сети (кэш)	Xarxes properes (memòria cau)
+ca	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Només es canviarà l’indicador Hidden. El fitxer original es conservarà en una còpia de seguretat privada.
+ca	Буфер и файлы	Porta-retalls i fitxers
+ca	Буфер обмена, QR и OCR	Porta-retalls, QR i OCR
+ca	Быстрые переключатели	Commutadors ràpids
+ca	В окне ИИ	Al plafó d’IA
+ca	В папку…	Afegeix a una carpeta…
+ca	Введите не менее трёх символов	Introduïu almenys tres caràcters
+ca	Вернуть прежние обои	Restaura el fons de pantalla anterior
+ca	Вероятность осадков	Probabilitat de precipitació
+ca	Вид меню Пуск	Aspecte del menú d’inici
+ca	Вид музыкальной капсулы, длительность и позиция уведомлений.	Aspecte de la càpsula musical, durada i posició de les notificacions.
+ca	Вид островка	Aspecte de l’illa
+ca	Вид показателей	Visualització dels indicadors
+ca	Видеокарты	Targetes gràfiques
+ca	Видеокарты не обнаружены	No s’han detectat targetes gràfiques
+ca	Видимость, порядок и группы островков.	Visibilitat, ordre i grups de les illes.
+ca	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	En activar el punt d’accés es pot desconnectar la connexió Wi-Fi actual. Voleu continuar?
+ca	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Voleu activar el Wi-Fi i la xarxa mòbil? S’activaran ambdues ràdios.
+ca	Включить звук физического микрофона по умолчанию?	Voleu reactivar el so del micròfon físic predeterminat?
+ca	Внешнее кольцо — короткий период, внутреннее — недельный.	Anell exterior: període més curt; anell interior: període setmanal més proper.
+ca	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	No s’han trobat pantalles externes amb control de brillantor del KDE verificat.
+ca	Волна появления островков	Onada d’aparició de les illes
+ca	Волна при входе указателя (если KDE не сообщает о появлении)	Onada en entrar el punter (si el KDE no indica l’aparició)
+ca	Воспроизвести или поставить на паузу	Reprodueix o posa en pausa
+ca	Восстановить прежние обои только на этом мониторе?	Voleu restaurar el fons anterior només en aquest monitor?
+ca	Время показа уведомления (сек.)	Temps de visualització de notificació (s)
+ca	Время работы: %1	Temps d’activitat: %1
+ca	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Creeu manualment una cartera SmoothClipboard separada amb una contrasenya no buida al KWalletManager i obriu-la. No hi deseu altres dades: l’aplicació accedeix a tota aquesta cartera. Fins a 20 elements / 64 KiB. No es desa res quan no està disponible.
+ca	Все плееры исключены	Tots els reproductors estan exclosos
+ca	Все по центру	Tot al centre
+ca	Все приложения — категории	Totes les aplicacions per categories
+ca	Все приложения — по алфавиту	Totes les aplicacions per ordre alfabètic
+ca	Все процессы	Tots els processos
+ca	Встреча	Reunió
+ca	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Els ginys integrats del Plasma es configuren per separat a la configuració de la safata del sistema nativa.
+ca	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	La previsualització integrada de fitxers i imatges no està disponible. Feu servir el Klipper.
+ca	Вся сторона экрана	Omple la vora de la pantalla
+ca	Второй календарь недоступен	Calendari secundari no disponible
+ca	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Trieu un JSON smooth-agent-targets-v1 preparat expressament només amb identificadors locals i estats. Smooth no llegeix l’historial de converses, els comptes ni el contingut dels projectes.
+ca	Выбор цвета	Selector de color
+ca	Выбранные	Seleccionats
+ca	Выбранный плеер исключён	El reproductor seleccionat està exclòs
+ca	Выбранный плеер недоступен	El reproductor seleccionat no està disponible
+ca	Выбрано	Seleccionat
+ca	Выбрать другой рисунок	Tria un altre dibuix
+ca	Выбрать изображение	Tria una imatge
+ca	Выбрать изображение для OCR	Tria una imatge per a OCR
+ca	Выбрать локальное изображение	Tria una imatge local
+ca	Выбрать локальные обои	Tria un fons de pantalla local
+ca	Выбрать локальный текст LRC	Tria un fitxer LRC local
+ca	Выбрать локальный экспорт задач ИИ	Tria una exportació local de tasques d’IA
+ca	Выбрать медиаплеер	Selecciona el reproductor multimèdia
+ca	Выбрать рисунок кнопки Пуск	Tria la imatge del botó d’inici
+ca	Выбрать шрифт Smooth	Tria el tipus de lletra de Smooth
+ca	Выбрать шрифт…	Tria el tipus de lletra…
+ca	Выбрать экспорт задач	Tria una exportació de tasques
+ca	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Voleu desactivar el Wi-Fi i la xarxa mòbil? La connexió es pot interrompre. L’Ethernet i el Bluetooth no es modificaran.
+ca	Выразительная	Més clara
+ca	Выход приложения	Sortida de l’aplicació
+ca	Где показывать аккаунт	On mostrar el compte
+ca	Где показывать новые уведомления	On mostrar les notificacions noves
+ca	Горячие клавиши Smooth	Dreceres de Smooth
+ca	Горячие клавиши: %1 активны, %2 недоступны	Dreceres: %1 actives, %2 no disponibles
+ca	Громкость плеера	Volum del reproductor
+ca	Громкость приложения	Volum de l’aplicació
+ca	Громкость приложения недоступна	Volum de l’aplicació no disponible
+ca	Группа / процесс	Grup / procés
+ca	Группировать аккаунты по сервису	Agrupa els comptes per servei
+ca	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Agrupació de finestres, roda del ratolí, canvi d’escriptori i visibilitat de la paperera.
+ca	Группы приложений	Grups d’aplicacions
+ca	Данные Bluetooth недоступны	Dades de Bluetooth no disponibles
+ca	Данные GPU недоступны	Dades de la GPU no disponibles
+ca	Данные батареи недоступны	Dades de la bateria no disponibles
+ca	Действие недоступно	Acció no disponible
+ca	Действие с экспортом задач не подтверждено	Acció amb l’exportació de tasques no confirmada
+ca	Действия приложения	Accions de l’aplicació
+ca	Действия с рабочими столами	Accions dels escriptoris virtuals
+ca	День недели и число	Dia de la setmana i del mes
+ca	Диск · запись	Disc · escriptura
+ca	Диск · чтение	Disc · lectura
+ca	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disc: %1  ·  Bateria: %2  ·  CPU: %3 °C
+ca	Диск: свободно %1, занято %2	Disc: %1 lliure, %2 ocupat
+ca	Длина панели	Longitud del plafó
+ca	Для CalDAV и редактирования используйте календарь KDE.	Feu servir el calendari del KDE per a CalDAV i l’edició.
+ca	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Desmunteu les particions abans d’expulsar el dispositiu. Si el botó no està disponible, feu servir el gestor de dispositius natiu.
+ca	Дней подряд	Dies consecutius
+ca	Дней с данными: %1/%2	Dies amb dades: %1/%2
+ca	До полного заряда	Fins a la càrrega completa
+ca	До разряда	Fins a la descàrrega
+ca	Добавить рабочий стол?	Voleu afegir un escriptori virtual?
+ca	Дополнительные горячие клавиши Smooth (только свободные)	Dreceres addicionals de Smooth (només les lliures)
+ca	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Exportacions locals addicionals de Codex, Claude i T3: ~/.config/smooth-plasma/ai-status.json. No es llegeix res sense haver triat expressament un fitxer.
+ca	Дополнительные плитки	Mosaics addicionals
+ca	Дополнительные системные плитки	Mosaics del sistema addicionals
+ca	Достигнут лимит KWallet: 20 записей / 64 КиБ	S’ha assolit el límit de KWallet: 20 elements / 64 KiB
+ca	Доступен	Disponible
+ca	Другой провайдер	Altre proveïdor
+ca	Единицы температуры	Unitats de temperatura
+ca	Жесты сенсорного экрана	Gestos de la pantalla tàctil
+ca	Живое размытие	Difuminat en directe
+ca	Живое размытие недоступно; используется локальный фон	Difuminat en directe no disponible; s’utilitza el fons local
+ca	Живой спектр только выходного звука (локально)	Espectre en directe només de la sortida d’àudio (local)
+ca	Жёлтый	Groc
+ca	Завершения ИИ в капсуле	Finalitzacions d’IA a la càpsula
+ca	Завершить выбранный процесс	Finalitza el procés seleccionat
+ca	Завершить процесс	Finalitza el procés
+ca	Заглушить физический микрофон по умолчанию?	Voleu silenciar el micròfon físic predeterminat?
+ca	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Voleu baixar la versió %1 (%2 MB) a una carpeta local sense instal·lar-la?
+ca	Загрузить историю	Carrega l’historial
+ca	Загрузить старые записи	Carrega els elements fixats antics
+ca	Загрузка…	S’està carregant…
+ca	Задача %1	Tasca %1
+ca	Закрепить %1	Fixa %1
+ca	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Voleu fixar l’element seleccionat al Klipper? No fixeu dades confidencials. El KDE pot conservar l’element entre sessions sense xifratge.
+ca	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Voleu fixar el text seleccionat a la cartera dedicada SmoothClipboard oberta? No hi deseu altres dades; el KWallet dona accés a tota la cartera. Sense accés no es desa res.
+ca	Закрепить локальные файлы	Fixa fitxers locals
+ca	Закрепление недоступно. Откройте Klipper.	No es poden fixar elements. Obriu el Klipper.
+ca	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Per fixar fitxers i imatges cal una versió més recent del Klipper. Feu servir la configuració del KDE.
+ca	Закреплённые записи KWallet обновлены	S’han actualitzat els elements fixats del KWallet
+ca	Закреплённые записи обновлены	S’han actualitzat els elements fixats
+ca	Закреплённые файлы	Fitxers fixats
+ca	Закрыть просмотр	Tanca la previsualització
+ca	Закрыть уведомление	Descarta la notificació
+ca	Записи изменились; обнови список KWallet	Els elements fixats han canviat; actualitzeu la llista del KWallet
+ca	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Element seleccionat al Klipper. Enganxeu-lo manualment (Ctrl+V).
+ca	Запись есть	L’entrada existeix
+ca	Запись изменилась или защищена	L’element ha canviat o està protegit
+ca	Запись на диск	Escriptura del disc
+ca	Запись недоступна. Откройте Klipper.	Element no disponible. Obriu el Klipper.
+ca	Запоминать выбор в поиске	Recorda les seleccions de cerca
+ca	Запоминать выбранные приложения при поиске (локально)	Recorda les aplicacions seleccionades a la cerca (local)
+ca	Запрос выполнен	Sol·licitud completada
+ca	Запрошено закрепление в Klipper.	S’ha sol·licitat fixar l’element al Klipper.
+ca	Запрошено открытие в локальном приложении	S’ha sol·licitat obrir-lo en una aplicació local
+ca	Запрошено снятие закрепления в Klipper.	S’ha sol·licitat desfixar l’element al Klipper.
+ca	Запусти любой MPRIS-плеер	Inicieu qualsevol reproductor MPRIS
+ca	Заряд Bluetooth и съёмные носители	Bateria Bluetooth i emmagatzematge extraïble
+ca	Заряжена	Carregat
+ca	Защита неизвестна	Seguretat desconeguda
+ca	Защищённое копирование не подтверждено	No s’ha pogut confirmar la còpia protegida
+ca	Защищённое копирование недоступно; обычное копирование кода отключено.	La còpia protegida no està disponible; la còpia ordinària del codi està desactivada.
+ca	Знак Smooth	Marca de Smooth
+ca	Значки и числа	Símbols i números
+ca	Значок звука рядом с часами	Icona del so al costat del rellotge
+ca	Значок сети рядом с часами	Icona de xarxa al costat del rellotge
+ca	ИИ	IA
+ca	ИИ · %1	IA · %1
+ca	ИИ: завершили %1	IA: %1 completades
+ca	ИИ: завершили %1, ошибок %2	IA: %1 completades, %2 fallides
+ca	ИИ: ожидают ответа %1	IA: %1 esperant resposta
+ca	Игры Steam	Jocs de Steam
+ca	Извлечь размонтированное съёмное устройство?	Voleu expulsar el dispositiu extraïble desmuntat?
+ca	Изменение не подтверждено; проверьте настройки KDE	No s’ha confirmat el canvi; comproveu la configuració del KDE
+ca	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Els canvis només s’apliquen a la pantalla seleccionada en prémer el botó.
+ca	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	No s’ha confirmat el canvi d’escriptori. Comproveu-ne l’estat actual.
+ca	Измените обои штатными средствами KDE.	Canvieu el fons de pantalla a la configuració nativa de l’escriptori del KDE.
+ca	Изображение из Klipper	Imatge del Klipper
+ca	Изображение не удалось открыть	No s’ha pogut obrir la imatge
+ca	Изображение недоступно	Imatge no disponible
+ca	Изображение слишком велико или недоступно.	La imatge és massa gran o no està disponible.
+ca	Израсходовано	Utilitzat
+ca	Израсходовано %1%	Utilitzat: %1%
+ca	Импорт настроек Smooth	Importa la configuració de Smooth
+ca	Импорт оформления	Importa l’aspecte
+ca	Индикаторы микрофона и камеры	Indicadors del micròfon i la càmera
+ca	Индикаторы панели и часы	Indicadors del plafó i rellotge
+ca	Исключения	Exclusions
+ca	Исключён	Exclòs
+ca	Исключённые плееры	Reproductors exclosos
+ca	Используется в локальном аудио/видеопотоке	S’utilitza en un flux local d’àudio o vídeo
+ca	Используется история KDE; Smooth её не сохраняет.	S’utilitza l’historial del KDE; Smooth no l’emmagatzema.
+ca	История выбора удалена	S’ha suprimit l’historial de seleccions
+ca	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	L’historial només es carrega a petició. Smooth no l’emmagatzema; s’oculten els patrons coneguts de secrets i codis.
+ca	История изменилась или запись защищена	L’historial ha canviat o l’entrada està protegida
+ca	История изменилась. Выберите запись заново.	L’historial ha canviat. Torneu a seleccionar l’element.
+ca	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	L’historial es manté al Klipper. Els fitxers i les imatges només s’obren a petició vostra.
+ca	Источники подписок не настроены или выключены.	Les fonts de subscripció no estan configurades o estan desactivades.
+ca	Итог фокуса в уведомлении	Notificació de resum de concentració
+ca	Итоги сохранены без ID и путей	Resum desat sense identificadors ni camins
+ca	Как в Windows	Com al Windows
+ca	Как в системе	Segueix el sistema
+ca	Как сейчас	Com ara
+ca	Какой лимит показывать	Quin límit mostrar
+ca	Календарь KDE	Calendari del KDE
+ca	Календарь вкладов GitHub не настроен или недоступен.	El calendari de contribucions de GitHub no està configurat o no està disponible.
+ca	Календарь подключён	Calendari connectat
+ca	Календарь, таймер, фокус	Calendari, temporitzador i concentració
+ca	Камера рядом с часами (при использовании)	Càmera al costat del rellotge (quan s’utilitza)
+ca	Капсула:	Càpsula:
+ca	Капсула: активные микрофон и камера	Càpsula: micròfon i càmera actius
+ca	Капсула: изменение громкости	Càpsula: canvis de volum
+ca	Капсула: количество новых уведомлений	Càpsula: nombre de notificacions no llegides
+ca	Капсула: управление музыкой при наведении	Càpsula: controls multimèdia en passar-hi el punter
+ca	Капсула: ход воспроизведения	Càpsula: progrés de reproducció
+ca	Квоты и задачи ИИ	Quotes i tasques d’IA
+ca	Клик переключает окна группы	Un clic recorre les finestres agrupades
+ca	Клик текущего рабочего стола открывает обзор	En fer clic a l’escriptori actual s’obre la vista general
+ca	Кнопка Пуск	Botó d’inici
+ca	Кнопка Пуск и место открытия	Botó d’inici i ubicació
+ca	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	El codi de la notificació seleccionada només es pot copiar durant els 45 segons posteriors a la recepció. El Klipper rep una marca de secret per excloure’l de l’historial; els serveis de sincronització del porta-retalls poden compartir-lo amb altres dispositius.
+ca	Код не найден	No s’ha trobat el codi
+ca	Код подтверждения скрыт	Codi de verificació ocult
+ca	Код скопирован	Codi copiat
+ca	Колесо меняет громкость приложения	La roda canvia el volum de l’aplicació
+ca	Колесо над пустой частью панели	Roda del ratolí sobre l’espai buit del plafó
+ca	Колесо переключает окна группы	La roda del ratolí recorre les finestres agrupades
+ca	Колесо переключает рабочие столы	La roda canvia d’escriptori virtual
+ca	Кольцо на аккаунт	Un anell per compte
+ca	Команда KWin недоступна. Откройте настройки.	Acció de KWin no disponible. Obriu la configuració.
+ca	Команда выполнена. Проверяем состояние.	Ordre completada. S’està comprovant l’estat.
+ca	Команда недоступна на этой системе	Ordre no disponible en aquest sistema
+ca	Команда передана KWin; состояние обновляется.	Acció enviada al KWin; s’està actualitzant l’estat.
+ca	Компактный	Compacte
+ca	Контрастное оформление	Aspecte d’alt contrast
+ca	Копировать код	Copia el codi
+ca	Копия сохранена	Còpia desada
+ca	Корзина KDE недоступна	La paperera del KDE no està disponible
+ca	Корзина в панели приложений	Paperera al dock
+ca	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Els grups exteriors es mantenen a les vores del plafó i el grup central es manté centrat. Quan hi ha poc espai, els grups s’ajunten i algunes illes secundàries s’oculten temporalment. Es conserva l’ordre habitual.
+ca	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Límit de Smooth: 64 elements fixats al Klipper. Desfixeu-ne un.
+ca	Лимиты Claude	Límits de Claude
+ca	Лимиты Codex	Límits de Codex
+ca	Локальная навигация недоступна на этой системе.	La navegació local no està disponible en aquest sistema.
+ca	Локальная папка стабильных релизов не настроена	El directori de versions estables locals no està configurat
+ca	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Avís local en retirar el punter. El KDE decideix si amaga el plafó i quan.
+ca	Локальная статистика времени приложений (выключено по умолчанию)	Estadístiques locals de temps d’ús d’aplicacions (desactivades per defecte)
+ca	Локальное обновление доступно	Hi ha una actualització local disponible
+ca	Локальные данные агентов	Dades locals dels agents
+ca	Локальные задачи ИИ	Tasques d’IA locals
+ca	Локальные и подписанные обновления	Actualitzacions locals i signades
+ca	Локальные обновления Smooth	Actualitzacions locals de Smooth
+ca	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Insígnies locals de Telegram, Discord i WhatsApp; les insígnies natives del KDE tenen prioritat.
+ca	Локальные экспорты и прогноз	Exportacions locals i previsió
+ca	Локальный аудиосервис недоступен	Servei d’àudio local no disponible
+ca	Локальный просмотр недоступен. Откройте запись в Klipper.	Previsualització local no disponible. Obriu l’element al Klipper.
+ca	Локальный релиз: %1	Versió local: %1
+ca	Лёгкая обратная волна в режиме автоскрытия	Onada inversa subtil en mode d’ocultació automàtica
+ca	Медиаплеер	Reproductor multimèdia
+ca	Менеджер программ	Gestor de programari
+ca	Меньше	Menys
+ca	Меню пусто	El menú és buit
+ca	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Només es modifiquen els plafons dedicats de Smooth existents. Afegiu o moveu un plafó a un altre monitor a l’editor de plafons del KDE.
+ca	Место открытия Пуска	Ubicació del menú d’inici
+ca	Микрофон рядом с часами (при использовании)	Micròfon al costat del rellotge (quan s’utilitza)
+ca	Модель недавних файлов KDE недоступна	Model de fitxers recents del KDE no disponible
+ca	Модель неизвестна	Model desconegut
+ca	Модуль поиска KDE недоступен	Mòdul de cerca del KDE no disponible
+ca	Мониторинг	Monitoratge
+ca	Музыка и капсула	Música i càpsula
+ca	На панели показываются до 4 выбранных устройств.	Al plafó hi apareixen fins a 4 dispositius seleccionats.
+ca	Наблюдение: %1	Observat: %1
+ca	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	La càrrega predeterminada és el màxim entre les targetes gràfiques; la memòria i la temperatura utilitzen la primera targeta. «—» indica que les dades no estan disponibles.
+ca	Нагрузка: %1 · VRAM: %2 / %3	Càrrega: %1 · VRAM: %2 / %3
+ca	Назад к истории	Torna a l’historial
+ca	Названия и числа	Noms i números
+ca	Найдены панели Smooth: %1	Plafons de Smooth trobats: %1
+ca	Найти в истории…	Cerca a l’historial…
+ca	Найти настройку…	Cerca una opció…
+ca	Найти панели Smooth	Cerca els plafons de Smooth
+ca	Найти песню и текст в Spotify	Cerca la cançó i la lletra a Spotify
+ca	Найти приложение или посчитать выражение…	Cerca una aplicació o calcula una expressió…
+ca	Напоминания из подключённых календарей	Recordatoris dels calendaris connectats
+ca	Напомнить за (мин.)	Recorda-ho abans (min)
+ca	Настройки KDE	Configuració del KDE
+ca	Настройки Smooth	Configuració de Smooth
+ca	Настройки выбранной панели применены	S’ha aplicat la configuració del plafó seleccionat
+ca	Настройки дисплеев KDE	Configuració de pantalles del KDE
+ca	Настройки истории Klipper	Configuració de l’historial del Klipper
+ca	Настройки меню	Configuració del menú d’inici
+ca	Настройки не найдены	No s’ha trobat cap opció
+ca	Настройки недоступны. Открой настройки Klipper в системном трее.	Configuració no disponible. Obriu la configuració del Klipper des de la safata del sistema.
+ca	Настройки ночного цвета KDE	Configuració de la llum nocturna del KDE
+ca	Настройки рабочих столов KDE	Configuració dels escriptoris virtuals del KDE
+ca	Настройки раздела восстановлены	S’ha restaurat la configuració de la secció
+ca	Настройки сети KDE	Configuració de xarxa del KDE
+ca	Настройки уведомлений KDE	Configuració de notificacions del KDE
+ca	Настройки хранения Klipper	Configuració de conservació del Klipper
+ca	Настройки экрана	Configuració de pantalles
+ca	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	No s’ha verificat la navegació nativa; només es pot obrir la carpeta d’espai de treball comprovada.
+ca	Не менее указанного числа дней: начало серии неизвестно.	Com a mínim aquests dies: es desconeix l’inici de la ratxa.
+ca	Не смонтирован	Desmuntat
+ca	Не удалось восстановить настройки раздела	No s’ha pogut restaurar la configuració de la secció
+ca	Не удалось добавить папку	No s’ha pogut afegir la carpeta
+ca	Не удалось запустить безопасное обновление.	No s’ha pogut iniciar l’actualització segura.
+ca	Не удалось изменить звук; обновите список	No s’ha pogut canviar l’àudio; actualitzeu la llista
+ca	Не удалось обновить подписки.	No s’han pogut actualitzar les subscripcions.
+ca	Не удалось открыть выбранный поиск KDE	No s’ha pogut obrir la cerca del KDE seleccionada
+ca	Не удалось открыть или изменить закреплённые записи	No s’han pogut llegir ni canviar els elements fixats
+ca	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	No s’ha pogut confirmar la connexió. Comproveu la xarxa a la configuració del KDE.
+ca	Не удалось проверить подписанный релиз.	No s’ha pogut verificar la versió signada.
+ca	Не удалось распознать длительность	No s’ha pogut reconèixer la durada
+ca	Не удалось сохранить итоги; выбери новый JSON-файл	No s’ha pogut desar el resum; trieu un fitxer JSON nou
+ca	Не удалось сохранить: выбери новое имя SVG	No s’ha pogut desar: trieu un nom de fitxer SVG nou
+ca	Не удалось сохранить; выбери новый файл .json	No s’ha pogut desar; trieu un fitxer .json nou
+ca	Не удалось удалить историю	No s’ha pogut suprimir l’historial
+ca	Неактивно	Inactiu
+ca	Недавние приложения Smooth	Aplicacions recents de Smooth
+ca	Недавние файлы KDE	Fitxers recents del KDE
+ca	Недавние файлы недоступны	Fitxers recents no disponibles
+ca	Недавние файлы этого приложения	Fitxers recents d’aquesta aplicació
+ca	Некорректный ответ аудиосервиса	Resposta no vàlida del servei d’àudio
+ca	Некорректный ответ ядра	Resposta no vàlida del nucli
+ca	Некорректный файл лимитов	Fitxer de límits no vàlid
+ca	Некоторые значки временно недоступны	Algunes icones no estan disponibles temporalment
+ca	Неполный календарь: неизвестные дни оставлены пустыми.	Calendari incomplet: els dies desconeguts es deixen en blanc.
+ca	Непрозрачность (%):	Opacitat (%):
+ca	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Es poden perdre dades sense desar. Només s’envia un SIGTERM per acabar el procés de manera ordenada.
+ca	Нет активных аудиопотоков	No hi ha fluxos d’àudio actius
+ca	Нет актуальных данных	No hi ha dades actuals
+ca	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Sense dades = «—». Les escales de la velocitat de transferència s’adapten automàticament a l’historial.
+ca	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	No hi ha icones addicionals. Seleccioneu Configura per triar-les.
+ca	Нет доступного плеера	No hi ha cap reproductor disponible
+ca	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	No hi ha cap llista a la memòria cau. Cerqueu xarxes al KDE.
+ca	Нет доступных действий KDE	No hi ha accions del KDE disponibles
+ca	Нет доступных плееров	No hi ha reproductors disponibles
+ca	Нет задач в экспорте	No hi ha tasques a l’exportació
+ca	Нет закреплённых записей	No hi ha elements fixats
+ca	Нет записей за этот день	No es va enregistrar res aquell dia
+ca	Нет недавних файлов KDE	No hi ha fitxers recents del KDE
+ca	Нет отображаемых приложений	No hi ha aplicacions visibles
+ca	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	No hi ha fonts connectades. JSON local: ~/.config/smooth-plasma/limits.json; no s’utilitzen claus d’API ni sol·licituds.
+ca	Нет подключённых устройств с данными о заряде.	No hi ha dispositius connectats amb dades de bateria.
+ca	Нет подходящих записей	No hi ha entrades coincidents
+ca	Нет подходящих процессов	No hi ha processos coincidents
+ca	Нет подходящих системных инструментов	No hi ha eines del sistema coincidents
+ca	Нет приложений в этой категории	No hi ha aplicacions en aquesta categoria
+ca	Нет скрытых приложений	No hi ha aplicacions ocultes
+ca	Нет сохранённых профилей Wi-Fi	No hi ha perfils Wi-Fi desats
+ca	Нет съёмных носителей	No hi ha suports extraïbles
+ca	Нет уведомлений KDE	No hi ha notificacions del KDE
+ca	Нет устройств с доступным зарядом	Cap dispositiu informa del nivell de bateria
+ca	Ничего не найдено в KDE	No s’han trobat resultats del KDE
+ca	Новая задача…	Tasca nova…
+ca	Новые уведомления KDE	Notificacions noves del KDE
+ca	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Llum nocturna: suspèn o reprèn mitjançant l’acció nativa del KWin. Altres bloquejadors poden continuar actius.
+ca	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+ca	Оба приложения останутся закреплёнными.	Ambdues aplicacions continuaran fixades.
+ca	Обновить и перезапустить	Actualitza i reinicia
+ca	Обновление (сек):	Actualitza (s):
+ca	Обновление не прошло. Предыдущая версия восстановлена.	L’actualització ha fallat. S’ha restaurat la versió anterior.
+ca	Обновление подписок…	S’estan actualitzant les subscripcions…
+ca	Обновления Smooth	Actualitzacions de Smooth
+ca	Обои изменены на этом мониторе	S’ha canviat el fons de pantalla en aquest monitor
+ca	Обои или монитор изменились. Обновите список.	El fons o el monitor ha canviat. Actualitzeu la llista.
+ca	Обои этого монитора	Fons de pantalla d’aquest monitor
+ca	Обычная	Normal
+ca	Одиночные процессы	Processos individuals
+ca	Ожидает	En espera
+ca	Ожидание…	S’està esperant…
+ca	Окна только с этого монитора	Només les finestres d’aquest monitor
+ca	Окна: %1	Finestres: %1
+ca	Окно перемещено	Finestra moguda
+ca	Окно уже на экране	La finestra ja es troba en aquesta pantalla
+ca	Операция выполнена	Operació completada
+ca	Операция не подтверждена	Operació no confirmada
+ca	Операция недоступна или её результат не подтверждён	Operació no disponible o resultat no confirmat
+ca	Основной	Principal
+ca	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Calendaris principal i secundari, primer dia de la setmana i antelació dels recordatoris. Es conserven els esdeveniments.
+ca	Основной календарь	Calendari principal
+ca	Основной календарь недоступен; показан григорианский	Calendari principal no disponible; es mostra el gregorià
+ca	Осталось %1%	Resta el %1%
+ca	Островки выбранной панели	Illes del plafó seleccionat
+ca	Островки и их порядок	Illes i ordre
+ca	Островок	Illa
+ca	Отдельная иконка для каждого окна	Icona separada per a cada finestra
+ca	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Aquests commutadors no amaguen les illes independents ni els avisos de la càpsula. Als plafons estrets només es mostren les icones que hi caben.
+ca	Отдельные панели Smooth не найдены	No s’han trobat plafons dedicats de Smooth
+ca	Отключить профиль «%1»?	Voleu desconnectar el perfil «%1»?
+ca	Отключён	Desconnectat
+ca	Отключённый экран	Pantalla desconnectada
+ca	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	S’obrirà Spotify. Només s’envien el títol i l’artista; la lletra depèn de la disponibilitat al servei.
+ca	Открытая сеть	Xarxa oberta
+ca	Открытие не подтверждено: обнови экспорт или проверь приложение	Navegació no confirmada: actualitzeu l’exportació o comproveu l’aplicació
+ca	Открыть Dolphin	Obre el Dolphin
+ca	Открыть Spotify	Obre Spotify
+ca	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Voleu obrir la tasca seleccionada a %1? No s’envia cap sol·licitud de model.
+ca	Открыть задачу	Obre la tasca
+ca	Открыть корзину	Obre la paperera
+ca	Открыть корзину в файловом менеджере	Obre la paperera al gestor de fitxers
+ca	Открыть локальную папку выбранного проекта?	Voleu obrir la carpeta local del projecte seleccionat?
+ca	Открыть настройки автозапуска KDE	Obre la configuració d’inici del KDE
+ca	Открыть профиль GitHub: %1	Obre el perfil de GitHub: %1
+ca	Открыть системные настройки	Obre la configuració del sistema
+ca	Открыть этот поиск в KRunner	Obre aquesta cerca al KRunner
+ca	Отображение календаря и время напоминания	Visualització del calendari i antelació dels recordatoris
+ca	Отображение лимитов ИИ	Visualització de les quotes d’IA
+ca	Отображение уведомлений и музыки	Visualització de notificacions i música
+ca	Оформление и закрепления импортированы	S’han importat l’aspecte i els elements fixats
+ca	Очистить недавние приложения	Esborra les aplicacions recents
+ca	Очистить недавние приложения Smooth?	Voleu esborrar les aplicacions recents de Smooth?
+ca	Очистка и перемещение доступны в файловом менеджере.	El buidatge i el moviment de fitxers són disponibles al gestor de fitxers.
+ca	Ошибка	Fallida
+ca	Панели по мониторам	Plafons per monitor
+ca	Панель KDE	Plafó del KDE
+ca	Панель изменилась. Обновите список.	El plafó ha canviat. Actualitzeu la llista.
+ca	Панель не найдена. Измените обои штатными средствами KDE.	No s’ha trobat el plafó. Canvieu el fons a la configuració nativa de l’escriptori del KDE.
+ca	Папка закреплений	Carpeta d’aplicacions fixades
+ca	Папка локальных экспортов лимитов ИИ	Carpeta d’exportacions locals de límits d’IA
+ca	Папка проекта	Carpeta d’espai de treball
+ca	Папка снимков экрана	Carpeta de captures de pantalla
+ca	Первый	Primer
+ca	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Els commutadors de les entrades d’usuari només canvien l’indicador Hidden. L’inici depèn també d’altres condicions. Gestioneu les entrades del sistema i els scripts d’inici a l’editor natiu del KDE.
+ca	Переместить на экран	Mou a la pantalla
+ca	Перемещение окна не подтверждено	No s’ha confirmat el moviment de la finestra
+ca	Перерыв завершён	Pausa completada
+ca	Переставить островки мышью	Reordena les illes amb el ratolí
+ca	Перетащи файлы сюда	Deixeu anar els fitxers aquí
+ca	Перетащите на экран	Arrossegueu a la pantalla
+ca	Период: %1 — %2	Període: %1 — %2
+ca	Плавные анимации	Animacions de Smooth
+ca	Плавные переходы	Transicions de Smooth
+ca	Плитки	Mosaics
+ca	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Mosaics o llista d’aplicacions, mida i mode alfabètic. Es conserven les aplicacions ocultes i els registres recents.
+ca	По нажатию на часы — только календарь	El rellotge obre només el calendari
+ca	По островкам	Ajusta les illes
+ca	По расписанию	Programada
+ca	По центру	Centre
+ca	По центру панели	Al centre del plafó
+ca	Поведение окон и дока	Comportament de finestres i del dock
+ca	Погода рядом с часами	Meteorologia al costat del rellotge
+ca	Подготовить обновление	Prepara l’actualització
+ca	Подготовка QR…	S’està preparant el QR…
+ca	Подключить .ics	Connecta un .ics
+ca	Подключить локальный календарь iCalendar	Connecta un iCalendar local
+ca	Подключить профиль «%1»?	Voleu connectar el perfil «%1»?
+ca	Подменю недоступно	Submenú no disponible
+ca	Подписанное обновление выполняется…	Actualització signada en curs…
+ca	Подписанные обновления Smooth	Actualitzacions signades de Smooth
+ca	Подписки iCalendar (HTTPS)	Subscripcions iCalendar (HTTPS)
+ca	Подписки ещё не проверены.	Les subscripcions encara no s’han comprovat.
+ca	Подпись Ed25519 проверена. Пакет ещё не загружен.	S’ha verificat la signatura Ed25519. El paquet encara no s’ha baixat.
+ca	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	S’han verificat la signatura i el SHA-256. La versió s’ha desat però no s’ha instal·lat.
+ca	Поиск KDE не ответил	La cerca del KDE no ha respost
+ca	Поиск KDE…	S’està cercant al KDE…
+ca	Поиск в интернете	Cerca web
+ca	Поиск по имени или PID…	Cerca per nom o PID…
+ca	Поиск приложения…	Cerca aplicacions…
+ca	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Cerca només per noms de fitxer a la carpeta seleccionada. Autoritzeu la lectura de cada exportació per separat.
+ca	Поиск файлов, настроек и веб — KRunner	Cerca fitxers, configuració i web amb el KRunner
+ca	Поисковая система и вид Пуска	Motor de cerca i aspecte del menú d’inici
+ca	Показаны не все данные. Откройте настройки KDE для полного списка.	Algunes dades no estan disponibles. Obriu la configuració del KDE per a la llista completa.
+ca	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Perfils desats i xarxes a la memòria cau del NetworkManager. Obriu la configuració del KDE per a xarxes noves, contrasenyes o la supressió de perfils.
+ca	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Només es mostren els dispositius aparellats. Connecteu, desconnecteu i aparelleu a la configuració Bluetooth del KDE.
+ca	Показатели GPU, батарея и значки	Indicadors de GPU, bateria i icones
+ca	Показать все приложения (%1)	Mostra totes les aplicacions (%1)
+ca	Показать недавние файлы	Mostra els fitxers recents
+ca	Показать файл .desktop	Mostra el fitxer .desktop
+ca	Показать ярлык приложения	Mostra la drecera de l’aplicació
+ca	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Mostra les baixades completades (local, desactivat per defecte)
+ca	Показывать завершённые загрузки на панели	Mostra les baixades completades al plafó
+ca	Показывать закреплённые	Mostra les aplicacions fixades
+ca	Показывать название приложения в капсуле	Mostra el nom de l’aplicació a la càpsula
+ca	Показывать недавние файлы KDE	Mostra els fitxers recents del KDE
+ca	Показывать новые снимки из выбранной папки	Mostra les captures noves de la carpeta seleccionada
+ca	Показывать установленные игры Steam (локально)	Mostra els jocs de Steam instal·lats (local)
+ca	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Només es mostren els fluxos locals confirmats; l’absència d’indicador no implica que el dispositiu estigui apagat.
+ca	Полная дата	Data completa
+ca	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	El KDE no ha confirmat el mode de pantalla completa. S’apliquen les regles normals de la càpsula.
+ca	Полный	Complet
+ca	Полный просмотр недоступен: запись изменилась или защищена.	La previsualització completa no està disponible: l’element ha canviat o està protegit.
+ca	Положение и скрытие панели	Posició i ocultació del plafó
+ca	Получать события из настроенных подписок	Recupera els esdeveniments de les subscripcions configurades
+ca	Порядок быстрых переключателей	Ordre dels commutadors ràpids
+ca	Порядок и состав быстрых плиток.	Ordre i selecció dels mosaics ràpids.
+ca	Почасовой прогноз	Previsió per hores
+ca	Правила	Regles
+ca	Правила и отображение уведомлений	Regles i visualització de notificacions
+ca	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Les regles d’aplicació només afecten la càpsula de Smooth. Les notificacions del sistema del KDE no canvien. Trieu una regla al costat d’una aplicació a l’historial de notificacions.
+ca	Прежние обои восстановлены	S’ha restaurat el fons de pantalla anterior
+ca	При 20% и ниже	Al 20% o menys
+ca	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	En la propera obertura, el KDE col·locarà el menú prop de l’element de plafó seleccionat.
+ca	При событии, музыке или таймере капсула появится снова	La càpsula torna quan hi ha esdeveniments, música o temporitzadors
+ca	Приблизительное активное время	Temps d’activitat aproximat
+ca	Приватность и статистика	Privadesa i estadístiques
+ca	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Aplicació oculta només al menú d’inici. La cerca i els elements fixats no canvien.
+ca	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplicacions %1–%2 de %3 · clic esquerre per avançar, dret per tornar
+ca	Приложения и Пуск	Aplicacions i menú d’inici
+ca	Применить к выбранному дисплею	Aplica a la pantalla seleccionada
+ca	Примерное исчерпание: %1	Esgotament estimat: %1
+ca	Приостановить / возобновить	Suspèn o reprèn
+ca	Присоединиться к встрече	Uneix-te a la reunió
+ca	Проверка выбранного файла…	S’està validant el fitxer seleccionat…
+ca	Проверка или загрузка подписанного релиза…	S’està comprovant o baixant la versió signada…
+ca	Проверь импортируемые настройки	Reviseu la configuració per importar
+ca	Проверять локальную папку релизов	Comprova el directori de versions locals
+ca	Проверяю запись…	S’està comprovant l’element…
+ca	Прогноз на 7 дней	Previsió per a 7 dies
+ca	Прогноз на выбранный день	Previsió del dia seleccionat
+ca	Прозрачное стекло (%):	Transparència del vidre (%):
+ca	Прозрачный фон отдельной панели Smooth	Fons transparent del plafó independent de Smooth
+ca	Просмотр выбранной записи	Previsualitza l’element seleccionat
+ca	Профиль Codex	Perfil de Codex
+ca	Процент батареи	Percentatge de bateria
+ca	Процессы	Processos
+ca	Работают %1 · ожидают %2 · завершили %3	%1 en execució · %2 en espera · %3 completats
+ca	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Se suprimirà l’escriptori virtual «%1». Les seves finestres es poden moure a altres escriptoris.
+ca	Рабочий стол изменился. Повторите действие.	L’escriptori ha canviat. Repetiu l’acció.
+ca	Раздел	Partició
+ca	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Configureu la mida i la persistència de l’historial al Klipper. Fixar elements a Smooth no canvia aquesta configuració.
+ca	Размер меню	Mida del menú d’inici
+ca	Размер меню, закреплённые и скрытые приложения	Mida del menú, aplicacions fixades i ocultes
+ca	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Les anotacions només s’apliquen al fitxer seleccionat. Es desa una còpia SVG autònoma nova; l’original no es modifica.
+ca	Размещать островки по трём группам	Col·loca les illes en tres grups
+ca	Разобрать	Analitza
+ca	Разрешена	Activat
+ca	Разрешить доступ к открытому SmoothClipboard	Permet l’accés a SmoothClipboard obert
+ca	Разрешить запись автозапуска	Activa l’entrada d’inici
+ca	Рамка стекла	Vora del vidre
+ca	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Reconeix codis en notificacions obertes expressament (només copia a petició)
+ca	Режим пустой капсулы	Mode de càpsula inactiva
+ca	Релиз изменился. Проверьте обновления заново.	La versió ha canviat. Torneu a comprovar les actualitzacions.
+ca	Ресурсы системы	Recursos del sistema
+ca	Ручной размер	Mida personalitzada
+ca	Ручной размер меняется в редакторе панели KDE.	Canvieu la longitud personalitzada a l’editor de plafons del KDE.
+ca	С данными GPU	Amb dades de GPU
+ca	Самый израсходованный	Més utilitzats
+ca	Сброс: %1	Es reinicia: %1
+ca	Сбросить настройки раздела «%1»?	Voleu restablir la configuració de «%1»?
+ca	Сбросить раздел	Restableix la secció
+ca	Сведения Bluetooth недоступны	Informació de Bluetooth no disponible
+ca	Сведения недоступны	Informació no disponible
+ca	Свернуть список	Redueix la llista
+ca	Сверху слева	Superior esquerra
+ca	Сверху справа	Superior dreta
+ca	Сводка Smooth	Resum de Smooth
+ca	Свой рисунок	Imatge personalitzada
+ca	Свой текст	Text personalitzat
+ca	Свой текст капсулы	Text personalitzat de la càpsula
+ca	Своя	Personalitzat
+ca	Свёрнуто	Contret
+ca	Сейчас играет	S’està reproduint
+ca	Сеть · отправка	Xarxa · enviament
+ca	Сеть · приём	Xarxa · recepció
+ca	Синхронизация подписок выключена.	La sincronització de subscripcions està desactivada.
+ca	Системные настройки	Configuració del sistema
+ca	Системные настройки и диспетчер задач	Configuració del sistema i gestor de tasques
+ca	Системные показатели	Mètriques del sistema
+ca	Системный или непроверенный процесс	Procés del sistema o no verificat
+ca	Системный трей	Safata del sistema
+ca	Системный трей: %1 значков	Safata del sistema: %1 icones
+ca	Скачать проверенный пакет	Baixa el paquet verificat
+ca	Скорость %1%/ч · прогноз к сбросу %2%	Ritme %1%/h · previsió al reinici %2%
+ca	Скорость диска	Velocitat del disc
+ca	Скругление углов (%)	Arrodoniment de cantonades (%)
+ca	Скрывать уведомления Smooth поверх полноэкранного окна	Amaga les notificacions de Smooth sobre una finestra a pantalla completa
+ca	Скрыт	Ocults
+ca	Скрыта	Oculta
+ca	Скрытые приложения	Aplicacions ocultes
+ca	Скрыть запись автозапуска	Amaga l’entrada d’inici
+ca	Скрыть из меню приложений	Amaga del menú d’inici
+ca	Скрыть приложение в капсуле	Silencia l’aplicació a Smooth
+ca	Скрыть текущее в капсуле	Descarta la notificació actual de Smooth
+ca	Скрыть уведомления	Amaga les notificacions
+ca	Следующие приложения	Aplicacions següents
+ca	Смена раскладки не подтверждена	No s’ha confirmat el canvi de distribució del teclat
+ca	Сменить .ics	Canvia el .ics
+ca	Смешанное состояние	Estat mixt
+ca	Смонтирован	Muntat
+ca	Смонтировать и открыть выбранный съёмный раздел?	Voleu muntar i obrir la partició extraïble seleccionada?
+ca	Снизу слева	Inferior esquerra
+ca	Снизу справа	Inferior dreta
+ca	Снимок профиля	Instantània del perfil
+ca	Снять закрепление выбранной записи в Klipper?	Voleu desfixar l’element seleccionat al Klipper?
+ca	Событие…	Esdeveniment…
+ca	События за выбранный период: %1	Esdeveniments del període seleccionat: %1
+ca	События: %1	Esdeveniments: %1
+ca	Содержимое корзины будет удалено без возможности восстановления.	El contingut de la paperera se suprimirà permanentment.
+ca	Содержимое:	Contingut:
+ca	Создать новый рабочий стол в конце списка?	Voleu crear un escriptori virtual al final de la llista?
+ca	Создать папку закреплений	Crea una carpeta d’aplicacions fixades
+ca	Состояние неизвестно	Estat desconegut
+ca	Состояние профиля подтверждено	Estat del perfil confirmat
+ca	Состояние системы	Estat del sistema
+ca	Сохранить в KWallet	Desa al KWallet
+ca	Сохранить итоги задач ИИ	Desa el resum de tasques d’IA
+ca	Сохранить копию	Desa una còpia
+ca	Сохранить настройки Smooth	Desa la configuració de Smooth
+ca	Сохранить новую размеченную копию SVG	Desa una còpia SVG nova amb anotacions
+ca	Сохранить островки выбранной панели	Desa les illes del plafó seleccionat
+ca	Сохранённые сети Wi-Fi	Xarxes Wi-Fi desades
+ca	Список событий сокращён до 500 записей.	La llista d’esdeveniments està limitada a 500 entrades.
+ca	Спокойные анимации без прыжков	Animacions suaus sense rebots
+ca	Средняя кнопка закрывает окно	El clic del mig tanca la finestra
+ca	Ссылки	Enllaços
+ca	Старт	Inici
+ca	Старые локальные	Local antic
+ca	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Elements fixats locals antics sense xifrar. No es migren automàticament. Aquí només podeu veure, copiar o suprimir els elements existents.
+ca	Статус устарел	Estat obsolet
+ca	Стоматолог завтра в 15:30	Dentista demà a les 15:30
+ca	Сторона экрана	Vora de la pantalla
+ca	Сумма по умолчанию	Total per defecte
+ca	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	StatusNotifierWatcher existent no disponible. La safata nativa no es modifica.
+ca	Существующих профилей нет. Создание доступно в настройках KDE.	No hi ha perfils existents. Creeu-ne un a la configuració del KDE.
+ca	Счётчики сообщений по заголовкам приложений	Insígnies de missatges dels títols de finestres d’aplicacions
+ca	Таймер: 1ч 30м, 90 сек…	Temporitzador: 1 h 30 min, 90 s…
+ca	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	També s’aplicarà la configuració de grups d’illes, aspecte, menú d’inici, unitat de temperatura i primer dia de la setmana inclosa al fitxer.
+ca	Текст композиции	Lletra de la cançó
+ca	Текст скрыт	Text ocult
+ca	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	La connexió de xarxa actual es pot interrompre. El NetworkManager gestiona els altres perfils desats.
+ca	Текущие	Actual
+ca	Тема и прозрачность	Tema i transparència
+ca	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, accent, vidre, cantonades, vora, ombres, animacions i tipus de lletra.
+ca	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, transparència: %2%. Se substituiran les carpetes i els elements fixats. No s’importaran les dades personals ni els commutadors privats.
+ca	Температура CPU: %1	Temperatura de la CPU: %1
+ca	Температура: %1	Temperatura: %1
+ca	Тени островков (%)	Ombres de les illes (%)
+ca	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Les ombres estan desactivades per defecte. El mode d’alt contrast manté una vora llegible sense ombres.
+ca	Тихий режим капсулы	Càpsula silenciosa
+ca	Тишина	Silenci
+ca	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Només la configuració de Smooth. Els elements fixats, les dades personals, les fonts privades i la configuració del KDE no canvien.
+ca	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Només els espais entre illes. El desplaçament sobre icones, plafons oberts i controls lliscants funciona com abans.
+ca	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Només els processos de l’usuari actual. Els processos protegits o no verificats no es poden finalitzar. La CPU és una proporció de la capacitat total del sistema; la RAM pot incloure pàgines compartides.
+ca	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Només dispositius extraïbles que no siguin del sistema. Sense expulsió forçada ni desconnexió de discs adjacents.
+ca	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Només el fons actual i el fitxer local que heu triat. Les altres pantalles i l’estil del vidre no canvien.
+ca	Только уже сохранённые профили; ключи и пароли не читаются.	Només els perfils desats existents; no es llegeixen claus ni contrasenyes.
+ca	Тонировка стекла (%)	Tint del vidre (%)
+ca	Точка	Punt
+ca	Требуется ручное восстановление пакета.	Cal restaurar el paquet manualment.
+ca	Трей KDE недоступен	Safata del KDE no disponible
+ca	У кнопки Пуск	Al botó d’inici
+ca	Уведомление изменилось или код устарел	La notificació ha canviat o el codi ha caducat
+ca	Уведомления · %1	Notificacions · %1
+ca	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Les cantonades només s’apliquen dins del plafó de Smooth obert i a la seva pantalla. Quan és tancat, les notificacions romanen a la càpsula. Feu servir la configuració del KDE per situar els avisos del sistema.
+ca	Удалится только локальный список Smooth, не история KDE.	Només s’esborrarà la llista local de Smooth, no l’historial del KDE.
+ca	Удалить выбранную закреплённую запись?	Voleu suprimir l’element fixat seleccionat?
+ca	Удалить локальную статистику	Suprimeix les estadístiques locals
+ca	Удалить рабочий стол?	Voleu suprimir l’escriptori virtual?
+ca	Удалить текущий рабочий стол	Suprimeix l’escriptori virtual actual
+ca	Удалённый источник обновлений не настроен или выключен.	La font d’actualització remota no està configurada o està desactivada.
+ca	Укажи название и время ЧЧ:ММ	Introduïu un nom i una hora HH:MM
+ca	Управление музыкой в капсуле	Controls musicals a la càpsula
+ca	Управление панелями недоступно; используйте редактор KDE	Els controls del plafó no estan disponibles; feu servir l’editor de plafons del KDE
+ca	Установить выбранные обои только на этом мониторе?	Voleu establir el fons seleccionat només en aquest monitor?
+ca	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Voleu instal·lar la versió signada %1 i reiniciar només l’entorn de Plasma? Si falla, es restaurarà la versió anterior.
+ca	Установлена версия %1	S’ha instal·lat la versió %1
+ca	Установлено %1 · релиз %2	Instal·lada %1 · versió %2
+ca	Устройств: %1	Dispositius: %1
+ca	Устройства Bluetooth KDE	Dispositius Bluetooth del KDE
+ca	Учитывать режим энергосбережения	Respecta el mode d’estalvi d’energia
+ca	Учтено за неделю: %1 · дней с данными: %2/7	Enregistrat aquesta setmana: %1 · dies amb dades: %2/7
+ca	Учёт времени приложений (локально)	Seguiment d’ús d’aplicacions (local)
+ca	Файл настроек не подходит	Fitxer de configuració no vàlid
+ca	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Ha fallat la validació del fitxer. Cal una exportació local nova amb camps coneguts i carpetes d’espai de treball disponibles.
+ca	Файлы добавлены в закладки	Fitxers afegits a les adreces d’interès
+ca	Файлы и изображения KDE	Fitxers i imatges del KDE
+ca	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	El Klipper conserva fitxers i imatges. Configureu-ne la conservació entre sessions i el límit d’historial al KDE; el xifratge no està garantit.
+ca	Файлы из Klipper	Fitxers del Klipper
+ca	Файлы из индекса KDE	Fitxers de l’índex del KDE
+ca	Физический источник по умолчанию	Font física predeterminada
+ca	Физический источник по умолчанию недоступен	Font física predeterminada no disponible
+ca	Фокус завершён: %1 мин.	Concentració completada: %1 min
+ca	Формат времени	Format de l’hora
+ca	Формат часов, секунды и дата	Format del rellotge, segons i data
+ca	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Formats de rellotge, data i càpsula inactiva. Es conserva el text personalitzat.
+ca	Цвет акцента	Color d’accent
+ca	Цвет акцента (#RRGGBB):	Color d’accent (#RRGGBB):
+ca	Цвет стекла по обоям	Color del vidre segons el fons de pantalla
+ca	Часть подписок недоступна. Показаны только полученные события.	Algunes subscripcions no estan disponibles. Només es mostren els esdeveniments recuperats.
+ca	Часть профилей не успела обновиться	Alguns perfils no s’han actualitzat a temps
+ca	Часы и календарь	Rellotge i calendari
+ca	Часы и капсула	Rellotge i càpsula
+ca	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Els valors més alts fan el vidre més dens. El tint de l’illa es limita al 30–95%.
+ca	Числа показывают	Els números mostren
+ca	Читаю…	S’està llegint…
+ca	Чтение диска	Lectura del disc
+ca	Шрифт Inter (только Smooth)	Lletra Inter (només Smooth)
+ca	Шрифт Smooth	Tipus de lletra de Smooth
+ca	Шрифт Smooth: %1	Tipus de lletra de Smooth: %1
+ca	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	El tipus de lletra només canvia a Smooth; la lletra del sistema del KDE no es modifica.
+ca	Экран Plasma %1	Pantalla Plasma %1
+ca	Экспорт и импорт оформления	Exporta i importa l’aspecte
+ca	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	L’exportació del resum només conté el nombre de tasques per proveïdor i estat, sense identificadors, camins ni testimonis. Només l’exportació seleccionada indica l’existència de les tasques.
+ca	Экспорт оформления	Exporta l’aspecte
+ca	Экспорт только числа задач	Exporta només el recompte de tasques
+ca	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	L’exportació està obsoleta: accions no disponibles. Prepareu una exportació nova.
+ca	Эскиз недоступен	Miniatura no disponible
+ca	Эта панель заблокирована или экран недоступен. Изменения отключены.	Aquest plafó està blocat o la seva pantalla no està disponible. Els canvis estan desactivats.
+ca	Это недавние публичные события, а не календарь вкладов.	Aquests són esdeveniments públics recents, no un calendari de contribucions.
+ca	Эффекты рабочего стола	Efectes de l’escriptori
+ca	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Fonts explícites de calendar-subscriptions.json. Només lectura, sense escriptura al calendari.
+ca	Ядро не отвечает	El nucli no respon
+ca	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	L’idioma només canvia la interfície de Smooth. Els diàlegs natius del KDE mantenen l’idioma del sistema.
+ca	Яркость внешних дисплеев	Brillantor de pantalla externa
+ca	не показывать	silenciat
+ca	только число	només el recompte
+ca	эта панель	aquest plafó
+ca	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Retorn  ·  1–9  ·  Supr  ·  escriviu per cercar
+ca	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓: selecciona; espai: previsualitza; Enter: copia. Ctrl+P: fixa. Enganxeu manualment amb Ctrl+V a l’aplicació que vulgueu.
+ca	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Inici/Fi: selecció; espai: previsualització; Retorn: copia i tanca. Premeu Ctrl+V a la finestra de destinació.

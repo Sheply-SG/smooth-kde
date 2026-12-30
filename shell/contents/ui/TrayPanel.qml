@@ -213,7 +213,7 @@ Item {
         TrayGlyph { anchors.fill:parent;entry:parent.entry }
         MouseArea {
             id:hit;anchors.fill:parent;hoverEnabled:true;acceptedButtons:Qt.LeftButton|Qt.RightButton|Qt.MiddleButton
-            cursorShape:Qt.PointingHandCursor
+            cursorShape:Qt.ArrowCursor
             onClicked:(event)=>tray.clickEntry(parent.entry,event.button,parent.mapToGlobal(event.x,event.y))
             onWheel:(event)=>tray.wheelEntry(parent.entry,event)
         }
@@ -262,7 +262,7 @@ Item {
                     c.lineTo(width-inset,open?inset:height-inset);c.stroke()
                 }
             }
-            MouseArea{id:arrowHit;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onClicked:tray.togglePanel()}
+            MouseArea{id:arrowHit;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onClicked:tray.togglePanel()}
             QQC2.ToolTip.visible:arrowHit.containsMouse;QQC2.ToolTip.delay:550;QQC2.ToolTip.text:tray.available?qsTr("Системный трей"):qsTr("Трей KDE недоступен")
         }
     }

@@ -20,3 +20,15 @@ __pycache__/
 !docs/screenshots/image-dark.png
 !docs/screenshots/files-light.png
 !docs/screenshots/settings-dark.png
+
+*.qm
+*.pem
+*.key
+/test-viewer.png
+/language-intake/
+/native/verification/
+
+!docs/screenshots/panel-dark.png
+!docs/screenshots/panel-light.png
+!docs/screenshots/start-dark.png
+!docs/screenshots/home-light.png

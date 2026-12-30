@@ -1,0 +1,776 @@
+lang	source	translation
+lv	%1 · вклады: %2	%1 · ieguldījumi: %2
+lv	%1 · события: %2	%1 · notikumi: %2
+lv	%1 КБ/с	%1 kB/s
+lv	%1 МБ/с	%1 MB/s
+lv	%1 активных, %2 профилей	%1 aktīvi, %2 profili
+lv	%1 д. 	%1 d. 
+lv	%1 ч %2 мин.	%1 st. %2 min.
+lv	%1 ч. %2 мин.	%1 st. %2 min.
+lv	%1ч %2м	%1h %2min
+lv	+5 мин.	+5 min.
+lv	12 часов	12 stundas
+lv	15 мин.	15 min.
+lv	24 часа	24 stundas
+lv	25 мин.	25 min.
+lv	25 минут	25 minūtes
+lv	30 дней	30 dienas
+lv	5 мин.	5 min.
+lv	60 мин.	60 min.
+lv	7 дней	7 dienas
+lv	< 1 мин.	< 1 min.
+lv	<1м	<1min
+lv	API раскладки KDE недоступен	KDE tastatūras izkārtojuma API nav pieejama
+lv	AQI (EU)	AQI (ES)
+lv	AQI (US)	AQI (ASV)
+lv	Bluetooth	Bluetooth
+lv	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, akumulatori, tīkls un diski
+lv	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopē atlasīto ierakstu un aizver logu. Mērķa logā nospiediet Ctrl+V.
+lv	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU parāda novēroto DRM klienta aktivitātes maksimumu, nevis lietotnes kopsummu. Koplietotiem klientiem, neatbalstītiem draiveriem un nepieejamiem skaitītājiem tiek rādīts „—”. Disks rāda tikai krātuves lasīšanas un rakstīšanas skaitītājus; tīkla dati katram procesam nav pieejami.
+lv	GPU: %1   Батарея: %2	GPU: %1   Akumulators: %2
+lv	GitHub · %1 публичных событий	GitHub · %1 publiski notikumi
+lv	GitHub · вклады: %1	GitHub · ieguldījumi: %1
+lv	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS un uzticama publiskā atslēga no update.json. Nav automātiskas lejupielādes vai instalēšanas.
+lv	KDE	KDE
+lv	KDE отклонил изменение или дисплей отключён.	KDE noraidīja izmaiņas vai displejs tika atvienots.
+lv	KWallet	KWallet
+lv	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet nav pieejams vai ir bloķēts; piespraustie ieraksti ir paslēpti. Atbloķējiet SmoothClipboard manuāli. Dati netiek saglabāti nešifrētā veidā.
+lv	KWin: запрос живого размытия активен	KWin: dinamiskās aizmiglošanas pieprasījums aktīvs
+lv	MPRIS недоступен	MPRIS nav pieejams
+lv	NetworkManager недоступен	NetworkManager nav pieejams
+lv	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager nav pieejams. Izmantojiet KDE tīkla iestatījumus.
+lv	OCR изображения	Attēla teksta atpazīšana
+lv	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR nav pieejama: nepieciešams Tesseract un valodu pakotnes.
+lv	OCR: выбрать сохранённый файл	OCR: izvēlēties saglabātu datni
+lv	QR для текста или ссылки	QR kods tekstam vai saitei
+lv	QR недоступен: запись изменилась или защищена.	QR kods nav pieejams: ieraksts ir mainīts vai aizsargāts.
+lv	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 pārbaudīts; instalējiet atsevišķi ar lokālo skriptu, kad stabilais panelis ir atspējots. Aktīvais testēšanas panelis netiek mainīts.
+lv	Smooth	Smooth
+lv	Smooth %1	Smooth %1
+lv	Spectacle	Spectacle
+lv	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks nav pieejams. Izmantojiet Dolphin ierīču sadaļu vai KDE iebūvēto ierīču pārvaldnieku.
+lv	VPN / WireGuard	VPN / WireGuard
+lv	VPN, точка доступа, ночной цвет	VPN, piekļuves punkts, nakts apgaismojums
+lv	Wi-Fi/WWAN включены	Wi-Fi/WWAN ieslēgti
+lv	Wi-Fi/WWAN выключены	Wi-Fi/WWAN izslēgti
+lv	Windows	Logi
+lv	Автоматически	Automātiski
+lv	Автоматически показывать устройства	Automātiski rādīt ierīces
+lv	Автоматически проверять подписанные обновления	Automātiski pārbaudīt parakstītus atjauninājumus
+lv	Аккаунт не указан	Konts nav norādīts
+lv	Активен	Aktīvs
+lv	Акцент из системной темы / обоев KDE	Akcenta krāsa no KDE sistēmas motīva vai fona
+lv	Аудиосервис недоступен	Audio pakalpojums nav pieejams
+lv	А–Я / A–Z	А–Я / A–Z
+lv	Баланс по экспорту: %1	Eksportētais atlikums: %1
+lv	Батареи	Akumulatori
+lv	Батареи не обнаружены	Akumulatori nav atrasti
+lv	Батарея одновременно с погодой	Akumulators līdzās laikapstākļiem
+lv	Батарея рядом с часами	Akumulators līdzās pulkstenim
+lv	Без данных погоды показывается дата	Ja nav laikapstākļu datu, rāda datumu
+lv	Без доп. столбца	Bez papildu kolonnas
+lv	Без рамки	Bez rāmja
+lv	Безопасно размонтировать выбранный раздел?	Droši atmontēt izvēlēto nodalījumu?
+lv	Белый	Balts
+lv	Ближайшие сети (кэш)	Tuvākie tīkli (kešatmiņa)
+lv	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Tiks mainīts tikai karodziņš Hidden. Sākotnējā datne tiks saglabāta privātā dublējumkopijā.
+lv	Буфер и файлы	Starpliktuve un datnes
+lv	Буфер обмена, QR и OCR	Starpliktuve, QR un OCR
+lv	Быстрые переключатели	Ātrie slēdži
+lv	В окне ИИ	MI panelī
+lv	В папку…	Pievienot mapei…
+lv	Введите не менее трёх символов	Ievadiet vismaz trīs rakstzīmes
+lv	Вернуть прежние обои	Atjaunot iepriekšējo fonu
+lv	Вероятность осадков	Nokrišņu iespējamība
+lv	Вид меню Пуск	Sākuma izvēlnes izskats
+lv	Вид музыкальной капсулы, длительность и позиция уведомлений.	Mūzikas kapsulas izskats, paziņojumu ilgums un novietojums.
+lv	Вид островка	Saliņas izskats
+lv	Вид показателей	Rādītāju attēlojums
+lv	Видеокарты	Videokartes
+lv	Видеокарты не обнаружены	Videokartes nav atrastas
+lv	Видимость, порядок и группы островков.	Saliņu redzamība, secība un grupas.
+lv	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Piekļuves punkta ieslēgšana var pārtraukt pašreizējo Wi-Fi savienojumu. Turpināt?
+lv	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Ieslēgt Wi-Fi un mobilo tīklu? Abi radiosavienojumi tiks atļauti.
+lv	Включить звук физического микрофона по умолчанию?	Ieslēgt noklusējuma fiziskā mikrofona skaņu?
+lv	Внешнее кольцо — короткий период, внутреннее — недельный.	Ārējais gredzens: īsākais periods; iekšējais gredzens: tuvākais nedēļas periods.
+lv	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Nav atrasts neviens ārējais displejs ar apstiprinātu KDE spilgtuma vadību.
+lv	Волна появления островков	Saliņu parādīšanās vilnis
+lv	Волна при входе указателя (если KDE не сообщает о появлении)	Parādīšanās vilnis, kursoram ienākot (ja KDE nepaziņo par parādīšanos)
+lv	Воспроизведение	Atskaņošana
+lv	Воспроизвести или поставить на паузу	Atskaņot vai pauzēt
+lv	Восстановить прежние обои только на этом мониторе?	Atjaunot iepriekšējo fonu tikai šajā displejā?
+lv	Время показа уведомления (сек.)	Paziņojuma rādīšanas ilgums (sek.)
+lv	Время работы: %1	Darbības laiks: %1
+lv	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Manuāli izveidojiet atsevišķu SmoothClipboard maku ar netukšu paroli KWalletManager un atbloķējiet to. Neglabājiet tajā citus datus: lietotne iegūst piekļuvi visam makam. Līdz 20 ierakstiem / 64 KiB. Ja maks nav pieejams, nekas netiek saglabāts.
+lv	Все плееры исключены	Visi atskaņotāji ir izslēgti no saraksta
+lv	Все по центру	Viss centrā
+lv	Все приложения — категории	Visas lietotnes — kategorijas
+lv	Все приложения — по алфавиту	Visas lietotnes — alfabētiski
+lv	Все процессы	Visi procesi
+lv	Встреча	Sapulce
+lv	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Iebūvētie Plasma logrīki tiek konfigurēti atsevišķi sistēmas paziņojumu joslas iestatījumos.
+lv	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Iebūvētais datņu un attēlu priekšskatījums nav pieejams. Izmantojiet Klipper.
+lv	Вся сторона экрана	Visa ekrāna mala
+lv	Второй календарь недоступен	Otrais kalendārs nav pieejams
+lv	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Izvēlieties īpaši sagatavotu smooth-agent-targets-v1 JSON datni, kurā ir tikai lokālie ID un statusi. Smooth nelasa sarunu vēsturi, kontus vai projektu saturu.
+lv	Выбор цвета	Krāsu atlasītājs
+lv	Выбранные	Atlasītie
+lv	Выбранный плеер исключён	Atlasītais atskaņotājs ir izslēgts no saraksta
+lv	Выбранный плеер недоступен	Atlasītais atskaņotājs nav pieejams
+lv	Выбрано	Atlasīts
+lv	Выбрать другой рисунок	Izvēlēties citu attēlu
+lv	Выбрать изображение	Izvēlēties attēlu
+lv	Выбрать изображение для OCR	Izvēlēties attēlu teksta atpazīšanai
+lv	Выбрать локальное изображение	Izvēlēties lokālu attēlu
+lv	Выбрать локальные обои	Izvēlēties lokālu fonu
+lv	Выбрать локальный текст LRC	Izvēlēties lokālu LRC datni
+lv	Выбрать локальный экспорт задач ИИ	Izvēlēties lokālu MI uzdevumu eksportu
+lv	Выбрать медиаплеер	Izvēlēties multivides atskaņotāju
+lv	Выбрать рисунок кнопки Пуск	Izvēlēties sākuma pogas attēlu
+lv	Выбрать шрифт Smooth	Izvēlēties Smooth fontu
+lv	Выбрать шрифт…	Izvēlēties fontu…
+lv	Выбрать экспорт задач	Izvēlēties uzdevumu eksportu
+lv	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Izslēgt Wi-Fi un mobilo tīklu? Savienojums var tikt pārtraukts. Ethernet un Bluetooth netiks mainīti.
+lv	Выразительная	Izteiksmīgāks
+lv	Выход приложения	Lietotnes izvade
+lv	Где показывать аккаунт	Konta rādīšanas vieta
+lv	Где показывать новые уведомления	Jauno paziņojumu rādīšana
+lv	ГиБ	GiB
+lv	Горячие клавиши Smooth	Smooth īsinājumtaustiņi
+lv	Горячие клавиши: %1 активны, %2 недоступны	Īsinājumtaustiņi: %1 aktīvi, %2 nav pieejami
+lv	Громкость плеера	Atskaņotāja skaļums
+lv	Громкость приложения	Lietotnes skaļums
+lv	Громкость приложения недоступна	Lietotnes skaļums nav pieejams
+lv	Группа / процесс	Grupa / process
+lv	Группировать аккаунты по сервису	Grupēt kontus pēc pakalpojuma
+lv	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Logu grupēšana, peles ritenītis, darbvirsmu pārslēgšana un atkritnes redzamība.
+lv	Группы приложений	Lietotņu grupas
+lv	Данные Bluetooth недоступны	Bluetooth dati nav pieejami
+lv	Данные GPU недоступны	GPU dati nav pieejami
+lv	Данные батареи недоступны	Akumulatora dati nav pieejami
+lv	Действие недоступно	Darbība nav pieejama
+lv	Действие с экспортом задач не подтверждено	Uzdevumu eksporta darbība nav apstiprināta
+lv	Действия приложения	Lietotnes darbības
+lv	Действия с рабочими столами	Virtuālo darbvirsmu darbības
+lv	День недели и число	Nedēļas diena un datums
+lv	Диск · запись	Disks · rakstīšana
+lv	Диск · чтение	Disks · lasīšana
+lv	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disks: %1  ·  Akumulators: %2  ·  CPU: %3 °C
+lv	Диск: свободно %1, занято %2	Disks: %1 brīvs, %2 aizņemts
+lv	Длина панели	Paneļa garums
+lv	Для CalDAV и редактирования используйте календарь KDE.	CalDAV un rediģēšanai izmantojiet KDE kalendāru.
+lv	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Pirms izstumšanas atmontējiet nodalījumus. Ja poga nav pieejama, izmantojiet iebūvēto ierīču pārvaldnieku.
+lv	Дней подряд	Dienas pēc kārtas
+lv	Дней с данными: %1/%2	Dienas ar datiem: %1/%2
+lv	До полного заряда	Līdz pilnai uzlādei
+lv	До разряда	Līdz izlādei
+lv	Добавить рабочий стол?	Pievienot virtuālo darbvirsmu?
+lv	Дополнительные горячие клавиши Smooth (только свободные)	Papildu Smooth īsinājumtaustiņi (tikai brīvie)
+lv	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Papildu lokālie Codex, Claude un T3 eksporti: ~/.config/smooth-plasma/ai-status.json. Bez nepārprotami izvēlētas datnes nekas netiek lasīts.
+lv	Дополнительные плитки	Papildu flīzes
+lv	Дополнительные системные плитки	Papildu sistēmas flīzes
+lv	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet limits sasniegts: 20 ieraksti / 64 KiB
+lv	Доступен	Pieejams
+lv	Другой провайдер	Cits pakalpojuma sniedzējs
+lv	Единицы температуры	Temperatūras mērvienības
+lv	Жесты сенсорного экрана	Skārienekrāna žesti
+lv	Живое размытие	Dinamiskā aizmiglošana
+lv	Живое размытие недоступно; используется локальный фон	Dinamiskā aizmiglošana nav pieejama; tiek izmantots lokālais fons
+lv	Живой спектр только выходного звука (локально)	Tikai izejošās skaņas reāllaika spektrs (lokāls)
+lv	Жёлтый	Dzeltens
+lv	Завершения ИИ в капсуле	Pabeigtie MI uzdevumi kapsulā
+lv	Завершить выбранный процесс	Pabeigt atlasīto procesu
+lv	Завершить процесс	Pabeigt procesu
+lv	Заглушить физический микрофон по умолчанию?	Izslēgt noklusējuma fiziskā mikrofona skaņu?
+lv	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Lejupielādēt versiju %1 (%2 MB) lokālajā mapē bez instalēšanas?
+lv	Загрузить историю	Ielādēt vēsturi
+lv	Загрузить старые записи	Ielādēt vecos piespraustos ierakstus
+lv	Загрузка…	Ielādē…
+lv	Задача	Uzdevums
+lv	Задача %1	Uzdevums %1
+lv	Закрепить %1	Piespraust %1
+lv	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Piespraust atlasīto ierakstu Klipper? Nepiespraudiet konfidenciālus datus. KDE var saglabāt ierakstu nešifrētā veidā starp sesijām.
+lv	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Piespraust atlasīto tekstu atsevišķajā, atbloķētajā SmoothClipboard makā? Neglabājiet tajā citus datus; KWallet piešķir piekļuvi visam makam. Bez piekļuves nekas netiek saglabāts.
+lv	Закрепить локальные файлы	Piespraust lokālās datnes
+lv	Закрепление недоступно. Откройте Klipper.	Piespraušana nav pieejama. Atveriet Klipper.
+lv	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Datņu un attēlu piespraušanai nepieciešama jaunāka Klipper versija. Izmantojiet KDE iestatījumus.
+lv	Закреплённые записи KWallet обновлены	KWallet piespraustie ieraksti atjaunināti
+lv	Закреплённые записи обновлены	Piespraustie ieraksti atjaunināti
+lv	Закреплённые файлы	Piespraustās datnes
+lv	Закрыть просмотр	Aizvērt priekšskatījumu
+lv	Закрыть уведомление	Aizvērt paziņojumu
+lv	Записи изменились; обнови список KWallet	Ieraksti ir mainīti; atjauniniet KWallet sarakstu
+lv	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Ieraksts atlasīts Klipper. Ielīmējiet manuāli (Ctrl+V).
+lv	Запись есть	Ieraksts eksistē
+lv	Запись изменилась или защищена	Ieraksts ir mainīts vai aizsargāts
+lv	Запись на диск	Rakstīšana diskā
+lv	Запись недоступна. Откройте Klipper.	Ieraksts nav pieejams. Atveriet Klipper.
+lv	Запоминать выбор в поиске	Atcerēties meklēšanas izvēles
+lv	Запоминать выбранные приложения при поиске (локально)	Atcerēties meklēšanā izvēlētās lietotnes (lokāli)
+lv	Запрос выполнен	Pieprasījums izpildīts
+lv	Запрошено закрепление в Klipper.	Klipper pieprasīta piespraušana.
+lv	Запрошено открытие в локальном приложении	Pieprasīta atvēršana lokālajā lietotnē
+lv	Запрошено снятие закрепления в Klipper.	Pieprasīta atspraušana Klipper.
+lv	Запусти любой MPRIS-плеер	Palaidiet kādu MPRIS atskaņotāju
+lv	Заряд Bluetooth и съёмные носители	Bluetooth akumulators un noņemamie datu nesēji
+lv	Заряжена	Uzlādēts
+lv	Защита неизвестна	Drošība nezināma
+lv	Защищённое копирование не подтверждено	Aizsargāta kopēšana nav apstiprināta
+lv	Защищённое копирование недоступно; обычное копирование кода отключено.	Aizsargāta kopēšana nav pieejama; parasta koda kopēšana ir atspējota.
+lv	Знак Smooth	Smooth simbols
+lv	Значки и числа	Simboli un skaitļi
+lv	Значок звука рядом с часами	Skaņas ikona līdzās pulkstenim
+lv	Значок сети рядом с часами	Tīkla ikona līdzās pulkstenim
+lv	ИИ	MI
+lv	ИИ · %1	MI · %1
+lv	ИИ: завершили %1	MI: %1 pabeigti
+lv	ИИ: завершили %1, ошибок %2	MI: %1 pabeigti, %2 kļūdas
+lv	ИИ: ожидают ответа %1	MI: %1 gaida atbildi
+lv	Игры Steam	Steam spēles
+lv	Извлечь размонтированное съёмное устройство?	Izstumt atmontēto noņemamo ierīci?
+lv	Изменение не подтверждено; проверьте настройки KDE	Izmaiņa nav apstiprināta; pārbaudiet KDE iestatījumus
+lv	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Izmaiņa attiecas tikai uz atlasīto displeju pēc pogas nospiešanas.
+lv	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Darbvirsmas maiņa nav apstiprināta. Pārbaudiet pašreizējo stāvokli.
+lv	Измените обои штатными средствами KDE.	Mainiet darbvirsmas fonu KDE iebūvētajos iestatījumos.
+lv	Изображение из Klipper	Attēls no Klipper
+lv	Изображение не удалось открыть	Attēlu neizdevās atvērt
+lv	Изображение недоступно	Attēls nav pieejams
+lv	Изображение слишком велико или недоступно.	Attēls ir pārāk liels vai nav pieejams.
+lv	Израсходовано	Izmantots
+lv	Израсходовано %1%	Izmantots %1%
+lv	Импорт настроек Smooth	Importēt Smooth iestatījumus
+lv	Импорт оформления	Importēt izskatu
+lv	Имя	Nosaukums
+lv	Индикаторы микрофона и камеры	Mikrofona un kameras indikatori
+lv	Индикаторы панели и часы	Paneļa indikatori un pulkstenis
+lv	Исключения	Izņēmumi
+lv	Исключён	Izslēgts no saraksta
+lv	Исключённые плееры	Izslēgtie atskaņotāji
+lv	Используется в локальном аудио/видеопотоке	Tiek izmantots lokālajā audio/video straumē
+lv	Используется история KDE; Smooth её не сохраняет.	Tiek izmantota KDE vēsture; Smooth to nesaglabā.
+lv	История выбора удалена	Izvēļu vēsture dzēsta
+lv	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Vēsture tiek ielādēta tikai pēc pieprasījuma. Smooth to nesaglabā; slepenie dati un kodi ar zināmiem rakstiem tiek paslēpti.
+lv	История изменилась или запись защищена	Vēsture ir mainīta vai ieraksts ir aizsargāts
+lv	История изменилась. Выберите запись заново.	Vēsture ir mainīta. Atlasiet ierakstu vēlreiz.
+lv	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Vēsture paliek Klipper. Datnes un attēli tiek atvērti tikai pēc jūsu izvēles.
+lv	Источники подписок не настроены или выключены.	Abonementu avoti nav konfigurēti vai ir atspējoti.
+lv	Итог фокуса в уведомлении	Koncentrēšanās kopsavilkuma paziņojums
+lv	Итоги сохранены без ID и путей	Kopsavilkums saglabāts bez ID un ceļiem
+lv	Как в Windows	Kā Windows
+lv	Как в системе	Atbilstoši sistēmai
+lv	Как сейчас	Kā pašlaik
+lv	Какой лимит показывать	Rādāmais ierobežojums
+lv	Календарь KDE	KDE kalendārs
+lv	Календарь вкладов GitHub не настроен или недоступен.	GitHub ieguldījumu kalendārs nav konfigurēts vai nav pieejams.
+lv	Календарь подключён	Kalendārs pievienots
+lv	Календарь, таймер, фокус	Kalendārs, taimeris, koncentrēšanās
+lv	Камера рядом с часами (при использовании)	Kamera pie pulksteņa (lietošanas laikā)
+lv	Капсула:	Kapsula:
+lv	Капсула: активные микрофон и камера	Kapsula: aktīvs mikrofons un kamera
+lv	Капсула: изменение громкости	Kapsula: skaļuma izmaiņas
+lv	Капсула: количество новых уведомлений	Kapsula: jauno paziņojumu skaits
+lv	Капсула: управление музыкой при наведении	Kapsula: mūzikas vadība, novietojot kursoru
+lv	Капсула: ход воспроизведения	Kapsula: atskaņošanas progress
+lv	Квоты и задачи ИИ	MI kvotas un uzdevumi
+lv	Клик переключает окна группы	Klikšķis pārslēdz grupas logus
+lv	Клик текущего рабочего стола открывает обзор	Klikšķis uz pašreizējās darbvirsmas atver pārskatu
+lv	Кнопка Пуск	Sākuma poga
+lv	Кнопка Пуск и место открытия	Sākuma poga un atvēršanas vieta
+lv	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Kodu var kopēt tikai 45 sekunžu laikā pēc izvēlētā paziņojuma saņemšanas. Klipper saņem slepenības atzīmi, lai kodu neiekļautu vēsturē; starpliktuves sinhronizācijas pakalpojumi var pārsūtīt kodu uz citām ierīcēm.
+lv	Код не найден	Kods nav atrasts
+lv	Код подтверждения скрыт	Apstiprinājuma kods paslēpts
+lv	Код скопирован	Kods nokopēts
+lv	Колесо меняет громкость приложения	Peles ritenītis maina lietotnes skaļumu
+lv	Колесо над пустой частью панели	Peles ritenītis virs tukša paneļa laukuma
+lv	Колесо переключает окна группы	Peles ritenītis pārslēdz grupas logus
+lv	Колесо переключает рабочие столы	Peles ritenītis pārslēdz virtuālās darbvirsmas
+lv	Кольцо на аккаунт	Viens gredzens katram kontam
+lv	Команда KWin недоступна. Откройте настройки.	KWin darbība nav pieejama. Atveriet iestatījumus.
+lv	Команда выполнена. Проверяем состояние.	Komanda izpildīta. Tiek pārbaudīts stāvoklis.
+lv	Команда недоступна на этой системе	Komanda šajā sistēmā nav pieejama
+lv	Команда передана KWin; состояние обновляется.	Darbība nosūtīta KWin; stāvoklis tiek atjaunināts.
+lv	Компактный	Kompakts
+lv	Контрастное оформление	Augsta kontrasta izskats
+lv	Копировать код	Kopēt kodu
+lv	Копия сохранена	Kopija saglabāta
+lv	Корзина KDE недоступна	KDE atkritne nav pieejama
+lv	Корзина в панели приложений	Atkritne lietotņu dokā
+lv	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Ārējās grupas atrodas paneļa malās, vidējā — centrā. Ja vietas trūkst, grupas tuvinās, un daļa sekundāro saliņu īslaicīgi tiek paslēptas. Parastā secība saglabājas.
+lv	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth limits: 64 piesprausti Klipper ieraksti. Atspraudiet vienu ierakstu.
+lv	Лимиты Claude	Claude ierobežojumi
+lv	Лимиты Codex	Codex ierobežojumi
+lv	Локальная навигация недоступна на этой системе.	Lokālā navigācija šajā sistēmā nav pieejama.
+lv	Локальная папка стабильных релизов не настроена	Lokālā stabilo laidienu mape nav konfigurēta
+lv	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Lokāla norāde, kursoram atstājot paneli. KDE nosaka, vai un kad panelis tiek paslēpts.
+lv	Локальная статистика времени приложений (выключено по умолчанию)	Lokālā lietotņu izmantošanas laika statistika (pēc noklusējuma izslēgta)
+lv	Локальное обновление доступно	Pieejams lokāls atjauninājums
+lv	Локальные данные агентов	Lokālie aģentu dati
+lv	Локальные задачи ИИ	Lokālie MI uzdevumi
+lv	Локальные и подписанные обновления	Lokālie un parakstītie atjauninājumi
+lv	Локальные обновления Smooth	Lokālie Smooth atjauninājumi
+lv	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Lokālie Telegram, Discord un WhatsApp skaitītāji; KDE iebūvētajiem skaitītājiem ir priekšroka.
+lv	Локальные экспорты и прогноз	Lokālie eksporti un prognoze
+lv	Локальный аудиосервис недоступен	Lokālais audio pakalpojums nav pieejams
+lv	Локальный просмотр недоступен. Откройте запись в Klipper.	Lokālais priekšskatījums nav pieejams. Atveriet ierakstu Klipper.
+lv	Локальный релиз: %1	Lokālais laidiens: %1
+lv	Лёгкая обратная волна в режиме автоскрытия	Viegls pretējais vilnis automātiskās slēpšanas režīmā
+lv	Медиаплеер	Multivides atskaņotājs
+lv	Менеджер программ	Programmatūras pārvaldnieks
+lv	Меньше	Mazāk
+lv	Меню пусто	Izvēlne ir tukša
+lv	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Tiek mainīti tikai jau esošie atsevišķie Smooth paneļi. Pievienojiet vai pārvietojiet paneli uz citu monitoru KDE paneļu redaktorā.
+lv	Место открытия Пуска	Sākuma izvēlnes atvēršanas vieta
+lv	Микрофон рядом с часами (при использовании)	Mikrofons līdzās pulkstenim (lietošanas laikā)
+lv	Модель недавних файлов KDE недоступна	KDE neseno datņu modelis nav pieejams
+lv	Модель неизвестна	Modelis nezināms
+lv	Модуль поиска KDE недоступен	KDE meklēšanas modulis nav pieejams
+lv	Мониторинг	Pārraudzība
+lv	Музыка и капсула	Mūzika un kapsula
+lv	На панели показываются до 4 выбранных устройств.	Panelī tiek rādītas līdz 4 izvēlētām ierīcēm.
+lv	Наблюдение: %1	Novērots: %1
+lv	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Noklusējuma slodze ir lielākā videokaršu slodze; atmiņa un temperatūra attiecas uz pirmo karti. „—” nozīmē datu trūkumu.
+lv	Нагрузка: %1 · VRAM: %2 / %3	Slodze: %1 · VRAM: %2 / %3
+lv	Назад к истории	Atpakaļ pie vēstures
+lv	Названия и числа	Nosaukumi un skaitļi
+lv	Найдены панели Smooth: %1	Atrasti Smooth paneļi: %1
+lv	Найти в истории…	Meklēt vēsturē…
+lv	Найти настройку…	Atrast iestatījumu…
+lv	Найти панели Smooth	Atrast Smooth paneļus
+lv	Найти песню и текст в Spotify	Atrast dziesmu un tās vārdus Spotify
+lv	Найти приложение или посчитать выражение…	Atrast lietotni vai aprēķināt izteiksmi…
+lv	Напоминания из подключённых календарей	Atgādinājumi no pievienotajiem kalendāriem
+lv	Напомнить за (мин.)	Atgādināt iepriekš (min.)
+lv	Настройки KDE	KDE iestatījumi
+lv	Настройки Smooth	Smooth iestatījumi
+lv	Настройки выбранной панели применены	Izvēlētā paneļa iestatījumi pielietoti
+lv	Настройки дисплеев KDE	KDE displeju iestatījumi
+lv	Настройки звука	Skaņas iestatījumi
+lv	Настройки истории Klipper	Klipper vēstures iestatījumi
+lv	Настройки меню	Sākuma izvēlnes iestatījumi
+lv	Настройки не найдены	Iestatījumi nav atrasti
+lv	Настройки недоступны. Открой настройки Klipper в системном трее.	Iestatījumi nav pieejami. Atveriet Klipper iestatījumus sistēmas paziņojumu joslā.
+lv	Настройки ночного цвета KDE	KDE nakts apgaismojuma iestatījumi
+lv	Настройки рабочих столов KDE	KDE virtuālo darbvirsmu iestatījumi
+lv	Настройки раздела восстановлены	Sadaļas iestatījumi atjaunoti
+lv	Настройки сети KDE	KDE tīkla iestatījumi
+lv	Настройки уведомлений KDE	KDE paziņojumu iestatījumi
+lv	Настройки хранения Klipper	Klipper glabāšanas iestatījumi
+lv	Настройки экрана	Displeja iestatījumi
+lv	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Iebūvētā navigācija nav apstiprināta; atvērt var tikai pārbaudīto projekta mapi.
+lv	Не менее указанного числа дней: начало серии неизвестно.	Vismaz tik dienu: virknes sākums nav zināms.
+lv	Не смонтирован	Atmontēts
+lv	Не удалось восстановить настройки раздела	Neizdevās atjaunot sadaļas iestatījumus
+lv	Не удалось добавить папку	Neizdevās pievienot mapi
+lv	Не удалось запустить безопасное обновление.	Neizdevās sākt drošo atjaunināšanu.
+lv	Не удалось изменить звук; обновите список	Neizdevās mainīt skaņu; atsvaidziniet sarakstu
+lv	Не удалось обновить подписки.	Neizdevās atjaunināt abonementus.
+lv	Не удалось открыть выбранный поиск KDE	Neizdevās atvērt izvēlēto KDE meklējumu
+lv	Не удалось открыть или изменить закреплённые записи	Neizdevās lasīt vai mainīt piespraustos ierakstus
+lv	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Neizdevās apstiprināt savienojumu. Pārbaudiet tīklu KDE iestatījumos.
+lv	Не удалось проверить подписанный релиз.	Neizdevās pārbaudīt parakstīto laidienu.
+lv	Не удалось распознать длительность	Neizdevās atpazīt ilgumu
+lv	Не удалось сохранить итоги; выбери новый JSON-файл	Neizdevās saglabāt kopsavilkumu; izvēlieties jaunu JSON datni
+lv	Не удалось сохранить: выбери новое имя SVG	Neizdevās saglabāt: izvēlieties jaunu SVG datnes nosaukumu
+lv	Не удалось сохранить; выбери новый файл .json	Neizdevās saglabāt; izvēlieties jaunu .json datni
+lv	Не удалось удалить историю	Neizdevās dzēst vēsturi
+lv	Неактивно	Neaktīvs
+lv	Недавние приложения Smooth	Nesenās Smooth lietotnes
+lv	Недавние файлы KDE	Nesenās KDE datnes
+lv	Недавние файлы недоступны	Nesenās datnes nav pieejamas
+lv	Недавние файлы этого приложения	Šīs lietotnes nesenās datnes
+lv	Некорректный ответ аудиосервиса	Nederīga audio pakalpojuma atbilde
+lv	Некорректный ответ ядра	Nederīga kodola atbilde
+lv	Некорректный файл лимитов	Nederīga ierobežojumu datne
+lv	Некоторые значки временно недоступны	Dažas ikonas īslaicīgi nav pieejamas
+lv	Неполный календарь: неизвестные дни оставлены пустыми.	Nepilnīgs kalendārs: nezināmās dienas atstātas tukšas.
+lv	Непрозрачность (%):	Necaurspīdīgums (%):
+lv	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Nesaglabātie dati var tikt zaudēti. Tiek nosūtīts tikai parasts SIGTERM.
+lv	Нет активных аудиопотоков	Nav aktīvu audio straumju
+lv	Нет актуальных данных	Nav aktuālu datu
+lv	Нет данных	Nav datu
+lv	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Nav datu = „—”. Pārsūtīšanas ātruma skala automātiski pielāgojas vēsturei.
+lv	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Nav papildu ikonu. Izvēlieties „Konfigurēt”, lai tās atlasītu.
+lv	Нет доступного плеера	Nav pieejama atskaņotāja
+lv	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Kešatmiņā nav saraksta. Meklējiet tīklus KDE.
+lv	Нет доступных действий KDE	Nav pieejamu KDE darbību
+lv	Нет доступных плееров	Nav pieejamu atskaņotāju
+lv	Нет задач в экспорте	Eksportā nav uzdevumu
+lv	Нет закреплённых записей	Nav piespraustu ierakstu
+lv	Нет записей за этот день	Šajā dienā nav ierakstu
+lv	Нет недавних файлов KDE	Nav nesenu KDE datņu
+lv	Нет отображаемых приложений	Nav rādāmu lietotņu
+lv	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Nav pievienotu avotu. Lokālā JSON datne: ~/.config/smooth-plasma/limits.json; API atslēgas un pieprasījumi netiek izmantoti.
+lv	Нет подключённых устройств с данными о заряде.	Nav pievienotu ierīču ar akumulatora datiem.
+lv	Нет подходящих записей	Nav atbilstošu ierakstu
+lv	Нет подходящих процессов	Nav atbilstošu procesu
+lv	Нет подходящих системных инструментов	Nav atbilstošu sistēmas rīku
+lv	Нет приложений в этой категории	Šajā kategorijā nav lietotņu
+lv	Нет скрытых приложений	Nav slēptu lietotņu
+lv	Нет сохранённых профилей Wi-Fi	Nav saglabātu Wi-Fi profilu
+lv	Нет съёмных носителей	Nav noņemamu datu nesēju
+lv	Нет уведомлений KDE	Nav KDE paziņojumu
+lv	Нет устройств с доступным зарядом	Nav ierīču, kas ziņo akumulatora līmeni
+lv	Ничего не найдено в KDE	KDE nekas nav atrasts
+lv	Новая задача…	Jauns uzdevums…
+lv	Новые уведомления KDE	Jauni KDE paziņojumi
+lv	Новый экземпляр	Jauna instance
+lv	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Nakts apgaismojums: pauze/atsākšana ar iebūvēto KWin darbību. Citi bloķētāji var palikt aktīvi.
+lv	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+lv	Оба приложения останутся закреплёнными.	Abas lietotnes paliks piespraustas.
+lv	Обзор	Pārskats
+lv	Обновить и перезапустить	Atjaunināt un pārstartēt
+lv	Обновление (сек):	Atjaunināšana (sek.):
+lv	Обновление не прошло. Предыдущая версия восстановлена.	Atjaunināšana neizdevās. Iepriekšējā versija ir atjaunota.
+lv	Обновление подписок…	Atjaunina abonementus…
+lv	Обновления Smooth	Smooth atjauninājumi
+lv	Обои изменены на этом мониторе	Fons šajā displejā mainīts
+lv	Обои или монитор изменились. Обновите список.	Fons vai displejs ir mainīts. Atjauniniet sarakstu.
+lv	Обои этого монитора	Šī displeja fons
+lv	Обычная	Parasts
+lv	Одиночные процессы	Atsevišķi procesi
+lv	Ожидает	Gaida
+lv	Ожидание…	Gaida…
+lv	Окна только с этого монитора	Tikai šī displeja logi
+lv	Окна: %1	Logi: %1
+lv	Окно перемещено	Logs pārvietots
+lv	Окно уже на экране	Logs jau atrodas šajā displejā
+lv	Операция выполнена	Darbība izpildīta
+lv	Операция не подтверждена	Darbība nav apstiprināta
+lv	Операция недоступна или её результат не подтверждён	Darbība nav pieejama vai tās rezultāts nav apstiprināts
+lv	Основной	Primārais
+lv	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primārais un sekundārais kalendārs, pirmā nedēļas diena un atgādinājuma laiks. Notikumi tiek saglabāti.
+lv	Основной календарь	Primārais kalendārs
+lv	Основной календарь недоступен; показан григорианский	Primārais kalendārs nav pieejams; tiek rādīts Gregora kalendārs
+lv	Оставшееся время	Atlikušais laiks
+lv	Осталось %1%	Atlikušais %1%
+lv	Островки выбранной панели	Izvēlētā paneļa saliņas
+lv	Островки и их порядок	Saliņas un to secība
+lv	Островок	Saliņa
+lv	Отдельная иконка для каждого окна	Atsevišķa ikona katram logam
+lv	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Šie slēdži neslēpj atsevišķas saliņas vai kapsulas brīdinājumus. Šaurā panelī tiek rādītas tikai ietilpstošās ikonas.
+lv	Отдельные панели Smooth не найдены	Atsevišķi Smooth paneļi nav atrasti
+lv	Отключить профиль «%1»?	Atvienot profilu „%1”?
+lv	Отключён	Atvienots
+lv	Отключённый экран	Atvienots displejs
+lv	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Tiks atvērts Spotify. Tiek nosūtīts tikai dziesmas nosaukums un izpildītājs; vārdi ir atkarīgi no pieejamības pakalpojumā.
+lv	Открытая сеть	Atvērts tīkls
+lv	Открытие не подтверждено: обнови экспорт или проверь приложение	Atvēršana nav apstiprināta: atjauniniet eksportu vai pārbaudiet lietotni
+lv	Открыть Dolphin	Atvērt Dolphin
+lv	Открыть Spotify	Atvērt Spotify
+lv	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Atvērt atlasīto uzdevumu lietotnē %1? Modeļa pieprasījums netiks sūtīts.
+lv	Открыть задачу	Atvērt uzdevumu
+lv	Открыть корзину	Atvērt atkritni
+lv	Открыть корзину в файловом менеджере	Atvērt atkritni datņu pārvaldniekā
+lv	Открыть локальную папку выбранного проекта?	Atvērt izvēlētā projekta lokālo mapi?
+lv	Открыть настройки автозапуска KDE	Atvērt KDE automātiskās palaišanas iestatījumus
+lv	Открыть профиль GitHub: %1	Atvērt GitHub profilu: %1
+lv	Открыть системные настройки	Atvērt sistēmas iestatījumus
+lv	Открыть этот поиск в KRunner	Atvērt šo meklējumu KRunner
+lv	Отображение календаря и время напоминания	Kalendāra rādīšana un atgādinājumu laiks
+lv	Отображение лимитов ИИ	MI kvotu rādīšana
+lv	Отображение уведомлений и музыки	Paziņojumu un mūzikas rādīšana
+lv	Оформление и закрепления импортированы	Izskats un piespraustie elementi importēti
+lv	Очистить недавние приложения	Notīrīt nesenās lietotnes
+lv	Очистить недавние приложения Smooth?	Notīrīt nesenās Smooth lietotnes?
+lv	Очистка и перемещение доступны в файловом менеджере.	Tukšošana un pārvietošana ir pieejama datņu pārvaldniekā.
+lv	Ошибка	Kļūda
+lv	Панели по мониторам	Paneļi pa monitoriem
+lv	Панель KDE	KDE panelis
+lv	Панель изменилась. Обновите список.	Panelis ir mainīts. Atsvaidziniet sarakstu.
+lv	Панель не найдена. Измените обои штатными средствами KDE.	Panelis nav atrasts. Mainiet fonu KDE iebūvētajos darbvirsmas iestatījumos.
+lv	Папка закреплений	Piesprausto lietotņu mape
+lv	Папка локальных экспортов лимитов ИИ	Lokālo MI ierobežojumu eksporta mape
+lv	Папка проекта	Projekta mape
+lv	Папка снимков экрана	Ekrānattēlu mape
+lv	Первый	Pirmais
+lv	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Lietotāja ierakstu slēdži maina tikai karodziņu Hidden. Palaišana ir atkarīga arī no citiem nosacījumiem. Sistēmas ierakstus un palaišanas skriptus pārvaldiet KDE iebūvētajā redaktorā.
+lv	Переместить на экран	Pārvietot uz displeju
+lv	Перемещение окна не подтверждено	Loga pārvietošana nav apstiprināta
+lv	Перерыв завершён	Pārtraukums beidzies
+lv	Переставить островки мышью	Pārkārtot saliņas ar peli
+lv	Перетащи файлы сюда	Velciet datnes šeit
+lv	Перетащите на экран	Velciet uz displeju
+lv	Период: %1 — %2	Periods: %1 — %2
+lv	Плавные анимации	Plūstošas animācijas
+lv	Плавные переходы	Plūstošas pārejas
+lv	Плитки	Flīzes
+lv	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Lietotņu flīzes vai saraksts, izmērs un alfabēta režīms. Slēptās lietotnes un nesenie ieraksti saglabājas.
+lv	По нажатию на часы — только календарь	Klikšķis uz pulksteņa atver tikai kalendāru
+lv	По островкам	Pielāgot saliņām
+lv	По расписанию	Ieplānots
+lv	По центру	Centrā
+lv	По центру панели	Paneļa centrā
+lv	Поведение окон и дока	Logu un doka darbība
+lv	Погода рядом с часами	Laikapstākļi pie pulksteņa
+lv	Подготовить обновление	Sagatavot atjauninājumu
+lv	Подготовка QR…	Sagatavo QR kodu…
+lv	Подключить .ics	Pievienot .ics
+lv	Подключить локальный календарь iCalendar	Pievienot lokālu iCalendar kalendāru
+lv	Подключить профиль «%1»?	Pievienot profilu „%1”?
+lv	Подменю недоступно	Apakšizvēlne nav pieejama
+lv	Подписанное обновление выполняется…	Notiek parakstīta atjaunināšana…
+lv	Подписанные обновления Smooth	Parakstīti Smooth atjauninājumi
+lv	Подписки iCalendar (HTTPS)	iCalendar abonementi (HTTPS)
+lv	Подписки ещё не проверены.	Abonementi vēl nav pārbaudīti.
+lv	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519 paraksts pārbaudīts. Pakotne vēl nav lejupielādēta.
+lv	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Paraksts un SHA-256 pārbaudīti. Laidiens saglabāts, bet nav instalēts.
+lv	Подтвердить	Apstiprināt
+lv	Поиск KDE не ответил	KDE meklēšana neatbildēja
+lv	Поиск KDE…	Meklē KDE…
+lv	Поиск в интернете	Meklēt tīmeklī
+lv	Поиск по имени или PID…	Meklēt pēc nosaukuma vai PID…
+lv	Поиск приложения…	Meklēt lietotnes…
+lv	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Meklē tikai datņu nosaukumos izvēlētajā mapē. Apstipriniet katra eksporta lasīšanu atsevišķi.
+lv	Поиск файлов, настроек и веб — KRunner	Meklēt datnes, iestatījumus un tīmeklī — KRunner
+lv	Поисковая система и вид Пуска	Meklētājprogramma un sākuma izvēlnes izskats
+lv	Показаны не все данные. Откройте настройки KDE для полного списка.	Daļa datu nav pieejama. Atveriet KDE iestatījumus, lai skatītu pilnu sarakstu.
+lv	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Saglabātie profili un tīkli no NetworkManager kešatmiņas. Jauniem tīkliem, parolēm vai profilu noņemšanai atveriet KDE iestatījumus.
+lv	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Tiek rādītas tikai sapārotās ierīces. Savienošana, atvienošana un sapārošana notiek KDE Bluetooth iestatījumos.
+lv	Показатели GPU, батарея и значки	GPU rādītāji, akumulators un ikonas
+lv	Показать все приложения (%1)	Rādīt visas lietotnes (%1)
+lv	Показать недавние файлы	Rādīt nesenās datnes
+lv	Показать файл .desktop	Rādīt .desktop datni
+lv	Показать ярлык приложения	Rādīt lietotnes saīsni
+lv	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Rādīt pabeigtās lejupielādes (lokāli, pēc noklusējuma izslēgts)
+lv	Показывать завершённые загрузки на панели	Rādīt pabeigtās lejupielādes panelī
+lv	Показывать закреплённые	Rādīt piespraustās lietotnes
+lv	Показывать название приложения в капсуле	Rādīt lietotnes nosaukumu kapsulā
+lv	Показывать недавние файлы KDE	Rādīt nesenās KDE datnes
+lv	Показывать новые снимки из выбранной папки	Rādīt jaunus ekrānattēlus no izvēlētās mapes
+lv	Показывать установленные игры Steam (локально)	Rādīt instalētās Steam spēles (lokāli)
+lv	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Tiek rādītas tikai apstiprinātas lokālās straumes; indikatora neesamība nenozīmē, ka ierīce ir izslēgta.
+lv	Полная дата	Pilns datums
+lv	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE nav apstiprinājusi pilnekrāna režīmu. Tiek izmantoti parastie kapsulas noteikumi.
+lv	Полный	Pilns
+lv	Полный просмотр недоступен: запись изменилась или защищена.	Pilns priekšskatījums nav pieejams: ieraksts ir mainīts vai aizsargāts.
+lv	Положение и скрытие панели	Paneļa novietojums un slēpšana
+lv	Получать события из настроенных подписок	Saņemt notikumus no konfigurētajiem abonementiem
+lv	Порядок быстрых переключателей	Ātro slēdžu secība
+lv	Порядок и состав быстрых плиток.	Ātro flīžu secība un izvēle.
+lv	Почасовой прогноз	Stundas prognoze
+lv	Правила	Noteikumi
+lv	Правила и отображение уведомлений	Paziņojumu noteikumi un attēlojums
+lv	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Lietotņu noteikumi attiecas tikai uz Smooth kapsulu. KDE sistēmas paziņojumi netiek mainīti. Izvēlieties noteikumu blakus lietotnei paziņojumu sarakstā.
+lv	Прежние обои восстановлены	Iepriekšējais fons atjaunots
+lv	При 20% и ниже	Pie 20% un mazāk
+lv	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Nākamajā atvēršanas reizē KDE novietos izvēlni pie atlasītā paneļa elementa.
+lv	При событии, музыке или таймере капсула появится снова	Kapsula atkal parādīsies notikuma, mūzikas vai taimera gadījumā
+lv	Приблизительное активное время	Aptuvenais aktīvais laiks
+lv	Приватность и статистика	Privātums un statistika
+lv	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Lietotne paslēpta tikai sākuma izvēlnē. Meklēšana un piespraustie ieraksti netiek mainīti.
+lv	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Lietotnes %1–%2 no %3 · kreisais klikšķis uz priekšu, labais atpakaļ
+lv	Приложения и Пуск	Lietotnes un Sākums
+lv	Применить к выбранному дисплею	Pielietot atlasītajam displejam
+lv	Примерное исчерпание: %1	Aptuvenais izsmelšanas laiks: %1
+lv	Приостановить / возобновить	Apturēt / atsākt
+lv	Присоединиться к встрече	Pievienoties sapulcei
+lv	Проверить	Pārbaudīt
+lv	Проверка выбранного файла…	Pārbauda atlasīto datni…
+lv	Проверка или загрузка подписанного релиза…	Pārbauda vai lejupielādē parakstīto laidienu…
+lv	Проверь импортируемые настройки	Pārskatiet importējamos iestatījumus
+lv	Проверять локальную папку релизов	Pārbaudīt lokālo laidienu mapi
+lv	Проверяю запись…	Pārbauda ierakstu…
+lv	Прогноз на 7 дней	7 dienu prognoze
+lv	Прогноз на выбранный день	Prognoze izvēlētajai dienai
+lv	Прозрачное стекло (%):	Stikla caurspīdīgums (%):
+lv	Прозрачный фон отдельной панели Smooth	Atsevišķa Smooth paneļa caurspīdīgs fons
+lv	Просмотр выбранной записи	Atlasītā ieraksta priekšskatījums
+lv	Профиль Codex	Codex profils
+lv	Процент батареи	Akumulatora procents
+lv	Процессы	Procesi
+lv	Работают %1 · ожидают %2 · завершили %3	%1 darbojas · %2 gaida · %3 pabeigti
+lv	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Virtuālā darbvirsma „%1” tiks noņemta. Tās logi var tikt pārvietoti uz citām darbvirsmām.
+lv	Рабочий стол изменился. Повторите действие.	Darbvirsma mainīta. Atkārtojiet darbību.
+lv	Раздел	Nodalījums
+lv	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Vēstures apjomu un glabāšanu konfigurē Klipper. Smooth piespraušana nemaina šos iestatījumus.
+lv	Размер меню	Sākuma izvēlnes izmērs
+lv	Размер меню, закреплённые и скрытые приложения	Izvēlnes izmērs, piespraustās un slēptās lietotnes
+lv	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Anotācijas tikai atlasītajai datnei. Tiek saglabāta jauna patstāvīga SVG kopija; oriģināls netiek mainīts.
+lv	Размещать островки по трём группам	Izvietot saliņas trijās grupās
+lv	Разобрать	Parsēt
+lv	Разрешена	Atļauts
+lv	Разрешить доступ к открытому SmoothClipboard	Atļaut piekļuvi atbloķētam SmoothClipboard
+lv	Разрешить запись автозапуска	Iespējot automātiskās palaišanas ierakstu
+lv	Рамка стекла	Stikla rāmis
+lv	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Atpazīt kodus nepārprotami atvērtos paziņojumos (kopēt tikai pēc pieprasījuma)
+lv	Режим пустой капсулы	Tukšas kapsulas režīms
+lv	Релиз изменился. Проверьте обновления заново.	Laidiens ir mainījies. Pārbaudiet atjauninājumus vēlreiz.
+lv	Ресурсы системы	Sistēmas resursi
+lv	Ручной размер	Pielāgots izmērs
+lv	Ручной размер меняется в редакторе панели KDE.	Pielāgoto garumu mainiet KDE paneļu redaktorā.
+lv	С данными GPU	Ar GPU datiem
+lv	Самый израсходованный	Visvairāk izmantots
+lv	Сброс: %1	Atiestate: %1
+lv	Сбросить настройки раздела «%1»?	Atiestatīt sadaļas „%1” iestatījumus?
+lv	Сбросить раздел	Atiestatīt sadaļu
+lv	Сведения Bluetooth недоступны	Bluetooth informācija nav pieejama
+lv	Сведения недоступны	Informācija nav pieejama
+lv	Свернуть список	Sakļaut sarakstu
+lv	Сверху слева	Augšā pa kreisi
+lv	Сверху справа	Augšā pa labi
+lv	Сводка Smooth	Smooth kopsavilkums
+lv	Свой рисунок	Savs attēls
+lv	Свой текст	Savs teksts
+lv	Свой текст капсулы	Savas kapsulas teksts
+lv	Своя	Pielāgota
+lv	Свёрнуто	Sakļauts
+lv	Сейчас играет	Pašlaik atskaņo
+lv	Сеть · отправка	Tīkls · sūtīšana
+lv	Сеть · приём	Tīkls · saņemšana
+lv	Синхронизация подписок выключена.	Abonementu sinhronizācija ir atspējota.
+lv	Системные настройки	Sistēmas iestatījumi
+lv	Системные настройки и диспетчер задач	Sistēmas iestatījumi un uzdevumu pārvaldnieks
+lv	Системные показатели	Sistēmas rādītāji
+lv	Системный или непроверенный процесс	Sistēmas vai nepārbaudīts process
+lv	Системный трей	Sistēmas paziņojumu josla
+lv	Системный трей: %1 значков	Sistēmas paziņojumu josla: %1 ikonas
+lv	Скачать проверенный пакет	Lejupielādēt pārbaudītu pakotni
+lv	Скорость %1%/ч · прогноз к сбросу %2%	Ātrums %1%/st. · prognoze atiestates brīdī %2%
+lv	Скорость диска	Diska ātrums
+lv	Скругление углов (%)	Stūru noapaļošana (%)
+lv	Скрывать уведомления Smooth поверх полноэкранного окна	Paslēpt Smooth paziņojumus virs pilnekrāna loga
+lv	Скрыт	Paslēpts
+lv	Скрыта	Paslēpta
+lv	Скрытые приложения	Slēptās lietotnes
+lv	Скрыть запись автозапуска	Paslēpt automātiskās palaišanas ierakstu
+lv	Скрыть из меню приложений	Paslēpt no sākuma izvēlnes
+lv	Скрыть приложение в капсуле	Izslēgt lietotnes paziņojumus kapsulā
+lv	Скрыть текущее в капсуле	Aizvērt pašreizējo paziņojumu kapsulā
+lv	Скрыть уведомления	Paslēpt paziņojumus
+lv	Следующие приложения	Nākamās lietotnes
+lv	Смена раскладки не подтверждена	Tastatūras izkārtojuma maiņa nav apstiprināta
+lv	Сменить .ics	Mainīt .ics
+lv	Смешанное состояние	Jaukts stāvoklis
+lv	Смонтирован	Montēts
+lv	Смонтировать и открыть выбранный съёмный раздел?	Pievienot un atvērt izvēlēto noņemamo nodalījumu?
+lv	Снизу слева	Apakšā pa kreisi
+lv	Снизу справа	Apakšā pa labi
+lv	Снимок профиля	Profila momentuzņēmums
+lv	Снять закрепление выбранной записи в Klipper?	Atspraust atlasīto ierakstu Klipper?
+lv	Событие…	Notikums…
+lv	События за выбранный период: %1	Notikumi atlasītajā periodā: %1
+lv	События: %1	Notikumi: %1
+lv	Содержимое корзины будет удалено без возможности восстановления.	Atkritnes saturs tiks neatgriezeniski izdzēsts.
+lv	Содержимое:	Saturs:
+lv	Создать новый рабочий стол в конце списка?	Izveidot jaunu virtuālo darbvirsmu saraksta beigās?
+lv	Создать папку закреплений	Izveidot piesprausto lietotņu mapi
+lv	Состояние неизвестно	Stāvoklis nezināms
+lv	Состояние профиля подтверждено	Profila stāvoklis apstiprināts
+lv	Состояние системы	Sistēmas stāvoklis
+lv	Сохранено	Saglabāts
+lv	Сохранить в KWallet	Saglabāt KWallet
+lv	Сохранить итоги задач ИИ	Saglabāt MI uzdevumu kopsavilkumu
+lv	Сохранить копию	Saglabāt kopiju
+lv	Сохранить настройки Smooth	Saglabāt Smooth iestatījumus
+lv	Сохранить новую размеченную копию SVG	Saglabāt jaunu anotētu SVG kopiju
+lv	Сохранить островки выбранной панели	Saglabāt atlasītā paneļa saliņas
+lv	Сохранённые сети Wi-Fi	Saglabātie Wi-Fi tīkli
+lv	Список событий сокращён до 500 записей.	Notikumu saraksts ir ierobežots līdz 500 ierakstiem.
+lv	Спокойные анимации без прыжков	Mierīgas animācijas bez lēkāšanas
+lv	Средняя кнопка закрывает окно	Peles vidējais klikšķis aizver logu
+lv	Ссылки	Saites
+lv	Старт	Sākums
+lv	Старые локальные	Vecie lokālie
+lv	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Vecie lokālie piespraustie ieraksti bez šifrēšanas. Tie netiek automātiski pārvietoti. Šeit tos var tikai apskatīt, kopēt vai dzēst.
+lv	Статус устарел	Statuss novecojis
+lv	Стоматолог завтра в 15:30	Zobārsts rīt plkst. 15.30
+lv	Сторона экрана	Ekrāna mala
+lv	Сумма по умолчанию	Kopējais pēc noklusējuma
+lv	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Esošais StatusNotifierWatcher nav pieejams. Sistēmas iebūvētā paziņojumu josla nav mainīta.
+lv	Существующих профилей нет. Создание доступно в настройках KDE.	Nav esošu profilu. Izveidojiet profilu KDE iestatījumos.
+lv	Счётчики сообщений по заголовкам приложений	Ziņojumu skaitītāji pēc lietotņu logu virsrakstiem
+lv	Таймер: 1ч 30м, 90 сек…	Taimeris: 1 st. 30 min., 90 sek.…
+lv	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Tiks pielietoti arī datnē norādītie saliņu grupu, izskata, sākuma izvēlnes, temperatūras mērvienību un pirmās nedēļas dienas iestatījumi.
+lv	Текст композиции	Dziesmas vārdi
+lv	Текст скрыт	Teksts paslēpts
+lv	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Pašreizējais tīkla savienojums var tikt pārtraukts. NetworkManager pārvalda pārējos saglabātos profilus.
+lv	Текущие	Pašreizējie
+lv	Тема и прозрачность	Motīvs un caurspīdīgums
+lv	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Motīvs, akcents, stikls, noapaļojums, rāmis, ēnas, animācijas un fonts.
+lv	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Motīvs: %1, caurspīdīgums: %2%. Mapes un piespraustie elementi tiks aizstāti. Personas dati un privātie slēdži netiks importēti.
+lv	Температура CPU: %1	CPU temperatūra: %1
+lv	Температура: %1	Temperatūra: %1
+lv	Тени островков (%)	Saliņu ēnas (%)
+lv	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Ēnas pēc noklusējuma ir izslēgtas. Augsta kontrasta režīms saglabā salasāmu rāmi bez ēnām.
+lv	Тихий режим капсулы	Klusais kapsulas režīms
+lv	Тишина	Klusums
+lv	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Tikai Smooth iestatījumi. Piespraustie elementi, personas dati, privātie avoti un KDE iestatījumi netiek mainīti.
+lv	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Tikai atstarpes starp saliņām. Ritināšana virs ikonām, atvērtajiem paneļiem un slīdņiem darbojas kā agrāk.
+lv	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Tikai pašreizējā lietotāja procesi. Aizsargātus un nepārbaudītus procesus nevar pabeigt. CPU ir daļa no sistēmas kopējās jaudas; RAM var ietvert koplietotas lapas.
+lv	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Tikai noņemamas ierīces, kas nav sistēmas ierīces. Netiek veikta piespiedu izstumšana vai citu disku atvienošana.
+lv	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Tikai pašreizējais fons un jūsu izvēlētā lokālā datne. Citi displeji un stikla stils netiek mainīti.
+lv	Только уже сохранённые профили; ключи и пароли не читаются.	Tikai jau saglabātie profili; atslēgas un paroles netiek lasītas.
+lv	Тонировка стекла (%)	Stikla tonējums (%)
+lv	Точка	Punkts
+lv	Требуется ручное восстановление пакета.	Pakotne ir jāatjauno manuāli.
+lv	Трей KDE недоступен	KDE sistēmas paziņojumu josla nav pieejama
+lv	У кнопки Пуск	Pie sākuma pogas
+lv	Уведомление изменилось или код устарел	Paziņojums ir mainīts vai kodam beidzies derīgums
+lv	Уведомления · %1	Paziņojumi · %1
+lv	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Stūri attiecas tikai uz atvērto Smooth paneli tā paša displejā. Kad panelis ir aizvērts, paziņojumi paliek kapsulā. Sistēmas paziņojumu joslu novietojumu mainiet KDE iestatījumos.
+lv	Удалится только локальный список Smooth, не история KDE.	Tiks notīrīts tikai lokālais Smooth saraksts, nevis KDE vēsture.
+lv	Удалить выбранную закреплённую запись?	Noņemt atlasīto piesprausto ierakstu?
+lv	Удалить локальную статистику	Dzēst lokālo statistiku
+lv	Удалить рабочий стол?	Noņemt virtuālo darbvirsmu?
+lv	Удалить текущий рабочий стол	Noņemt pašreizējo virtuālo darbvirsmu
+lv	Удалённый источник обновлений не настроен или выключен.	Attālais atjauninājumu avots nav konfigurēts vai ir atspējots.
+lv	Укажи название и время ЧЧ:ММ	Ievadiet nosaukumu un laiku HH:MM
+lv	Управление музыкой в капсуле	Mūzikas vadība kapsulā
+lv	Управление панелями недоступно; используйте редактор KDE	Paneļu vadība nav pieejama; izmantojiet KDE redaktoru
+lv	Установить выбранные обои только на этом мониторе?	Iestatīt izvēlēto fonu tikai šajā monitorā?
+lv	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Vai instalēt parakstīto versiju %1 un pārstartēt tikai Plasma čaulu? Kļūmes gadījumā tiks atjaunota iepriekšējā versija.
+lv	Установлена версия %1	Instalēta versija %1
+lv	Установлено %1 · релиз %2	Instalēts %1 · laidiens %2
+lv	Устройств: %1	Ierīces: %1
+lv	Устройства Bluetooth KDE	KDE Bluetooth ierīces
+lv	Учитывать режим энергосбережения	Ievērot enerģijas taupīšanas režīmu
+lv	Учтено за неделю: %1 · дней с данными: %2/7	Šonedēļ reģistrēts: %1 · dienas ar datiem: %2/7
+lv	Учёт времени приложений (локально)	Lietotņu izmantošanas laika uzskaite (lokāli)
+lv	Файл настроек не подходит	Nederīga iestatījumu datne
+lv	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Datnes validācija neizdevās. Nepieciešams svaigs lokāls eksports ar zināmiem laukiem un pieejamām projektu mapēm.
+lv	Файлы добавлены в закладки	Datnes pievienotas grāmatzīmēm
+lv	Файлы и изображения KDE	KDE datnes un attēli
+lv	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper glabā datnes un attēlus. Glabāšanu starp sesijām un vēstures ierobežojumu konfigurējiet KDE; šifrēšana nav garantēta.
+lv	Файлы из Klipper	Datnes no Klipper
+lv	Файлы из индекса KDE	Datnes no KDE indeksa
+lv	Физический источник по умолчанию	Noklusējuma fiziskais avots
+lv	Физический источник по умолчанию недоступен	Noklusējuma fiziskais avots nav pieejams
+lv	Фокус завершён: %1 мин.	Koncentrēšanās pabeigta: %1 min.
+lv	Формат времени	Laika formāts
+lv	Формат часов, секунды и дата	Pulksteņa formāts, sekundes un datums
+lv	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Pulksteņa, datuma un tukšās kapsulas formāti. Lietotāja teksts tiek saglabāts.
+lv	Цвет акцента	Akcenta krāsa
+lv	Цвет акцента (#RRGGBB):	Akcenta krāsa (#RRGGBB):
+lv	Цвет стекла по обоям	Stikla krāsa no fona attēla
+lv	Часть подписок недоступна. Показаны только полученные события.	Daži abonementi nav pieejami. Tiek rādīti tikai saņemtie notikumi.
+lv	Часть профилей не успела обновиться	Daži profili netika laikus atjaunināti
+lv	Часы и календарь	Pulkstenis un kalendārs
+lv	Часы и капсула	Pulkstenis un kapsula
+lv	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Lielākas vērtības padara stiklu blīvāku. Saliņu tonējums ir ierobežots līdz 30–95%.
+lv	Числа показывают	Skaitļi rāda
+lv	Читаю…	Lasa…
+lv	Чтение диска	Diska lasīšana
+lv	Шрифт Inter (только Smooth)	Inter fonts (tikai Smooth)
+lv	Шрифт Smooth	Smooth fonts
+lv	Шрифт Smooth: %1	Smooth fonts: %1
+lv	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Fonts mainās tikai Smooth; KDE sistēmas fonts netiek mainīts.
+lv	Экран Plasma %1	Plasma ekrāns %1
+lv	Экспорт и импорт оформления	Izskata eksports un imports
+lv	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Kopsavilkuma eksports satur tikai uzdevumu skaitu pēc pakalpojuma sniedzējiem un statusiem, bez ID, ceļiem un piekļuves pilnvarām. Uzdevuma esamību pie sniedzēja apstiprina tikai atlasītais eksports.
+lv	Экспорт оформления	Eksportēt izskatu
+lv	Экспорт только числа задач	Eksportēt tikai uzdevumu skaitu
+lv	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Eksports novecojis: darbības nav pieejamas. Sagatavojiet jaunu eksportu.
+lv	Эскиз недоступен	Sīktēls nav pieejams
+lv	Эта панель заблокирована или экран недоступен. Изменения отключены.	Šis panelis ir bloķēts vai tā displejs nav pieejams. Izmaiņas ir atspējotas.
+lv	Это недавние публичные события, а не календарь вкладов.	Tie ir nesenie publiskie notikumi, nevis ieguldījumu kalendārs.
+lv	Эффекты рабочего стола	Darbvirsmas efekti
+lv	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Nepārprotami norādīti avoti no calendar-subscriptions.json. Tikai lasīšana; kalendārā nekas netiek ierakstīts.
+lv	Ядро не отвечает	Kodols neatbild
+lv	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Valoda maina tikai Smooth saskarni. KDE sistēmas dialogi paliek sistēmas valodā.
+lv	Яркость внешних дисплеев	Ārējo displeju spilgtums
+lv	не показывать	nerādīt
+lv	только число	tikai skaits
+lv	эта панель	šis panelis
+lv	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  rakstiet, lai meklētu
+lv	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — atlasīt, atstarpes taustiņš — priekšskatīt, Enter — kopēt. Ctrl+P — piespraust. Ielīmējiet manuāli ar Ctrl+V vēlamajā lietotnē.
+lv	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: atlasīt; atstarpe: priekšskatīt; Enter: kopēt un aizvērt. Mērķa logā nospiediet Ctrl+V.

@@ -1,0 +1,762 @@
+lang	source	translation
+nl	%1 · вклады: %2	%1 · bijdragen: %2
+nl	%1 · события: %2	%1 · gebeurtenissen: %2
+nl	%1 КБ/с	%1 kB/s
+nl	%1 МБ/с	%1 MB/s
+nl	%1 активных, %2 профилей	%1 actief, %2 profielen
+nl	%1 д. 	%1 d. 
+nl	%1 ч %2 мин.	%1 u %2 min.
+nl	%1 ч. %2 мин.	%1 u. %2 min.
+nl	%1ч %2м	%1u %2m
+nl	+5 мин.	+5 min.
+nl	12 часов	12 uur
+nl	15 мин.	15 min.
+nl	24 часа	24 uur
+nl	25 мин.	25 min.
+nl	25 минут	25 minuten
+nl	30 дней	30 dagen
+nl	5 мин.	5 min.
+nl	60 мин.	60 min.
+nl	7 дней	7 dagen
+nl	< 1 мин.	< 1 min.
+nl	<1м	<1m
+nl	API раскладки KDE недоступен	API voor KDE-toetsenbordindeling niet beschikbaar
+nl	AQI (EU)	AQI (EU)
+nl	AQI (US)	AQI (VS)
+nl	Bluetooth	Bluetooth
+nl	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, accu's, netwerk en schijven
+nl	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopieert het geselecteerde item en sluit het venster. Druk in het doelvenster op Ctrl+V.
+nl	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU: hoogste waargenomen activiteit van de DRM-client, niet het totaal per toepassing. Gedeelde clients, niet-ondersteunde stuurprogramma's en niet-beschikbare tellers worden weergegeven als ‘—’. Schijf: alleen opslaglees- en schrijftellers; netwerkgegevens per proces zijn niet beschikbaar.
+nl	GPU: %1   Батарея: %2	GPU: %1   Accu: %2
+nl	GitHub · %1 публичных событий	GitHub · %1 openbare gebeurtenissen
+nl	GitHub · вклады: %1	GitHub · bijdragen: %1
+nl	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS en een vertrouwde publieke sleutel uit update.json. Geen automatisch downloaden of installeren.
+nl	KDE	KDE
+nl	KDE отклонил изменение или дисплей отключён.	KDE heeft de wijziging geweigerd of het scherm is losgekoppeld.
+nl	KWallet	KWallet
+nl	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet is niet beschikbaar of is vergrendeld; vastgemaakte items zijn verborgen. Ontgrendel SmoothClipboard handmatig. Er wordt niet onversleuteld opgeslagen.
+nl	KWin: запрос живого размытия активен	KWin: aanvraag voor dynamische vervaging actief
+nl	MPRIS недоступен	MPRIS niet beschikbaar
+nl	NetworkManager недоступен	NetworkManager niet beschikbaar
+nl	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager is niet beschikbaar. Gebruik de netwerkinstellingen van KDE.
+nl	OCR изображения	OCR van afbeelding
+nl	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR niet beschikbaar: Tesseract en taalpakketten zijn vereist.
+nl	OCR: выбрать сохранённый файл	OCR: opgeslagen bestand kiezen
+nl	QR для текста или ссылки	QR-code voor tekst of een link
+nl	QR недоступен: запись изменилась или защищена.	QR-code niet beschikbaar: het item is gewijzigd of beschermd.
+nl	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 gecontroleerd; installeer afzonderlijk via het lokale script terwijl het stabiele paneel is uitgeschakeld. Het actieve testpaneel blijft ongewijzigd.
+nl	Smooth	Smooth
+nl	Smooth %1	Smooth %1
+nl	Spectacle	Spectacle
+nl	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks is niet beschikbaar. Gebruik Apparaten in Dolphin of het eigen apparaatbeheer van KDE.
+nl	VPN / WireGuard	VPN / WireGuard
+nl	VPN, точка доступа, ночной цвет	VPN, hotspot, Nachtlicht
+nl	Wi-Fi/WWAN включены	Wi-Fi/WWAN ingeschakeld
+nl	Wi-Fi/WWAN выключены	Wi-Fi/WWAN uitgeschakeld
+nl	Windows	Vensters
+nl	Автоматически показывать устройства	Apparaten automatisch tonen
+nl	Автоматически проверять подписанные обновления	Automatisch controleren op ondertekende updates
+nl	Аккаунт не указан	Geen account opgegeven
+nl	Активен	Actief
+nl	Акцент из системной темы / обоев KDE	Accentkleur uit het KDE-systeemthema of de achtergrond
+nl	Аудиосервис недоступен	Audioservice niet beschikbaar
+nl	А–Я / A–Z	А–Я / A–Z
+nl	Баланс по экспорту: %1	Saldo uit export: %1
+nl	Батареи	Accu's
+nl	Батареи не обнаружены	Geen accu's gedetecteerd
+nl	Батарея одновременно с погодой	Accu naast het weer
+nl	Батарея рядом с часами	Accu naast de klok
+nl	Без данных погоды показывается дата	Datum tonen als weergegevens ontbreken
+nl	Без доп. столбца	Zonder extra kolom
+nl	Без рамки	Zonder rand
+nl	Безопасно размонтировать выбранный раздел?	Geselecteerde partitie veilig ontkoppelen?
+nl	Ближайшие сети (кэш)	Netwerken in de buurt (cache)
+nl	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Alleen de vlag Hidden wordt gewijzigd. Het oorspronkelijke bestand blijft in een besloten back-up bewaard.
+nl	Буфер и файлы	Klembord en bestanden
+nl	Буфер обмена, QR и OCR	Klembord, QR en OCR
+nl	Быстрые переключатели	Snelle schakelaars
+nl	В окне ИИ	In het AI-paneel
+nl	В папку…	Aan map toevoegen…
+nl	Введите не менее трёх символов	Voer ten minste drie tekens in
+nl	Вернуть прежние обои	Vorige achtergrond herstellen
+nl	Вероятность осадков	Neerslagkans
+nl	Вид меню Пуск	Uiterlijk van het startmenu
+nl	Вид музыкальной капсулы, длительность и позиция уведомлений.	Uiterlijk van de muziekcapsule, duur en positie van meldingen.
+nl	Вид островка	Uiterlijk van het eiland
+nl	Вид показателей	Weergave van meters
+nl	Видеокарты	Grafische kaarten
+nl	Видеокарты не обнаружены	Geen grafische kaarten gedetecteerd
+nl	Видимость, порядок и группы островков.	Zichtbaarheid, volgorde en groepen van eilanden.
+nl	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Het inschakelen van de hotspot kan de huidige Wi-Fi-verbinding verbreken. Doorgaan?
+nl	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Wi-Fi en mobiel netwerk inschakelen? Beide radioverbindingen worden toegestaan.
+nl	Включить звук физического микрофона по умолчанию?	Standaard fysieke microfoon weer inschakelen?
+nl	Внешнее кольцо — короткий период, внутреннее — недельный.	Buitenste ring: kortste periode; binnenste ring: eerstvolgende weekperiode.
+nl	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Geen externe schermen met bevestigde KDE-helderheidsregeling gevonden.
+nl	Волна появления островков	Verschijningsgolf van eilanden
+nl	Волна при входе указателя (если KDE не сообщает о появлении)	Verschijningsgolf als de aanwijzer binnenkomt (als KDE het verschijnen niet meldt)
+nl	Воспроизвести или поставить на паузу	Afspelen of pauzeren
+nl	Восстановить прежние обои только на этом мониторе?	Vorige achtergrond alleen op dit scherm herstellen?
+nl	Время показа уведомления (сек.)	Weergaveduur van meldingen (sec.)
+nl	Время работы: %1	Bedrijfstijd: %1
+nl	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Maak handmatig een aparte SmoothClipboard-portefeuille met een niet-leeg wachtwoord in KWalletManager en ontgrendel deze. Bewaar er geen andere gegevens in: de toepassing krijgt toegang tot de volledige portefeuille. Maximaal 20 items / 64 KiB. Er wordt niets opgeslagen als de portefeuille niet beschikbaar is.
+nl	Все плееры исключены	Alle spelers zijn uitgesloten
+nl	Все по центру	Alles in het midden
+nl	Все приложения — категории	Alle toepassingen — categorieën
+nl	Все приложения — по алфавиту	Alle toepassingen — alfabetisch
+nl	Все процессы	Alle processen
+nl	Встреча	Vergadering
+nl	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Ingebouwde Plasma-widgets worden afzonderlijk ingesteld via het eigen systeemvak.
+nl	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Ingebouwde voorvertoning van bestanden en afbeeldingen niet beschikbaar. Gebruik Klipper.
+nl	Вся сторона экрана	Volledige schermrand
+nl	Второй календарь недоступен	Tweede agenda niet beschikbaar
+nl	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Kies een speciaal voorbereid smooth-agent-targets-v1-JSON-bestand met alleen lokale ID's en statussen. Smooth leest geen gespreksgeschiedenis, accounts of projectinhoud.
+nl	Выбор цвета	Kleurkiezer
+nl	Выбранные	Geselecteerde
+nl	Выбранный плеер исключён	Geselecteerde speler is uitgesloten
+nl	Выбранный плеер недоступен	Geselecteerde speler is niet beschikbaar
+nl	Выбрано	Geselecteerd
+nl	Выбрать другой рисунок	Andere afbeelding kiezen
+nl	Выбрать изображение	Afbeelding kiezen
+nl	Выбрать изображение для OCR	Afbeelding voor OCR kiezen
+nl	Выбрать локальное изображение	Lokale afbeelding kiezen
+nl	Выбрать локальные обои	Lokale achtergrond kiezen
+nl	Выбрать локальный текст LRC	Lokaal LRC-bestand kiezen
+nl	Выбрать локальный экспорт задач ИИ	Lokale export van AI-taken kiezen
+nl	Выбрать медиаплеер	Mediaspeler selecteren
+nl	Выбрать рисунок кнопки Пуск	Afbeelding voor startknop kiezen
+nl	Выбрать шрифт Smooth	Smooth-lettertype kiezen
+nl	Выбрать шрифт…	Lettertype kiezen…
+nl	Выбрать экспорт задач	Taakexport kiezen
+nl	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Wi-Fi en mobiel netwerk uitschakelen? De verbinding kan wegvallen. Ethernet en Bluetooth blijven ongewijzigd.
+nl	Выразительная	Uitgesprokener
+nl	Выход приложения	Toepassingsuitvoer
+nl	Где показывать аккаунт	Waar het account wordt weergegeven
+nl	Где показывать новые уведомления	Nieuwe meldingen weergeven
+nl	Горячие клавиши Smooth	Smooth-sneltoetsen
+nl	Горячие клавиши: %1 активны, %2 недоступны	Sneltoetsen: %1 actief, %2 niet beschikbaar
+nl	Громкость плеера	Volume van speler
+nl	Громкость приложения	Volume van toepassing
+nl	Громкость приложения недоступна	Toepassingsvolume niet beschikbaar
+nl	Группа / процесс	Groep / proces
+nl	Группировать аккаунты по сервису	Accounts per dienst groeperen
+nl	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Venstergroepering, muiswiel, wisselen van bureaublad en zichtbaarheid van de prullenbak.
+nl	Группы приложений	Toepassingsgroepen
+nl	Данные Bluetooth недоступны	Bluetooth-gegevens niet beschikbaar
+nl	Данные GPU недоступны	GPU-gegevens niet beschikbaar
+nl	Данные батареи недоступны	Accugegevens niet beschikbaar
+nl	Действие недоступно	Actie niet beschikbaar
+nl	Действие с экспортом задач не подтверждено	Actie op taakexport niet bevestigd
+nl	Действия приложения	Toepassingsacties
+nl	Действия с рабочими столами	Acties voor virtuele bureaubladen
+nl	День недели и число	Weekdag en dag
+nl	Диск · запись	Schijf · schrijven
+nl	Диск · чтение	Schijf · lezen
+nl	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Schijf: %1  ·  Accu: %2  ·  CPU: %3 °C
+nl	Диск: свободно %1, занято %2	Schijf: %1 vrij, %2 gebruikt
+nl	Длина панели	Paneellengte
+nl	Для CalDAV и редактирования используйте календарь KDE.	Gebruik de KDE-agenda voor CalDAV en bewerken.
+nl	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Ontkoppel partities vóór het uitwerpen. Gebruik het eigen apparaatbeheer als de knop niet beschikbaar is.
+nl	Дней подряд	Opeenvolgende dagen
+nl	Дней с данными: %1/%2	Dagen met gegevens: %1/%2
+nl	До полного заряда	Tot volledig opgeladen
+nl	До разряда	Tot ontladen
+nl	Добавить рабочий стол?	Virtueel bureaublad toevoegen?
+nl	Дополнительные горячие клавиши Smooth (только свободные)	Extra Smooth-sneltoetsen (alleen niet-toegewezen)
+nl	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Aanvullende lokale Codex-, Claude- en T3-exports: ~/.config/smooth-plasma/ai-status.json. Zonder expliciet gekozen bestand wordt niets gelezen.
+nl	Дополнительные плитки	Extra tegels
+nl	Дополнительные системные плитки	Extra systeemtegels
+nl	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet-limiet bereikt: 20 items / 64 KiB
+nl	Доступен	Beschikbaar
+nl	Другой провайдер	Andere aanbieder
+nl	Единицы температуры	Temperatuureenheden
+nl	Жесты сенсорного экрана	Aanraakschermgebaren
+nl	Живое размытие	Dynamische vervaging
+nl	Живое размытие недоступно; используется локальный фон	Dynamische vervaging niet beschikbaar; lokale achtergrond wordt gebruikt
+nl	Живой спектр только выходного звука (локально)	Live spectrum van alleen de geluidsuitvoer (lokaal)
+nl	Жёлтый	Geel
+nl	Завершения ИИ в капсуле	Voltooide AI-taken in capsule
+nl	Завершить выбранный процесс	Geselecteerd proces beëindigen
+nl	Завершить процесс	Proces beëindigen
+nl	Заглушить физический микрофон по умолчанию?	Standaard fysieke microfoon dempen?
+nl	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Versie %1 (%2 MB) naar een lokale map downloaden zonder te installeren?
+nl	Загрузить историю	Geschiedenis laden
+nl	Загрузить старые записи	Oude vastgemaakte items laden
+nl	Загрузка…	Laden…
+nl	Задача %1	Taak %1
+nl	Закрепить %1	%1 vastmaken
+nl	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Geselecteerd item vastmaken in Klipper? Maak geen vertrouwelijke gegevens vast. KDE kan het item tussen sessies onversleuteld bewaren.
+nl	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Geselecteerde tekst vastmaken in de aparte ontgrendelde SmoothClipboard-portefeuille? Bewaar geen andere gegevens in deze portefeuille; KWallet geeft toegang tot de volledige portefeuille. Zonder toegang wordt niets opgeslagen.
+nl	Закрепить локальные файлы	Lokale bestanden vastmaken
+nl	Закрепление недоступно. Откройте Klipper.	Vastmaken niet beschikbaar. Open Klipper.
+nl	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Voor het vastmaken van bestanden en afbeeldingen is een nieuwere Klipper-versie nodig. Gebruik KDE-instellingen.
+nl	Закреплённые записи KWallet обновлены	Vastgemaakte KWallet-items bijgewerkt
+nl	Закреплённые записи обновлены	Vastgemaakte items bijgewerkt
+nl	Закреплённые файлы	Vastgemaakte bestanden
+nl	Закрыть просмотр	Voorvertoning sluiten
+nl	Закрыть уведомление	Melding sluiten
+nl	Записи изменились; обнови список KWallet	Items zijn gewijzigd; vernieuw de KWallet-lijst
+nl	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Item geselecteerd in Klipper. Plak handmatig (Ctrl+V).
+nl	Запись есть	Item aanwezig
+nl	Запись изменилась или защищена	Item gewijzigd of beschermd
+nl	Запись на диск	Schrijven naar schijf
+nl	Запись недоступна. Откройте Klipper.	Item niet beschikbaar. Open Klipper.
+nl	Запоминать выбор в поиске	Zoekkeuzes onthouden
+nl	Запоминать выбранные приложения при поиске (локально)	Bij zoeken gekozen toepassingen onthouden (lokaal)
+nl	Запрос выполнен	Verzoek uitgevoerd
+nl	Запрошено закрепление в Klipper.	Vastmaken aangevraagd in Klipper.
+nl	Запрошено открытие в локальном приложении	Openen in lokale toepassing aangevraagd
+nl	Запрошено снятие закрепления в Klipper.	Losmaken in Klipper aangevraagd.
+nl	Запусти любой MPRIS-плеер	Start een MPRIS-speler
+nl	Заряд Bluetooth и съёмные носители	Bluetooth-accu en verwisselbare media
+nl	Заряжена	Opgeladen
+nl	Защита неизвестна	Beveiliging onbekend
+nl	Защищённое копирование не подтверждено	Beschermd kopiëren niet bevestigd
+nl	Защищённое копирование недоступно; обычное копирование кода отключено.	Beschermd kopiëren niet beschikbaar; normaal kopiëren van de code is uitgeschakeld.
+nl	Знак Smooth	Smooth-symbool
+nl	Значки и числа	Symbolen en getallen
+nl	Значок звука рядом с часами	Geluidsicoon naast de klok
+nl	Значок сети рядом с часами	Netwerkicoon naast de klok
+nl	ИИ	AI
+nl	ИИ · %1	AI · %1
+nl	ИИ: завершили %1	AI: %1 voltooid
+nl	ИИ: завершили %1, ошибок %2	AI: %1 voltooid, %2 mislukt
+nl	ИИ: ожидают ответа %1	AI: %1 wachten op antwoord
+nl	Игры Steam	Steam-spellen
+nl	Извлечь размонтированное съёмное устройство?	Ontkoppeld verwisselbaar apparaat uitwerpen?
+nl	Изменение не подтверждено; проверьте настройки KDE	Wijziging niet bevestigd; controleer KDE-instellingen
+nl	Изменение применяется только к выбранному дисплею после нажатия кнопки.	De wijziging geldt alleen voor het geselecteerde scherm nadat op de knop is gedrukt.
+nl	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Wisseling van bureaublad niet bevestigd. Controleer de huidige toestand.
+nl	Измените обои штатными средствами KDE.	Wijzig de achtergrond via de eigen KDE-bureaubladinstellingen.
+nl	Изображение из Klipper	Afbeelding uit Klipper
+nl	Изображение не удалось открыть	Afbeelding kon niet worden geopend
+nl	Изображение недоступно	Afbeelding niet beschikbaar
+nl	Изображение слишком велико или недоступно.	Afbeelding is te groot of niet beschikbaar.
+nl	Израсходовано	Verbruikt
+nl	Израсходовано %1%	%1% verbruikt
+nl	Импорт настроек Smooth	Smooth-instellingen importeren
+nl	Импорт оформления	Uiterlijk importeren
+nl	Индикаторы микрофона и камеры	Microfoon- en camera-indicatoren
+nl	Индикаторы панели и часы	Paneelindicatoren en klok
+nl	Исключения	Uitzonderingen
+nl	Исключён	Uitgesloten
+nl	Исключённые плееры	Uitgesloten spelers
+nl	Используется в локальном аудио/видеопотоке	Gebruikt in een lokale audio-/videostream
+nl	Используется история KDE; Smooth её не сохраняет.	KDE-geschiedenis wordt gebruikt; Smooth slaat deze niet op.
+nl	История выбора удалена	Keuzegeschiedenis verwijderd
+nl	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Geschiedenis wordt alleen op verzoek geladen. Smooth bewaart deze niet; geheimen en codes met bekende patronen worden verborgen.
+nl	История изменилась или запись защищена	Geschiedenis gewijzigd of item beschermd
+nl	История изменилась. Выберите запись заново.	Geschiedenis gewijzigd. Selecteer het item opnieuw.
+nl	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Geschiedenis blijft in Klipper. Bestanden en afbeeldingen worden alleen op verzoek geopend.
+nl	Источники подписок не настроены или выключены.	Abonnementsbronnen zijn niet ingesteld of uitgeschakeld.
+nl	Итог фокуса в уведомлении	Melding met focusoverzicht
+nl	Итоги сохранены без ID и путей	Overzicht opgeslagen zonder ID's en paden
+nl	Как в Windows	Zoals in Windows
+nl	Как в системе	Systeem volgen
+nl	Как сейчас	Zoals nu
+nl	Какой лимит показывать	Welke limiet tonen
+nl	Календарь KDE	KDE-agenda
+nl	Календарь вкладов GitHub не настроен или недоступен.	GitHub-bijdragenkalender is niet ingesteld of niet beschikbaar.
+nl	Календарь подключён	Agenda gekoppeld
+nl	Календарь, таймер, фокус	Agenda, timer, focus
+nl	Камера рядом с часами (при использовании)	Camera naast de klok (bij gebruik)
+nl	Капсула:	Capsule:
+nl	Капсула: активные микрофон и камера	Capsule: actieve microfoon en camera
+nl	Капсула: изменение громкости	Capsule: volumewijzigingen
+nl	Капсула: количество новых уведомлений	Capsule: aantal nieuwe meldingen
+nl	Капсула: управление музыкой при наведении	Capsule: muziekbediening bij aanwijzen
+nl	Капсула: ход воспроизведения	Capsule: afspeelvoortgang
+nl	Квоты и задачи ИИ	AI-quota en taken
+nl	Клик переключает окна группы	Klik wisselt tussen gegroepeerde vensters
+nl	Клик текущего рабочего стола открывает обзор	Klik op huidig bureaublad opent het overzicht
+nl	Кнопка Пуск	Startknop
+nl	Кнопка Пуск и место открытия	Startknop en openingspositie
+nl	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	De code kan alleen binnen 45 seconden na ontvangst van de geselecteerde melding worden gekopieerd. Klipper krijgt een geheimmarkering om deze uit de geschiedenis te houden; klembordsynchronisatie kan de code naar andere apparaten overbrengen.
+nl	Код не найден	Code niet gevonden
+nl	Код подтверждения скрыт	Verificatiecode verborgen
+nl	Код скопирован	Code gekopieerd
+nl	Колесо меняет громкость приложения	Muiswiel wijzigt toepassingsvolume
+nl	Колесо над пустой частью панели	Muiswiel boven lege paneelruimte
+nl	Колесо переключает окна группы	Muiswiel wisselt tussen groepsvensters
+nl	Колесо переключает рабочие столы	Muiswiel wisselt van virtueel bureaublad
+nl	Кольцо на аккаунт	Een ring per account
+nl	Команда KWin недоступна. Откройте настройки.	KWin-opdracht niet beschikbaar. Open instellingen.
+nl	Команда выполнена. Проверяем состояние.	Opdracht uitgevoerd. Toestand wordt gecontroleerd.
+nl	Команда недоступна на этой системе	Opdracht niet beschikbaar op dit systeem
+nl	Команда передана KWin; состояние обновляется.	Actie naar KWin gestuurd; toestand wordt vernieuwd.
+nl	Компактный	Compact
+nl	Контрастное оформление	Uiterlijk met hoog contrast
+nl	Копировать код	Code kopiëren
+nl	Копия сохранена	Kopie opgeslagen
+nl	Корзина KDE недоступна	KDE-prullenbak niet beschikbaar
+nl	Корзина в панели приложений	Prullenbak in het dock
+nl	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Buitenste groepen blijven aan de paneelranden, de middelste groep in het midden. Bij weinig ruimte komen de groepen dichter bij elkaar en worden sommige secundaire eilanden tijdelijk verborgen. De gewone volgorde blijft behouden.
+nl	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth-limiet: 64 vastgemaakte Klipper-items. Maak één item los.
+nl	Лимиты Claude	Claude-limieten
+nl	Лимиты Codex	Codex-limieten
+nl	Локальная навигация недоступна на этой системе.	Lokale navigatie is niet beschikbaar op dit systeem.
+nl	Локальная папка стабильных релизов не настроена	Lokale map voor stabiele versies niet ingesteld
+nl	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Lokale aanwijzing wanneer de aanwijzer weggaat. KDE bepaalt of en wanneer het paneel wordt verborgen.
+nl	Локальная статистика времени приложений (выключено по умолчанию)	Lokale gebruiksduurstatistieken van toepassingen (standaard uit)
+nl	Локальное обновление доступно	Lokale update beschikbaar
+nl	Локальные данные агентов	Lokale agentgegevens
+nl	Локальные задачи ИИ	Lokale AI-taken
+nl	Локальные и подписанные обновления	Lokale en ondertekende updates
+nl	Локальные обновления Smooth	Lokale Smooth-updates
+nl	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Lokale tellers voor Telegram, Discord en WhatsApp; KDE-tellers hebben voorrang.
+nl	Локальные экспорты и прогноз	Lokale exports en prognose
+nl	Локальный аудиосервис недоступен	Lokale audioservice niet beschikbaar
+nl	Локальный просмотр недоступен. Откройте запись в Klipper.	Lokale voorvertoning niet beschikbaar. Open het item in Klipper.
+nl	Локальный релиз: %1	Lokale versie: %1
+nl	Лёгкая обратная волна в режиме автоскрытия	Subtiele omgekeerde golf bij automatisch verbergen
+nl	Медиаплеер	Mediaspeler
+nl	Менеджер программ	Softwarebeheer
+nl	Меньше	Minder
+nl	Меню пусто	Menu is leeg
+nl	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Alleen bestaande afzonderlijke Smooth-panelen worden gewijzigd. Voeg een paneel toe of verplaats het naar een ander scherm in de KDE-paneeleditor.
+nl	Место открытия Пуска	Positie van het startmenu
+nl	Микрофон рядом с часами (при использовании)	Microfoon naast de klok (bij gebruik)
+nl	Модель недавних файлов KDE недоступна	KDE-model voor recente bestanden niet beschikbaar
+nl	Модель неизвестна	Model onbekend
+nl	Модуль поиска KDE недоступен	KDE-zoekmodule niet beschikbaar
+nl	Мониторинг	Bewaking
+nl	Музыка и капсула	Muziek en capsule
+nl	На панели показываются до 4 выбранных устройств.	Maximaal 4 geselecteerde apparaten verschijnen op het paneel.
+nl	Наблюдение: %1	Waargenomen: %1
+nl	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Standaardbelasting is het hoogste niveau van alle grafische kaarten; geheugen en temperatuur betreffen de eerste kaart. ‘—’ betekent dat gegevens ontbreken.
+nl	Нагрузка: %1 · VRAM: %2 / %3	Belasting: %1 · VRAM: %2 / %3
+nl	Назад к истории	Terug naar geschiedenis
+nl	Названия и числа	Namen en getallen
+nl	Найдены панели Smooth: %1	Smooth-panelen gevonden: %1
+nl	Найти в истории…	Zoeken in geschiedenis…
+nl	Найти настройку…	Instelling zoeken…
+nl	Найти панели Smooth	Smooth-panelen zoeken
+nl	Найти песню и текст в Spotify	Nummer en songtekst zoeken in Spotify
+nl	Найти приложение или посчитать выражение…	Toepassing zoeken of uitdrukking berekenen…
+nl	Напоминания из подключённых календарей	Herinneringen uit gekoppelde agenda's
+nl	Напомнить за (мин.)	Herinneren vooraf (min.)
+nl	Настройки KDE	KDE-instellingen
+nl	Настройки Smooth	Smooth-instellingen
+nl	Настройки выбранной панели применены	Instellingen van geselecteerd paneel toegepast
+nl	Настройки дисплеев KDE	KDE-scherminstellingen
+nl	Настройки истории Klipper	Klipper-geschiedenisinstellingen
+nl	Настройки меню	Startmenu-instellingen
+nl	Настройки не найдены	Geen instellingen gevonden
+nl	Настройки недоступны. Открой настройки Klipper в системном трее.	Instellingen niet beschikbaar. Open Klipper-instellingen via het systeemvak.
+nl	Настройки ночного цвета KDE	KDE-instellingen voor Nachtlicht
+nl	Настройки рабочих столов KDE	KDE-instellingen voor virtuele bureaubladen
+nl	Настройки раздела восстановлены	Sectie-instellingen hersteld
+nl	Настройки сети KDE	KDE-netwerkinstellingen
+nl	Настройки уведомлений KDE	KDE-meldingsinstellingen
+nl	Настройки хранения Klipper	Klipper-bewaarinstellingen
+nl	Настройки экрана	Scherminstellingen
+nl	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Eigen navigatie niet bevestigd; alleen de gecontroleerde projectmap kan worden geopend.
+nl	Не менее указанного числа дней: начало серии неизвестно.	Ten minste dit aantal dagen: begin van de reeks is onbekend.
+nl	Не смонтирован	Ontkoppeld
+nl	Не удалось восстановить настройки раздела	Sectie-instellingen konden niet worden hersteld
+nl	Не удалось добавить папку	Map kon niet worden toegevoegd
+nl	Не удалось запустить безопасное обновление.	De veilige update kon niet worden gestart.
+nl	Не удалось изменить звук; обновите список	Geluid kon niet worden gewijzigd; vernieuw de lijst
+nl	Не удалось обновить подписки.	Abonnementen konden niet worden vernieuwd.
+nl	Не удалось открыть выбранный поиск KDE	Geselecteerde KDE-zoekopdracht kon niet worden geopend
+nl	Не удалось открыть или изменить закреплённые записи	Vastgemaakte items konden niet worden gelezen of gewijzigd
+nl	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Verbinding kon niet worden bevestigd. Controleer netwerk in KDE-instellingen.
+nl	Не удалось проверить подписанный релиз.	Ondertekende versie kon niet worden gecontroleerd.
+nl	Не удалось распознать длительность	Duur kon niet worden herkend
+nl	Не удалось сохранить итоги; выбери новый JSON-файл	Overzicht kon niet worden opgeslagen; kies een nieuw JSON-bestand
+nl	Не удалось сохранить: выбери новое имя SVG	Opslaan mislukt: kies een nieuwe SVG-bestandsnaam
+nl	Не удалось сохранить; выбери новый файл .json	Opslaan mislukt; kies een nieuw .json-bestand
+nl	Не удалось удалить историю	Geschiedenis kon niet worden verwijderd
+nl	Неактивно	Inactief
+nl	Недавние приложения Smooth	Recente Smooth-toepassingen
+nl	Недавние файлы KDE	Recente KDE-bestanden
+nl	Недавние файлы недоступны	Recente bestanden niet beschikbaar
+nl	Недавние файлы этого приложения	Recente bestanden van deze toepassing
+nl	Некорректный ответ аудиосервиса	Ongeldig antwoord van audioservice
+nl	Некорректный ответ ядра	Ongeldig antwoord van kern
+nl	Некорректный файл лимитов	Ongeldig limietenbestand
+nl	Некоторые значки временно недоступны	Sommige pictogrammen tijdelijk niet beschikbaar
+nl	Неполный календарь: неизвестные дни оставлены пустыми.	Onvolledige kalender: onbekende dagen blijven leeg.
+nl	Непрозрачность (%):	Ondoorzichtigheid (%):
+nl	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Niet-opgeslagen gegevens kunnen verloren gaan. Alleen een normale SIGTERM wordt verzonden.
+nl	Нет активных аудиопотоков	Geen actieve audiostreams
+nl	Нет актуальных данных	Geen actuele gegevens
+nl	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Geen gegevens = ‘—’. Schaal voor overdrachtssnelheid past zich automatisch aan de geschiedenis aan.
+nl	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Geen extra pictogrammen. Klik op 'Instellen' om ze te kiezen.
+nl	Нет доступного плеера	Geen speler beschikbaar
+nl	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Geen lijst in cache. Zoek netwerken in KDE.
+nl	Нет доступных действий KDE	Geen KDE-acties beschikbaar
+nl	Нет доступных плееров	Geen spelers beschikbaar
+nl	Нет задач в экспорте	Geen taken in export
+nl	Нет закреплённых записей	Geen vastgemaakte items
+nl	Нет записей за этот день	Niets geregistreerd op deze dag
+nl	Нет недавних файлов KDE	Geen recente KDE-bestanden
+nl	Нет отображаемых приложений	Geen zichtbare toepassingen
+nl	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Geen gekoppelde bronnen. Lokale JSON: ~/.config/smooth-plasma/limits.json; geen API-sleutels of -verzoeken gebruikt.
+nl	Нет подключённых устройств с данными о заряде.	Geen aangesloten apparaten met accugegevens.
+nl	Нет подходящих записей	Geen overeenkomende items
+nl	Нет подходящих процессов	Geen overeenkomende processen
+nl	Нет подходящих системных инструментов	Geen overeenkomende systeemhulpmiddelen
+nl	Нет приложений в этой категории	Geen toepassingen in deze categorie
+nl	Нет скрытых приложений	Geen verborgen toepassingen
+nl	Нет сохранённых профилей Wi-Fi	Geen opgeslagen Wi-Fi-profielen
+nl	Нет съёмных носителей	Geen verwisselbare media
+nl	Нет уведомлений KDE	Geen KDE-meldingen
+nl	Нет устройств с доступным зарядом	Geen apparaten die accuniveau melden
+nl	Ничего не найдено в KDE	Geen resultaten gevonden in KDE
+nl	Новая задача…	Nieuwe taak…
+nl	Новые уведомления KDE	Nieuwe KDE-meldingen
+nl	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Nachtlicht: pauzeren/hervatten via de eigen KWin-opdracht. Andere blokkeringen kunnen actief blijven.
+nl	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+nl	Оба приложения останутся закреплёнными.	Beide toepassingen blijven vastgemaakt.
+nl	Обновить и перезапустить	Bijwerken en herstarten
+nl	Обновление (сек):	Vernieuwen (sec.):
+nl	Обновление не прошло. Предыдущая версия восстановлена.	De update is mislukt. De vorige versie is hersteld.
+nl	Обновление подписок…	Abonnementen vernieuwen…
+nl	Обновления Smooth	Smooth-updates
+nl	Обои изменены на этом мониторе	Achtergrond gewijzigd op dit scherm
+nl	Обои или монитор изменились. Обновите список.	Achtergrond of scherm gewijzigd. Vernieuw de lijst.
+nl	Обои этого монитора	Achtergrond van dit scherm
+nl	Обычная	Normaal
+nl	Одиночные процессы	Afzonderlijke processen
+nl	Ожидает	Wachtend
+nl	Ожидание…	Wachten…
+nl	Окна только с этого монитора	Alleen vensters op dit scherm
+nl	Окна: %1	Vensters: %1
+nl	Окно перемещено	Venster verplaatst
+nl	Окно уже на экране	Venster staat al op dit scherm
+nl	Операция выполнена	Bewerking uitgevoerd
+nl	Операция не подтверждена	Bewerking niet bevestigd
+nl	Операция недоступна или её результат не подтверждён	Bewerking niet beschikbaar of resultaat niet bevestigd
+nl	Основной	Primair
+nl	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primaire en tweede agenda, eerste weekdag en herinneringstijd. Gebeurtenissen blijven behouden.
+nl	Основной календарь	Primaire agenda
+nl	Основной календарь недоступен; показан григорианский	Primaire agenda niet beschikbaar; gregoriaanse agenda wordt getoond
+nl	Осталось %1%	%1% resterend
+nl	Островки выбранной панели	Eilanden van geselecteerd paneel
+nl	Островки и их порядок	Eilanden en hun volgorde
+nl	Островок	Eiland
+nl	Отдельная иконка для каждого окна	Apart pictogram voor elk venster
+nl	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Deze schakelaars verbergen geen afzonderlijke eilanden of capsulewaarschuwingen. Op smalle panelen worden alleen passende pictogrammen weergegeven.
+nl	Отдельные панели Smooth не найдены	Geen afzonderlijke Smooth-panelen gevonden
+nl	Отключить профиль «%1»?	Profiel ‘%1’ verbreken?
+nl	Отключён	Verbroken
+nl	Отключённый экран	Losgekoppeld scherm
+nl	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify wordt geopend. Alleen de titel en artiest worden verzonden; de songtekst is afhankelijk van de beschikbaarheid in de dienst.
+nl	Открытая сеть	Open netwerk
+nl	Открытие не подтверждено: обнови экспорт или проверь приложение	Openen niet bevestigd: vernieuw export of controleer toepassing
+nl	Открыть Dolphin	Dolphin openen
+nl	Открыть Spotify	Spotify openen
+nl	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Geselecteerde taak in %1 openen? Er wordt geen modelverzoek verzonden.
+nl	Открыть задачу	Taak openen
+nl	Открыть корзину	Prullenbak openen
+nl	Открыть корзину в файловом менеджере	Prullenbak openen in bestandsbeheer
+nl	Открыть локальную папку выбранного проекта?	Lokale map van geselecteerd project openen?
+nl	Открыть настройки автозапуска KDE	KDE-instellingen voor automatisch starten openen
+nl	Открыть профиль GitHub: %1	GitHub-profiel openen: %1
+nl	Открыть системные настройки	Systeeminstellingen openen
+nl	Открыть этот поиск в KRunner	Deze zoekopdracht in KRunner openen
+nl	Отображение календаря и время напоминания	Agendaweergave en herinneringstijd
+nl	Отображение лимитов ИИ	Weergave van AI-quota
+nl	Отображение уведомлений и музыки	Weergave van meldingen en muziek
+nl	Оформление и закрепления импортированы	Uiterlijk en vastgemaakte items geïmporteerd
+nl	Очистить недавние приложения	Recente toepassingen wissen
+nl	Очистить недавние приложения Smooth?	Recente Smooth-toepassingen wissen?
+nl	Очистка и перемещение доступны в файловом менеджере.	Legen en verplaatsen zijn beschikbaar in bestandsbeheer.
+nl	Ошибка	Fout
+nl	Панели по мониторам	Panelen per scherm
+nl	Панель KDE	KDE-paneel
+nl	Панель изменилась. Обновите список.	Paneel gewijzigd. Vernieuw de lijst.
+nl	Панель не найдена. Измените обои штатными средствами KDE.	Paneel niet gevonden. Wijzig de achtergrond via de eigen KDE-bureaubladinstellingen.
+nl	Папка закреплений	Map met vastgemaakte toepassingen
+nl	Папка локальных экспортов лимитов ИИ	Map met lokale exports van AI-limieten
+nl	Папка проекта	Projectmap
+nl	Папка снимков экрана	Map met schermafdrukken
+nl	Первый	Eerste
+nl	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Schakelaars van gebruikersitems wijzigen alleen de vlag Hidden. Starten hangt ook van andere voorwaarden af. Beheer systeemitems en startscripts in de eigen KDE-editor.
+nl	Переместить на экран	Naar scherm verplaatsen
+nl	Перемещение окна не подтверждено	Vensterverplaatsing niet bevestigd
+nl	Перерыв завершён	Pauze voltooid
+nl	Переставить островки мышью	Eilanden herschikken met de muis
+nl	Перетащи файлы сюда	Bestanden hier neerzetten
+nl	Перетащите на экран	Naar scherm slepen
+nl	Период: %1 — %2	Periode: %1 — %2
+nl	Плавные анимации	Vloeiende animaties
+nl	Плавные переходы	Vloeiende overgangen
+nl	Плитки	Tegels
+nl	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Toepassingstegels of lijst, grootte en alfabetische modus. Verborgen toepassingen en recente items blijven behouden.
+nl	По нажатию на часы — только календарь	Klik op klok opent alleen agenda
+nl	По островкам	Aan eilanden aanpassen
+nl	По расписанию	Gepland
+nl	По центру	Midden
+nl	По центру панели	In het midden van het paneel
+nl	Поведение окон и дока	Gedrag van vensters en dock
+nl	Погода рядом с часами	Weer naast de klok
+nl	Подготовить обновление	Update voorbereiden
+nl	Подготовка QR…	QR-code voorbereiden…
+nl	Подключить .ics	.ics koppelen
+nl	Подключить локальный календарь iCalendar	Lokale iCalendar koppelen
+nl	Подключить профиль «%1»?	Profiel ‘%1’ verbinden?
+nl	Подменю недоступно	Submenu niet beschikbaar
+nl	Подписанное обновление выполняется…	Ondertekende update wordt uitgevoerd…
+nl	Подписанные обновления Smooth	Ondertekende Smooth-updates
+nl	Подписки iCalendar (HTTPS)	iCalendar-abonnementen (HTTPS)
+nl	Подписки ещё не проверены.	Abonnementen zijn nog niet gecontroleerd.
+nl	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519-handtekening gecontroleerd. Het pakket is nog niet gedownload.
+nl	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Handtekening en SHA-256 gecontroleerd. Versie opgeslagen maar niet geïnstalleerd.
+nl	Поиск KDE не ответил	KDE-zoekfunctie reageerde niet
+nl	Поиск KDE…	KDE doorzoeken…
+nl	Поиск в интернете	Zoeken op internet
+nl	Поиск по имени или PID…	Zoeken op naam of PID…
+nl	Поиск приложения…	Toepassingen zoeken…
+nl	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Zoekt alleen naar bestandsnamen in de geselecteerde map. Geef afzonderlijk toestemming voor het lezen van elke export.
+nl	Поиск файлов, настроек и веб — KRunner	Bestanden, instellingen en web doorzoeken — KRunner
+nl	Поисковая система и вид Пуска	Zoekmachine en uiterlijk van Start
+nl	Показаны не все данные. Откройте настройки KDE для полного списка.	Niet alle gegevens zijn beschikbaar. Open KDE-instellingen voor de volledige lijst.
+nl	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Opgeslagen profielen en netwerken uit de NetworkManager-cache. Open KDE-instellingen voor nieuwe netwerken, wachtwoorden of het verwijderen van profielen.
+nl	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Alleen gekoppelde apparaten worden getoond. Verbinden, verbinding verbreken en koppelen gebeuren in KDE-Bluetooth-instellingen.
+nl	Показатели GPU, батарея и значки	GPU-meters, accu en pictogrammen
+nl	Показать все приложения (%1)	Alle toepassingen tonen (%1)
+nl	Показать недавние файлы	Recente bestanden tonen
+nl	Показать файл .desktop	.desktop-bestand tonen
+nl	Показать ярлык приложения	Toepassingssnelkoppeling tonen
+nl	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Voltooide downloads tonen (lokaal, standaard uit)
+nl	Показывать завершённые загрузки на панели	Voltooide downloads op paneel tonen
+nl	Показывать закреплённые	Vastgemaakte toepassingen tonen
+nl	Показывать название приложения в капсуле	Toepassingsnaam in capsule tonen
+nl	Показывать недавние файлы KDE	Recente KDE-bestanden tonen
+nl	Показывать новые снимки из выбранной папки	Nieuwe schermafdrukken uit gekozen map tonen
+nl	Показывать установленные игры Steam (локально)	Geïnstalleerde Steam-spellen tonen (lokaal)
+nl	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Alleen bevestigde lokale streams worden getoond; geen indicator betekent niet dat het apparaat uitstaat.
+nl	Полная дата	Volledige datum
+nl	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	Schermvullende modus niet bevestigd door KDE. De gebruikelijke capsuleregels gelden.
+nl	Полный	Volledig
+nl	Полный просмотр недоступен: запись изменилась или защищена.	Volledige voorvertoning niet beschikbaar: item gewijzigd of beschermd.
+nl	Положение и скрытие панели	Paneelpositie en verbergen
+nl	Получать события из настроенных подписок	Gebeurtenissen uit ingestelde abonnementen ontvangen
+nl	Порядок быстрых переключателей	Volgorde van snelle schakelaars
+nl	Порядок и состав быстрых плиток.	Volgorde en selectie van snelle tegels.
+nl	Почасовой прогноз	Verwachting per uur
+nl	Правила	Regels
+nl	Правила и отображение уведомлений	Meldingsregels en weergave
+nl	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Toepassingsregels gelden alleen in de Smooth-capsule. KDE-systeemmeldingen blijven ongewijzigd. Kies een regel naast een toepassing in de meldingslijst.
+nl	Прежние обои восстановлены	Vorige achtergrond hersteld
+nl	При 20% и ниже	Bij 20% of lager
+nl	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Bij de volgende opening plaatst KDE het menu naast het geselecteerde paneelelement.
+nl	При событии, музыке или таймере капсула появится снова	De capsule verschijnt opnieuw bij een gebeurtenis, muziek of timer
+nl	Приблизительное активное время	Geschatte actieve tijd
+nl	Приватность и статистика	Privacy en statistieken
+nl	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Toepassing alleen verborgen in Start. Zoeken en vastgemaakte items blijven ongewijzigd.
+nl	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Toepassingen %1–%2 van %3 · links klikken: verder, rechts klikken: terug
+nl	Приложения и Пуск	Toepassingen en Start
+nl	Применить к выбранному дисплею	Toepassen op geselecteerd scherm
+nl	Примерное исчерпание: %1	Geschatte uitputting: %1
+nl	Приостановить / возобновить	Pauzeren / hervatten
+nl	Присоединиться к встрече	Deelnemen aan vergadering
+nl	Проверка выбранного файла…	Geselecteerd bestand controleren…
+nl	Проверка или загрузка подписанного релиза…	Ondertekende versie controleren of downloaden…
+nl	Проверь импортируемые настройки	Controleer de te importeren instellingen
+nl	Проверять локальную папку релизов	Lokale versiemap controleren
+nl	Проверяю запись…	Item controleren…
+nl	Прогноз на 7 дней	7-daagse verwachting
+nl	Прогноз на выбранный день	Verwachting voor geselecteerde dag
+nl	Прозрачное стекло (%):	Glastransparantie (%):
+nl	Прозрачный фон отдельной панели Smooth	Transparante achtergrond van afzonderlijk Smooth-paneel
+nl	Просмотр выбранной записи	Voorvertoning van geselecteerd item
+nl	Профиль Codex	Codex-profiel
+nl	Процент батареи	Accupercentage
+nl	Процессы	Processen
+nl	Работают %1 · ожидают %2 · завершили %3	%1 actief · %2 wachtend · %3 voltooid
+nl	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Virtueel bureaublad ‘%1’ wordt verwijderd. De vensters kunnen naar andere bureaubladen worden verplaatst.
+nl	Рабочий стол изменился. Повторите действие.	Bureaublad gewijzigd. Herhaal de actie.
+nl	Раздел	Partitie
+nl	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Omvang en behoud van geschiedenis worden in Klipper ingesteld. Vastmaken in Smooth wijzigt deze instellingen niet.
+nl	Размер меню	Grootte van het startmenu
+nl	Размер меню, закреплённые и скрытые приложения	Menugrootte, vastgemaakte en verborgen toepassingen
+nl	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Annotaties gelden alleen voor het geselecteerde bestand. Een nieuwe zelfstandige SVG-kopie wordt opgeslagen; het origineel blijft ongewijzigd.
+nl	Размещать островки по трём группам	Eilanden in drie groepen plaatsen
+nl	Разобрать	Ontleden
+nl	Разрешена	Toegestaan
+nl	Разрешить доступ к открытому SmoothClipboard	Toegang tot ontgrendeld SmoothClipboard toestaan
+nl	Разрешить запись автозапуска	Item voor automatisch starten inschakelen
+nl	Рамка стекла	Glasrand
+nl	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Codes herkennen in expliciet geopende meldingen (alleen kopiëren op verzoek)
+nl	Режим пустой капсулы	Modus voor lege capsule
+nl	Релиз изменился. Проверьте обновления заново.	Versie gewijzigd. Controleer updates opnieuw.
+nl	Ресурсы системы	Systeembronnen
+nl	Ручной размер	Aangepaste grootte
+nl	Ручной размер меняется в редакторе панели KDE.	Wijzig de aangepaste lengte in de KDE-paneeleditor.
+nl	С данными GPU	Met GPU-gegevens
+nl	Самый израсходованный	Meest verbruikt
+nl	Сброс: %1	Reset: %1
+nl	Сбросить настройки раздела «%1»?	Instellingen in ‘%1’ herstellen?
+nl	Сбросить раздел	Sectie herstellen
+nl	Сведения Bluetooth недоступны	Bluetooth-informatie niet beschikbaar
+nl	Сведения недоступны	Informatie niet beschikbaar
+nl	Свернуть список	Lijst inklappen
+nl	Сверху слева	Linksboven
+nl	Сверху справа	Rechtsboven
+nl	Сводка Smooth	Smooth-overzicht
+nl	Свой рисунок	Eigen afbeelding
+nl	Свой текст	Eigen tekst
+nl	Свой текст капсулы	Eigen capsulatekst
+nl	Своя	Aangepast
+nl	Свёрнуто	Ingeklapt
+nl	Сейчас играет	Wordt nu afgespeeld
+nl	Сеть · отправка	Netwerk · verzenden
+nl	Сеть · приём	Netwerk · ontvangen
+nl	Синхронизация подписок выключена.	Abonnementssynchronisatie uitgeschakeld.
+nl	Системные настройки	Systeeminstellingen
+nl	Системные настройки и диспетчер задач	Systeeminstellingen en taakbeheer
+nl	Системные показатели	Systeemmeters
+nl	Системный или непроверенный процесс	Systeem- of niet-geverifieerd proces
+nl	Системный трей	Systeemvak
+nl	Системный трей: %1 значков	Systeemvak: %1 pictogrammen
+nl	Скачать проверенный пакет	Gecontroleerd pakket downloaden
+nl	Скорость %1%/ч · прогноз к сбросу %2%	Tempo %1%/u · prognose bij reset %2%
+nl	Скорость диска	Schijfsnelheid
+nl	Скругление углов (%)	Hoekafronding (%)
+nl	Скрывать уведомления Smooth поверх полноэкранного окна	Smooth-meldingen boven een schermvullend venster verbergen
+nl	Скрыт	Verborgen
+nl	Скрыта	Verborgen
+nl	Скрытые приложения	Verborgen toepassingen
+nl	Скрыть запись автозапуска	Item voor automatisch starten verbergen
+nl	Скрыть из меню приложений	Verbergen in het startmenu
+nl	Скрыть приложение в капсуле	Toepassing in capsule dempen
+nl	Скрыть текущее в капсуле	Huidige melding in capsule sluiten
+nl	Скрыть уведомления	Meldingen verbergen
+nl	Следующие приложения	Volgende toepassingen
+nl	Смена раскладки не подтверждена	Wijziging van toetsenbordindeling niet bevestigd
+nl	Сменить .ics	.ics wijzigen
+nl	Смешанное состояние	Gemengde toestand
+nl	Смонтирован	Aangekoppeld
+nl	Смонтировать и открыть выбранный съёмный раздел?	Geselecteerde verwisselbare partitie aankoppelen en openen?
+nl	Снизу слева	Linksonder
+nl	Снизу справа	Rechtsonder
+nl	Снимок профиля	Momentopname van profiel
+nl	Снять закрепление выбранной записи в Klipper?	Geselecteerd item losmaken in Klipper?
+nl	Событие…	Gebeurtenis…
+nl	События за выбранный период: %1	Gebeurtenissen in geselecteerde periode: %1
+nl	События: %1	Gebeurtenissen: %1
+nl	Содержимое корзины будет удалено без возможности восстановления.	De inhoud van de prullenbak wordt definitief verwijderd.
+nl	Содержимое:	Inhoud:
+nl	Создать новый рабочий стол в конце списка?	Nieuw virtueel bureaublad aan het einde van de lijst maken?
+nl	Создать папку закреплений	Map met vastgemaakte toepassingen maken
+nl	Состояние неизвестно	Toestand onbekend
+nl	Состояние профиля подтверждено	Profieltoestand bevestigd
+nl	Состояние системы	Systeemstatus
+nl	Сохранить в KWallet	Opslaan in KWallet
+nl	Сохранить итоги задач ИИ	Overzicht van AI-taken opslaan
+nl	Сохранить копию	Kopie opslaan
+nl	Сохранить настройки Smooth	Smooth-instellingen opslaan
+nl	Сохранить новую размеченную копию SVG	Nieuwe geannoteerde SVG-kopie opslaan
+nl	Сохранить островки выбранной панели	Eilanden van geselecteerd paneel opslaan
+nl	Сохранённые сети Wi-Fi	Opgeslagen Wi-Fi-netwerken
+nl	Список событий сокращён до 500 записей.	De lijst met gebeurtenissen is beperkt tot 500 items.
+nl	Спокойные анимации без прыжков	Rustige animaties zonder stuiteren
+nl	Средняя кнопка закрывает окно	Middelste muisknop sluit venster
+nl	Ссылки	Links
+nl	Старт	Start
+nl	Старые локальные	Oude lokale items
+nl	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Oude lokale vastgemaakte items zonder versleuteling. Deze worden niet automatisch overgezet. U kunt ze hier alleen bekijken, kopiëren of verwijderen.
+nl	Статус устарел	Status verouderd
+nl	Стоматолог завтра в 15:30	Tandarts morgen om 15:30
+nl	Сторона экрана	Schermrand
+nl	Сумма по умолчанию	Totaal standaard
+nl	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Bestaande StatusNotifierWatcher niet beschikbaar. Eigen systeemvak blijft ongewijzigd.
+nl	Существующих профилей нет. Создание доступно в настройках KDE.	Geen bestaande profielen. Maak er een aan via KDE-instellingen.
+nl	Счётчики сообщений по заголовкам приложений	Berichtentellers op basis van venstertitels
+nl	Таймер: 1ч 30м, 90 сек…	Timer: 1u 30m, 90 sec…
+nl	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Ook de in het bestand opgenomen instellingen voor eilandgroepen, uiterlijk, Start, temperatuureenheden en eerste weekdag worden toegepast.
+nl	Текст композиции	Songtekst
+nl	Текст скрыт	Tekst verborgen
+nl	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	De huidige netwerkverbinding kan wegvallen. NetworkManager beheert de overige opgeslagen profielen.
+nl	Текущие	Huidige
+nl	Тема и прозрачность	Thema en transparantie
+nl	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Thema, accent, glas, afronding, rand, schaduw, animaties en lettertype.
+nl	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Thema: %1, transparantie: %2%. Mappen en vastgemaakte items worden vervangen. Persoonlijke gegevens en privé-instellingen worden niet geïmporteerd.
+nl	Температура CPU: %1	CPU-temperatuur: %1
+nl	Температура: %1	Temperatuur: %1
+nl	Тени островков (%)	Eilandsschaduw (%)
+nl	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Schaduwen staan standaard uit. De hoogcontrastmodus behoudt een leesbare rand zonder schaduw.
+nl	Тихий режим капсулы	Stille capsule
+nl	Тишина	Stilte
+nl	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Alleen Smooth-instellingen. Vastgemaakte items, persoonlijke gegevens, privébronnen en KDE-instellingen blijven ongewijzigd.
+nl	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Alleen tussenruimten tussen eilanden. Scrollen boven pictogrammen, open panelen en schuifregelaars werkt zoals voorheen.
+nl	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Alleen processen van de huidige gebruiker. Beschermde en niet-geverifieerde processen kunnen niet worden beëindigd. CPU: aandeel van de totale systeemcapaciteit; RAM kan gedeelde pagina's bevatten.
+nl	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Alleen verwisselbare niet-systeemapparaten. Geen geforceerd uitwerpen of loskoppelen van naastgelegen schijven.
+nl	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Alleen de huidige achtergrond en uw gekozen lokale bestand. Andere schermen en de glasstijl blijven ongewijzigd.
+nl	Только уже сохранённые профили; ключи и пароли не читаются.	Alleen bestaande opgeslagen profielen; sleutels en wachtwoorden worden niet gelezen.
+nl	Тонировка стекла (%)	Glastint (%)
+nl	Точка	Stip
+nl	Требуется ручное восстановление пакета.	Handmatig herstel van het pakket is vereist.
+nl	Трей KDE недоступен	KDE-systeemvak niet beschikbaar
+nl	У кнопки Пуск	Bij de startknop
+nl	Уведомление изменилось или код устарел	Melding gewijzigd of code verlopen
+nl	Уведомления · %1	Meldingen · %1
+nl	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Hoeken gelden alleen binnen het geopende Smooth-paneel op het eigen scherm. Bij een gesloten paneel blijven meldingen in de capsule. Stel de positie van systeembanners in via KDE-instellingen.
+nl	Удалится только локальный список Smooth, не история KDE.	Alleen de lokale Smooth-lijst wordt gewist, niet de KDE-geschiedenis.
+nl	Удалить выбранную закреплённую запись?	Geselecteerd vastgemaakt item verwijderen?
+nl	Удалить локальную статистику	Lokale statistieken verwijderen
+nl	Удалить рабочий стол?	Virtueel bureaublad verwijderen?
+nl	Удалить текущий рабочий стол	Huidig virtueel bureaublad verwijderen
+nl	Удалённый источник обновлений не настроен или выключен.	Externe updatebron niet ingesteld of uitgeschakeld.
+nl	Укажи название и время ЧЧ:ММ	Voer een naam en tijd HH:MM in
+nl	Управление музыкой в капсуле	Muziekbediening in capsule
+nl	Управление панелями недоступно; используйте редактор KDE	Paneelbediening niet beschikbaar; gebruik de KDE-editor
+nl	Установить выбранные обои только на этом мониторе?	Geselecteerde achtergrond alleen op dit scherm instellen?
+nl	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Ondertekende versie %1 installeren en alleen de Plasma-shell herstarten? Bij een fout wordt de vorige versie hersteld.
+nl	Установлена версия %1	Versie %1 geïnstalleerd
+nl	Установлено %1 · релиз %2	Geïnstalleerd %1 · versie %2
+nl	Устройств: %1	Apparaten: %1
+nl	Устройства Bluetooth KDE	KDE-Bluetooth-apparaten
+nl	Учитывать режим энергосбережения	Energiebesparingsmodus respecteren
+nl	Учтено за неделю: %1 · дней с данными: %2/7	Deze week geregistreerd: %1 · dagen met gegevens: %2/7
+nl	Учёт времени приложений (локально)	Gebruiksduur van toepassingen bijhouden (lokaal)
+nl	Файл настроек не подходит	Ongeldig instellingenbestand
+nl	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Bestandscontrole mislukt. Een recente lokale export met bekende velden en toegankelijke projectmappen is vereist.
+nl	Файлы добавлены в закладки	Bestanden toegevoegd aan bladwijzers
+nl	Файлы и изображения KDE	KDE-bestanden en afbeeldingen
+nl	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper bewaart bestanden en afbeeldingen. Stel behoud tussen sessies en de geschiedenislimiet in via KDE; versleuteling is niet gegarandeerd.
+nl	Файлы из Klipper	Bestanden uit Klipper
+nl	Файлы из индекса KDE	Bestanden uit KDE-index
+nl	Физический источник по умолчанию	Standaard fysieke bron
+nl	Физический источник по умолчанию недоступен	Standaard fysieke bron niet beschikbaar
+nl	Фокус завершён: %1 мин.	Focus voltooid: %1 min.
+nl	Формат времени	Tijdnotatie
+nl	Формат часов, секунды и дата	Kloknotatie, seconden en datum
+nl	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Notaties van klok, datum en lege capsule. Eigen tekst blijft behouden.
+nl	Цвет акцента	Accentkleur
+nl	Цвет акцента (#RRGGBB):	Accentkleur (#RRGGBB):
+nl	Цвет стекла по обоям	Glaskleur uit achtergrond
+nl	Часть подписок недоступна. Показаны только полученные события.	Sommige abonnementen zijn niet beschikbaar. Alleen opgehaalde gebeurtenissen worden getoond.
+nl	Часть профилей не успела обновиться	Sommige profielen zijn niet op tijd bijgewerkt
+nl	Часы и календарь	Klok en agenda
+nl	Часы и капсула	Klok en capsule
+nl	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Hoe hoger de waarde, hoe ondoorzichtiger het glas. De tint van eilanden ligt tussen 30–95%.
+nl	Числа показывают	Getallen tonen
+nl	Читаю…	Lezen…
+nl	Чтение диска	Schijf lezen
+nl	Шрифт Inter (только Smooth)	Inter-lettertype (alleen Smooth)
+nl	Шрифт Smooth	Smooth-lettertype
+nl	Шрифт Smooth: %1	Smooth-lettertype: %1
+nl	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Lettertype wijzigt alleen binnen Smooth; het KDE-systeemlettertype blijft ongewijzigd.
+nl	Экран Plasma %1	Plasma-scherm %1
+nl	Экспорт и импорт оформления	Uiterlijk exporteren en importeren
+nl	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Overzichtsexport bevat alleen aantallen taken per aanbieder en status, zonder ID's, paden of tokens. Het bestaan van een taak bij een aanbieder wordt alleen bevestigd door de gekozen export.
+nl	Экспорт оформления	Uiterlijk exporteren
+nl	Экспорт только числа задач	Alleen taakaantallen exporteren
+nl	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Export verouderd: acties niet beschikbaar. Bereid een nieuwe export voor.
+nl	Эскиз недоступен	Miniatuur niet beschikbaar
+nl	Эта панель заблокирована или экран недоступен. Изменения отключены.	Dit paneel is vergrendeld of het scherm is niet beschikbaar. Wijzigingen zijn uitgeschakeld.
+nl	Это недавние публичные события, а не календарь вкладов.	Dit zijn recente openbare gebeurtenissen, geen bijdragenkalender.
+nl	Эффекты рабочего стола	Bureaubladeffecten
+nl	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Expliciete bronnen uit calendar-subscriptions.json. Alleen lezen; geen schrijfacties in de agenda.
+nl	Ядро не отвечает	Kern reageert niet
+nl	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Taal wijzigt alleen de Smooth-interface. KDE-systeemdialogen behouden de systeemtaal.
+nl	Яркость внешних дисплеев	Helderheid van externe schermen
+nl	не показывать	niet tonen
+nl	только число	alleen aantal
+nl	эта панель	dit paneel
+nl	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  typ om te zoeken
+nl	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — selecteren, Spatie — voorvertoning, Enter — kopiëren. Ctrl+P — vastmaken. Plak handmatig met Ctrl+V in de gewenste toepassing.
+nl	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: selecteren; spatie: voorbeeld; Enter: kopiëren en sluiten. Druk in het doelvenster op Ctrl+V.

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(SmoothSecretClipboard LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Qml)
+add_library(smoothsecretclipboardplugin MODULE secretclipboardplugin.cpp)
+target_link_libraries(smoothsecretclipboardplugin PRIVATE Qt6::Core Qt6::Gui Qt6::Qml)
+set_target_properties(smoothsecretclipboardplugin PROPERTIES LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/secretclipboard")

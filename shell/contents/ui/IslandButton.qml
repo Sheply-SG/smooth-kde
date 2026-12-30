@@ -68,7 +68,7 @@ Item {
    NumberAnimation{target:b;property:"high";to:1;duration:Math.round(b.hopMs*.30);easing.type:Easing.BezierSpline;easing.bezierCurve:b.rise}
   }
  }
- MouseArea{id:mouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onClicked:b.click()}
+ MouseArea{id:mouse;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onClicked:b.click()}
  QQC2.ToolTip.visible:mouse.containsMouse&&label.length>0
  QQC2.ToolTip.delay:550
  QQC2.ToolTip.text:label

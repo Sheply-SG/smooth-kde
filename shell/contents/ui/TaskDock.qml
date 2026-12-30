@@ -85,6 +85,7 @@ Item {
     property int wheelChild: -1
     property double wheelAt: 0
     readonly property int count: items.count
+    readonly property bool previewContext:windowList.visible&&windowList.contextMode
     signal launchersUpdated(var urls)
     signal windowMoveRequested(string uuid,int pid,string output)
     signal revealAppRequested(string desktopId)
@@ -97,11 +98,8 @@ Item {
         return names
     }
     function moveWindow(row,child,uuid,pid,output) {
-        if (row<0 || row>=count || !monitorNames.includes(output)) return
-        const idx=modelIndex(row,child)
-        const ids=taskModel.data(idx,Tasks.AbstractTasksModel.WinIdList)
-        if (!ids || ids.length!==1 || String(ids[0])!==uuid || taskModel.data(idx,Tasks.AbstractTasksModel.AppPid)!==pid) return
-        if(taskModel.data(idx,Tasks.AbstractTasksModel.IsWindow)!==true) return
+        if (!Number.isInteger(row)||row<0||row>=count||!monitorNames.includes(output)||!windowList.visible||windowList.parentRow!==row||dock.dragChooser) return
+        if(!interactiveWindowIndex(row,child,uuid,pid))return
         windowMoveRequested(uuid,pid,output)
         Qt.callLater(()=>dock.closePreview())
     }
@@ -546,12 +544,25 @@ Item {
                     if(event.hasUrls && dock.dropFiles(task.row,event.urls))event.accept(Qt.CopyAction)
                 }
             }
+            // Let touch tap/hold belong to a real touch handler; do not map a
+            // swipe or synthesized pointer event to mouse reorder or middle-close.
+            TapHandler {
+                id:taskTouch
+                acceptedDevices:PointerDevice.TouchScreen
+                gesturePolicy:TapHandler.DragThreshold
+                property bool held:false
+                property string pressedToken:""
+                function token(){return JSON.stringify([task.row,String(task.model.AppId??""),String(task.launcherUrl),Array.from(task.winIds).map(String),task.appPid])}
+                onPressedChanged:if(pressed){held=false;pressedToken=token();hoverTimer.stop()}
+                onLongPressed:if(pressedToken===token()){held=true;dock.showPreview(task,true)}
+                onTapped:if(!held&&pressedToken===token())task.openTask()
+            }
             MouseArea {
                 id: hit
                 anchors.fill: parent
                 acceptedButtons: Qt.LeftButton | Qt.RightButton | Qt.MiddleButton
                 hoverEnabled: true
-                cursorShape: Qt.PointingHandCursor
+                cursorShape: pressed && task.didDrag ? Qt.ClosedHandCursor : Qt.ArrowCursor
                 preventStealing: pressed
                 onEntered: {
                     hideTimer.stop()
@@ -563,6 +574,7 @@ Item {
                     hideTimer.restart()
                 }
                 onPressed: function(e) {
+                    if(e.source!==Qt.MouseEventNotSynthesized){e.accepted=false;return}
                     task.didDrag = false
                     const pt=mapToItem(items.contentItem,e.x,e.y);task.pressX=dock.vertical?pt.y:pt.x
                     hoverTimer.stop()
@@ -630,7 +642,7 @@ Item {
         Keys.onUpPressed:dock.page(-1)
         Rectangle{anchors.fill:parent;anchors.margins:Math.min(2,Math.min(parent.width,parent.height)/5);radius:Math.min(10,width/2,height/2);color:pageHit.containsMouse?"#35ffffff":"#18ffffff";border.width:overflowControl.activeFocus?1:0;border.color:dock.accent}
         Text{anchors.centerIn:parent;visible:parent.width>=8&&parent.height>=8;text:dock.pageStart>=dock.lastPageStart?"↺":dock.vertical?"⌄":"›";color:dock.accent;font.pixelSize:Math.max(7,Math.min(21,Math.floor(Math.min(parent.width,parent.height)*.68)));font.bold:true}
-        MouseArea{id:pageHit;anchors.fill:parent;acceptedButtons:Qt.LeftButton|Qt.RightButton;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onClicked:e=>dock.page(e.button===Qt.RightButton?-1:1);onWheel:e=>{dock.page((e.angleDelta.y||e.angleDelta.x)>0?-1:1);e.accepted=true}}
+        MouseArea{id:pageHit;anchors.fill:parent;acceptedButtons:Qt.LeftButton|Qt.RightButton;hoverEnabled:true;cursorShape:Qt.ArrowCursor;onClicked:e=>dock.page(e.button===Qt.RightButton?-1:1);onWheel:e=>{dock.page((e.angleDelta.y||e.angleDelta.x)>0?-1:1);e.accepted=true}}
         QQC2.ToolTip.visible:pageHit.containsMouse
         QQC2.ToolTip.text:i18n("Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад",dock.pageStart+1,Math.min(dock.count,dock.pageStart+dock.pageMetrics.slots),dock.count)
     }
@@ -640,6 +652,7 @@ Item {
         id: windowList
         visible: false
         type: PlasmaCore.Dialog.PopupMenu
+        backgroundHints: PlasmaCore.Dialog.NoBackground
         flags: Qt.WindowStaysOnTopHint
         location: dock.panelLocation
         hideOnWindowDeactivate: false
@@ -665,11 +678,14 @@ Item {
         property url launcher: ""
         property url unpinUrl: ""
         readonly property int windowCount: group ? Math.max(1, childModel.count) : 1
+        function normalizedCaption(value){return String(value||"").replace(/\s+/g," ").trim()}
+        readonly property bool duplicateSingleTitle: isWindow&&!group&&normalizedCaption(caption)===normalizedCaption(singlePreview.caption)
+        readonly property bool reserveHeader: !duplicateSingleTitle||contextMode&&!!contextAppId
 
         mainItem: FocusScope {
             id: flyout
             width: windowList.actionPaneOpen?Math.min(dock.maxPopupWidth,dock.u(340)):Math.min(dock.maxPopupWidth,dock.u(770),Math.max(dock.u(212),windowList.windowCount*dock.u(190)+dock.u(20)))
-            height: windowList.actionPaneOpen?dock.u(360):dock.u(windowList.isWindow || windowList.group ? 196 : 55) + (windowList.contextMode ? dock.u(42) : 0) + (windowList.mediaAvailable ? dock.u(48) : 0)
+            height: windowList.actionPaneOpen?dock.u(360):dock.u(windowList.isWindow || windowList.group ? (windowList.reserveHeader?196:162) : 55) + (windowList.contextMode ? dock.u(42) : 0) + (windowList.mediaAvailable ? dock.u(48) : 0)
             focus: true
             Keys.onEscapePressed: dock.closePreview()
 
@@ -690,7 +706,7 @@ Item {
 
             AdaptiveText {
                 id: title
-                visible:!windowList.actionPaneOpen
+                visible:!windowList.actionPaneOpen&&!windowList.duplicateSingleTitle
                 anchors.top: parent.top
                 anchors.left: parent.left
                 anchors.right: parent.right
@@ -746,7 +762,8 @@ Item {
                     onCloseRequested: dock.closeTask(windowList.parentRow, index)
                     windowPid: model.AppPid || 0
                     monitorNames: dock.monitorNames
-                    allowMonitorMove: windowList.contextMode
+                    allowMonitorMove: windowList.visible&&windowList.contextMode&&model.IsMovable===true
+                    allowMonitorDrag:windowList.visible&&!windowList.actionPaneOpen&&!dock.dragChooser&&model.IsMovable===true
                     allowInteractiveMove:windowList.contextMode&&model.IsMovable===true
                     onInteractiveMoveRequested:(uuid,pid)=>dock.interactiveWindowMove(windowList.parentRow,index,uuid,pid)
                     onMoveRequested:(uuid,pid,output)=>dock.moveWindow(windowList.parentRow,index,uuid,pid,output)
@@ -791,8 +808,9 @@ Item {
             }
 
             TaskPreviewCard {
-                anchors.top: title.bottom
-                anchors.topMargin: 8
+                id:singlePreview
+                anchors.top: title.visible?title.bottom:parent.top
+                anchors.topMargin: windowList.reserveHeader&&!title.visible?dock.u(42):8
                 anchors.horizontalCenter: parent.horizontalCenter
                 width:Math.min(dock.u(188),flyout.width-16)
                 height:dock.u(141)
@@ -807,7 +825,8 @@ Item {
                 onCloseRequested: dock.closeTask(windowList.parentRow)
                 windowPid: windowList.appPid
                 monitorNames: dock.monitorNames
-                allowMonitorMove: windowList.contextMode
+                allowMonitorMove: windowList.visible&&windowList.contextMode&&windowList.moveable
+                allowMonitorDrag:windowList.visible&&!windowList.actionPaneOpen&&!dock.dragChooser&&windowList.moveable
                 allowInteractiveMove:windowList.contextMode&&windowList.moveable
                 onInteractiveMoveRequested:(uuid,pid)=>dock.interactiveWindowMove(windowList.parentRow,undefined,uuid,pid)
                 onMoveRequested:(uuid,pid,output)=>dock.moveWindow(windowList.parentRow,undefined,uuid,pid,output)

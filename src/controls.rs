@@ -11,13 +11,19 @@ fn launch(program:&str,args:&[&str])->bool{Command::new(program).args(args).stdi
 fn vol(s:&str)->Option<f64>{s.split_whitespace().nth(1)?.parse::<f64>().ok().map(|x|x*100.0)}
 fn bright(s:&str)->Option<f64>{s.lines().next()?.split(',').nth(3)?.trim_end_matches('%').parse::<f64>().ok()}
 fn bool_json(x:Option<bool>)->String{x.map(|x|x.to_string()).unwrap_or("null".into())}
-pub fn status()->String{
- let v=run("wpctl",&["get-volume","@DEFAULT_AUDIO_SINK@"]);
- let b=run("brightnessctl",&["-m"]);
- let wifi=run("nmcli",&["radio","wifi"]).and_then(|x|match x.as_str(){"enabled"=>Some(true),"disabled"=>Some(false),_=>None});
- let bt=run("bluetoothctl",&["show"]).and_then(|x|x.lines().find(|l|l.trim().starts_with("Powered:")).map(|l|l.trim().ends_with("yes")));
- let power=run("powerprofilesctl",&["get"]).unwrap_or_default();
- let df=run("df",&["-B1","--output=avail,pcent","/"]);
+// Full status remains the settings entrypoint; background panel status skips
+// brightness/Wi-Fi/Bluetooth and any meter not currently needed.
+const AUDIO:u8=1;const POWER:u8=2;const DISK:u8=4;const ALL:u8=7;
+pub fn status()->String{status_scoped(ALL,true)}
+pub fn panel_status(mask:u8)->Option<String>{if mask==0||mask>ALL{return None}Some(status_scoped(mask,false))}
+fn status_scoped(mask:u8,details:bool)->String{
+ let want=|bit|mask&bit!=0;
+ let v=want(AUDIO).then(||run("wpctl",&["get-volume","@DEFAULT_AUDIO_SINK@"])).flatten();
+ let b=details.then(||run("brightnessctl",&["-m"])).flatten();
+ let wifi=details.then(||run("nmcli",&["radio","wifi"])).flatten().and_then(|x|match x.as_str(){"enabled"=>Some(true),"disabled"=>Some(false),_=>None});
+ let bt=details.then(||run("bluetoothctl",&["show"])).flatten().and_then(|x|x.lines().find(|l|l.trim().starts_with("Powered:")).map(|l|l.trim().ends_with("yes")));
+ let power=want(POWER).then(||run("powerprofilesctl",&["get"])).flatten().unwrap_or_default();
+ let df=want(DISK).then(||run("df",&["-B1","--output=avail,pcent","/"])).flatten();
  let disk=df.as_deref().and_then(|s|s.lines().last()?.split_whitespace().nth(1)?.trim_end_matches('%').parse::<f64>().ok());
  let free=df.as_deref().and_then(|s|s.lines().last()?.split_whitespace().next()?.parse::<f64>().ok()).map(|b|b/1073741824.0);
  format!(r#"{{"volume":{},"muted":{},"brightness":{},"wifi":{},"bluetooth":{},"power":{},"disk":{},"disk_free_gib":{}}}"#,json::percent(v.as_deref().and_then(vol)),bool_json(v.as_ref().map(|s|s.contains("[MUTED]"))),json::percent(b.as_deref().and_then(bright)),bool_json(wifi),bool_json(bt),json::string(&power),json::percent(disk),json::number(free))
@@ -36,6 +42,8 @@ pub fn action(a:&str,value:Option<&str>)->Result<(),String>{
  "performance"|"balanced"|"power-saver"=>run("powerprofilesctl",&["set",a]).is_some(),
  "network"=>launch("kcmshell6",&["kcm_networkmanagement"])||launch("systemsettings",&[]),
  "bluetooth"=>launch("kcmshell6",&["kcm_bluetooth"])||launch("systemsettings",&[]),
+ "desktop-effects"=>launch("kcmshell6",&["kcm_kwin_effects"]),
+ "touchscreen-gestures"=>launch("kcmshell6",&["kcm_kwintouchscreen"]),
  "display"=>launch("kcmshell6",&["kcm_kscreen"])||launch("systemsettings",&[]),
  "sound"=>launch("kcmshell6",&["kcm_pulseaudio"])||launch("systemsettings",&[]),
  "nightlight"=>launch("kcmshell6",&["kcm_nightlight"])||launch("systemsettings",&[]),
@@ -57,6 +65,7 @@ pub fn limits()->String{
  fs::read_to_string(path).unwrap_or_else(|_|"[]".into())
 }
 #[cfg(test)]mod tests{use super::*;
+#[test]fn rejects_invalid_panel_mask(){assert!(panel_status(0).is_none());assert!(panel_status(8).is_none());}
 #[test]fn parses_volume(){assert_eq!(vol("Volume: 0.42 [MUTED]"),Some(42.0));}
 #[test]fn parses_brightness(){assert_eq!(bright("intel_backlight,backlight,84,42%,200"),Some(42.0));}
 #[test]fn rejects_actions(){assert!(action("rm",None).is_err());assert!(action("brightness",Some("0")).is_err());assert!(action("volume",Some("101")).is_err());}

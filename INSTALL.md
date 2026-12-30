@@ -1,10 +1,10 @@
-# Installing Smooth Shell 0.29.1
+# Installing Smooth Shell 0.32.3
 
 This repository is source-only. Use KDE Plasma 6 (not Plasma 5). Build locally for your architecture and current Qt/KF6 ABI. Tested development builds used Plasma 6.3.4 / Qt 6.8 and Plasma 6.7.4 Wayland; the source-only candidate has not been installed on a new user's desktop.
 
 ## 1. Build
 
-Install the development tools provided by your distribution: Rust/Cargo, Python 3.11+, and standard build tools. For optional native blur/hotkeys/presence/KWallet modules install matching Qt6 and KF6 development libraries and CMake. See [BUILD-SOURCE.md](BUILD-SOURCE.md).
+Install the development tools provided by your distribution: Rust/Cargo, Python 3.11+, and standard build tools. For optional native blur/hotkeys/presence/secretclipboard/KWallet modules install matching Qt6 and KF6 development libraries and CMake. See [BUILD-SOURCE.md](BUILD-SOURCE.md).
 
 ```sh
 ./scripts/build.sh
@@ -12,7 +12,7 @@ Install the development tools provided by your distribution: Rust/Cargo, Python 
 ./scripts/install-user.sh
 ```
 
-The installer stages the package and 40 versioned localization catalogs in your XDG data directory, retaining a backup of any previous package. It does not activate the widget, alter existing panels or install system packages. No sudo is needed. The install, restore and uninstall prompts use Russian for a Russian message locale and English otherwise, even before KDE catalogs are installed. They honor LC_ALL, LC_MESSAGES, LANG and LANGUAGE preferences outside C/POSIX. Package checks and confirmation keys are unchanged.
+The installer stages the package and 40 versioned localization catalogs in your XDG data directory, retaining a backup of any previous package. It does not activate the widget, alter existing panels or install system packages. No sudo is needed.
 
 ## 2. Add the widget
 
@@ -38,7 +38,7 @@ Weather, calendar subscriptions, AI quota summaries and public GitHub activity a
 
 ## 5. Upgrade, rollback and uninstall
 
-Back up existing panel settings and the previous package before upgrading. The source installer keeps a prior package under XDG_DATA_HOME/smooth-plasma-backups. Do not load multiple versions of native protected QML modules into the same plasmashell process; after saving settings, a controlled Plasma shell restart may be necessary when upgrading native plugins. Do not restart KWin or the entire session.
+Back up existing panel settings and the previous package before upgrading. The source installer keeps a prior package under XDG_DATA_HOME/smooth-plasma-backups. Do not load multiple versions of native protected QML modules into the same plasmashell process; after saving settings, a controlled Plasma shell restart may be necessary when upgrading native plugins. The KWin theme is selected manually in native System Settings; KWin may refresh its own switcher cache on selection or a subsequent normal session. Smooth does not change global KWin settings or automatically restart the session.
 
 Use the documented local restore helper after reviewing its usage (`scripts/restore-package.sh`); the uninstall helper removes only the explicitly installed Smooth packages, not unrelated settings. Remove the applet from the panel first. To remove the optional switcher, select the previous theme in KWin Settings and remove its user-local package.
 

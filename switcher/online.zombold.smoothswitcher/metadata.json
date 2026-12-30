@@ -7,7 +7,7 @@
     "Description": "Native window thumbnails in a responsive purple glass grid",
     "Description[ru]": "Нативные эскизы окон в адаптивной фиолетовой сетке",
     "Icon": "preferences-system-windows-switcher-thumbnail-grid",
-    "Version": "0.24.0",
+    "Version": "0.32.3",
     "License": "GPL-3.0-or-later"
   },
   "X-Plasma-API": "declarativeappletscript"

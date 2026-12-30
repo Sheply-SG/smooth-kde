@@ -1,0 +1,764 @@
+lang	source	translation
+fi	%1 · вклады: %2	%1 · kontribuutiot: %2
+fi	%1 · события: %2	%1 · tapahtumat: %2
+fi	%1 КБ/с	%1 kt/s
+fi	%1 МБ/с	%1 Mt/s
+fi	%1 активных, %2 профилей	%1 aktiivista, %2 profiilia
+fi	%1 д. 	%1 pv 
+fi	%1 ч %2 мин.	%1 t %2 min
+fi	%1 ч. %2 мин.	%1 t %2 min
+fi	%1ч %2м	%1t %2min
+fi	+5 мин.	+5 min
+fi	12 часов	12 tuntia
+fi	15 мин.	15 min
+fi	24 часа	24 tuntia
+fi	25 мин.	25 min
+fi	25 минут	25 minuuttia
+fi	30 дней	30 päivää
+fi	5 мин.	5 min
+fi	60 мин.	60 min
+fi	7 дней	7 päivää
+fi	< 1 мин.	< 1 min
+fi	<1м	<1min
+fi	API раскладки KDE недоступен	KDE:n näppäimistöasettelun API ei ole käytettävissä
+fi	AQI (EU)	AQI (EU)
+fi	AQI (US)	AQI (USA)
+fi	Bluetooth	Bluetooth
+fi	CPU, RAM, GPU, батареи, сеть и диски	Suoritin, RAM, GPU, akut, verkko ja levyt
+fi	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopioi valitun kohteen ja sulkee ikkunan. Paina kohdeikkunassa Ctrl+V.
+fi	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU näyttää DRM-asiakkaan havaitun aktiivisuuden huipun, ei sovelluskohtaista summaa. Jaetut asiakkaat, tukemattomat ajurit ja puuttuvat laskurit näytetään merkinnällä ”—”. Levy näyttää vain tallennustilan luku- ja kirjoituslaskurit; prosessikohtaisia verkkotietoja ei ole saatavilla.
+fi	GPU: %1   Батарея: %2	GPU: %1   Akku: %2
+fi	GitHub · %1 публичных событий	GitHub · %1 julkista tapahtumaa
+fi	GitHub · вклады: %1	GitHub · kontribuutiot: %1
+fi	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS ja luotettu julkinen avain tiedostosta update.json. Ei automaattista latausta tai asennusta.
+fi	KDE	KDE
+fi	KDE отклонил изменение или дисплей отключён.	KDE hylkäsi muutoksen tai näyttö irrotettiin.
+fi	KWallet	KWallet
+fi	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet ei ole käytettävissä tai on lukittu; kiinnitetyt kohteet on piilotettu. Avaa SmoothClipboard manuaalisesti. Tietoja ei tallenneta salaamattomina.
+fi	KWin: запрос живого размытия активен	KWin: reaaliaikaisen sumennuksen pyyntö aktiivinen
+fi	MPRIS недоступен	MPRIS ei ole käytettävissä
+fi	NetworkManager недоступен	NetworkManager ei ole käytettävissä
+fi	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager ei ole käytettävissä. Käytä KDE:n verkkoasetuksia.
+fi	OCR изображения	Kuvan tekstintunnistus
+fi	OCR недоступен: нужен tesseract с языковыми пакетами.	Tekstintunnistus ei ole käytettävissä: tarvitaan Tesseract ja kielipaketit.
+fi	OCR: выбрать сохранённый файл	OCR: valitse tallennettu tiedosto
+fi	QR для текста или ссылки	QR-koodi tekstille tai linkille
+fi	QR недоступен: запись изменилась или защищена.	QR-koodi ei ole käytettävissä: kohde on muuttunut tai suojattu.
+fi	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 tarkistettu; asenna erikseen paikallisella komentosarjalla, kun vakaa paneeli on poistettu käytöstä. Aktiivinen testipaneeli ei muutu.
+fi	Smooth	Smooth
+fi	Smooth %1	Smooth %1
+fi	Spectacle	Spectacle
+fi	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks ei ole käytettävissä. Käytä Dolphinin Laitteet-osiota tai KDE:n omaa laitehallintaa.
+fi	VPN / WireGuard	VPN / WireGuard
+fi	VPN, точка доступа, ночной цвет	VPN, tukiasema, yövalo
+fi	Wi-Fi/WWAN включены	Wi-Fi/WWAN käytössä
+fi	Wi-Fi/WWAN выключены	Wi-Fi/WWAN pois käytöstä
+fi	Windows	Ikkunat
+fi	Автоматически показывать устройства	Näytä laitteet automaattisesti
+fi	Автоматически проверять подписанные обновления	Tarkista allekirjoitetut päivitykset automaattisesti
+fi	Аккаунт не указан	Tiliä ei ole määritetty
+fi	Активен	Aktiivinen
+fi	Акцент из системной темы / обоев KDE	Korostusväri KDE:n järjestelmäteemasta tai taustakuvasta
+fi	Аудиосервис недоступен	Äänipalvelu ei ole käytettävissä
+fi	А–Я / A–Z	А–Я / A–Z
+fi	Баланс по экспорту: %1	Vientitiedoston saldo: %1
+fi	Батареи	Akut
+fi	Батареи не обнаружены	Akkuja ei havaittu
+fi	Батарея одновременно с погодой	Akku sään vieressä
+fi	Батарея рядом с часами	Akku kellon vieressä
+fi	Без данных погоды показывается дата	Päivämäärä näytetään, jos säätietoja ei ole
+fi	Без доп. столбца	Ei lisäsaraketta
+fi	Без рамки	Ei reunusta
+fi	Безопасно размонтировать выбранный раздел?	Irrotetaanko valittu osio turvallisesti?
+fi	Белый	Valkoinen
+fi	Ближайшие сети (кэш)	Lähiverkot (välimuisti)
+fi	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Vain Hidden-lippu muuttuu. Alkuperäinen tiedosto säilytetään yksityisessä varmuuskopiossa.
+fi	Буфер и файлы	Leikepöytä ja tiedostot
+fi	Буфер обмена, QR и OCR	Leikepöytä, QR ja OCR
+fi	Быстрые переключатели	Pikakytkimet
+fi	В окне ИИ	Tekoälypaneelissa
+fi	В папку…	Lisää kansioon…
+fi	Введите не менее трёх символов	Anna vähintään kolme merkkiä
+fi	Вернуть прежние обои	Palauta edellinen taustakuva
+fi	Вероятность осадков	Sateen todennäköisyys
+fi	Вид меню Пуск	Käynnistysvalikon ulkoasu
+fi	Вид музыкальной капсулы, длительность и позиция уведомлений.	Musiikkikapselin ulkoasu, ilmoitusten kesto ja sijainti.
+fi	Вид островка	Saarekkeen ulkoasu
+fi	Вид показателей	Mittarien näyttötapa
+fi	Видеокарты	Näytönohjaimet
+fi	Видеокарты не обнаружены	Näytönohjaimia ei havaittu
+fi	Видимость, порядок и группы островков.	Saarekkeiden näkyvyys, järjestys ja ryhmät.
+fi	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Tukiaseman käyttöönotto voi katkaista nykyisen Wi-Fi-yhteyden. Jatketaanko?
+fi	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Otetaanko Wi-Fi ja mobiiliverkko käyttöön? Molemmat radioyhteydet sallitaan.
+fi	Включить звук физического микрофона по умолчанию?	Poistetaanko fyysisen oletusmikrofonin mykistys?
+fi	Внешнее кольцо — короткий период, внутреннее — недельный.	Ulompi rengas: lyhin jakso; sisempi: lähin viikkojakso.
+fi	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Ulkoisia näyttöjä, joiden KDE-kirkkaussäätö on vahvistettu, ei löytynyt.
+fi	Волна появления островков	Saarekkeiden ilmestymisaalto
+fi	Волна при входе указателя (если KDE не сообщает о появлении)	Ilmestymisaalto osoittimen saapuessa (jos KDE ei ilmoita ilmestymisestä)
+fi	Воспроизвести или поставить на паузу	Toista tai keskeytä
+fi	Восстановить прежние обои только на этом мониторе?	Palautetaanko edellinen taustakuva vain tähän näyttöön?
+fi	Время показа уведомления (сек.)	Ilmoituksen näyttöaika (s)
+fi	Время работы: %1	Käyttöaika: %1
+fi	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Luo KWalletManagerissa käsin erillinen SmoothClipboard-lompakko, jolla on muu kuin tyhjä salasana, ja avaa se. Älä tallenna lompakkoon muita tietoja: sovellus saa koko lompakon käyttöönsä. Enintään 20 kohdetta / 64 KiB. Mitään ei tallenneta, jos lompakko ei ole käytettävissä.
+fi	Все плееры исключены	Kaikki soittimet on suljettu pois
+fi	Все по центру	Kaikki keskellä
+fi	Все приложения — категории	Kaikki sovellukset — luokat
+fi	Все приложения — по алфавиту	Kaikki sovellukset — aakkosjärjestys
+fi	Все процессы	Kaikki prosessit
+fi	Встреча	Kokous
+fi	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Sisäiset Plasma-sovelmat määritetään erikseen järjestelmäalueen omissa asetuksissa.
+fi	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Tiedostojen ja kuvien sisäinen esikatselu ei ole käytettävissä. Käytä Klipperiä.
+fi	Вся сторона экрана	Koko näytön reuna
+fi	Второй календарь недоступен	Toissijainen kalenteri ei ole käytettävissä
+fi	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Valitse erityisesti valmisteltu smooth-agent-targets-v1-JSON-tiedosto, jossa on vain paikalliset tunnisteet ja tilat. Smooth ei lue keskusteluhistoriaa, tilejä tai projektien sisältöä.
+fi	Выбор цвета	Värivalitsin
+fi	Выбранные	Valitut
+fi	Выбранный плеер исключён	Valittu soitin on suljettu pois
+fi	Выбранный плеер недоступен	Valittu soitin ei ole käytettävissä
+fi	Выбрано	Valittu
+fi	Выбрать другой рисунок	Valitse toinen kuva
+fi	Выбрать изображение	Valitse kuva
+fi	Выбрать изображение для OCR	Valitse kuva tekstintunnistukseen
+fi	Выбрать локальное изображение	Valitse paikallinen kuva
+fi	Выбрать локальные обои	Valitse paikallinen taustakuva
+fi	Выбрать локальный текст LRC	Valitse paikallinen LRC-tiedosto
+fi	Выбрать локальный экспорт задач ИИ	Valitse paikallinen tekoälytehtävien vientitiedosto
+fi	Выбрать медиаплеер	Valitse mediasoitin
+fi	Выбрать рисунок кнопки Пуск	Valitse käynnistyspainikkeen kuva
+fi	Выбрать шрифт Smooth	Valitse Smoothin fontti
+fi	Выбрать шрифт…	Valitse fontti…
+fi	Выбрать экспорт задач	Valitse tehtävien vientitiedosto
+fi	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Poistetaanko Wi-Fi ja mobiiliverkko käytöstä? Yhteys voi katketa. Ethernet ja Bluetooth eivät muutu.
+fi	Выразительная	Selkeämpi
+fi	Выход приложения	Sovelluksen äänilähtö
+fi	Где показывать аккаунт	Tilin näyttöpaikka
+fi	Где показывать новые уведомления	Näytä uudet ilmoitukset
+fi	Горячие клавиши Smooth	Smoothin pikanäppäimet
+fi	Горячие клавиши: %1 активны, %2 недоступны	Pikanäppäimet: %1 aktiivista, %2 ei käytettävissä
+fi	Громкость плеера	Soittimen äänenvoimakkuus
+fi	Громкость приложения	Sovelluksen äänenvoimakkuus
+fi	Громкость приложения недоступна	Sovelluksen äänenvoimakkuus ei ole käytettävissä
+fi	Группа / процесс	Ryhmä / prosessi
+fi	Группировать аккаунты по сервису	Ryhmittele tilit palvelun mukaan
+fi	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Ikkunoiden ryhmittely, hiiren rulla, työpöydän vaihto ja roskakorin näkyvyys.
+fi	Группы приложений	Sovellusryhmät
+fi	Данные Bluetooth недоступны	Bluetooth-tietoja ei ole saatavilla
+fi	Данные GPU недоступны	GPU-tietoja ei ole saatavilla
+fi	Данные батареи недоступны	Akkutietoja ei ole saatavilla
+fi	Действие недоступно	Toiminto ei ole käytettävissä
+fi	Действие с экспортом задач не подтверждено	Tehtäväviennin toimintoa ei vahvistettu
+fi	Действия приложения	Sovelluksen toiminnot
+fi	Действия с рабочими столами	Virtuaalityöpöytien toiminnot
+fi	День недели и число	Viikonpäivä ja kuukauden päivä
+fi	Диск · запись	Levy · kirjoitus
+fi	Диск · чтение	Levy · luku
+fi	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Levy: %1  ·  Akku: %2  ·  CPU: %3 °C
+fi	Диск: свободно %1, занято %2	Levy: %1 vapaana, %2 käytössä
+fi	Длина панели	Paneelin pituus
+fi	Для CalDAV и редактирования используйте календарь KDE.	Käytä KDE:n kalenteria CalDAV-toimintoihin ja muokkaukseen.
+fi	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Irrota osiot ennen laitteen poistamista. Jos painike ei ole käytettävissä, käytä järjestelmän omaa laitehallintaa.
+fi	Дней подряд	Päivää peräkkäin
+fi	Дней с данными: %1/%2	Päivät, joilta on tietoja: %1/%2
+fi	До полного заряда	Täyteen lataukseen
+fi	До разряда	Tyhjenemiseen
+fi	Добавить рабочий стол?	Lisätäänkö virtuaalityöpöytä?
+fi	Дополнительные горячие клавиши Smooth (только свободные)	Smoothin lisäpikanäppäimet (vain vapaat)
+fi	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Muut paikalliset Codex-, Claude- ja T3-viennit: ~/.config/smooth-plasma/ai-status.json. Mitään ei lueta ilman erikseen valittua tiedostoa.
+fi	Дополнительные плитки	Lisäruudut
+fi	Дополнительные системные плитки	Järjestelmän lisäruudut
+fi	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet-raja saavutettu: 20 kohdetta / 64 KiB
+fi	Доступен	Käytettävissä
+fi	Другой провайдер	Muu palveluntarjoaja
+fi	Единицы температуры	Lämpötilayksiköt
+fi	Жесты сенсорного экрана	Kosketusnäytön eleet
+fi	Живое размытие	Reaaliaikainen sumennus
+fi	Живое размытие недоступно; используется локальный фон	Reaaliaikainen sumennus ei ole käytettävissä; käytössä paikallinen tausta
+fi	Живой спектр только выходного звука (локально)	Vain lähtöäänen reaaliaikainen spektri (paikallinen)
+fi	Жёлтый	Keltainen
+fi	Завершения ИИ в капсуле	Valmistuneet tekoälytehtävät kapselissa
+fi	Завершить выбранный процесс	Lopeta valittu prosessi
+fi	Завершить процесс	Lopeta prosessi
+fi	Заглушить физический микрофон по умолчанию?	Mykistetäänkö fyysinen oletusmikrofoni?
+fi	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Ladataanko versio %1 (%2 Mt) paikalliseen kansioon asentamatta?
+fi	Загрузить историю	Lataa historia
+fi	Загрузить старые записи	Lataa vanhat kiinnitetyt kohteet
+fi	Загрузка…	Ladataan…
+fi	Задача %1	Tehtävä %1
+fi	Закрепить %1	Kiinnitä %1
+fi	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Kiinnitetäänkö valittu kohde Klipperiin? Älä kiinnitä luottamuksellisia tietoja. KDE saattaa säilyttää kohteen istuntojen välillä salaamattomana.
+fi	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Kiinnitetäänkö valittu teksti erilliseen avattuun SmoothClipboard-lompakkoon? Älä säilytä siinä muita tietoja; KWallet antaa koko lompakon käyttöön. Ilman käyttöoikeutta mitään ei tallenneta.
+fi	Закрепить локальные файлы	Kiinnitä paikallisia tiedostoja
+fi	Закрепление недоступно. Откройте Klipper.	Kiinnitys ei ole käytettävissä. Avaa Klipper.
+fi	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Tiedostojen ja kuvien kiinnitys vaatii uudemman Klipper-version. Käytä KDE-asetuksia.
+fi	Закреплённые записи KWallet обновлены	KWalletin kiinnitetyt kohteet päivitetty
+fi	Закреплённые записи обновлены	Kiinnitetyt kohteet päivitetty
+fi	Закреплённые файлы	Kiinnitetyt tiedostot
+fi	Закрыть просмотр	Sulje esikatselu
+fi	Закрыть уведомление	Sulje ilmoitus
+fi	Записи изменились; обнови список KWallet	Kohteet ovat muuttuneet; päivitä KWallet-luettelo
+fi	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Kohde valittu Klipperissä. Liitä käsin (Ctrl+V).
+fi	Запись есть	Kohde on olemassa
+fi	Запись изменилась или защищена	Kohde muuttunut tai suojattu
+fi	Запись на диск	Levylle kirjoitus
+fi	Запись недоступна. Откройте Klipper.	Kohde ei ole käytettävissä. Avaa Klipper.
+fi	Запоминать выбор в поиске	Muista hakuvalinnat
+fi	Запоминать выбранные приложения при поиске (локально)	Muista haussa valitut sovellukset (paikallinen)
+fi	Запрос выполнен	Pyyntö suoritettu
+fi	Запрошено закрепление в Klipper.	Kiinnitystä pyydetty Klipperissä.
+fi	Запрошено открытие в локальном приложении	Avaamista paikallisessa sovelluksessa pyydetty
+fi	Запрошено снятие закрепления в Klipper.	Kiinnityksen poistamista pyydetty Klipperissä.
+fi	Запусти любой MPRIS-плеер	Käynnistä jokin MPRIS-soitin
+fi	Заряд Bluetooth и съёмные носители	Bluetooth-akku ja siirrettävät tallennusvälineet
+fi	Заряжена	Ladattu
+fi	Защита неизвестна	Suojaus tuntematon
+fi	Защищённое копирование не подтверждено	Suojattua kopiointia ei vahvistettu
+fi	Защищённое копирование недоступно; обычное копирование кода отключено.	Suojattu kopiointi ei ole käytettävissä; tavallinen koodin kopiointi on poistettu käytöstä.
+fi	Знак Smooth	Smooth-tunnus
+fi	Значки и числа	Kuvakkeet ja luvut
+fi	Значок звука рядом с часами	Äänikuvake kellon vieressä
+fi	Значок сети рядом с часами	Verkkokuvake kellon vieressä
+fi	ИИ	Tekoäly
+fi	ИИ · %1	Tekoäly · %1
+fi	ИИ: завершили %1	Tekoäly: %1 valmistunut
+fi	ИИ: завершили %1, ошибок %2	Tekoäly: %1 valmistunut, %2 epäonnistunut
+fi	ИИ: ожидают ответа %1	Tekoäly: %1 odottaa vastausta
+fi	Игры Steam	Steam-pelit
+fi	Извлечь размонтированное съёмное устройство?	Poistetaanko irrotettu siirrettävä laite?
+fi	Изменение не подтверждено; проверьте настройки KDE	Muutosta ei vahvistettu; tarkista KDE-asetukset
+fi	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Muutos koskee vain valittua näyttöä painikkeen painamisen jälkeen.
+fi	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Työpöydän vaihtumista ei vahvistettu. Tarkista nykyinen tila.
+fi	Измените обои штатными средствами KDE.	Vaihda taustakuva KDE:n omilla työpöytäasetuksilla.
+fi	Изображение из Klipper	Kuva Klipperistä
+fi	Изображение не удалось открыть	Kuvaa ei voitu avata
+fi	Изображение недоступно	Kuva ei ole saatavilla
+fi	Изображение слишком велико или недоступно.	Kuva on liian suuri tai ei ole saatavilla.
+fi	Израсходовано	Käytetty
+fi	Израсходовано %1%	%1% käytetty
+fi	Импорт настроек Smooth	Tuo Smooth-asetukset
+fi	Импорт оформления	Tuo ulkoasu
+fi	Индикаторы микрофона и камеры	Mikrofonin ja kameran ilmaisimet
+fi	Индикаторы панели и часы	Paneelin ilmaisimet ja kello
+fi	Исключения	Poissuljetut
+fi	Исключён	Poissuljettu
+fi	Исключённые плееры	Poissuljetut soittimet
+fi	Используется в локальном аудио/видеопотоке	Käytössä paikallisessa ääni-/videovirrassa
+fi	Используется история KDE; Smooth её не сохраняет.	KDE:n historiaa käytetään; Smooth ei tallenna sitä.
+fi	История выбора удалена	Valintahistoria poistettu
+fi	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Historia ladataan vain pyynnöstä. Smooth ei säilytä sitä; tunnetut salaisuuksien ja koodien tunnistuskuviot piilotetaan.
+fi	История изменилась или запись защищена	Historia muuttunut tai kohde suojattu
+fi	История изменилась. Выберите запись заново.	Historia on muuttunut. Valitse kohde uudelleen.
+fi	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Historia säilyy Klipperissä. Tiedostot ja kuvat avataan vain pyynnöstä.
+fi	Источники подписок не настроены или выключены.	Tilauslähteitä ei ole määritetty tai ne ovat pois käytöstä.
+fi	Итог фокуса в уведомлении	Keskittymisjakson yhteenvetoilmoitus
+fi	Итоги сохранены без ID и путей	Yhteenveto tallennettu ilman tunnisteita ja polkuja
+fi	Как в Windows	Kuten Windowsissa
+fi	Как в системе	Järjestelmän mukaan
+fi	Как сейчас	Kuten nyt
+fi	Какой лимит показывать	Näytettävä raja
+fi	Календарь KDE	KDE:n kalenteri
+fi	Календарь вкладов GitHub не настроен или недоступен.	GitHubin kontribuutiokalenteria ei ole määritetty tai se ei ole saatavilla.
+fi	Календарь подключён	Kalenteri yhdistetty
+fi	Календарь, таймер, фокус	Kalenteri, ajastin, keskittyminen
+fi	Камера рядом с часами (при использовании)	Kamera kellon vieressä (käytettäessä)
+fi	Капсула:	Kapseli:
+fi	Капсула: активные микрофон и камера	Kapseli: aktiivinen mikrofoni ja kamera
+fi	Капсула: изменение громкости	Kapseli: äänenvoimakkuuden muutokset
+fi	Капсула: количество новых уведомлений	Kapseli: uusien ilmoitusten määrä
+fi	Капсула: управление музыкой при наведении	Kapseli: musiikin ohjaus osoitettaessa
+fi	Капсула: ход воспроизведения	Kapseli: toiston eteneminen
+fi	Квоты и задачи ИИ	Tekoälyn kiintiöt ja tehtävät
+fi	Клик переключает окна группы	Napsautus vaihtaa ryhmän ikkunoiden välillä
+fi	Клик текущего рабочего стола открывает обзор	Nykyisen työpöydän napsautus avaa yleisnäkymän
+fi	Кнопка Пуск	Käynnistyspainike
+fi	Кнопка Пуск и место открытия	Käynnistyspainike ja avautumispaikka
+fi	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Koodi voidaan kopioida vain 45 sekunnin kuluessa valitun ilmoituksen vastaanottamisesta. Klipper saa salaisuusmerkinnän koodin jättämiseksi pois historiasta; leikepöydän synkronointipalvelut voivat välittää koodin muihin laitteisiin.
+fi	Код не найден	Koodia ei löytynyt
+fi	Код подтверждения скрыт	Vahvistuskoodi piilotettu
+fi	Код скопирован	Koodi kopioitu
+fi	Колесо меняет громкость приложения	Rulla säätää sovelluksen äänenvoimakkuutta
+fi	Колесо над пустой частью панели	Hiiren rulla paneelin tyhjällä alueella
+fi	Колесо переключает окна группы	Rulla vaihtaa ryhmän ikkunoita
+fi	Колесо переключает рабочие столы	Rulla vaihtaa virtuaalityöpöytää
+fi	Кольцо на аккаунт	Rengas jokaista tiliä kohti
+fi	Команда KWin недоступна. Откройте настройки.	KWinin toiminto ei ole käytettävissä. Avaa asetukset.
+fi	Команда выполнена. Проверяем состояние.	Komento suoritettu. Tarkistetaan tilaa.
+fi	Команда недоступна на этой системе	Komento ei ole käytettävissä tässä järjestelmässä
+fi	Команда передана KWin; состояние обновляется.	Toiminto välitetty KWinille; tila päivittyy.
+fi	Компактный	Tiivis
+fi	Контрастное оформление	Suuren kontrastin ulkoasu
+fi	Копировать код	Kopioi koodi
+fi	Копия сохранена	Kopio tallennettu
+fi	Корзина KDE недоступна	KDE:n roskakori ei ole käytettävissä
+fi	Корзина в панели приложений	Roskakori telakassa
+fi	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Uloimmat ryhmät pysyvät paneelin reunoilla ja keskimmäinen keskellä. Tilan vähentyessä ryhmät lähestyvät toisiaan ja osa sivusaarekkeista piilotetaan tilapäisesti. Tavallinen järjestys säilyy.
+fi	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth-raja: 64 kiinnitettyä Klipper-kohdetta. Poista yhden kohteen kiinnitys.
+fi	Лимиты Claude	Clauden käyttörajat
+fi	Лимиты Codex	Codexin käyttörajat
+fi	Локальная навигация недоступна на этой системе.	Paikallinen navigointi ei ole käytettävissä tässä järjestelmässä.
+fi	Локальная папка стабильных релизов не настроена	Vakaiden julkaisujen paikallista kansiota ei ole määritetty
+fi	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Paikallinen vihje osoittimen poistuessa. KDE päättää paneelin piilotuksesta ja sen ajoituksesta.
+fi	Локальная статистика времени приложений (выключено по умолчанию)	Sovellusten käyttöajan paikalliset tilastot (oletuksena pois)
+fi	Локальное обновление доступно	Paikallinen päivitys saatavilla
+fi	Локальные данные агентов	Agenttien paikalliset tiedot
+fi	Локальные задачи ИИ	Paikalliset tekoälytehtävät
+fi	Локальные и подписанные обновления	Paikalliset ja allekirjoitetut päivitykset
+fi	Локальные обновления Smooth	Smoothin paikalliset päivitykset
+fi	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Telegramin, Discordin ja WhatsAppin paikalliset laskurit; KDE:n omat laskurit ovat ensisijaisia.
+fi	Локальные экспорты и прогноз	Paikalliset viennit ja ennuste
+fi	Локальный аудиосервис недоступен	Paikallinen äänipalvelu ei ole käytettävissä
+fi	Локальный просмотр недоступен. Откройте запись в Klipper.	Paikallinen esikatselu ei ole käytettävissä. Avaa kohde Klipperissä.
+fi	Локальный релиз: %1	Paikallinen julkaisu: %1
+fi	Лёгкая обратная волна в режиме автоскрытия	Kevyt käänteinen aalto automaattipiilotuksessa
+fi	Медиаплеер	Mediasoitin
+fi	Менеджер программ	Ohjelmistohallinta
+fi	Меньше	Vähemmän
+fi	Меню пусто	Valikko on tyhjä
+fi	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Vain olemassa olevia erillisiä Smooth-paneeleja muutetaan. Lisää paneeli tai siirrä se toiselle näytölle KDE:n paneelimuokkaimessa.
+fi	Место открытия Пуска	Käynnistysvalikon avautumispaikka
+fi	Микрофон рядом с часами (при использовании)	Mikrofoni kellon vieressä (käytettäessä)
+fi	Модель недавних файлов KDE недоступна	KDE:n viimeaikaisten tiedostojen malli ei ole käytettävissä
+fi	Модель неизвестна	Malli tuntematon
+fi	Модуль поиска KDE недоступен	KDE:n hakumoduuli ei ole käytettävissä
+fi	Мониторинг	Valvonta
+fi	Музыка и капсула	Musiikki ja kapseli
+fi	На панели показываются до 4 выбранных устройств.	Paneelissa näytetään enintään 4 valittua laitetta.
+fi	Наблюдение: %1	Havaittu: %1
+fi	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Oletuskuormitus on näytönohjainten suurin kuormitus; muisti ja lämpötila koskevat ensimmäistä korttia. ”—” tarkoittaa, ettei tietoja ole.
+fi	Нагрузка: %1 · VRAM: %2 / %3	Kuormitus: %1 · VRAM: %2 / %3
+fi	Назад к истории	Takaisin historiaan
+fi	Названия и числа	Nimet ja luvut
+fi	Найдены панели Smooth: %1	Smooth-paneeleja löytyi: %1
+fi	Найти в истории…	Hae historiasta…
+fi	Найти настройку…	Etsi asetusta…
+fi	Найти панели Smooth	Etsi Smooth-paneelit
+fi	Найти песню и текст в Spotify	Etsi kappale ja sanoitukset Spotifysta
+fi	Найти приложение или посчитать выражение…	Hae sovellus tai laske lauseke…
+fi	Напоминания из подключённых календарей	Muistutukset yhdistetyistä kalentereista
+fi	Напомнить за (мин.)	Muistuta etukäteen (min)
+fi	Настройки KDE	KDE-asetukset
+fi	Настройки Smooth	Smooth-asetukset
+fi	Настройки выбранной панели применены	Valitun paneelin asetukset otettu käyttöön
+fi	Настройки дисплеев KDE	KDE:n näyttöasetukset
+fi	Настройки истории Klipper	Klipperin historia-asetukset
+fi	Настройки меню	Käynnistysvalikon asetukset
+fi	Настройки не найдены	Asetuksia ei löytynyt
+fi	Настройки недоступны. Открой настройки Klipper в системном трее.	Asetukset eivät ole käytettävissä. Avaa Klipperin asetukset järjestelmäalueelta.
+fi	Настройки ночного цвета KDE	KDE:n yövaloasetukset
+fi	Настройки рабочих столов KDE	KDE:n virtuaalityöpöytien asetukset
+fi	Настройки раздела восстановлены	Osion asetukset palautettu
+fi	Настройки сети KDE	KDE:n verkkoasetukset
+fi	Настройки уведомлений KDE	KDE:n ilmoitusasetukset
+fi	Настройки хранения Klipper	Klipperin säilytysasetukset
+fi	Настройки экрана	Näyttöasetukset
+fi	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Järjestelmän omaa navigointia ei vahvistettu; vain tarkistettu projektikansio voidaan avata.
+fi	Не менее указанного числа дней: начало серии неизвестно.	Vähintään näin monta päivää: jakson alkua ei tunneta.
+fi	Не смонтирован	Irrotettu
+fi	Не удалось восстановить настройки раздела	Osion asetuksia ei voitu palauttaa
+fi	Не удалось добавить папку	Kansiota ei voitu lisätä
+fi	Не удалось запустить безопасное обновление.	Turvallista päivitystä ei voitu käynnistää.
+fi	Не удалось изменить звук; обновите список	Ääntä ei voitu muuttaa; päivitä luettelo
+fi	Не удалось обновить подписки.	Tilauksia ei voitu päivittää.
+fi	Не удалось открыть выбранный поиск KDE	Valittua KDE-hakua ei voitu avata
+fi	Не удалось открыть или изменить закреплённые записи	Kiinnitettyjä kohteita ei voitu lukea tai muuttaa
+fi	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Yhteyttä ei voitu vahvistaa. Tarkista verkko KDE-asetuksissa.
+fi	Не удалось проверить подписанный релиз.	Allekirjoitettua julkaisua ei voitu tarkistaa.
+fi	Не удалось распознать длительность	Kestoa ei voitu tunnistaa
+fi	Не удалось сохранить итоги; выбери новый JSON-файл	Yhteenvetoa ei voitu tallentaa; valitse uusi JSON-tiedosto
+fi	Не удалось сохранить: выбери новое имя SVG	Tallennus epäonnistui: valitse uusi SVG-tiedostonimi
+fi	Не удалось сохранить; выбери новый файл .json	Tallennus epäonnistui; valitse uusi .json-tiedosto
+fi	Не удалось удалить историю	Historiaa ei voitu poistaa
+fi	Неактивно	Ei aktiivinen
+fi	Недавние приложения Smooth	Viimeaikaiset Smooth-sovellukset
+fi	Недавние файлы KDE	Viimeaikaiset KDE-tiedostot
+fi	Недавние файлы недоступны	Viimeaikaiset tiedostot eivät ole saatavilla
+fi	Недавние файлы этого приложения	Tämän sovelluksen viimeaikaiset tiedostot
+fi	Некорректный ответ аудиосервиса	Virheellinen äänipalvelun vastaus
+fi	Некорректный ответ ядра	Virheellinen ytimen vastaus
+fi	Некорректный файл лимитов	Virheellinen rajatiedosto
+fi	Некоторые значки временно недоступны	Jotkin kuvakkeet ovat tilapäisesti poissa käytöstä
+fi	Неполный календарь: неизвестные дни оставлены пустыми.	Epätäydellinen kalenteri: tuntemattomat päivät jätetään tyhjiksi.
+fi	Непрозрачность (%):	Peittävyys (%):
+fi	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Tallentamattomat tiedot voivat kadota. Lähetetään vain tavallinen SIGTERM.
+fi	Нет активных аудиопотоков	Ei aktiivisia äänivirtoja
+fi	Нет актуальных данных	Ei ajantasaisia tietoja
+fi	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Ei tietoja = ”—”. Siirtonopeuden asteikko mukautuu automaattisesti historiaan.
+fi	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Ei lisäkuvakkeita. Valitse ”Määritä”, jos haluat valita ne.
+fi	Нет доступного плеера	Ei saatavilla olevaa soitinta
+fi	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Välimuistissa ei ole luetteloa. Etsi verkot KDE:ssä.
+fi	Нет доступных действий KDE	Ei käytettävissä olevia KDE-toimintoja
+fi	Нет доступных плееров	Ei käytettävissä olevia soittimia
+fi	Нет задач в экспорте	Ei tehtäviä vientitiedostossa
+fi	Нет закреплённых записей	Ei kiinnitettyjä kohteita
+fi	Нет записей за этот день	Päivältä ei ole merkintöjä
+fi	Нет недавних файлов KDE	Ei viimeaikaisia KDE-tiedostoja
+fi	Нет отображаемых приложений	Ei näytettäviä sovelluksia
+fi	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Ei yhdistettyjä lähteitä. Paikallinen JSON: ~/.config/smooth-plasma/limits.json; API-avaimia tai -pyyntöjä ei käytetä.
+fi	Нет подключённых устройств с данными о заряде.	Ei yhdistettyjä laitteita, joilla olisi akkutietoja.
+fi	Нет подходящих записей	Ei vastaavia kohteita
+fi	Нет подходящих процессов	Ei vastaavia prosesseja
+fi	Нет подходящих системных инструментов	Ei vastaavia järjestelmätyökaluja
+fi	Нет приложений в этой категории	Ei sovelluksia tässä luokassa
+fi	Нет скрытых приложений	Ei piilotettuja sovelluksia
+fi	Нет сохранённых профилей Wi-Fi	Ei tallennettuja Wi-Fi-profiileja
+fi	Нет съёмных носителей	Ei siirrettäviä tietovälineitä
+fi	Нет уведомлений KDE	Ei KDE-ilmoituksia
+fi	Нет устройств с доступным зарядом	Ei laitteita, jotka ilmoittavat akun varaustason
+fi	Ничего не найдено в KDE	KDE:stä ei löytynyt tuloksia
+fi	Новая задача…	Uusi tehtävä…
+fi	Новые уведомления KDE	Uudet KDE-ilmoitukset
+fi	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Yövalo: keskeytys/jatkaminen KWinin omalla toiminnolla. Muut estot voivat pysyä aktiivisina.
+fi	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 Gt
+fi	Оба приложения останутся закреплёнными.	Molemmat sovellukset pysyvät kiinnitettyinä.
+fi	Обновить и перезапустить	Päivitä ja käynnistä uudelleen
+fi	Обновление (сек):	Päivitys (s):
+fi	Обновление не прошло. Предыдущая версия восстановлена.	Päivitys epäonnistui. Edellinen versio palautettiin.
+fi	Обновление подписок…	Päivitetään tilauksia…
+fi	Обновления Smooth	Smooth-päivitykset
+fi	Обои изменены на этом мониторе	Taustakuva vaihdettu tässä näytössä
+fi	Обои или монитор изменились. Обновите список.	Taustakuva tai näyttö muuttui. Päivitä luettelo.
+fi	Обои этого монитора	Tämän näytön taustakuva
+fi	Обычная	Tavallinen
+fi	Одиночные процессы	Yksittäiset prosessit
+fi	Ожидает	Odottaa
+fi	Ожидание…	Odotetaan…
+fi	Окна только с этого монитора	Vain tämän näytön ikkunat
+fi	Окна: %1	Ikkunat: %1
+fi	Окно перемещено	Ikkuna siirretty
+fi	Окно уже на экране	Ikkuna on jo tässä näytössä
+fi	Операция выполнена	Toiminto suoritettu
+fi	Операция не подтверждена	Toimintoa ei vahvistettu
+fi	Операция недоступна или её результат не подтверждён	Toiminto ei ole käytettävissä tai sen tulosta ei vahvistettu
+fi	Основной	Ensisijainen
+fi	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Ensisijainen ja toinen kalenteri, viikon ensimmäinen päivä ja muistutusaika. Tapahtumat säilytetään.
+fi	Основной календарь	Ensisijainen kalenteri
+fi	Основной календарь недоступен; показан григорианский	Ensisijainen kalenteri ei ole käytettävissä; näytetään gregoriaaninen kalenteri
+fi	Осталось %1%	%1% jäljellä
+fi	Островки выбранной панели	Valitun paneelin saarekkeet
+fi	Островки и их порядок	Saarekkeet ja niiden järjestys
+fi	Островок	Saareke
+fi	Отдельная иконка для каждого окна	Erillinen kuvake jokaiselle ikkunalle
+fi	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Nämä kytkimet eivät piilota erillisiä saarekkeita eivätkä kapselin varoituksia. Kapeassa paneelissa näytetään vain mahtuvat kuvakkeet.
+fi	Отдельные панели Smooth не найдены	Erillisiä Smooth-paneeleja ei löytynyt
+fi	Отключить профиль «%1»?	Katkaistaanko profiilin ”%1” yhteys?
+fi	Отключён	Yhteys katkaistu
+fi	Отключённый экран	Irrotettu näyttö
+fi	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify avautuu. Vain kappaleen nimi ja esittäjä lähetetään; sanoitusten saatavuus riippuu palvelusta.
+fi	Открытая сеть	Avoin verkko
+fi	Открытие не подтверждено: обнови экспорт или проверь приложение	Avaamista ei vahvistettu: päivitä vientitiedosto tai tarkista sovellus
+fi	Открыть Dolphin	Avaa Dolphin
+fi	Открыть Spotify	Avaa Spotify
+fi	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Avataanko valittu tehtävä sovelluksessa %1? Mallipyyntöä ei lähetetä.
+fi	Открыть задачу	Avaa tehtävä
+fi	Открыть корзину	Avaa roskakori
+fi	Открыть корзину в файловом менеджере	Avaa roskakori tiedostonhallinnassa
+fi	Открыть локальную папку выбранного проекта?	Avataanko valitun projektin paikallinen kansio?
+fi	Открыть настройки автозапуска KDE	Avaa KDE:n automaattikäynnistyksen asetukset
+fi	Открыть профиль GitHub: %1	Avaa GitHub-profiili: %1
+fi	Открыть системные настройки	Avaa järjestelmäasetukset
+fi	Открыть этот поиск в KRunner	Avaa tämä haku KRunnerissa
+fi	Отображение календаря и время напоминания	Kalenterinäyttö ja muistutusten ajoitus
+fi	Отображение лимитов ИИ	Tekoälykiintiöiden näyttö
+fi	Отображение уведомлений и музыки	Ilmoitusten ja musiikin näyttö
+fi	Оформление и закрепления импортированы	Ulkoasu ja kiinnitykset tuotu
+fi	Очистить недавние приложения	Tyhjennä viimeaikaiset sovellukset
+fi	Очистить недавние приложения Smooth?	Tyhjennetäänkö viimeaikaiset Smooth-sovellukset?
+fi	Очистка и перемещение доступны в файловом менеджере.	Tyhjentäminen ja siirtäminen ovat käytettävissä tiedostonhallinnassa.
+fi	Ошибка	Virhe
+fi	Панели по мониторам	Paneelit näytöittäin
+fi	Панель KDE	KDE-paneeli
+fi	Панель изменилась. Обновите список.	Paneeli on muuttunut. Päivitä luettelo.
+fi	Панель не найдена. Измените обои штатными средствами KDE.	Paneelia ei löytynyt. Vaihda taustakuva KDE:n omilla työpöytäasetuksilla.
+fi	Папка закреплений	Kiinnitettyjen sovellusten kansio
+fi	Папка локальных экспортов лимитов ИИ	Paikallisten tekoälyrajojen vientikansio
+fi	Папка проекта	Projektikansio
+fi	Папка снимков экрана	Kuvakaappauskansio
+fi	Первый	Ensimmäinen
+fi	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Käyttäjän merkintöjen kytkimet muuttavat vain Hidden-lippua. Käynnistyminen riippuu myös muista ehdoista. Hallitse järjestelmämerkintöjä ja käynnistyskomentosarjoja KDE:n omalla muokkaimella.
+fi	Переместить на экран	Siirrä näyttöön
+fi	Перемещение окна не подтверждено	Ikkunan siirtoa ei vahvistettu
+fi	Перерыв завершён	Tauko päättynyt
+fi	Переставить островки мышью	Järjestä saarekkeet uudelleen hiirellä
+fi	Перетащи файлы сюда	Pudota tiedostoja tähän
+fi	Перетащите на экран	Vedä näyttöön
+fi	Период: %1 — %2	Jakso: %1 — %2
+fi	Плавные анимации	Sulavat animaatiot
+fi	Плавные переходы	Sulavat siirtymät
+fi	Плитки	Ruudut
+fi	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Sovellusruudut tai luettelo, koko ja aakkostila. Piilotetut sovellukset ja viimeaikaiset merkinnät säilytetään.
+fi	По нажатию на часы — только календарь	Kellon napsautus avaa vain kalenterin
+fi	По островкам	Sovita saarekkeisiin
+fi	По расписанию	Ajastettu
+fi	По центру	Keskellä
+fi	По центру панели	Paneelin keskellä
+fi	Поведение окон и дока	Ikkunoiden ja telakan toiminta
+fi	Погода рядом с часами	Sää kellon vieressä
+fi	Подготовить обновление	Valmistele päivitys
+fi	Подготовка QR…	Valmistellaan QR-koodia…
+fi	Подключить .ics	Yhdistä .ics
+fi	Подключить локальный календарь iCalendar	Yhdistä paikallinen iCalendar-kalenteri
+fi	Подключить профиль «%1»?	Yhdistetäänkö profiili ”%1”?
+fi	Подменю недоступно	Alivalikko ei ole käytettävissä
+fi	Подписанное обновление выполняется…	Allekirjoitettu päivitys käynnissä…
+fi	Подписанные обновления Smooth	Smoothin allekirjoitetut päivitykset
+fi	Подписки iCalendar (HTTPS)	iCalendar-tilaukset (HTTPS)
+fi	Подписки ещё не проверены.	Tilauksia ei ole vielä tarkistettu.
+fi	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519-allekirjoitus tarkistettu. Pakettia ei ole vielä ladattu.
+fi	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Allekirjoitus ja SHA-256 tarkistettu. Julkaisu tallennettu mutta ei asennettu.
+fi	Поиск KDE не ответил	KDE-haku ei vastannut
+fi	Поиск KDE…	Haetaan KDE:stä…
+fi	Поиск в интернете	Verkkohaku
+fi	Поиск по имени или PID…	Hae nimellä tai PID:llä…
+fi	Поиск приложения…	Hae sovelluksia…
+fi	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Haku koskee vain valitun kansion tiedostonimiä. Hyväksy jokaisen vientitiedoston lukeminen erikseen.
+fi	Поиск файлов, настроек и веб — KRunner	Tiedostojen, asetusten ja verkon haku — KRunner
+fi	Поисковая система и вид Пуска	Hakukone ja käynnistysvalikon ulkoasu
+fi	Показаны не все данные. Откройте настройки KDE для полного списка.	Kaikkia tietoja ei ole saatavilla. Avaa KDE-asetukset nähdäksesi koko luettelon.
+fi	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Tallennetut profiilit ja verkot NetworkManagerin välimuistissa. Avaa KDE-asetukset uusia verkkoja, salasanoja tai profiilien poistamista varten.
+fi	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Vain paritetut laitteet näytetään. Yhdistäminen, yhteyden katkaisu ja paritus tehdään KDE:n Bluetooth-asetuksissa.
+fi	Показатели GPU, батарея и значки	GPU-mittarit, akku ja kuvakkeet
+fi	Показать все приложения (%1)	Näytä kaikki sovellukset (%1)
+fi	Показать недавние файлы	Näytä viimeaikaiset tiedostot
+fi	Показать файл .desktop	Näytä .desktop-tiedosto
+fi	Показать ярлык приложения	Näytä sovelluksen pikakuvake
+fi	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Näytä valmistuneet lataukset (paikallinen, oletuksena pois)
+fi	Показывать завершённые загрузки на панели	Näytä valmistuneet lataukset paneelissa
+fi	Показывать закреплённые	Näytä kiinnitetyt sovellukset
+fi	Показывать название приложения в капсуле	Näytä sovelluksen nimi kapselissa
+fi	Показывать недавние файлы KDE	Näytä viimeaikaiset KDE-tiedostot
+fi	Показывать новые снимки из выбранной папки	Näytä valitun kansion uudet kuvakaappaukset
+fi	Показывать установленные игры Steam (локально)	Näytä asennetut Steam-pelit (paikallinen)
+fi	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Vain vahvistetut paikalliset virrat näytetään; ilmaisimen puuttuminen ei tarkoita, että laite olisi pois käytöstä.
+fi	Полная дата	Täysi päivämäärä
+fi	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE ei ole vahvistanut koko näytön tilaa. Käytetään kapselin tavallisia sääntöjä.
+fi	Полный	Täysi
+fi	Полный просмотр недоступен: запись изменилась или защищена.	Täysi esikatselu ei ole käytettävissä: kohde on muuttunut tai suojattu.
+fi	Положение и скрытие панели	Paneelin sijainti ja piilotus
+fi	Получать события из настроенных подписок	Hae tapahtumat määritetyistä tilauksista
+fi	Порядок быстрых переключателей	Pikakytkinten järjestys
+fi	Порядок и состав быстрых плиток.	Pikaruudut ja niiden järjestys.
+fi	Почасовой прогноз	Tuntiennuste
+fi	Правила	Säännöt
+fi	Правила и отображение уведомлений	Ilmoitusten säännöt ja näyttö
+fi	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Sovelluskohtaiset säännöt koskevat vain Smooth-kapselia. KDE:n järjestelmäilmoitukset eivät muutu. Valitse sääntö sovelluksen vierestä ilmoitusluettelossa.
+fi	Прежние обои восстановлены	Edellinen taustakuva palautettu
+fi	При 20% и ниже	Kun 20% tai vähemmän
+fi	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Seuraavalla avauskerralla KDE sijoittaa valikon valitun paneelielementin viereen.
+fi	При событии, музыке или таймере капсула появится снова	Kapseli palaa näkyviin tapahtuman, musiikin tai ajastimen yhteydessä
+fi	Приблизительное активное время	Arvioitu aktiivinen aika
+fi	Приватность и статистика	Tietosuoja ja tilastot
+fi	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Sovellus on piilotettu vain käynnistysvalikosta. Haku ja kiinnitykset eivät muutu.
+fi	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Sovellukset %1–%2 / %3 · vasen napsautus eteen, oikea taakse
+fi	Приложения и Пуск	Sovellukset ja Käynnistä
+fi	Применить к выбранному дисплею	Käytä valittuun näyttöön
+fi	Примерное исчерпание: %1	Arvioitu loppumisaika: %1
+fi	Приостановить / возобновить	Keskeytä / jatka
+fi	Присоединиться к встрече	Liity kokoukseen
+fi	Проверить	Tarkista
+fi	Проверка выбранного файла…	Tarkistetaan valittua tiedostoa…
+fi	Проверка или загрузка подписанного релиза…	Tarkistetaan tai ladataan allekirjoitettua julkaisua…
+fi	Проверь импортируемые настройки	Tarkista tuotavat asetukset
+fi	Проверять локальную папку релизов	Tarkista paikallinen julkaisukansio
+fi	Проверяю запись…	Tarkistetaan kohdetta…
+fi	Прогноз на 7 дней	7 päivän ennuste
+fi	Прогноз на выбранный день	Valitun päivän ennuste
+fi	Прозрачное стекло (%):	Lasin läpinäkyvyys (%):
+fi	Прозрачный фон отдельной панели Smooth	Erillisen Smooth-paneelin läpinäkyvä tausta
+fi	Просмотр выбранной записи	Valitun kohteen esikatselu
+fi	Профиль Codex	Codex-profiili
+fi	Процент батареи	Akun varausprosentti
+fi	Процессы	Prosessit
+fi	Работают %1 · ожидают %2 · завершили %3	%1 käynnissä · %2 odottaa · %3 valmistunut
+fi	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Virtuaalityöpöytä ”%1” poistetaan. Sen ikkunat saatetaan siirtää muille työpöydille.
+fi	Рабочий стол изменился. Повторите действие.	Työpöytä muuttui. Toista toiminto.
+fi	Раздел	Osio
+fi	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Historian koko ja säilytys määritetään Klipperissä. Smoothin kiinnitys ei muuta asetuksia.
+fi	Размер меню	Käynnistysvalikon koko
+fi	Размер меню, закреплённые и скрытые приложения	Valikon koko, kiinnitetyt ja piilotetut sovellukset
+fi	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Merkinnät tehdään vain valittuun tiedostoon. Uusi itsenäinen SVG-kopio tallennetaan; alkuperäinen ei muutu.
+fi	Размещать островки по трём группам	Sijoita saarekkeet kolmeen ryhmään
+fi	Разобрать	Jäsennä
+fi	Разрешена	Sallittu
+fi	Разрешить доступ к открытому SmoothClipboard	Salli avatun SmoothClipboardin käyttö
+fi	Разрешить запись автозапуска	Ota automaattikäynnistysmerkintä käyttöön
+fi	Рамка стекла	Lasireunus
+fi	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Tunnista koodit nimenomaisesti avatuista ilmoituksista (kopioi vain pyynnöstä)
+fi	Режим пустой капсулы	Tyhjän kapselin tila
+fi	Релиз изменился. Проверьте обновления заново.	Julkaisu muuttui. Tarkista päivitykset uudelleen.
+fi	Ресурсы системы	Järjestelmäresurssit
+fi	Ручной размер	Mukautettu koko
+fi	Ручной размер меняется в редакторе панели KDE.	Muuta mukautettua pituutta KDE:n paneelimuokkaimessa.
+fi	С данными GPU	Sisältää GPU-tietoja
+fi	Самый израсходованный	Eniten käytetty
+fi	Сброс: %1	Nollautuu: %1
+fi	Сбросить настройки раздела «%1»?	Palautetaanko osion ”%1” asetukset?
+fi	Сбросить раздел	Palauta osio
+fi	Сведения Bluetooth недоступны	Bluetooth-tietoja ei ole saatavilla
+fi	Сведения недоступны	Tietoja ei ole saatavilla
+fi	Свернуть список	Pienennä luettelo
+fi	Сверху слева	Vasemmalla ylhäällä
+fi	Сверху справа	Oikealla ylhäällä
+fi	Сводка Smooth	Smooth-yhteenveto
+fi	Свой рисунок	Oma kuva
+fi	Свой текст	Oma teksti
+fi	Свой текст капсулы	Kapselin oma teksti
+fi	Своя	Mukautettu
+fi	Свёрнуто	Pienennetty
+fi	Сейчас играет	Nyt toistetaan
+fi	Сеть · отправка	Verkko · lähetys
+fi	Сеть · приём	Verkko · vastaanotto
+fi	Синхронизация подписок выключена.	Tilausten synkronointi on pois käytöstä.
+fi	Системные настройки	Järjestelmäasetukset
+fi	Системные настройки и диспетчер задач	Järjestelmäasetukset ja tehtävienhallinta
+fi	Системные показатели	Järjestelmämittarit
+fi	Системный или непроверенный процесс	Järjestelmäprosessi tai vahvistamaton prosessi
+fi	Системный трей	Järjestelmäalue
+fi	Системный трей: %1 значков	Järjestelmäalue: %1 kuvaketta
+fi	Скачать проверенный пакет	Lataa tarkistettu paketti
+fi	Скорость %1%/ч · прогноз к сбросу %2%	Tahti %1%/t · ennuste nollautuessa %2%
+fi	Скорость диска	Levyn nopeus
+fi	Скругление углов (%)	Kulmien pyöristys (%)
+fi	Скрывать уведомления Smooth поверх полноэкранного окна	Piilota Smooth-ilmoitukset koko näytön ikkunan päältä
+fi	Скрыт	Piilotettu
+fi	Скрыта	Piilotettu
+fi	Скрытые приложения	Piilotetut sovellukset
+fi	Скрыть запись автозапуска	Piilota automaattikäynnistysmerkintä
+fi	Скрыть из меню приложений	Piilota sovellusvalikosta
+fi	Скрыть приложение в капсуле	Mykistä sovellus Smooth-kapselissa
+fi	Скрыть текущее в капсуле	Sulje nykyinen ilmoitus kapselissa
+fi	Скрыть уведомления	Piilota ilmoitukset
+fi	Следующие приложения	Seuraavat sovellukset
+fi	Смена раскладки не подтверждена	Näppäimistöasettelun vaihtoa ei vahvistettu
+fi	Сменить .ics	Vaihda .ics
+fi	Смешанное состояние	Sekatila
+fi	Смонтирован	Liitetty
+fi	Смонтировать и открыть выбранный съёмный раздел?	Liitetäänkö ja avataanko valittu siirrettävä osio?
+fi	Снизу слева	Vasemmalla alhaalla
+fi	Снизу справа	Oikealla alhaalla
+fi	Снимок профиля	Profiilin tilannevedos
+fi	Снять закрепление выбранной записи в Klipper?	Poistetaanko valitun kohteen kiinnitys Klipperissä?
+fi	Событие…	Tapahtuma…
+fi	События за выбранный период: %1	Valitun jakson tapahtumat: %1
+fi	События: %1	Tapahtumat: %1
+fi	Содержимое корзины будет удалено без возможности восстановления.	Roskakorin sisältö poistetaan pysyvästi.
+fi	Содержимое:	Sisältö:
+fi	Создать новый рабочий стол в конце списка?	Luodaanko uusi virtuaalityöpöytä luettelon loppuun?
+fi	Создать папку закреплений	Luo kiinnitettyjen sovellusten kansio
+fi	Состояние неизвестно	Tila tuntematon
+fi	Состояние профиля подтверждено	Profiilin tila vahvistettu
+fi	Состояние системы	Järjestelmän tila
+fi	Сохранить в KWallet	Tallenna KWalletiin
+fi	Сохранить итоги задач ИИ	Tallenna tekoälytehtävien yhteenveto
+fi	Сохранить копию	Tallenna kopio
+fi	Сохранить настройки Smooth	Tallenna Smooth-asetukset
+fi	Сохранить новую размеченную копию SVG	Tallenna uusi merkitty SVG-kopio
+fi	Сохранить островки выбранной панели	Tallenna valitun paneelin saarekkeet
+fi	Сохранённые сети Wi-Fi	Tallennetut Wi-Fi-verkot
+fi	Список событий сокращён до 500 записей.	Tapahtumaluettelo on rajattu 500 kohteeseen.
+fi	Спокойные анимации без прыжков	Rauhalliset animaatiot ilman pomppimista
+fi	Средняя кнопка закрывает окно	Hiiren keskipainike sulkee ikkunan
+fi	Ссылки	Linkit
+fi	Старт	Käynnistä
+fi	Старые локальные	Vanhat paikalliset
+fi	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Vanhat salaamattomat paikalliset kiinnitykset. Niitä ei siirretä automaattisesti. Voit vain tarkastella, kopioida tai poistaa olemassa olevia kohteita.
+fi	Статус устарел	Tila vanhentunut
+fi	Стоматолог завтра в 15:30	Hammaslääkäri huomenna klo 15.30
+fi	Сторона экрана	Näytön reuna
+fi	Сумма по умолчанию	Oletuksena kokonaismäärä
+fi	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Olemassa oleva StatusNotifierWatcher ei ole käytettävissä. Järjestelmän oma järjestelmäalue ei muutu.
+fi	Существующих профилей нет. Создание доступно в настройках KDE.	Ei olemassa olevia profiileja. Luo profiili KDE-asetuksissa.
+fi	Счётчики сообщений по заголовкам приложений	Viestilaskurit sovellusikkunoiden otsikoista
+fi	Таймер: 1ч 30м, 90 сек…	Ajastin: 1 t 30 min, 90 s…
+fi	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Myös tiedostossa olevat saarekkeiden ryhmä-, ulkoasu-, käynnistysvalikko-, lämpötilayksikkö- ja viikon ensimmäisen päivän asetukset otetaan käyttöön.
+fi	Текст композиции	Sanoitus
+fi	Текст скрыт	Teksti piilotettu
+fi	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Nykyinen verkkoyhteys voi katketa. NetworkManager hallitsee muita tallennettuja profiileja.
+fi	Текущие	Nykyiset
+fi	Тема и прозрачность	Teema ja läpinäkyvyys
+fi	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Teema, korostusväri, lasi, pyöristys, reunus, varjot, animaatiot ja fontti.
+fi	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Teema: %1, läpinäkyvyys: %2%. Kansiot ja kiinnitykset korvataan. Henkilötietoja ja yksityisiä kytkimiä ei tuoda.
+fi	Температура CPU: %1	Suorittimen lämpötila: %1
+fi	Температура: %1	Lämpötila: %1
+fi	Тени островков (%)	Saarekkeiden varjot (%)
+fi	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Varjot ovat oletuksena poissa käytöstä. Suuri kontrasti säilyttää luettavan reunuksen ilman varjoja.
+fi	Тихий режим капсулы	Hiljainen kapseli
+fi	Тишина	Hiljaisuus
+fi	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Vain Smooth-asetukset. Kiinnitykset, henkilötiedot, yksityiset lähteet ja KDE-asetukset eivät muutu.
+fi	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Vain saarekkeiden välit. Rullaus kuvakkeiden, avointen paneelien ja liukusäätimien päällä toimii kuten ennenkin.
+fi	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Vain nykyisen käyttäjän prosessit. Suojattuja ja vahvistamattomia prosesseja ei voi lopettaa. CPU on osuus järjestelmän kokonaiskapasiteetista; RAM voi sisältää jaettuja sivuja.
+fi	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Vain siirrettävät, muut kuin järjestelmälaitteet. Pakotettua poistoa tai muiden levyjen irrottamista ei tehdä.
+fi	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Vain nykyinen taustakuva ja valitsemasi paikallinen tiedosto. Muut näytöt ja lasityyli eivät muutu.
+fi	Только уже сохранённые профили; ключи и пароли не читаются.	Vain jo tallennetut profiilit; avaimia ja salasanoja ei lueta.
+fi	Тонировка стекла (%)	Lasin sävytys (%)
+fi	Точка	Piste
+fi	Требуется ручное восстановление пакета.	Paketti täytyy palauttaa käsin.
+fi	Трей KDE недоступен	KDE:n järjestelmäalue ei ole käytettävissä
+fi	У кнопки Пуск	Käynnistyspainikkeen kohdalla
+fi	Уведомление изменилось или код устарел	Ilmoitus muuttui tai koodi vanheni
+fi	Уведомления · %1	Ilmoitukset · %1
+fi	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Kulmat koskevat vain avointa Smooth-paneelia sen omalla näytöllä. Kun paneeli on suljettu, ilmoitukset pysyvät kapselissa. Säädä järjestelmän ilmoitusbannerien sijaintia KDE-asetuksissa.
+fi	Удалится только локальный список Smooth, не история KDE.	Vain Smoothin paikallinen luettelo tyhjennetään, ei KDE:n historiaa.
+fi	Удалить выбранную закреплённую запись?	Poistetaanko valittu kiinnitetty kohde?
+fi	Удалить локальную статистику	Poista paikalliset tilastot
+fi	Удалить рабочий стол?	Poistetaanko virtuaalityöpöytä?
+fi	Удалить текущий рабочий стол	Poista nykyinen virtuaalityöpöytä
+fi	Удалённый источник обновлений не настроен или выключен.	Etäpäivityslähdettä ei ole määritetty tai se on pois käytöstä.
+fi	Укажи название и время ЧЧ:ММ	Anna nimi ja kellonaika TT:MM
+fi	Управление музыкой в капсуле	Musiikin ohjaus kapselissa
+fi	Управление панелями недоступно; используйте редактор KDE	Paneelien ohjaus ei ole käytettävissä; käytä KDE:n muokkainta
+fi	Установить выбранные обои только на этом мониторе?	Asetetaanko valittu taustakuva vain tähän näyttöön?
+fi	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Asennetaanko allekirjoitettu versio %1 ja käynnistetäänkö vain Plasma-kuori uudelleen? Virhetilanteessa edellinen versio palautetaan.
+fi	Установлена версия %1	Versio %1 asennettu
+fi	Установлено %1 · релиз %2	Asennettu %1 · julkaisu %2
+fi	Устройств: %1	Laitteita: %1
+fi	Устройства Bluetooth KDE	KDE:n Bluetooth-laitteet
+fi	Учитывать режим энергосбережения	Huomioi virransäästötila
+fi	Учтено за неделю: %1 · дней с данными: %2/7	Tällä viikolla kirjattu: %1 · päiviä, joilta on tietoja: %2/7
+fi	Учёт времени приложений (локально)	Sovellusten käyttöajan seuranta (paikallinen)
+fi	Файл настроек не подходит	Virheellinen asetustiedosto
+fi	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Tiedoston tarkistus epäonnistui. Tarvitaan tuore paikallinen vientitiedosto, jossa on tunnetut kentät ja käytettävissä olevat projektikansiot.
+fi	Файлы добавлены в закладки	Tiedostot lisätty kirjanmerkkeihin
+fi	Файлы и изображения KDE	KDE:n tiedostot ja kuvat
+fi	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper säilyttää tiedostot ja kuvat. Istuntojen välinen säilytys ja historian raja määritetään KDE:ssä; salausta ei taata.
+fi	Файлы из Klipper	Tiedostot Klipperistä
+fi	Файлы из индекса KDE	Tiedostot KDE:n indeksistä
+fi	Физический источник по умолчанию	Fyysinen oletuslähde
+fi	Физический источник по умолчанию недоступен	Fyysinen oletuslähde ei ole käytettävissä
+fi	Фокус завершён: %1 мин.	Keskittymisjakso päättynyt: %1 min
+fi	Формат времени	Ajan esitysmuoto
+fi	Формат часов, секунды и дата	Kellon esitysmuoto, sekunnit ja päivämäärä
+fi	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Kellon, päivämäärän ja tyhjän kapselin muodot. Oma teksti säilytetään.
+fi	Цвет акцента	Korostusväri
+fi	Цвет акцента (#RRGGBB):	Korostusväri (#RRGGBB):
+fi	Цвет стекла по обоям	Lasiväri taustakuvasta
+fi	Часть подписок недоступна. Показаны только полученные события.	Osa tilauksista ei ole saatavilla. Vain noudetut tapahtumat näytetään.
+fi	Часть профилей не успела обновиться	Osa profiileista ei päivittynyt ajoissa
+fi	Часы и календарь	Kello ja kalenteri
+fi	Часы и капсула	Kello ja kapseli
+fi	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Suurempi arvo tekee lasista peittävämmän. Saarekkeiden sävy on rajattu välille 30–95%.
+fi	Числа показывают	Luvut näyttävät
+fi	Читаю…	Luetaan…
+fi	Чтение диска	Levyn luku
+fi	Шрифт Inter (только Smooth)	Inter-fontti (vain Smooth)
+fi	Шрифт Smooth	Smooth-fontti
+fi	Шрифт Smooth: %1	Smooth-fontti: %1
+fi	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Fontti muuttuu vain Smoothissa; KDE:n järjestelmäfontti ei muutu.
+fi	Экран Plasma %1	Plasma-näyttö %1
+fi	Экспорт и импорт оформления	Ulkoasun vienti ja tuonti
+fi	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Yhteenvetovienti sisältää vain tehtävämäärät palveluntarjoajittain ja tiloittain, ilman tunnisteita, polkuja tai tunnuksia. Tehtävän olemassaolo palveluntarjoajalla vahvistetaan vain valitulla vientitiedostolla.
+fi	Экспорт оформления	Vie ulkoasu
+fi	Экспорт только числа задач	Vie vain tehtävämäärät
+fi	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Vientitiedosto on vanhentunut: toiminnot eivät ole käytettävissä. Valmistele uusi vientitiedosto.
+fi	Эскиз недоступен	Pienoiskuva ei ole saatavilla
+fi	Эта панель заблокирована или экран недоступен. Изменения отключены.	Paneeli on lukittu tai sen näyttö ei ole käytettävissä. Muutokset on estetty.
+fi	Это недавние публичные события, а не календарь вкладов.	Nämä ovat viimeaikaisia julkisia tapahtumia, eivät kontribuutiokalenteri.
+fi	Эффекты рабочего стола	Työpöytätehosteet
+fi	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Nimenomaiset lähteet tiedostosta calendar-subscriptions.json. Vain luku; kalenteriin ei kirjoiteta.
+fi	Ядро не отвечает	Ydin ei vastaa
+fi	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Kieli muuttaa vain Smoothin käyttöliittymää. KDE:n järjestelmävalintaikkunat säilyvät järjestelmän kielellä.
+fi	Яркость внешних дисплеев	Ulkoisten näyttöjen kirkkaus
+fi	не показывать	ei näytetä
+fi	только число	vain lukumäärä
+fi	эта панель	tämä paneeli
+fi	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  kirjoita etsiäksesi
+fi	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — valitse, välilyönti — esikatselu, Enter — kopioi. Ctrl+P — kiinnitä. Liitä käsin Ctrl+V haluamassasi sovelluksessa.
+fi	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: valitse; välilyönti: esikatsele; Enter: kopioi ja sulje. Paina kohdeikkunassa Ctrl+V.

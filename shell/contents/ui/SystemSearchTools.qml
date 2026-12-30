@@ -11,6 +11,8 @@ ListView{
  readonly property var tools:[
  {label:i18n("Системные настройки"),icon:"preferences-system",action:"system"},
  {label:i18n("Монитор системы"),icon:"utilities-system-monitor",action:"monitor"},
+ {label:i18n("Эффекты рабочего стола"),icon:"preferences-desktop-effects",action:"desktop-effects"},
+ {label:i18n("Жесты сенсорного экрана"),icon:"preferences-desktop-touchscreen",action:"touchscreen-gestures"},
  {label:i18n("Настройки экрана"),icon:"preferences-desktop-display",action:"display"},
  {label:i18n("Настройки сети"),icon:"preferences-system-network",action:"network"},
  {label:i18n("Настройки звука"),icon:"preferences-desktop-sound",action:"sound"},

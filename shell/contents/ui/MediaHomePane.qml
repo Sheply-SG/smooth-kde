@@ -58,12 +58,12 @@ ColumnLayout {
         Layout.fillWidth:true;Layout.minimumWidth:0;spacing:4
         SmoothComboBox {
             id:selector;objectName:"mediaPlayerSelector";Layout.fillWidth:true;Layout.minimumWidth:0
-            model:pane.choices;textRole:"label";valueRole:"key";currentIndex:model.findIndex(x=>x.key===pane.selected)
+            model:pane.choices;textRole:"label";valueRole:"key";syncIndex:model.findIndex(x=>x.key===pane.selected)
             Accessible.name:i18n("Выбрать медиаплеер")
             onActivated:pane.selectionRequested(currentValue)
         }
         GlassButton{
-            text:i18n("Исключения");compactLabel:true
+            text:i18n("Исключения");compactLabel:true;Layout.minimumWidth:Math.min(implicitWidth,parent.width)
             Accessible.name:i18n("Исключённые плееры")
             QQC2.ToolTip.visible:hovered;QQC2.ToolTip.text:Accessible.name;QQC2.ToolTip.delay:550
             onClicked:pane.exclusionOpen=!pane.exclusionOpen
@@ -108,17 +108,28 @@ ColumnLayout {
                 }
                 AdaptiveText{Layout.fillWidth:true;Layout.minimumWidth:0;visible:!!text;font.family:colors.fontFamily;text:pane.media.artist||"";color:colors.muted;elide:Text.ElideRight}
                 RowLayout{
-                    Layout.fillWidth:true;Layout.minimumWidth:0;spacing:4
+                    id:transportRow
+                    Layout.fillWidth:true;Layout.minimumWidth:0;spacing:colors.unit(4)
+                    // The available space is the actual transport row, not the
+                    // outer pane (which includes cover art and margins).
+                    readonly property bool showLabels:width>=previous.fullWidth+toggle.fullWidth+next.fullWidth+2*spacing
                     component Transport:GlassButton{
+                        id:transport
                         property string command
+                        property string fullLabel
                         property var captured:null
-                        enabled:pane.allowed(command,0);Layout.fillWidth:true;Layout.minimumWidth:34;compactLabel:true
+                        TextMetrics{id:fullLabelMetrics;font:transport.font;text:transport.fullLabel}
+                        readonly property real fullWidth:Math.ceil(Math.max(fullLabelMetrics.advanceWidth,fullLabelMetrics.boundingRect.width,fullLabelMetrics.tightBoundingRect.width))+colors.unit(2)+leftPadding+rightPadding+colors.unit(18)+colors.unit(6)
+                        text:transportRow.showLabels?fullLabel:""
+                        Accessible.name:fullLabel
+                        QQC2.ToolTip.text:fullLabel;QQC2.ToolTip.visible:hovered;QQC2.ToolTip.delay:500
+                        enabled:pane.allowed(command,0);Layout.fillWidth:true;Layout.minimumWidth:implicitWidth;compactLabel:true;centeredIconOnly:true
                         onPressed:captured=pane.snapshot()
                         onClicked:pane.dispatch(command,0,captured)
                     }
-                    Transport{command:"previous";icon.name:"media-skip-backward";text:pane.width>=340?i18n("Предыдущий"):"";Accessible.name:i18n("Предыдущий")}
-                    Transport{command:"play-pause";icon.name:pane.media.playing?"media-playback-pause":"media-playback-start";text:pane.width>=340?(pane.media.playing?i18n("Пауза"):i18n("Воспроизвести")):"";Accessible.name:pane.media.playing?i18n("Пауза"):i18n("Воспроизвести")}
-                    Transport{command:"next";icon.name:"media-skip-forward";text:pane.width>=340?i18n("Следующий"):"";Accessible.name:i18n("Следующий")}
+                    Transport{id:previous;command:"previous";icon.name:"media-skip-backward";fullLabel:i18n("Предыдущий")}
+                    Transport{id:toggle;command:"play-pause";icon.name:pane.media.playing?"media-playback-pause":"media-playback-start";fullLabel:pane.media.playing?i18n("Пауза"):i18n("Воспроизвести")}
+                    Transport{id:next;command:"next";icon.name:"media-skip-forward";fullLabel:i18n("Следующий")}
                 }
             }
         }
@@ -143,7 +154,7 @@ ColumnLayout {
     }
     RowLayout{
         Layout.fillWidth:true;Layout.minimumWidth:0;visible:pane.media.available===true
-        Text{font.family:colors.fontFamily;text:i18n("Громкость плеера");color:colors.fg}
+        Text{font.family:colors.fontFamily;text:i18n("Громкость плеера");color:colors.fg;Layout.minimumWidth:0;wrapMode:Text.WordWrap}
         GlassSlider{
             id:volumeSlider;objectName:"mediaVolume";Layout.fillWidth:true;Layout.minimumWidth:0;from:0;to:100
             Binding{target:volumeSlider;property:"value";value:pane.media.volume||0;when:!volumeSlider.pressed;restoreMode:Binding.RestoreNone}
@@ -156,18 +167,20 @@ ColumnLayout {
             onMoved:{if(pressed){changed=true;movedValue=value}else pane.dispatch("volume",Math.round(value),pane.snapshot())}
             Accessible.name:i18n("Громкость плеера")
         }
-        GlassButton{text:"LRC";enabled:pane.scoped;onClicked:pane.lyricsRequested()}
+        GlassButton{text:"LRC";compactLabel:true;Layout.minimumWidth:implicitWidth;enabled:pane.scoped;onClicked:pane.lyricsRequested()}
     }
     Text {
         Layout.fillWidth:true;Layout.minimumWidth:0;visible:pane.activeLine>=0
         text:pane.lyrics[pane.activeLine]?.text||"";textFormat:Text.PlainText
         color:pane.accent;font.family:colors.fontFamily;font.pixelSize:colors.px(16);font.bold:true;wrapMode:Text.WordWrap
     }
-    RowLayout{
-        Layout.fillWidth:true;Layout.minimumWidth:0;visible:pane.media.available===true&&pane.lyrics.length>0
-        Text{text:i18n("Текст композиции");color:colors.fg;font.family:colors.fontFamily;font.bold:true;Layout.fillWidth:true;Layout.minimumWidth:0}
-        GlassButton{text:i18n("Текущая строка");enabled:pane.activeLine>=0;onClicked:lyricList.positionViewAtIndex(pane.activeLine,ListView.Center)}
-        GlassButton{text:i18n("Очистить");onClicked:pane.lyricsCleared()}
+    HomeValueRow{
+        visible:pane.media.available===true&&pane.lyrics.length>0
+        title:i18n("Текст композиции")
+        actions:[
+            ActionButton{text:i18n("Текущая строка");enabled:pane.activeLine>=0;onClicked:lyricList.positionViewAtIndex(pane.activeLine,ListView.Center)},
+            ActionButton{text:i18n("Очистить");onClicked:pane.lyricsCleared()}
+        ]
     }
     Rectangle{
         Layout.fillWidth:true;Layout.minimumWidth:0

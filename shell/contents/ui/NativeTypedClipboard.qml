@@ -9,6 +9,10 @@ TypedClipboardPane{
     id:nativePane
     historyModel: filtered
     nativeMove: uuid=>history.moveToTop(uuid)
+    // Plasma 6.7 introduces writable starred role and starredOnly.
+    nativeStars: typeof history.starredOnly==="boolean"&&Number.isInteger(history.starredCount)
+    nativeStarCount: nativeStars?history.starredCount:-1
+    onStarredOnlyChanged: if(nativeStars)history.starredOnly=starredOnly
     // Proxy reads only the native type role, never display/text/decoration.
     Klipper.HistoryModel{id:history}
     KItemModels.KSortFilterProxyModel {

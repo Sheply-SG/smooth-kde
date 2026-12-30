@@ -198,6 +198,12 @@ fn sample_at(config:&Path,now:i64)->String{
  }
  format!(r#"{{"available":true,"source":"explicit_local_exports","accounts":[{}],"completion_sources":[{}]}}"#,out.join(","),completions.join(","))
 }
+pub(crate) fn catalog_account(provider:&str,alias:&str,value:&V)->Option<String>{
+ let now=SystemTime::now().duration_since(UNIX_EPOCH).ok()?.as_secs() as i64;
+ let (seen,w)=extract("smooth_summary_v1",value)?;
+ let windows=w.iter().map(|w|render(w,seen,now)).collect::<Vec<_>>().join(",");
+ Some(format!(r#"{{"provider":{},"account_label":{},"limits_available":true,"observed_at":{},"windows":[{}],"balance":null,"sessions":{{"available":false}}}}"#,json::string(provider),json::string(alias),ts(seen),windows))
+}
 pub fn sample(config:&Path)->String{sample_at(config,SystemTime::now().duration_since(UNIX_EPOCH).map(|d|d.as_secs()as i64).unwrap_or(0))}
 #[cfg(test)]mod tests{use super::*;
  #[test]fn explicit_completion_metadata(){

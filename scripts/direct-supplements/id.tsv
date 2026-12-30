@@ -1,0 +1,771 @@
+lang	source	translation
+id	%1 · вклады: %2	%1 · kontribusi: %2
+id	%1 · события: %2	%1 · peristiwa: %2
+id	%1 КБ/с	%1 KB/s
+id	%1 МБ/с	%1 MB/s
+id	%1 активных, %2 профилей	%1 aktif, %2 profil
+id	%1 д. 	%1 hari 
+id	%1 ч %2 мин.	%1 jam %2 menit
+id	%1 ч. %2 мин.	%1 jam %2 menit
+id	%1ч %2м	%1j %2m
+id	+5 мин.	+5 menit
+id	12 часов	12 jam
+id	15 мин.	15 menit
+id	24 часа	24 jam
+id	25 мин.	25 menit
+id	25 минут	25 menit
+id	30 дней	30 hari
+id	5 мин.	5 menit
+id	60 мин.	60 menit
+id	7 дней	7 hari
+id	< 1 мин.	< 1 menit
+id	<1м	<1m
+id	API раскладки KDE недоступен	API tata letak papan ketik KDE tidak tersedia
+id	AQI (EU)	AQI (UE)
+id	AQI (US)	AQI (AS)
+id	Bluetooth	Bluetooth
+id	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, baterai, jaringan, dan cakram
+id	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter menyalin item yang dipilih dan menutup jendela. Tekan Ctrl+V di jendela tujuan.
+id	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU adalah puncak aktivitas klien DRM yang teramati, bukan total aplikasi. Klien bersama, pengandar yang tidak didukung, dan penghitung yang tidak tersedia menampilkan “—”. Cakram hanya menampilkan penghitung baca dan tulis penyimpanan; data jaringan per proses tidak tersedia.
+id	GPU: %1   Батарея: %2	GPU: %1   Baterai: %2
+id	GitHub · %1 публичных событий	GitHub · %1 peristiwa publik
+id	GitHub · вклады: %1	GitHub · kontribusi: %1
+id	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS dan kunci publik tepercaya dari update.json. Tidak ada pengunduhan atau pemasangan otomatis.
+id	KDE	KDE
+id	KDE отклонил изменение или дисплей отключён.	KDE menolak perubahan atau layar terputus.
+id	KWallet	KWallet
+id	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet tidak tersedia atau terkunci; sematan disembunyikan. Buka kunci SmoothClipboard secara manual. Cadangan tanpa enkripsi tidak digunakan.
+id	KWin: запрос живого размытия активен	KWin: permintaan efek buram langsung aktif
+id	MPRIS недоступен	MPRIS tidak tersedia
+id	NetworkManager недоступен	NetworkManager tidak tersedia
+id	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager tidak tersedia. Gunakan pengaturan jaringan KDE.
+id	OCR изображения	OCR gambar
+id	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR tidak tersedia: Tesseract dan paket bahasa diperlukan.
+id	OCR: выбрать сохранённый файл	OCR: pilih berkas tersimpan
+id	QR для текста или ссылки	Kode QR untuk teks atau tautan
+id	QR недоступен: запись изменилась или защищена.	QR tidak tersedia: item berubah atau terlindungi.
+id	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 terverifikasi; pasang secara terpisah memakai skrip lokal saat panel stabil dinonaktifkan. Panel uji aktif tidak berubah.
+id	Smooth	Smooth
+id	Smooth %1	Smooth %1
+id	Spectacle	Spectacle
+id	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks tidak tersedia. Gunakan Perangkat di Dolphin atau pengelola perangkat bawaan KDE.
+id	VPN / WireGuard	VPN / WireGuard
+id	VPN, точка доступа, ночной цвет	VPN, hotspot, Cahaya Malam
+id	Wi-Fi/WWAN включены	Wi-Fi/WWAN aktif
+id	Wi-Fi/WWAN выключены	Wi-Fi/WWAN nonaktif
+id	Windows	Jendela
+id	Автоматически	Otomatis
+id	Автоматически показывать устройства	Tampilkan perangkat secara otomatis
+id	Автоматически проверять подписанные обновления	Periksa pembaruan bertanda tangan secara otomatis
+id	Аккаунт не указан	Akun belum ditentukan
+id	Активен	Aktif
+id	Акцент из системной темы / обоев KDE	Aksen dari tema sistem KDE / gambar latar
+id	Аудиосервис недоступен	Layanan audio tidak tersedia
+id	А–Я / A–Z	A–Z / А–Я
+id	Баланс по экспорту: %1	Saldo yang diekspor: %1
+id	Батареи	Baterai
+id	Батареи не обнаружены	Tidak ada baterai terdeteksi
+id	Батарея одновременно с погодой	Baterai bersama cuaca
+id	Батарея рядом с часами	Baterai di samping jam
+id	Без данных погоды показывается дата	Tanggal ditampilkan tanpa data cuaca
+id	Без доп. столбца	Tanpa kolom tambahan
+id	Без рамки	Bingkai mati
+id	Безопасно размонтировать выбранный раздел?	Lepas kait partisi terpilih dengan aman?
+id	Белый	Putih
+id	Ближайшие сети (кэш)	Jaringan sekitar (tembolok)
+id	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Hanya tanda Hidden yang berubah. Berkas asli disimpan dalam cadangan privat.
+id	Буфер и файлы	Papan klip dan berkas
+id	Буфер обмена, QR и OCR	Papan klip, QR, dan OCR
+id	Быстрые переключатели	Sakelar cepat
+id	В окне ИИ	Di panel AI
+id	В папку…	Tambahkan ke folder…
+id	Введите не менее трёх символов	Masukkan minimal tiga karakter
+id	Вернуть прежние обои	Pulihkan gambar latar sebelumnya
+id	Вероятность осадков	Peluang hujan
+id	Вид меню Пуск	Tampilan menu Mulai
+id	Вид музыкальной капсулы, длительность и позиция уведомлений.	Tampilan kapsul musik, durasi, dan posisi notifikasi.
+id	Вид островка	Tampilan pulau
+id	Вид показателей	Tampilan meter
+id	Видеокарты	Kartu grafis
+id	Видеокарты не обнаружены	Tidak ada kartu grafis terdeteksi
+id	Видимость, порядок и группы островков.	Visibilitas, urutan, dan kelompok pulau.
+id	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Mengaktifkan hotspot dapat memutus koneksi Wi-Fi saat ini. Lanjutkan?
+id	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Aktifkan Wi-Fi dan broadband seluler? Kedua radio akan diaktifkan.
+id	Включить звук физического микрофона по умолчанию?	Bunyikan kembali mikrofon fisik bawaan?
+id	Внешнее кольцо — короткий период, внутреннее — недельный.	Cincin luar: periode terpendek; cincin dalam: periode mingguan terdekat.
+id	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Tidak ditemukan layar eksternal dengan kontrol kecerahan KDE terverifikasi.
+id	Волна появления островков	Gelombang kemunculan pulau
+id	Волна при входе указателя (если KDE не сообщает о появлении)	Gelombang kemunculan saat penunjuk masuk (jika KDE tidak memberi sinyal kemunculan)
+id	Воспроизвести или поставить на паузу	Putar atau jeda
+id	Восстановить прежние обои только на этом мониторе?	Pulihkan gambar latar sebelumnya hanya di monitor ini?
+id	Время показа уведомления (сек.)	Waktu tampil notifikasi (detik)
+id	Время работы: %1	Waktu aktif: %1
+id	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Buat dompet khusus SmoothClipboard secara manual dengan kata sandi tidak kosong di KWalletManager, lalu buka kuncinya. Jangan simpan data lain di sana: aplikasi mendapat akses ke seluruh dompet ini. Maksimal 20 item / 64 KiB. Tidak ada penyimpanan jika tidak tersedia.
+id	Все плееры исключены	Semua pemutar dikecualikan
+id	Все по центру	Semua di tengah
+id	Все приложения — категории	Semua aplikasi — kategori
+id	Все приложения — по алфавиту	Semua aplikasi — menurut abjad
+id	Все процессы	Semua proses
+id	Встреча	Rapat
+id	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Widget Plasma bawaan diatur terpisah melalui pengaturan baki sistem bawaan.
+id	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Pratinjau berkas dan gambar bawaan tidak tersedia. Gunakan Klipper.
+id	Вся сторона экрана	Penuhi tepi layar
+id	Второй календарь недоступен	Kalender sekunder tidak tersedia
+id	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Pilih JSON smooth-agent-targets-v1 yang disiapkan khusus, hanya berisi ID dan status lokal. Smooth tidak membaca riwayat percakapan, akun, atau isi proyek.
+id	Выбор цвета	Pemilih warna
+id	Выбранные	Terpilih
+id	Выбранный плеер исключён	Pemutar terpilih dikecualikan
+id	Выбранный плеер недоступен	Pemutar terpilih tidak tersedia
+id	Выбрано	Terpilih
+id	Выбрать другой рисунок	Pilih gambar lain
+id	Выбрать изображение	Pilih gambar
+id	Выбрать изображение для OCR	Pilih gambar untuk OCR
+id	Выбрать локальное изображение	Pilih gambar lokal
+id	Выбрать локальные обои	Pilih gambar latar lokal
+id	Выбрать локальный текст LRC	Pilih berkas LRC lokal
+id	Выбрать локальный экспорт задач ИИ	Pilih ekspor tugas AI lokal
+id	Выбрать медиаплеер	Pilih pemutar media
+id	Выбрать рисунок кнопки Пуск	Pilih gambar tombol Mulai
+id	Выбрать шрифт Smooth	Pilih rupa huruf Smooth
+id	Выбрать шрифт…	Pilih rupa huruf…
+id	Выбрать экспорт задач	Pilih ekspor tugas
+id	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Nonaktifkan Wi-Fi dan broadband seluler? Koneksi Anda mungkin terputus. Ethernet dan Bluetooth tidak berubah.
+id	Выразительная	Lebih jelas
+id	Выход приложения	Keluaran aplikasi
+id	Где показывать аккаунт	Tempat menampilkan akun
+id	Где показывать новые уведомления	Tampilkan notifikasi baru
+id	ГиБ	GiB
+id	Горячие клавиши Smooth	Pintasan Smooth
+id	Горячие клавиши: %1 активны, %2 недоступны	Tombol pintas: %1 aktif, %2 tidak tersedia
+id	Громкость плеера	Volume pemutar
+id	Громкость приложения	Volume aplikasi
+id	Громкость приложения недоступна	Volume aplikasi tidak tersedia
+id	Группа / процесс	Kelompok / proses
+id	Группировать аккаунты по сервису	Kelompokkan akun menurut layanan
+id	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Pengelompokan jendela, roda tetikus, perpindahan desktop, dan visibilitas Tong Sampah.
+id	Группы приложений	Kelompok aplikasi
+id	Данные Bluetooth недоступны	Data Bluetooth tidak tersedia
+id	Данные GPU недоступны	Data GPU tidak tersedia
+id	Данные батареи недоступны	Data baterai tidak tersedia
+id	Действие недоступно	Tindakan tidak tersedia
+id	Действие с экспортом задач не подтверждено	Tindakan ekspor tugas tidak terkonfirmasi
+id	Действия приложения	Tindakan aplikasi
+id	Действия с рабочими столами	Tindakan desktop virtual
+id	День недели и число	Hari dan tanggal
+id	Диск · запись	Cakram · tulis
+id	Диск · чтение	Cakram · baca
+id	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Cakram: %1  ·  Baterai: %2  ·  CPU: %3 °C
+id	Диск: свободно %1, занято %2	Cakram: %1 kosong, %2 terpakai
+id	Длина панели	Panjang panel
+id	Для CalDAV и редактирования используйте календарь KDE.	Gunakan kalender KDE untuk CalDAV dan penyuntingan.
+id	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Lepas kait partisi sebelum mengeluarkan perangkat. Jika tombol tidak tersedia, gunakan pengelola perangkat bawaan.
+id	Дней подряд	Hari berturut-turut
+id	Дней с данными: %1/%2	Hari dengan data: %1/%2
+id	До полного заряда	Hingga terisi penuh
+id	До разряда	Hingga habis
+id	Добавить рабочий стол?	Tambahkan desktop virtual?
+id	Дополнительные горячие клавиши Smooth (только свободные)	Tombol pintas Smooth tambahan (hanya yang belum ditetapkan)
+id	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Ekspor lokal Codex, Claude dan T3 tambahan: ~/.config/smooth-plasma/ai-status.json. Tidak ada yang dibaca tanpa pemilihan berkas secara eksplisit.
+id	Дополнительные плитки	Ubin tambahan
+id	Дополнительные системные плитки	Ubin sistem tambahan
+id	Достигнут лимит KWallet: 20 записей / 64 КиБ	Batas KWallet tercapai: 20 item / 64 KiB
+id	Доступен	Tersedia
+id	Другой провайдер	Penyedia lain
+id	Единицы температуры	Satuan suhu
+id	Жесты сенсорного экрана	Gestur layar sentuh
+id	Живое размытие	Buram langsung
+id	Живое размытие недоступно; используется локальный фон	Buram langsung tidak tersedia; latar gambar lokal digunakan
+id	Живой спектр только выходного звука (локально)	Spektrum langsung hanya dari keluaran audio (lokal)
+id	Жёлтый	Kuning
+id	Завершения ИИ в капсуле	Penyelesaian AI di kapsul
+id	Завершить выбранный процесс	Akhiri proses terpilih
+id	Завершить процесс	Akhiri proses
+id	Заглушить физический микрофон по умолчанию?	Bisukan mikrofon fisik bawaan?
+id	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Unduh versi %1 (%2 MB) ke folder lokal tanpa memasang?
+id	Загрузить историю	Muat riwayat
+id	Загрузить старые записи	Muat sematan lama
+id	Загрузка…	Memuat…
+id	Задача %1	Tugas %1
+id	Закрепить %1	Sematkan %1
+id	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Sematkan item terpilih di Klipper? Jangan sematkan data rahasia. KDE dapat menyimpan item antar sesi tanpa enkripsi.
+id	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Sematkan teks terpilih di dompet khusus SmoothClipboard yang terbuka? Jangan simpan data lain di dompet ini; KWallet memberi akses ke seluruh dompet. Tanpa akses, tidak ada yang disimpan.
+id	Закрепить локальные файлы	Sematkan berkas lokal
+id	Закрепление недоступно. Откройте Klipper.	Penyematan tidak tersedia. Buka Klipper.
+id	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Penyematan berkas dan gambar memerlukan versi Klipper yang lebih baru. Gunakan pengaturan KDE.
+id	Закреплённые записи KWallet обновлены	Item sematan KWallet diperbarui
+id	Закреплённые записи обновлены	Item sematan dimuat ulang
+id	Закреплённые файлы	Berkas tersemat
+id	Закрыть просмотр	Tutup pratinjau
+id	Закрыть уведомление	Singkirkan notifikasi
+id	Записи изменились; обнови список KWallet	Sematan berubah; segarkan daftar KWallet
+id	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Item dipilih di Klipper. Tempel secara manual (Ctrl+V).
+id	Запись есть	Entri sudah ada
+id	Запись изменилась или защищена	Item berubah atau terlindungi
+id	Запись на диск	Tulis cakram
+id	Запись недоступна. Откройте Klipper.	Item tidak tersedia. Buka Klipper.
+id	Запоминать выбор в поиске	Ingat pilihan pencarian
+id	Запоминать выбранные приложения при поиске (локально)	Ingat aplikasi yang dipilih dalam pencarian (lokal)
+id	Запрос выполнен	Permintaan selesai
+id	Запрошено закрепление в Klipper.	Penyematan di Klipper diminta.
+id	Запрошено открытие в локальном приложении	Pembukaan di aplikasi lokal diminta
+id	Запрошено снятие закрепления в Klipper.	Pelepasan sematan di Klipper diminta.
+id	Запусти любой MPRIS-плеер	Jalankan pemutar MPRIS mana saja
+id	Заряд Bluetooth и съёмные носители	Baterai Bluetooth dan penyimpanan lepas-pasang
+id	Заряжена	Terisi
+id	Защита неизвестна	Keamanan tidak diketahui
+id	Защищённое копирование не подтверждено	Penyalinan terlindungi tidak dapat dikonfirmasi
+id	Защищённое копирование недоступно; обычное копирование кода отключено.	Penyalinan terlindungi tidak tersedia; penyalinan kode biasa dinonaktifkan.
+id	Знак Smooth	Tanda Smooth
+id	Значки и числа	Simbol dan angka
+id	Значок звука рядом с часами	Ikon suara di samping jam
+id	Значок сети рядом с часами	Ikon jaringan di samping jam
+id	ИИ	AI
+id	ИИ · %1	AI · %1
+id	ИИ: завершили %1	AI: %1 selesai
+id	ИИ: завершили %1, ошибок %2	AI: %1 selesai, %2 gagal
+id	ИИ: ожидают ответа %1	AI: %1 menunggu respons
+id	Игры Steam	Gim Steam
+id	Извлечь размонтированное съёмное устройство?	Keluarkan perangkat lepas-pasang yang sudah dilepas kaitnya?
+id	Изменение не подтверждено; проверьте настройки KDE	Perubahan tidak terkonfirmasi; periksa pengaturan KDE
+id	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Perubahan hanya berlaku pada layar terpilih setelah tombol ditekan.
+id	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Perubahan desktop tidak terkonfirmasi. Periksa keadaan saat ini.
+id	Измените обои штатными средствами KDE.	Ubah gambar latar di pengaturan desktop bawaan KDE.
+id	Изображение из Klipper	Gambar dari Klipper
+id	Изображение не удалось открыть	Tidak dapat membuka gambar
+id	Изображение недоступно	Gambar tidak tersedia
+id	Изображение слишком велико или недоступно.	Gambar terlalu besar atau tidak tersedia.
+id	Израсходовано	Terpakai
+id	Израсходовано %1%	Terpakai %1%
+id	Импорт настроек Smooth	Impor pengaturan Smooth
+id	Импорт оформления	Impor tampilan
+id	Имя	Nama
+id	Индикаторы микрофона и камеры	Indikator mikrofon dan kamera
+id	Индикаторы панели и часы	Indikator panel dan jam
+id	Исключения	Pengecualian
+id	Исключён	Dikecualikan
+id	Исключённые плееры	Pemutar yang dikecualikan
+id	Используется в локальном аудио/видеопотоке	Digunakan dalam aliran audio/video lokal
+id	Используется история KDE; Smooth её не сохраняет.	Menggunakan riwayat KDE; Smooth tidak menyimpannya.
+id	История выбора удалена	Riwayat pilihan dihapus
+id	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Riwayat hanya dimuat saat diminta. Smooth tidak menyimpannya; pola rahasia dan kode yang dikenal disembunyikan.
+id	История изменилась или запись защищена	Riwayat berubah atau entri terlindungi
+id	История изменилась. Выберите запись заново.	Riwayat berubah. Pilih item kembali.
+id	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Riwayat tetap di Klipper. Berkas dan gambar hanya dibuka atas permintaan Anda.
+id	Источники подписок не настроены или выключены.	Sumber langganan belum diatur atau dinonaktifkan.
+id	Итог фокуса в уведомлении	Notifikasi ringkasan fokus
+id	Итоги сохранены без ID и путей	Ringkasan disimpan tanpa ID dan jalur
+id	Как в Windows	Seperti Windows
+id	Как в системе	Ikuti sistem
+id	Как сейчас	Seperti sekarang
+id	Какой лимит показывать	Batas yang ditampilkan
+id	Календарь KDE	Kalender KDE
+id	Календарь вкладов GitHub не настроен или недоступен.	Kalender kontribusi GitHub belum diatur atau tidak tersedia.
+id	Календарь подключён	Kalender terhubung
+id	Календарь, таймер, фокус	Kalender, pewaktu, fokus
+id	Камера рядом с часами (при использовании)	Kamera di samping jam (saat digunakan)
+id	Капсула:	Kapsul:
+id	Капсула: активные микрофон и камера	Kapsul: mikrofon dan kamera aktif
+id	Капсула: изменение громкости	Kapsul: perubahan volume
+id	Капсула: количество новых уведомлений	Kapsul: jumlah notifikasi belum dibaca
+id	Капсула: управление музыкой при наведении	Kapsul: kontrol media saat penunjuk melayang
+id	Капсула: ход воспроизведения	Kapsul: kemajuan pemutaran
+id	Квоты и задачи ИИ	Kuota dan tugas AI
+id	Клик переключает окна группы	Klik untuk menggilir jendela dalam kelompok
+id	Клик текущего рабочего стола открывает обзор	Klik desktop saat ini untuk membuka Ikhtisar
+id	Кнопка Пуск	Tombol Mulai
+id	Кнопка Пуск и место открытия	Tombol Mulai dan posisi
+id	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Kode pada notifikasi terpilih hanya dapat disalin dalam 45 detik sejak diterima. Klipper menerima penanda rahasia agar dikecualikan dari riwayat; layanan sinkronisasi papan klip dapat membagikannya ke perangkat lain.
+id	Код не найден	Kode tidak ditemukan
+id	Код подтверждения скрыт	Kode verifikasi disembunyikan
+id	Код скопирован	Kode disalin
+id	Колесо меняет громкость приложения	Roda mengubah volume aplikasi
+id	Колесо над пустой частью панели	Roda tetikus di ruang panel kosong
+id	Колесо переключает окна группы	Roda tetikus menggilir jendela dalam kelompok
+id	Колесо переключает рабочие столы	Roda beralih desktop virtual
+id	Кольцо на аккаунт	Satu cincin per akun
+id	Команда KWin недоступна. Откройте настройки.	Tindakan KWin tidak tersedia. Buka pengaturan.
+id	Команда выполнена. Проверяем состояние.	Perintah selesai. Memeriksa keadaan.
+id	Команда недоступна на этой системе	Perintah tidak tersedia pada sistem ini
+id	Команда передана KWin; состояние обновляется.	Tindakan dikirim ke KWin; menyegarkan keadaan.
+id	Компактный	Ringkas
+id	Контрастное оформление	Tampilan kontras tinggi
+id	Копировать код	Salin kode
+id	Копия сохранена	Salinan disimpan
+id	Корзина KDE недоступна	Tong Sampah KDE tidak tersedia
+id	Корзина в панели приложений	Tong Sampah di dok
+id	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Kelompok luar tetap di kedua tepi panel dan kelompok tengah tetap di tengah. Saat ruang terbatas, kelompok merapat dan beberapa pulau sekunder disembunyikan sementara. Urutan biasa tetap dipertahankan.
+id	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Batas Smooth: 64 entri Klipper tersemat. Lepas satu sematan.
+id	Лимиты Claude	Batas Claude
+id	Лимиты Codex	Batas Codex
+id	Локальная навигация недоступна на этой системе.	Navigasi lokal tidak tersedia pada sistem ini.
+id	Локальная папка стабильных релизов не настроена	Direktori rilis stabil lokal belum dikonfigurasi
+id	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Isyarat lokal saat penunjuk keluar. KDE memutuskan apakah dan kapan panel disembunyikan.
+id	Локальная статистика времени приложений (выключено по умолчанию)	Statistik waktu penggunaan aplikasi lokal (nonaktif secara bawaan)
+id	Локальное обновление доступно	Pembaruan lokal tersedia
+id	Локальные данные агентов	Data agen lokal
+id	Локальные задачи ИИ	Tugas AI lokal
+id	Локальные и подписанные обновления	Pembaruan lokal dan bertanda tangan
+id	Локальные обновления Smooth	Pembaruan Smooth lokal
+id	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Lencana Telegram, Discord, dan WhatsApp lokal; lencana bawaan KDE diprioritaskan.
+id	Локальные экспорты и прогноз	Ekspor lokal dan prakiraan
+id	Локальный аудиосервис недоступен	Layanan audio lokal tidak tersedia
+id	Локальный просмотр недоступен. Откройте запись в Klipper.	Pratinjau lokal tidak tersedia. Buka item di Klipper.
+id	Локальный релиз: %1	Rilis lokal: %1
+id	Лёгкая обратная волна в режиме автоскрытия	Gelombang balik halus dalam mode sembunyi otomatis
+id	Медиаплеер	Pemutar media
+id	Менеджер программ	Pengelola perangkat lunak
+id	Меньше	Lebih sedikit
+id	Меню пусто	Menu kosong
+id	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Hanya panel khusus Smooth yang sudah ada yang diubah. Tambahkan atau pindahkan panel ke monitor lain melalui penyunting panel KDE.
+id	Место открытия Пуска	Posisi menu Mulai
+id	Микрофон рядом с часами (при использовании)	Mikrofon di samping jam (saat digunakan)
+id	Модель недавних файлов KDE недоступна	Model berkas terbaru KDE tidak tersedia
+id	Модель неизвестна	Model tidak diketahui
+id	Модуль поиска KDE недоступен	Modul pencarian KDE tidak tersedia
+id	Мониторинг	Pemantauan
+id	Музыка и капсула	Musik dan kapsul
+id	На панели показываются до 4 выбранных устройств.	Hingga 4 perangkat terpilih muncul di panel.
+id	Наблюдение: %1	Teramati: %1
+id	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Beban bawaan adalah nilai tertinggi di antara kartu grafis; memori dan suhu menggunakan kartu pertama. “—” berarti data tidak tersedia.
+id	Нагрузка: %1 · VRAM: %2 / %3	Beban: %1 · VRAM: %2 / %3
+id	Назад к истории	Kembali ke riwayat
+id	Названия и числа	Nama dan angka
+id	Найдены панели Smooth: %1	Panel Smooth ditemukan: %1
+id	Найти в истории…	Cari dalam riwayat…
+id	Найти настройку…	Cari pengaturan…
+id	Найти панели Smooth	Temukan panel Smooth
+id	Найти песню и текст в Spotify	Cari lagu dan lirik di Spotify
+id	Найти приложение или посчитать выражение…	Cari aplikasi atau hitung ekspresi…
+id	Напоминания из подключённых календарей	Pengingat dari kalender terhubung
+id	Напомнить за (мин.)	Ingatkan sebelumnya (menit)
+id	Настройки KDE	Pengaturan KDE
+id	Настройки Smooth	Pengaturan Smooth
+id	Настройки выбранной панели применены	Pengaturan panel terpilih diterapkan
+id	Настройки дисплеев KDE	Pengaturan layar KDE
+id	Настройки истории Klipper	Pengaturan riwayat Klipper
+id	Настройки меню	Pengaturan menu Mulai
+id	Настройки не найдены	Tidak ditemukan pengaturan
+id	Настройки недоступны. Открой настройки Klipper в системном трее.	Pengaturan tidak tersedia. Buka pengaturan Klipper dari baki sistem.
+id	Настройки ночного цвета KDE	Pengaturan Cahaya Malam KDE
+id	Настройки рабочих столов KDE	Pengaturan desktop virtual KDE
+id	Настройки раздела восстановлены	Pengaturan bagian dipulihkan
+id	Настройки сети KDE	Pengaturan jaringan KDE
+id	Настройки уведомлений KDE	Pengaturan notifikasi KDE
+id	Настройки хранения Klipper	Pengaturan penyimpanan riwayat Klipper
+id	Настройки экрана	Pengaturan layar
+id	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Navigasi bawaan belum terverifikasi; hanya folder ruang kerja yang diperiksa yang dapat dibuka.
+id	Не менее указанного числа дней: начало серии неизвестно.	Setidaknya sebanyak ini: awal rangkaian hari tidak diketahui.
+id	Не смонтирован	Lepas kait
+id	Не удалось восстановить настройки раздела	Tidak dapat memulihkan pengaturan bagian
+id	Не удалось добавить папку	Tidak dapat menambahkan folder
+id	Не удалось запустить безопасное обновление.	Pembaruan aman tidak dapat dimulai.
+id	Не удалось изменить звук; обновите список	Tidak dapat mengubah audio; segarkan daftar
+id	Не удалось обновить подписки.	Tidak dapat menyegarkan langganan.
+id	Не удалось открыть выбранный поиск KDE	Tidak dapat membuka pencarian KDE terpilih
+id	Не удалось открыть или изменить закреплённые записи	Tidak dapat membaca atau mengubah item sematan
+id	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Koneksi tidak dapat dikonfirmasi. Periksa jaringan di pengaturan KDE.
+id	Не удалось проверить подписанный релиз.	Tidak dapat memverifikasi rilis bertanda tangan.
+id	Не удалось распознать длительность	Durasi tidak dikenali
+id	Не удалось сохранить итоги; выбери новый JSON-файл	Tidak dapat menyimpan ringkasan; pilih berkas JSON baru
+id	Не удалось сохранить: выбери новое имя SVG	Tidak dapat menyimpan: pilih nama berkas SVG baru
+id	Не удалось сохранить; выбери новый файл .json	Tidak dapat menyimpan; pilih berkas .json baru
+id	Не удалось удалить историю	Tidak dapat menghapus riwayat
+id	Неактивно	Menganggur
+id	Недавние приложения Smooth	Aplikasi Smooth terbaru
+id	Недавние файлы KDE	Berkas KDE terbaru
+id	Недавние файлы недоступны	Berkas terbaru tidak tersedia
+id	Недавние файлы этого приложения	Berkas terbaru untuk aplikasi ini
+id	Некорректный ответ аудиосервиса	Respons layanan audio tidak valid
+id	Некорректный ответ ядра	Respons inti tidak valid
+id	Некорректный файл лимитов	Berkas batas tidak valid
+id	Некоторые значки временно недоступны	Beberapa ikon sementara tidak tersedia
+id	Неполный календарь: неизвестные дни оставлены пустыми.	Kalender tidak lengkap: hari yang tidak diketahui dikosongkan.
+id	Непрозрачность (%):	Opasitas (%):
+id	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Data yang belum disimpan mungkin hilang. Hanya SIGTERM untuk penghentian normal yang dikirim.
+id	Нет активных аудиопотоков	Tidak ada aliran audio aktif
+id	Нет актуальных данных	Tidak ada data terkini
+id	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Tanpa data = “—”. Skala laju transfer menyesuaikan riwayat secara otomatis.
+id	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Tidak ada ikon tambahan. Pilih Konfigurasi untuk memilihnya.
+id	Нет доступного плеера	Tidak ada pemutar tersedia
+id	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Tidak ada daftar tembolok. Cari jaringan di KDE.
+id	Нет доступных действий KDE	Tidak ada tindakan KDE tersedia
+id	Нет доступных плееров	Tidak ada pemutar tersedia
+id	Нет задач в экспорте	Tidak ada tugas dalam ekspor
+id	Нет закреплённых записей	Tidak ada item tersemat
+id	Нет записей за этот день	Tidak ada catatan pada hari itu
+id	Нет недавних файлов KDE	Tidak ada berkas KDE terbaru
+id	Нет отображаемых приложений	Tidak ada aplikasi terlihat
+id	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Tidak ada sumber terhubung. JSON lokal: ~/.config/smooth-plasma/limits.json; tidak ada kunci API atau permintaan yang digunakan.
+id	Нет подключённых устройств с данными о заряде.	Tidak ada perangkat terhubung dengan data baterai.
+id	Нет подходящих записей	Tidak ada entri yang cocok
+id	Нет подходящих процессов	Tidak ada proses yang cocok
+id	Нет подходящих системных инструментов	Tidak ada alat sistem yang cocok
+id	Нет приложений в этой категории	Tidak ada aplikasi dalam kategori ini
+id	Нет скрытых приложений	Tidak ada aplikasi tersembunyi
+id	Нет сохранённых профилей Wi-Fi	Tidak ada profil Wi-Fi tersimpan
+id	Нет съёмных носителей	Tidak ada media lepas-pasang
+id	Нет уведомлений KDE	Tidak ada notifikasi KDE
+id	Нет устройств с доступным зарядом	Tidak ada perangkat yang melaporkan tingkat baterai
+id	Ничего не найдено в KDE	Tidak ada hasil KDE ditemukan
+id	Новая задача…	Tugas baru…
+id	Новые уведомления KDE	Notifikasi KDE baru
+id	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Cahaya Malam: tangguhkan/lanjutkan melalui tindakan bawaan KWin. Penghambat lain mungkin tetap aktif.
+id	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+id	Оба приложения останутся закреплёнными.	Kedua aplikasi tetap tersemat.
+id	Обновить и перезапустить	Perbarui dan mulai ulang
+id	Обновление (сек):	Segarkan (detik):
+id	Обновление не прошло. Предыдущая версия восстановлена.	Pembaruan gagal. Versi sebelumnya telah dipulihkan.
+id	Обновление подписок…	Menyegarkan langganan…
+id	Обновления Smooth	Pembaruan Smooth
+id	Обои изменены на этом мониторе	Gambar latar di monitor ini berubah
+id	Обои или монитор изменились. Обновите список.	Gambar latar atau monitor berubah. Segarkan daftar.
+id	Обои этого монитора	Gambar latar di monitor ini
+id	Обычная	Normal
+id	Одиночные процессы	Proses tunggal
+id	Ожидает	Menunggu
+id	Ожидание…	Menunggu…
+id	Окна только с этого монитора	Hanya jendela di monitor ini
+id	Окна: %1	Jendela: %1
+id	Окно перемещено	Jendela dipindahkan
+id	Окно уже на экране	Jendela sudah berada di layar ini
+id	Операция выполнена	Operasi selesai
+id	Операция не подтверждена	Operasi tidak terkonfirmasi
+id	Операция недоступна или её результат не подтверждён	Operasi tidak tersedia atau hasilnya tidak terkonfirmasi
+id	Основной	Utama
+id	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Kalender utama dan sekunder, hari pertama pekan, dan waktu pengingat sebelumnya. Peristiwa tetap disimpan.
+id	Основной календарь	Kalender utama
+id	Основной календарь недоступен; показан григорианский	Kalender utama tidak tersedia; kalender Gregorian ditampilkan
+id	Осталось %1%	Tersisa %1%
+id	Островки выбранной панели	Pulau panel terpilih
+id	Островки и их порядок	Pulau dan urutannya
+id	Островок	Pulau
+id	Отдельная иконка для каждого окна	Ikon terpisah untuk setiap jendela
+id	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Sakelar ini tidak menyembunyikan pulau terpisah maupun peringatan kapsul. Hanya ikon yang muat ditampilkan di panel sempit.
+id	Отдельные панели Smooth не найдены	Panel khusus Smooth tidak ditemukan
+id	Отключить профиль «%1»?	Putuskan profil “%1”?
+id	Отключён	Terputus
+id	Отключённый экран	Layar terputus
+id	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify akan dibuka. Hanya judul lagu dan nama artis yang dikirim; lirik bergantung pada ketersediaan di layanan.
+id	Открытая сеть	Jaringan terbuka
+id	Открытие не подтверждено: обнови экспорт или проверь приложение	Navigasi tidak terkonfirmasi: segarkan ekspor atau periksa aplikasi
+id	Открыть Dolphin	Buka Dolphin
+id	Открыть Spotify	Buka Spotify
+id	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Buka tugas terpilih di %1? Tidak ada permintaan model yang dikirim.
+id	Открыть задачу	Buka tugas
+id	Открыть корзину	Buka Tong Sampah
+id	Открыть корзину в файловом менеджере	Buka Tong Sampah di pengelola berkas
+id	Открыть локальную папку выбранного проекта?	Buka folder ruang kerja lokal untuk proyek terpilih?
+id	Открыть настройки автозапуска KDE	Buka pengaturan mulai otomatis KDE
+id	Открыть профиль GitHub: %1	Buka profil GitHub: %1
+id	Открыть системные настройки	Buka pengaturan sistem
+id	Открыть этот поиск в KRunner	Buka pencarian ini di KRunner
+id	Отображение календаря и время напоминания	Tampilan kalender dan waktu pengingat
+id	Отображение лимитов ИИ	Tampilan kuota AI
+id	Отображение уведомлений и музыки	Tampilan notifikasi dan musik
+id	Оформление и закрепления импортированы	Tampilan dan sematan diimpor
+id	Очистить	Bersihkan
+id	Очистить недавние приложения	Bersihkan aplikasi terbaru
+id	Очистить недавние приложения Smooth?	Bersihkan aplikasi Smooth terbaru?
+id	Очистить поиск	Bersihkan pencarian
+id	Очистка и перемещение доступны в файловом менеджере.	Pengosongan dan pemindahan berkas tersedia di pengelola berkas.
+id	Ошибка	Gagal
+id	Панели по мониторам	Panel menurut monitor
+id	Панель KDE	Panel KDE
+id	Панель изменилась. Обновите список.	Panel berubah. Segarkan daftar.
+id	Панель не найдена. Измените обои штатными средствами KDE.	Panel tidak ditemukan. Ubah gambar latar di pengaturan desktop bawaan KDE.
+id	Папка закреплений	Folder aplikasi tersemat
+id	Папка локальных экспортов лимитов ИИ	Folder ekspor batas AI lokal
+id	Папка проекта	Folder ruang kerja
+id	Папка снимков экрана	Folder tangkapan layar
+id	Первый	Pertama
+id	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Sakelar entri pengguna hanya mengubah tanda Hidden. Peluncuran juga bergantung pada kondisi lain. Kelola entri sistem dan skrip mulai otomatis di penyunting bawaan KDE.
+id	Переместить на экран	Pindahkan ke layar
+id	Перемещение окна не подтверждено	Pemindahan jendela tidak terkonfirmasi
+id	Перерыв завершён	Istirahat selesai
+id	Переставить островки мышью	Atur ulang urutan pulau dengan tetikus
+id	Перетащи файлы сюда	Letakkan berkas di sini
+id	Перетащите на экран	Seret ke layar
+id	Период: %1 — %2	Periode: %1 — %2
+id	Плавные анимации	Animasi mulus
+id	Плавные переходы	Transisi mulus
+id	Плитки	Ubin
+id	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Ubin atau daftar aplikasi, ukuran, dan mode abjad. Aplikasi tersembunyi dan catatan terbaru dipertahankan.
+id	По нажатию на часы — только календарь	Jam hanya membuka kalender
+id	По островкам	Sesuaikan dengan pulau
+id	По расписанию	Terjadwal
+id	По центру	Tengah
+id	По центру панели	Di tengah panel
+id	Поведение окон и дока	Perilaku jendela dan dok
+id	Погода рядом с часами	Cuaca di samping jam
+id	Подготовить обновление	Siapkan pembaruan
+id	Подготовка QR…	Menyiapkan QR…
+id	Подключить .ics	Hubungkan .ics
+id	Подключить локальный календарь iCalendar	Hubungkan iCalendar lokal
+id	Подключить профиль «%1»?	Hubungkan profil “%1”?
+id	Подменю недоступно	Submenu tidak tersedia
+id	Подписанное обновление выполняется…	Pembaruan bertanda tangan sedang berjalan…
+id	Подписанные обновления Smooth	Pembaruan Smooth bertanda tangan
+id	Подписки iCalendar (HTTPS)	Langganan iCalendar (HTTPS)
+id	Подписки ещё не проверены.	Langganan belum diperiksa.
+id	Подпись Ed25519 проверена. Пакет ещё не загружен.	Tanda tangan Ed25519 terverifikasi. Paket belum diunduh.
+id	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Tanda tangan dan SHA-256 terverifikasi. Rilis disimpan tetapi belum dipasang.
+id	Подтвердить	Konfirmasi
+id	Поиск KDE не ответил	Pencarian KDE tidak merespons
+id	Поиск KDE…	Mencari di KDE…
+id	Поиск в интернете	Pencarian web
+id	Поиск по имени или PID…	Cari menurut nama atau PID…
+id	Поиск приложения…	Cari aplikasi…
+id	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Hanya mencari nama berkas di folder terpilih. Setujui pembacaan setiap ekspor secara terpisah.
+id	Поиск файлов, настроек и веб — KRunner	Cari berkas, pengaturan, dan web — KRunner
+id	Поисковая система и вид Пуска	Mesin pencari dan tampilan Mulai
+id	Показаны не все данные. Откройте настройки KDE для полного списка.	Sebagian data tidak tersedia. Buka pengaturan KDE untuk daftar lengkap.
+id	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Profil tersimpan dan jaringan dalam tembolok NetworkManager. Buka pengaturan KDE untuk jaringan baru, kata sandi, atau menghapus profil.
+id	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Hanya perangkat yang dipasangkan ditampilkan. Hubungkan, putuskan, dan pasangkan di pengaturan Bluetooth KDE.
+id	Показатели GPU, батарея и значки	Meter GPU, baterai, dan ikon
+id	Показать все приложения (%1)	Tampilkan semua aplikasi (%1)
+id	Показать недавние файлы	Tampilkan berkas terbaru
+id	Показать файл .desktop	Tampilkan berkas .desktop
+id	Показать ярлык приложения	Tampilkan pintasan aplikasi
+id	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Tampilkan unduhan selesai (lokal, nonaktif secara bawaan)
+id	Показывать завершённые загрузки на панели	Tampilkan unduhan selesai di panel
+id	Показывать закреплённые	Tampilkan aplikasi tersemat
+id	Показывать название приложения в капсуле	Tampilkan nama aplikasi di kapsul
+id	Показывать недавние файлы KDE	Tampilkan berkas KDE terbaru
+id	Показывать новые снимки из выбранной папки	Tampilkan tangkapan layar baru dari folder terpilih
+id	Показывать установленные игры Steam (локально)	Tampilkan gim Steam terpasang (lokal)
+id	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Hanya aliran lokal yang dikonfirmasi ditampilkan; tanpa indikator tidak berarti perangkat mati.
+id	Полная дата	Tanggal lengkap
+id	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE belum mengonfirmasi mode layar penuh. Aturan kapsul normal berlaku.
+id	Полный	Lengkap
+id	Полный просмотр недоступен: запись изменилась или защищена.	Pratinjau lengkap tidak tersedia: item berubah atau terlindungi.
+id	Положение и скрытие панели	Posisi dan penyembunyian panel
+id	Получать события из настроенных подписок	Ambil peristiwa dari langganan yang dikonfigurasi
+id	Порядок быстрых переключателей	Urutan sakelar cepat
+id	Порядок и состав быстрых плиток.	Urutan dan pilihan ubin cepat.
+id	Почасовой прогноз	Prakiraan per jam
+id	Правила	Aturan
+id	Правила и отображение уведомлений	Aturan dan tampilan notifikasi
+id	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Aturan aplikasi hanya memengaruhi kapsul Smooth. Notifikasi sistem KDE tidak berubah. Pilih aturan di samping aplikasi dalam riwayat notifikasi.
+id	Прежние обои восстановлены	Gambar latar sebelumnya dipulihkan
+id	При 20% и ниже	Pada 20% atau kurang
+id	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Pada pembukaan berikutnya, KDE akan menempatkan menu di dekat elemen panel terpilih.
+id	При событии, музыке или таймере капсула появится снова	Kapsul kembali saat ada peristiwa, musik, atau pewaktu
+id	Приблизительное активное время	Perkiraan waktu aktif
+id	Приватность и статистика	Privasi dan statistik
+id	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Aplikasi hanya tersembunyi di menu Mulai. Pencarian dan sematan tidak berubah.
+id	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplikasi %1–%2 dari %3 · klik kiri maju, klik kanan kembali
+id	Приложения и Пуск	Aplikasi dan Mulai
+id	Применить к выбранному дисплею	Terapkan ke layar terpilih
+id	Примерное исчерпание: %1	Perkiraan habis: %1
+id	Приостановить / возобновить	Tangguhkan / lanjutkan
+id	Присоединиться к встрече	Bergabung ke rapat
+id	Проверить	Periksa
+id	Проверка выбранного файла…	Memvalidasi berkas terpilih…
+id	Проверка или загрузка подписанного релиза…	Memeriksa atau mengunduh rilis bertanda tangan…
+id	Проверь импортируемые настройки	Tinjau pengaturan yang akan diimpor
+id	Проверять локальную папку релизов	Periksa direktori rilis lokal
+id	Проверяю запись…	Memeriksa item…
+id	Прогноз на 7 дней	Prakiraan 7 hari
+id	Прогноз на выбранный день	Prakiraan hari terpilih
+id	Прозрачное стекло (%):	Transparansi kaca (%):
+id	Прозрачный фон отдельной панели Smooth	Latar transparan panel Smooth terpisah
+id	Просмотр выбранной записи	Pratinjau item terpilih
+id	Профиль Codex	Profil Codex
+id	Процент батареи	Persentase baterai
+id	Процессы	Proses
+id	Работают %1 · ожидают %2 · завершили %3	%1 berjalan · %2 menunggu · %3 selesai
+id	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Desktop virtual “%1” akan dihapus. Jendelanya dapat dipindah ke desktop lain.
+id	Рабочий стол изменился. Повторите действие.	Desktop berubah. Ulangi tindakan.
+id	Раздел	Partisi
+id	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Atur ukuran riwayat dan ketahanannya di Klipper. Penyematan Smooth tidak mengubah pengaturan itu.
+id	Размер меню	Ukuran menu Mulai
+id	Размер меню, закреплённые и скрытые приложения	Ukuran menu, aplikasi tersemat dan tersembunyi
+id	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Anotasi hanya berlaku pada berkas terpilih. Salinan SVG mandiri baru disimpan; berkas asli tidak berubah.
+id	Размещать островки по трём группам	Tempatkan pulau dalam tiga kelompok
+id	Разобрать	Urai
+id	Разрешена	Diaktifkan
+id	Разрешить доступ к открытому SmoothClipboard	Izinkan akses ke SmoothClipboard yang terbuka
+id	Разрешить запись автозапуска	Aktifkan entri mulai otomatis
+id	Рамка стекла	Bingkai kaca
+id	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Kenali kode dalam notifikasi yang dibuka secara eksplisit (salin hanya saat diminta)
+id	Режим пустой капсулы	Mode kapsul saat menganggur
+id	Релиз изменился. Проверьте обновления заново.	Rilis berubah. Periksa pembaruan kembali.
+id	Ресурсы системы	Sumber daya sistem
+id	Ручной размер	Ukuran khusus
+id	Ручной размер меняется в редакторе панели KDE.	Ubah panjang khusus di penyunting panel KDE.
+id	С данными GPU	Dengan data GPU
+id	Самый израсходованный	Paling sering digunakan
+id	Сброс: %1	Atur ulang: %1
+id	Сбросить настройки раздела «%1»?	Atur ulang pengaturan di “%1”?
+id	Сбросить раздел	Atur ulang bagian
+id	Сведения Bluetooth недоступны	Informasi Bluetooth tidak tersedia
+id	Сведения недоступны	Informasi tidak tersedia
+id	Свернуть	Ciutkan
+id	Свернуть список	Ciutkan daftar
+id	Сверху слева	Kiri atas
+id	Сверху справа	Kanan atas
+id	Сводка Smooth	Ringkasan Smooth
+id	Свой рисунок	Gambar khusus
+id	Свой текст	Teks khusus
+id	Свой текст капсулы	Teks kapsul khusus
+id	Своя	Khusus
+id	Свёрнуто	Diciutkan
+id	Сейчас играет	Sedang diputar
+id	Сеть · отправка	Jaringan · kirim
+id	Сеть · приём	Jaringan · terima
+id	Синхронизация подписок выключена.	Sinkronisasi langganan dinonaktifkan.
+id	Системные настройки	Pengaturan sistem
+id	Системные настройки и диспетчер задач	Pengaturan sistem dan pengelola tugas
+id	Системные показатели	Metrik sistem
+id	Системный или непроверенный процесс	Proses sistem atau belum terverifikasi
+id	Системный трей	Baki sistem
+id	Системный трей: %1 значков	Baki sistem: %1 ikon
+id	Скачать проверенный пакет	Unduh paket terverifikasi
+id	Скорость %1%/ч · прогноз к сбросу %2%	Laju %1%/j · prakiraan saat atur ulang %2%
+id	Скорость диска	Kecepatan cakram
+id	Скругление углов (%)	Sudut membulat (%)
+id	Скрывать уведомления Smooth поверх полноэкранного окна	Sembunyikan notifikasi Smooth di atas jendela layar penuh
+id	Скрыт	Tersembunyi
+id	Скрыта	Tersembunyi
+id	Скрытые приложения	Aplikasi tersembunyi
+id	Скрыть запись автозапуска	Sembunyikan entri mulai otomatis
+id	Скрыть из меню приложений	Sembunyikan dari Mulai
+id	Скрыть приложение в капсуле	Bisukan aplikasi di Smooth
+id	Скрыть текущее в капсуле	Singkirkan notifikasi Smooth saat ini
+id	Скрыть уведомления	Sembunyikan notifikasi
+id	Следующие приложения	Aplikasi berikutnya
+id	Смена раскладки не подтверждена	Perubahan tata letak papan ketik tidak terkonfirmasi
+id	Сменить .ics	Ubah .ics
+id	Смешанное состояние	Keadaan campuran
+id	Смонтирован	Terkait
+id	Смонтировать и открыть выбранный съёмный раздел?	Kaitkan dan buka partisi lepas-pasang terpilih?
+id	Снизу слева	Kiri bawah
+id	Снизу справа	Kanan bawah
+id	Снимок профиля	Snapshot profil
+id	Снять закрепление выбранной записи в Klipper?	Lepas sematan item terpilih di Klipper?
+id	Событие…	Peristiwa…
+id	События за выбранный период: %1	Peristiwa pada periode terpilih: %1
+id	События: %1	Peristiwa: %1
+id	Содержимое корзины будет удалено без возможности восстановления.	Isi Tong Sampah akan dihapus secara permanen.
+id	Содержимое:	Isi:
+id	Создать новый рабочий стол в конце списка?	Buat desktop virtual di akhir daftar?
+id	Создать папку закреплений	Buat folder aplikasi tersemat
+id	Состояние неизвестно	Status tidak diketahui
+id	Состояние профиля подтверждено	Keadaan profil terkonfirmasi
+id	Состояние системы	Status sistem
+id	Сохранить в KWallet	Simpan di KWallet
+id	Сохранить итоги задач ИИ	Simpan ringkasan tugas AI
+id	Сохранить копию	Simpan salinan
+id	Сохранить настройки Smooth	Simpan pengaturan Smooth
+id	Сохранить новую размеченную копию SVG	Simpan salinan SVG baru dengan anotasi
+id	Сохранить островки выбранной панели	Simpan pulau panel terpilih
+id	Сохранённые сети Wi-Fi	Jaringan Wi-Fi tersimpan
+id	Список событий сокращён до 500 записей.	Daftar peristiwa dibatasi 500 entri.
+id	Спокойные анимации без прыжков	Animasi tenang tanpa pantulan
+id	Средняя кнопка закрывает окно	Klik tengah menutup jendela
+id	Ссылки	Tautan
+id	Старт	Mulai
+id	Старые локальные	Lokal lama
+id	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Sematan lokal lama tanpa enkripsi. Tidak dimigrasikan secara otomatis. Hanya lihat, salin, atau hapus item yang sudah ada di sini.
+id	Статус устарел	Status kedaluwarsa
+id	Стоматолог завтра в 15:30	Dokter gigi besok pukul 15:30
+id	Сторона экрана	Tepi layar
+id	Сумма по умолчанию	Total secara bawaan
+id	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	StatusNotifierWatcher yang ada tidak tersedia. Baki bawaan tidak berubah.
+id	Существующих профилей нет. Создание доступно в настройках KDE.	Tidak ada profil. Buat profil di pengaturan KDE.
+id	Счётчики сообщений по заголовкам приложений	Lencana pesan dari judul jendela aplikasi
+id	Таймер: 1ч 30м, 90 сек…	Pewaktu: 1j 30m, 90 detik…
+id	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Semua pengaturan kelompok pulau, tampilan, menu Mulai, satuan suhu, dan hari pertama pekan yang ada dalam berkas juga akan diterapkan.
+id	Текст композиции	Lirik
+id	Текст скрыт	Teks disembunyikan
+id	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Koneksi jaringan saat ini mungkin terputus. NetworkManager mengelola profil tersimpan lainnya.
+id	Текущие	Saat ini
+id	Тема и прозрачность	Tema dan transparansi
+id	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, aksen, kaca, sudut, bingkai, bayangan, animasi, dan rupa huruf.
+id	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, transparansi: %2%. Folder dan sematan akan diganti. Data pribadi dan sakelar privat tidak akan diimpor.
+id	Температура CPU: %1	Suhu CPU: %1
+id	Температура: %1	Suhu: %1
+id	Тени островков (%)	Bayangan pulau (%)
+id	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Bayangan nonaktif secara bawaan. Kontras tinggi mempertahankan bingkai yang mudah dibaca tanpa bayangan.
+id	Тихий режим капсулы	Kapsul tenang
+id	Тишина	Hening
+id	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Hanya pengaturan Smooth. Sematan, data pribadi, sumber privat, dan pengaturan KDE tidak berubah.
+id	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Hanya celah antar pulau. Pengguliran di atas ikon, panel terbuka, dan penggeser bekerja seperti sebelumnya.
+id	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Hanya proses pengguna saat ini. Proses terlindungi dan yang belum terverifikasi tidak dapat diakhiri. CPU adalah bagian dari kapasitas sistem total; RAM mungkin mencakup halaman bersama.
+id	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Hanya perangkat lepas-pasang non-sistem. Tidak ada pengeluaran paksa atau pelepasan cakram yang berdekatan.
+id	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Hanya gambar latar saat ini dan berkas lokal pilihan Anda. Layar lain dan gaya kaca tidak berubah.
+id	Только уже сохранённые профили; ключи и пароли не читаются.	Hanya profil tersimpan yang sudah ada; kunci dan kata sandi tidak dibaca.
+id	Тонировка стекла (%)	Rona kaca (%)
+id	Точка	Titik
+id	Требуется ручное восстановление пакета.	Paket harus dipulihkan secara manual.
+id	Трей KDE недоступен	Baki KDE tidak tersedia
+id	У кнопки Пуск	Di tombol Mulai
+id	Уведомление изменилось или код устарел	Notifikasi berubah atau kode kedaluwarsa
+id	Уведомления · %1	Notifikasi · %1
+id	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Sudut hanya berlaku di dalam panel Smooth yang terbuka pada layarnya sendiri. Saat tertutup, notifikasi tetap dalam kapsul. Gunakan pengaturan KDE untuk memosisikan spanduk sistem.
+id	Удалится только локальный список Smooth, не история KDE.	Hanya daftar lokal Smooth yang dibersihkan, bukan riwayat KDE.
+id	Удалить выбранную закреплённую запись?	Hapus item sematan terpilih?
+id	Удалить локальную статистику	Hapus statistik lokal
+id	Удалить рабочий стол?	Hapus desktop virtual?
+id	Удалить текущий рабочий стол	Hapus desktop virtual saat ini
+id	Удалённый источник обновлений не настроен или выключен.	Sumber pembaruan jarak jauh belum dikonfigurasi atau dinonaktifkan.
+id	Укажи название и время ЧЧ:ММ	Masukkan nama dan waktu HH:MM
+id	Управление музыкой в капсуле	Kontrol musik di kapsul
+id	Управление панелями недоступно; используйте редактор KDE	Kontrol panel tidak tersedia; gunakan penyunting panel KDE
+id	Установить выбранные обои только на этом мониторе?	Atur gambar latar terpilih hanya pada monitor ini?
+id	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Pasang versi bertanda tangan %1 dan mulai ulang hanya shell Plasma? Jika gagal, versi sebelumnya akan dipulihkan.
+id	Установлена версия %1	Versi %1 telah dipasang
+id	Установлено %1 · релиз %2	Terpasang %1 · rilis %2
+id	Устройств: %1	Perangkat: %1
+id	Устройства Bluetooth KDE	Perangkat Bluetooth KDE
+id	Учитывать режим энергосбережения	Ikuti mode hemat daya
+id	Учтено за неделю: %1 · дней с данными: %2/7	Tercatat pekan ini: %1 · hari dengan data: %2/7
+id	Учёт времени приложений (локально)	Pelacakan penggunaan aplikasi (lokal)
+id	Файл настроек не подходит	Berkas pengaturan tidak valid
+id	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Validasi berkas gagal. Diperlukan ekspor lokal baru dengan bidang yang diketahui dan folder ruang kerja yang tersedia.
+id	Файлы добавлены в закладки	Berkas ditambahkan ke markah
+id	Файлы и изображения KDE	Berkas dan gambar KDE
+id	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper menyimpan berkas dan gambar. Atur penyimpanan antar sesi dan batas riwayat di KDE; enkripsi tidak dijamin.
+id	Файлы из Klipper	Berkas dari Klipper
+id	Файлы из индекса KDE	Berkas dari indeks KDE
+id	Физический источник по умолчанию	Sumber fisik bawaan
+id	Физический источник по умолчанию недоступен	Sumber fisik bawaan tidak tersedia
+id	Фокус завершён: %1 мин.	Fokus selesai: %1 menit
+id	Формат времени	Format waktu
+id	Формат часов, секунды и дата	Format jam, detik, dan tanggal
+id	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Format jam, tanggal, dan kapsul saat menganggur. Teks khusus dipertahankan.
+id	Цвет акцента	Warna aksen
+id	Цвет акцента (#RRGGBB):	Warna aksen (#RRGGBB):
+id	Цвет стекла по обоям	Warna kaca dari gambar latar
+id	Часть подписок недоступна. Показаны только полученные события.	Sebagian langganan tidak tersedia. Hanya peristiwa yang berhasil diambil ditampilkan.
+id	Часть профилей не успела обновиться	Beberapa profil tidak diperbarui tepat waktu
+id	Часы и календарь	Jam dan kalender
+id	Часы и капсула	Jam dan kapsul
+id	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Nilai lebih tinggi membuat kaca lebih pekat. Rona pulau dibatasi 30–95%.
+id	Числа показывают	Angka menampilkan
+id	Читаю…	Membaca…
+id	Чтение диска	Baca cakram
+id	Шрифт Inter (только Smooth)	Font Inter (hanya Smooth)
+id	Шрифт Smooth	Rupa huruf Smooth
+id	Шрифт Smooth: %1	Rupa huruf Smooth: %1
+id	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Rupa huruf hanya berubah di Smooth; font sistem KDE tetap sama.
+id	Экран Plasma %1	Layar Plasma %1
+id	Экспорт и импорт оформления	Ekspor dan impor tampilan
+id	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Ekspor ringkasan hanya berisi jumlah tugas menurut penyedia dan status, tanpa ID, jalur, atau token. Keberadaan tugas hanya dinyatakan oleh ekspor terpilih.
+id	Экспорт оформления	Ekspor tampilan
+id	Экспорт только числа задач	Ekspor jumlah tugas saja
+id	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Ekspor kedaluwarsa: tindakan tidak tersedia. Siapkan ekspor baru.
+id	Эскиз недоступен	Gambar mini tidak tersedia
+id	Эта панель заблокирована или экран недоступен. Изменения отключены.	Panel ini terkunci atau layarnya tidak tersedia. Perubahan dinonaktifkan.
+id	Это недавние публичные события, а не календарь вкладов.	Ini adalah peristiwa publik terbaru, bukan kalender kontribusi.
+id	Эффекты рабочего стола	Efek desktop
+id	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Sumber eksplisit dari calendar-subscriptions.json. Hanya baca; tidak ada penulisan kalender.
+id	Ядро не отвечает	Inti tidak merespons
+id	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Bahasa hanya mengubah antarmuka Smooth. Dialog bawaan KDE tetap memakai bahasa sistem.
+id	Яркость внешних дисплеев	Kecerahan layar eksternal
+id	не показывать	dibisukan
+id	только число	jumlah saja
+id	эта панель	panel ini
+id	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ketik untuk mencari
+id	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — pilih, Space — pratinjau, Enter — salin. Ctrl+P — sematkan. Tempel secara manual dengan Ctrl+V di aplikasi yang diinginkan.
+id	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: pilih; spasi: pratinjau; Enter: salin dan tutup. Tekan Ctrl+V di jendela tujuan.

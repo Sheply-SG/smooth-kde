@@ -1,0 +1,790 @@
+lang	source	translation
+vi	%1 · вклады: %2	%1 · đóng góp: %2
+vi	%1 · события: %2	%1 · sự kiện: %2
+vi	%1 КБ/с	%1 KB/s
+vi	%1 МБ/с	%1 MB/s
+vi	%1 активных, %2 профилей	%1 đang hoạt động, %2 hồ sơ
+vi	%1 д. 	%1 ngày 
+vi	%1 ч %2 мин.	%1 giờ %2 phút
+vi	%1 ч. %2 мин.	%1 giờ %2 phút
+vi	%1ч %2м	%1g %2p
+vi	+5 мин.	+5 phút
+vi	12 часов	12 giờ
+vi	15 мин.	15 phút
+vi	24 часа	24 giờ
+vi	25 мин.	25 phút
+vi	25 минут	25 phút
+vi	30 дней	30 ngày
+vi	5 мин.	5 phút
+vi	60 мин.	60 phút
+vi	7 дней	7 ngày
+vi	< 1 мин.	< 1 phút
+vi	<1м	<1p
+vi	API раскладки KDE недоступен	API bố cục bàn phím KDE không khả dụng
+vi	AQI (EU)	AQI (EU)
+vi	AQI (US)	AQI (Hoa Kỳ)
+vi	Bluetooth	Bluetooth
+vi	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, pin, mạng và ổ đĩa
+vi	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter sao chép mục đã chọn và đóng cửa sổ. Nhấn Ctrl+V trong cửa sổ đích.
+vi	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU là mức hoạt động cao nhất quan sát được của máy khách DRM, không phải tổng của ứng dụng. Máy khách dùng chung, trình điều khiển không hỗ trợ và bộ đếm không khả dụng hiển thị “—”. Ổ đĩa chỉ hiển thị bộ đếm đọc/ghi lưu trữ; không có dữ liệu mạng theo tiến trình.
+vi	GPU: %1   Батарея: %2	GPU: %1   Pin: %2
+vi	GitHub · %1 публичных событий	GitHub · %1 sự kiện công khai
+vi	GitHub · вклады: %1	GitHub · đóng góp: %1
+vi	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS và khóa công khai đáng tin cậy từ update.json. Không tự động tải xuống hoặc cài đặt.
+vi	KDE	KDE
+vi	KDE отклонил изменение или дисплей отключён.	KDE từ chối thay đổi hoặc màn hình đã ngắt kết nối.
+vi	KWallet	KWallet
+vi	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet không khả dụng hoặc đang khóa; các mục ghim bị ẩn. Hãy mở khóa SmoothClipboard thủ công. Không dùng phương án dự phòng không mã hóa.
+vi	KWin: запрос живого размытия активен	KWin: yêu cầu làm mờ trực tiếp đang hoạt động
+vi	MPRIS недоступен	MPRIS không khả dụng
+vi	NetworkManager недоступен	NetworkManager không khả dụng
+vi	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager không khả dụng. Hãy dùng cài đặt mạng KDE.
+vi	OCR изображения	OCR ảnh
+vi	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR không khả dụng: cần Tesseract và các gói ngôn ngữ.
+vi	OCR: выбрать сохранённый файл	OCR: chọn tệp đã lưu
+vi	QR для текста или ссылки	Mã QR cho văn bản hoặc liên kết
+vi	QR недоступен: запись изменилась или защищена.	QR không khả dụng: mục đã thay đổi hoặc được bảo vệ.
+vi	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	Đã xác minh SHA-256; hãy cài đặt riêng bằng tập lệnh cục bộ khi bảng ổn định đã tắt. Bảng thử nghiệm đang hoạt động không thay đổi.
+vi	Smooth	Smooth
+vi	Smooth %1	Smooth %1
+vi	Spectacle	Spectacle
+vi	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks không khả dụng. Hãy dùng Thiết bị trong Dolphin hoặc trình quản lý thiết bị gốc của KDE.
+vi	VPN / WireGuard	VPN / WireGuard
+vi	VPN, точка доступа, ночной цвет	VPN, điểm phát sóng, Ánh sáng ban đêm
+vi	Wi-Fi/WWAN включены	Wi-Fi/WWAN đã bật
+vi	Wi-Fi/WWAN выключены	Wi-Fi/WWAN đã tắt
+vi	Windows	Cửa sổ
+vi	Автоматически	Tự động
+vi	Автоматически показывать устройства	Tự động hiển thị thiết bị
+vi	Автоматически проверять подписанные обновления	Tự động kiểm tra bản cập nhật đã ký
+vi	Аккаунт не указан	Chưa chỉ định tài khoản
+vi	Активен	Đang hoạt động
+vi	Акцент из системной темы / обоев KDE	Màu nhấn từ chủ đề hệ thống KDE / hình nền
+vi	Аудиосервис недоступен	Dịch vụ âm thanh không khả dụng
+vi	А–Я / A–Z	A–Z / А–Я
+vi	Баланс по экспорту: %1	Số dư đã xuất: %1
+vi	Батареи	Pin
+vi	Батареи не обнаружены	Không phát hiện pin
+vi	Батарея одновременно с погодой	Pin bên cạnh thời tiết
+vi	Батарея рядом с часами	Pin bên cạnh đồng hồ
+vi	Без данных погоды показывается дата	Ngày được hiển thị dù không có dữ liệu thời tiết
+vi	Без доп. столбца	Không có cột bổ sung
+vi	Без рамки	Tắt viền
+vi	Безопасно размонтировать выбранный раздел?	Tháo gắn kết phân vùng đã chọn một cách an toàn?
+vi	Белый	Trắng
+vi	Ближайшие сети (кэш)	Mạng gần đây (đã lưu đệm)
+vi	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Chỉ cờ Hidden thay đổi. Tệp gốc được lưu trong bản sao lưu riêng tư.
+vi	Буфер и файлы	Bảng nhớ tạm và tệp
+vi	Буфер обмена, QR и OCR	Bảng nhớ tạm, QR và OCR
+vi	Быстрые переключатели	Công tắc nhanh
+vi	В окне ИИ	Trong bảng AI
+vi	В папку…	Thêm vào thư mục…
+vi	Введите не менее трёх символов	Nhập ít nhất ba ký tự
+vi	Вернуть прежние обои	Khôi phục hình nền trước đó
+vi	Вероятность осадков	Khả năng có mưa
+vi	Вид меню Пуск	Giao diện menu Bắt đầu
+vi	Вид музыкальной капсулы, длительность и позиция уведомлений.	Giao diện viên nhạc, thời lượng và vị trí thông báo.
+vi	Вид островка	Giao diện đảo
+vi	Вид показателей	Hiển thị đồng hồ đo
+vi	Видеокарты	Card đồ họa
+vi	Видеокарты не обнаружены	Không phát hiện card đồ họa
+vi	Видимость, порядок и группы островков.	Hiển thị, thứ tự và nhóm các đảo.
+vi	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Bật điểm phát sóng có thể ngắt kết nối Wi-Fi hiện tại. Tiếp tục?
+vi	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Bật Wi-Fi và băng rộng di động? Cả hai bộ thu phát sẽ được bật.
+vi	Включить звук физического микрофона по умолчанию?	Bỏ tắt tiếng micrô vật lý mặc định?
+vi	Внешнее кольцо — короткий период, внутреннее — недельный.	Vòng ngoài: kỳ ngắn nhất; vòng trong: kỳ tuần gần nhất.
+vi	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Không tìm thấy màn hình ngoài có điều khiển độ sáng KDE đã xác minh.
+vi	Волна появления островков	Hiệu ứng sóng hiện các đảo
+vi	Волна при входе указателя (если KDE не сообщает о появлении)	Sóng hiện khi con trỏ đi vào (nếu KDE không báo hiệu hiện)
+vi	Воспроизведение	Phát lại
+vi	Воспроизвести или поставить на паузу	Phát hoặc tạm dừng
+vi	Восстановить прежние обои только на этом мониторе?	Chỉ khôi phục hình nền trước đó trên màn hình này?
+vi	Время показа уведомления (сек.)	Thời gian hiển thị thông báo (giây)
+vi	Время работы: %1	Thời gian hoạt động: %1
+vi	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Hãy tạo thủ công ví SmoothClipboard riêng với mật khẩu không rỗng trong KWalletManager và mở khóa. Không lưu dữ liệu khác trong ví: ứng dụng được cấp quyền truy cập toàn bộ ví này. Tối đa 20 mục / 64 KiB. Không lưu khi không khả dụng.
+vi	Все плееры исключены	Tất cả trình phát đều bị loại trừ
+vi	Все по центру	Tất cả ở giữa
+vi	Все приложения — категории	Tất cả ứng dụng — danh mục
+vi	Все приложения — по алфавиту	Tất cả ứng dụng — theo bảng chữ cái
+vi	Все процессы	Tất cả tiến trình
+vi	Всегда видна	Luôn hiển thị
+vi	Встреча	Cuộc họp
+vi	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Các tiện ích Plasma tích hợp được cấu hình riêng qua cài đặt khay hệ thống gốc.
+vi	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Không có bản xem trước tệp và ảnh tích hợp. Hãy dùng Klipper.
+vi	Вся сторона экрана	Lấp đầy cạnh màn hình
+vi	Второй календарь недоступен	Lịch phụ không khả dụng
+vi	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Chọn tệp JSON smooth-agent-targets-v1 được chuẩn bị riêng, chỉ chứa ID và trạng thái cục bộ. Smooth không đọc lịch sử trò chuyện, tài khoản hay nội dung dự án.
+vi	Выбор цвета	Bộ chọn màu
+vi	Выбранные	Đã chọn
+vi	Выбранный плеер исключён	Trình phát đã chọn bị loại trừ
+vi	Выбранный плеер недоступен	Trình phát đã chọn không khả dụng
+vi	Выбрано	Đã chọn
+vi	Выбрать другой рисунок	Chọn ảnh khác
+vi	Выбрать изображение	Chọn ảnh
+vi	Выбрать изображение для OCR	Chọn ảnh để OCR
+vi	Выбрать локальное изображение	Chọn ảnh cục bộ
+vi	Выбрать локальные обои	Chọn hình nền cục bộ
+vi	Выбрать локальный текст LRC	Chọn tệp LRC cục bộ
+vi	Выбрать локальный экспорт задач ИИ	Chọn tệp xuất tác vụ AI cục bộ
+vi	Выбрать медиаплеер	Chọn trình phát đa phương tiện
+vi	Выбрать рисунок кнопки Пуск	Chọn ảnh nút Bắt đầu
+vi	Выбрать шрифт Smooth	Chọn phông chữ Smooth
+vi	Выбрать шрифт…	Chọn phông chữ…
+vi	Выбрать экспорт задач	Chọn tệp xuất tác vụ
+vi	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Tắt Wi-Fi và băng rộng di động? Kết nối có thể bị gián đoạn. Ethernet và Bluetooth không thay đổi.
+vi	Выразительная	Rõ hơn
+vi	Выход приложения	Đầu ra ứng dụng
+vi	Где показывать аккаунт	Vị trí hiển thị tài khoản
+vi	Где показывать новые уведомления	Hiển thị thông báo mới
+vi	ГиБ	GiB
+vi	Горячие клавиши Smooth	Phím tắt Smooth
+vi	Горячие клавиши: %1 активны, %2 недоступны	Phím nóng: %1 hoạt động, %2 không khả dụng
+vi	Громкость плеера	Âm lượng trình phát
+vi	Громкость приложения	Âm lượng ứng dụng
+vi	Громкость приложения недоступна	Âm lượng ứng dụng không khả dụng
+vi	Группа / процесс	Nhóm / tiến trình
+vi	Группировать аккаунты по сервису	Nhóm tài khoản theo dịch vụ
+vi	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Nhóm cửa sổ, bánh xe chuột, chuyển màn hình nền và hiển thị Thùng rác.
+vi	Группы приложений	Nhóm ứng dụng
+vi	Данные Bluetooth недоступны	Dữ liệu Bluetooth không khả dụng
+vi	Данные GPU недоступны	Dữ liệu GPU không khả dụng
+vi	Данные батареи недоступны	Dữ liệu pin không khả dụng
+vi	Действие недоступно	Hành động không khả dụng
+vi	Действие с экспортом задач не подтверждено	Hành động xuất tác vụ chưa được xác nhận
+vi	Действия приложения	Hành động ứng dụng
+vi	Действия с рабочими столами	Hành động màn hình nền ảo
+vi	День недели и число	Thứ và ngày
+vi	Диск · запись	Ổ đĩa · ghi
+vi	Диск · чтение	Ổ đĩa · đọc
+vi	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Ổ đĩa: %1  ·  Pin: %2  ·  CPU: %3 °C
+vi	Диск: свободно %1, занято %2	Ổ đĩa: trống %1, đã dùng %2
+vi	Длина панели	Chiều dài bảng
+vi	Для CalDAV и редактирования используйте календарь KDE.	Dùng lịch KDE để sử dụng CalDAV và chỉnh sửa.
+vi	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Tháo gắn kết phân vùng trước khi đẩy thiết bị ra. Nếu nút không khả dụng, hãy dùng trình quản lý thiết bị gốc.
+vi	Дней подряд	Số ngày liên tiếp
+vi	Дней с данными: %1/%2	Ngày có dữ liệu: %1/%2
+vi	До полного заряда	Đến khi sạc đầy
+vi	До разряда	Đến khi hết pin
+vi	Добавить рабочий стол	Thêm màn hình nền ảo
+vi	Добавить рабочий стол?	Thêm màn hình nền ảo?
+vi	Дополнительные горячие клавиши Smooth (только свободные)	Phím nóng Smooth bổ sung (chỉ phím chưa gán)
+vi	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Các tệp xuất cục bộ bổ sung Codex, Claude và T3: ~/.config/smooth-plasma/ai-status.json. Không đọc gì nếu chưa chọn tệp rõ ràng.
+vi	Дополнительные плитки	Ô bổ sung
+vi	Дополнительные системные плитки	Ô hệ thống bổ sung
+vi	Достигнут лимит KWallet: 20 записей / 64 КиБ	Đã đạt giới hạn KWallet: 20 mục / 64 KiB
+vi	Доступен	Khả dụng
+vi	Другой провайдер	Nhà cung cấp khác
+vi	Единицы температуры	Đơn vị nhiệt độ
+vi	Жесты сенсорного экрана	Cử chỉ màn hình cảm ứng
+vi	Живое размытие	Làm mờ trực tiếp
+vi	Живое размытие недоступно; используется локальный фон	Không thể làm mờ trực tiếp; đang dùng nền hình nền cục bộ
+vi	Живой спектр только выходного звука (локально)	Phổ âm thanh trực tiếp chỉ từ đầu ra (cục bộ)
+vi	Жёлтый	Vàng
+vi	Завершения ИИ в капсуле	AI hoàn tất trong viên
+vi	Завершить выбранный процесс	Kết thúc tiến trình đã chọn
+vi	Завершить процесс	Kết thúc tiến trình
+vi	Заглушить физический микрофон по умолчанию?	Tắt tiếng micrô vật lý mặc định?
+vi	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Tải phiên bản %1 (%2 MB) xuống thư mục cục bộ mà không cài đặt?
+vi	Загрузить историю	Tải lịch sử
+vi	Загрузить старые записи	Tải các mục ghim cũ
+vi	Загрузка…	Đang tải…
+vi	Задача %1	Tác vụ %1
+vi	Закрепить %1	Ghim %1
+vi	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Ghim mục đã chọn trong Klipper? Không ghim dữ liệu bí mật. KDE có thể giữ mục qua các phiên mà không mã hóa.
+vi	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Ghim văn bản đã chọn trong ví SmoothClipboard riêng đã mở khóa? Không lưu dữ liệu khác trong ví này; KWallet cấp quyền truy cập toàn bộ ví. Không có quyền truy cập thì không lưu gì.
+vi	Закрепить локальные файлы	Ghim tệp cục bộ
+vi	Закрепление недоступно. Откройте Klipper.	Không thể ghim. Hãy mở Klipper.
+vi	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Ghim tệp và ảnh cần phiên bản Klipper mới hơn. Hãy dùng cài đặt KDE.
+vi	Закреплённые записи KWallet обновлены	Đã cập nhật mục ghim KWallet
+vi	Закреплённые записи обновлены	Đã làm mới mục ghim
+vi	Закреплённые файлы	Tệp đã ghim
+vi	Закрыть просмотр	Đóng bản xem trước
+vi	Закрыть уведомление	Bỏ qua thông báo
+vi	Записи изменились; обнови список KWallet	Mục ghim đã thay đổi; hãy làm mới danh sách KWallet
+vi	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Đã chọn mục trong Klipper. Hãy dán thủ công (Ctrl+V).
+vi	Запись есть	Mục đã tồn tại
+vi	Запись изменилась или защищена	Mục đã thay đổi hoặc được bảo vệ
+vi	Запись на диск	Ghi ổ đĩa
+vi	Запись недоступна. Откройте Klipper.	Mục không khả dụng. Hãy mở Klipper.
+vi	Запоминать выбор в поиске	Ghi nhớ lựa chọn tìm kiếm
+vi	Запоминать выбранные приложения при поиске (локально)	Ghi nhớ ứng dụng đã chọn trong tìm kiếm (cục bộ)
+vi	Запрос выполнен	Yêu cầu hoàn tất
+vi	Запрошено закрепление в Klipper.	Đã yêu cầu ghim trong Klipper.
+vi	Запрошено открытие в локальном приложении	Đã yêu cầu mở trong ứng dụng cục bộ
+vi	Запрошено снятие закрепления в Klipper.	Đã yêu cầu bỏ ghim trong Klipper.
+vi	Запусти любой MPRIS-плеер	Khởi động trình phát MPRIS bất kỳ
+vi	Заряд Bluetooth и съёмные носители	Pin Bluetooth và bộ nhớ tháo rời
+vi	Заряжена	Đã sạc
+vi	Защита неизвестна	Không rõ mức bảo mật
+vi	Защищённое копирование не подтверждено	Không thể xác nhận sao chép được bảo vệ
+vi	Защищённое копирование недоступно; обычное копирование кода отключено.	Sao chép được bảo vệ không khả dụng; sao chép mã thông thường đã tắt.
+vi	Знак Smooth	Biểu tượng Smooth
+vi	Значки и числа	Ký hiệu và số
+vi	Значок звука рядом с часами	Biểu tượng âm thanh bên cạnh đồng hồ
+vi	Значок сети рядом с часами	Biểu tượng mạng bên cạnh đồng hồ
+vi	ИИ	AI
+vi	ИИ · %1	AI · %1
+vi	ИИ: завершили %1	AI: %1 hoàn tất
+vi	ИИ: завершили %1, ошибок %2	AI: %1 hoàn tất, %2 thất bại
+vi	ИИ: ожидают ответа %1	AI: %1 chờ phản hồi
+vi	Игры Steam	Trò chơi Steam
+vi	Извлечь размонтированное съёмное устройство?	Đẩy thiết bị tháo rời đã tháo gắn kết ra?
+vi	Изменение не подтверждено; проверьте настройки KDE	Thay đổi chưa được xác nhận; hãy kiểm tra cài đặt KDE
+vi	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Thay đổi chỉ áp dụng cho màn hình đã chọn sau khi nhấn nút.
+vi	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Chuyển màn hình nền chưa được xác nhận. Hãy kiểm tra trạng thái hiện tại.
+vi	Измените обои штатными средствами KDE.	Đổi hình nền trong cài đặt màn hình nền gốc của KDE.
+vi	Изображение из Klipper	Ảnh từ Klipper
+vi	Изображение не удалось открыть	Không thể mở ảnh
+vi	Изображение недоступно	Ảnh không khả dụng
+vi	Изображение слишком велико или недоступно.	Ảnh quá lớn hoặc không khả dụng.
+vi	Израсходовано	Đã dùng
+vi	Израсходовано %1%	Đã dùng %1%
+vi	Импорт настроек Smooth	Nhập cài đặt Smooth
+vi	Импорт оформления	Nhập giao diện
+vi	Имя	Tên
+vi	Индикаторы микрофона и камеры	Chỉ báo micrô và camera
+vi	Индикаторы панели и часы	Chỉ báo bảng và đồng hồ
+vi	Исключения	Loại trừ
+vi	Исключён	Đã loại trừ
+vi	Исключённые плееры	Trình phát bị loại trừ
+vi	Используется в локальном аудио/видеопотоке	Đang dùng trong luồng âm thanh/video cục bộ
+vi	Используется история KDE; Smooth её не сохраняет.	Sử dụng lịch sử KDE; Smooth không lưu lịch sử.
+vi	История выбора удалена	Đã xóa lịch sử lựa chọn
+vi	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Lịch sử chỉ tải khi có yêu cầu. Smooth không lưu lịch sử; các mẫu bí mật và mã đã biết được ẩn.
+vi	История изменилась или запись защищена	Lịch sử đã thay đổi hoặc mục được bảo vệ
+vi	История изменилась. Выберите запись заново.	Lịch sử đã thay đổi. Hãy chọn lại mục.
+vi	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Lịch sử được giữ trong Klipper. Tệp và ảnh chỉ mở theo yêu cầu.
+vi	Источники подписок не настроены или выключены.	Nguồn đăng ký chưa được cấu hình hoặc đã tắt.
+vi	Итог фокуса в уведомлении	Thông báo tổng kết tập trung
+vi	Итоги сохранены без ID и путей	Đã lưu tổng kết không có ID và đường dẫn
+vi	Как в Windows	Như Windows
+vi	Как в системе	Theo hệ thống
+vi	Как сейчас	Như hiện tại
+vi	Какой лимит показывать	Giới hạn cần hiển thị
+vi	Календарь KDE	Lịch KDE
+vi	Календарь вкладов GitHub не настроен или недоступен.	Lịch đóng góp GitHub chưa được cấu hình hoặc không khả dụng.
+vi	Календарь подключён	Đã kết nối lịch
+vi	Календарь, таймер, фокус	Lịch, bộ hẹn giờ, tập trung
+vi	Камера рядом с часами (при использовании)	Camera bên cạnh đồng hồ (khi sử dụng)
+vi	Капсула:	Viên:
+vi	Капсула: активные микрофон и камера	Viên: micrô và camera đang hoạt động
+vi	Капсула: изменение громкости	Viên: thay đổi âm lượng
+vi	Капсула: количество новых уведомлений	Viên: số thông báo chưa đọc
+vi	Капсула: управление музыкой при наведении	Viên: điều khiển đa phương tiện khi di chuột
+vi	Капсула: ход воспроизведения	Viên: tiến trình phát
+vi	Квоты и задачи ИИ	Hạn mức và tác vụ AI
+vi	Клик переключает окна группы	Nhấp để chuyển giữa các cửa sổ trong nhóm
+vi	Клик текущего рабочего стола открывает обзор	Nhấp vào màn hình nền hiện tại để mở Tổng quan
+vi	Кнопка Пуск	Nút Bắt đầu
+vi	Кнопка Пуск и место открытия	Nút Bắt đầu và vị trí
+vi	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Chỉ có thể sao chép mã trong thông báo đã chọn trong vòng 45 giây kể từ khi nhận. Klipper nhận dấu bí mật để loại khỏi lịch sử; dịch vụ đồng bộ bảng nhớ tạm có thể chia sẻ mã với thiết bị khác.
+vi	Код не найден	Không tìm thấy mã
+vi	Код подтверждения скрыт	Mã xác minh đã ẩn
+vi	Код скопирован	Đã sao chép mã
+vi	Колесо меняет громкость приложения	Bánh xe thay đổi âm lượng ứng dụng
+vi	Колесо над пустой частью панели	Bánh xe chuột trên khoảng trống của bảng
+vi	Колесо переключает окна группы	Bánh xe chuột chuyển giữa các cửa sổ trong nhóm
+vi	Колесо переключает рабочие столы	Bánh xe chuyển màn hình nền ảo
+vi	Кольцо на аккаунт	Một vòng cho mỗi tài khoản
+vi	Команда KWin недоступна. Откройте настройки.	Hành động KWin không khả dụng. Hãy mở cài đặt.
+vi	Команда выполнена. Проверяем состояние.	Lệnh hoàn tất. Đang kiểm tra trạng thái.
+vi	Команда недоступна на этой системе	Lệnh không khả dụng trên hệ thống này
+vi	Команда передана KWin; состояние обновляется.	Đã gửi hành động đến KWin; đang làm mới trạng thái.
+vi	Компактный	Gọn
+vi	Контрастное оформление	Giao diện tương phản cao
+vi	Копировать код	Sao chép mã
+vi	Копия сохранена	Đã lưu bản sao
+vi	Корзина KDE недоступна	Thùng rác KDE không khả dụng
+vi	Корзина в панели приложений	Thùng rác trên dock
+vi	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Các nhóm ngoài nằm ở hai đầu bảng và nhóm giữa được căn giữa. Khi thiếu chỗ, các nhóm tiến lại gần nhau và một số đảo phụ tạm ẩn. Thứ tự thường được giữ nguyên.
+vi	Красный	Đỏ
+vi	Краткая дата	Ngày ngắn
+vi	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Giới hạn Smooth: 64 mục ghim Klipper. Hãy bỏ ghim một mục.
+vi	Лимиты Claude	Giới hạn Claude
+vi	Лимиты Codex	Giới hạn Codex
+vi	Локальная навигация недоступна на этой системе.	Điều hướng cục bộ không khả dụng trên hệ thống này.
+vi	Локальная папка стабильных релизов не настроена	Chưa cấu hình thư mục bản phát hành ổn định cục bộ
+vi	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Hiệu ứng cục bộ khi con trỏ rời đi. KDE quyết định có ẩn bảng hay không và khi nào.
+vi	Локальная статистика времени приложений (выключено по умолчанию)	Thống kê thời gian dùng ứng dụng cục bộ (mặc định tắt)
+vi	Локальное обновление доступно	Có bản cập nhật cục bộ
+vi	Локальные данные агентов	Dữ liệu tác nhân cục bộ
+vi	Локальные задачи ИИ	Tác vụ AI cục bộ
+vi	Локальные и подписанные обновления	Bản cập nhật cục bộ và đã ký
+vi	Локальные обновления Smooth	Bản cập nhật Smooth cục bộ
+vi	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Nhãn Telegram, Discord và WhatsApp cục bộ; ưu tiên nhãn gốc KDE.
+vi	Локальные экспорты и прогноз	Tệp xuất cục bộ và dự báo
+vi	Локальный аудиосервис недоступен	Dịch vụ âm thanh cục bộ không khả dụng
+vi	Локальный просмотр недоступен. Откройте запись в Klipper.	Xem trước cục bộ không khả dụng. Hãy mở mục trong Klipper.
+vi	Локальный релиз: %1	Bản phát hành cục bộ: %1
+vi	Лёгкая обратная волна в режиме автоскрытия	Sóng ngược nhẹ ở chế độ tự động ẩn
+vi	Медиаплеер	Trình phát đa phương tiện
+vi	Менеджер программ	Trình quản lý phần mềm
+vi	Меньше	Ít hơn
+vi	Меню пусто	Menu trống
+vi	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Chỉ các bảng Smooth riêng hiện có được thay đổi. Thêm hoặc chuyển bảng sang màn hình khác bằng trình sửa bảng KDE.
+vi	Место открытия Пуска	Vị trí menu Bắt đầu
+vi	Микрофон рядом с часами (при использовании)	Micrô bên cạnh đồng hồ (khi sử dụng)
+vi	Модель недавних файлов KDE недоступна	Mô hình tệp gần đây KDE không khả dụng
+vi	Модель неизвестна	Không rõ mô hình
+vi	Модуль поиска KDE недоступен	Mô-đun tìm kiếm KDE không khả dụng
+vi	Мониторинг	Giám sát
+vi	Музыка и капсула	Nhạc và viên
+vi	На панели показываются до 4 выбранных устройств.	Tối đa 4 thiết bị đã chọn xuất hiện trên bảng.
+vi	Наблюдение: %1	Quan sát được: %1
+vi	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Mức tải mặc định là mức cao nhất giữa các card đồ họa; bộ nhớ và nhiệt độ dùng card đầu tiên. “—” nghĩa là không có dữ liệu.
+vi	Нагрузка: %1 · VRAM: %2 / %3	Tải: %1 · VRAM: %2 / %3
+vi	Назад к истории	Quay lại lịch sử
+vi	Названия и числа	Tên và số
+vi	Найдены панели Smooth: %1	Số bảng Smooth tìm thấy: %1
+vi	Найти в истории…	Tìm trong lịch sử…
+vi	Найти настройку…	Tìm cài đặt…
+vi	Найти панели Smooth	Tìm bảng Smooth
+vi	Найти песню и текст в Spotify	Tìm bài hát và lời bài hát trên Spotify
+vi	Найти приложение или посчитать выражение…	Tìm ứng dụng hoặc tính biểu thức…
+vi	Напоминания из подключённых календарей	Nhắc nhở từ lịch đã kết nối
+vi	Напомнить за (мин.)	Nhắc trước (phút)
+vi	Настройки KDE	Cài đặt KDE
+vi	Настройки Smooth	Cài đặt Smooth
+vi	Настройки выбранной панели применены	Đã áp dụng cài đặt bảng đã chọn
+vi	Настройки дисплеев KDE	Cài đặt màn hình KDE
+vi	Настройки звука	Cài đặt âm thanh
+vi	Настройки истории Klipper	Cài đặt lịch sử Klipper
+vi	Настройки меню	Cài đặt menu Bắt đầu
+vi	Настройки не найдены	Không tìm thấy cài đặt
+vi	Настройки недоступны. Открой настройки Klipper в системном трее.	Cài đặt không khả dụng. Hãy mở cài đặt Klipper từ khay hệ thống.
+vi	Настройки ночного цвета KDE	Cài đặt Ánh sáng ban đêm KDE
+vi	Настройки рабочих столов KDE	Cài đặt màn hình nền ảo KDE
+vi	Настройки раздела восстановлены	Đã khôi phục cài đặt mục
+vi	Настройки сети KDE	Cài đặt mạng KDE
+vi	Настройки уведомлений KDE	Cài đặt thông báo KDE
+vi	Настройки хранения Klipper	Cài đặt lưu giữ Klipper
+vi	Настройки экрана	Cài đặt màn hình
+vi	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Điều hướng gốc chưa được xác minh; chỉ có thể mở thư mục không gian làm việc đã kiểm tra.
+vi	Не менее указанного числа дней: начало серии неизвестно.	Ít nhất số ngày này: không rõ ngày bắt đầu chuỗi.
+vi	Не смонтирован	Đã tháo gắn kết
+vi	Не удалось восстановить настройки раздела	Không thể khôi phục cài đặt mục
+vi	Не удалось добавить папку	Không thể thêm thư mục
+vi	Не удалось запустить безопасное обновление.	Không thể bắt đầu cập nhật an toàn.
+vi	Не удалось изменить звук; обновите список	Không thể đổi âm thanh; hãy làm mới danh sách
+vi	Не удалось обновить подписки.	Không thể làm mới đăng ký.
+vi	Не удалось открыть выбранный поиск KDE	Không thể mở tìm kiếm KDE đã chọn
+vi	Не удалось открыть или изменить закреплённые записи	Không thể đọc hoặc thay đổi mục ghim
+vi	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Không thể xác nhận kết nối. Hãy kiểm tra mạng trong cài đặt KDE.
+vi	Не удалось проверить подписанный релиз.	Không thể xác minh bản phát hành đã ký.
+vi	Не удалось распознать длительность	Không nhận dạng được thời lượng
+vi	Не удалось сохранить итоги; выбери новый JSON-файл	Không thể lưu tổng kết; hãy chọn tệp JSON mới
+vi	Не удалось сохранить: выбери новое имя SVG	Không thể lưu: hãy chọn tên tệp SVG mới
+vi	Не удалось сохранить; выбери новый файл .json	Không thể lưu; hãy chọn tệp .json mới
+vi	Не удалось удалить историю	Không thể xóa lịch sử
+vi	Неактивно	Nhàn rỗi
+vi	Недавние приложения Smooth	Ứng dụng Smooth gần đây
+vi	Недавние файлы KDE	Tệp KDE gần đây
+vi	Недавние файлы недоступны	Tệp gần đây không khả dụng
+vi	Недавние файлы этого приложения	Tệp gần đây của ứng dụng này
+vi	Неизвестно	Không rõ
+vi	Некорректный ответ аудиосервиса	Phản hồi dịch vụ âm thanh không hợp lệ
+vi	Некорректный ответ ядра	Phản hồi lõi không hợp lệ
+vi	Некорректный файл лимитов	Tệp giới hạn không hợp lệ
+vi	Некоторые значки временно недоступны	Một số biểu tượng tạm thời không khả dụng
+vi	Неполный календарь: неизвестные дни оставлены пустыми.	Lịch chưa đầy đủ: ngày không rõ được để trống.
+vi	Непрозрачность (%):	Độ đục (%):
+vi	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Dữ liệu chưa lưu có thể mất. Chỉ gửi tín hiệu SIGTERM để kết thúc bình thường.
+vi	Нет активных аудиопотоков	Không có luồng âm thanh đang hoạt động
+vi	Нет актуальных данных	Không có dữ liệu hiện tại
+vi	Нет данных	Không có dữ liệu
+vi	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Không có dữ liệu = “—”. Thang tốc độ truyền tự điều chỉnh theo lịch sử.
+vi	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Không có biểu tượng bổ sung. Chọn Cấu hình để chọn biểu tượng.
+vi	Нет доступного плеера	Không có trình phát khả dụng
+vi	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Không có danh sách đã lưu đệm. Hãy tìm mạng trong KDE.
+vi	Нет доступных действий KDE	Không có hành động KDE khả dụng
+vi	Нет доступных плееров	Không có trình phát khả dụng
+vi	Нет задач в экспорте	Không có tác vụ trong tệp xuất
+vi	Нет закреплённых записей	Không có mục ghim
+vi	Нет записей за этот день	Không ghi nhận gì trong ngày đó
+vi	Нет недавних файлов KDE	Không có tệp KDE gần đây
+vi	Нет отображаемых приложений	Không có ứng dụng hiển thị
+vi	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Không có nguồn đã kết nối. JSON cục bộ: ~/.config/smooth-plasma/limits.json; không dùng khóa API hoặc gửi yêu cầu.
+vi	Нет подключённых устройств с данными о заряде.	Không có thiết bị kết nối cung cấp dữ liệu pin.
+vi	Нет подходящих записей	Không có mục phù hợp
+vi	Нет подходящих процессов	Không có tiến trình phù hợp
+vi	Нет подходящих системных инструментов	Không có công cụ hệ thống phù hợp
+vi	Нет приложений в этой категории	Không có ứng dụng trong danh mục này
+vi	Нет скрытых приложений	Không có ứng dụng ẩn
+vi	Нет сохранённых профилей Wi-Fi	Không có hồ sơ Wi-Fi đã lưu
+vi	Нет съёмных носителей	Không có bộ nhớ tháo rời
+vi	Нет уведомлений KDE	Không có thông báo KDE
+vi	Нет устройств с доступным зарядом	Không có thiết bị báo mức pin
+vi	Ничего не найдено в KDE	Không tìm thấy kết quả KDE
+vi	Новая задача…	Tác vụ mới…
+vi	Новые уведомления KDE	Thông báo KDE mới
+vi	Новый экземпляр	Phiên bản mới
+vi	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Ánh sáng ban đêm: tạm ngưng/tiếp tục qua hành động KWin gốc. Các cơ chế ngăn chặn khác có thể vẫn hoạt động.
+vi	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+vi	Оба приложения останутся закреплёнными.	Cả hai ứng dụng vẫn được ghim.
+vi	Обзор	Tổng quan
+vi	Обновить и перезапустить	Cập nhật và khởi động lại
+vi	Обновление (сек):	Làm mới (giây):
+vi	Обновление не прошло. Предыдущая версия восстановлена.	Cập nhật thất bại. Đã khôi phục phiên bản trước.
+vi	Обновление подписок…	Đang làm mới đăng ký…
+vi	Обновления Smooth	Bản cập nhật Smooth
+vi	Обои изменены на этом мониторе	Hình nền trên màn hình này đã thay đổi
+vi	Обои или монитор изменились. Обновите список.	Hình nền hoặc màn hình đã thay đổi. Hãy làm mới danh sách.
+vi	Обои этого монитора	Hình nền trên màn hình này
+vi	Обычная	Bình thường
+vi	Одиночные процессы	Tiến trình riêng lẻ
+vi	Ожидает	Đang chờ
+vi	Ожидание…	Đang chờ…
+vi	Окна под панелью	Cửa sổ chuyển xuống dưới
+vi	Окна только с этого монитора	Chỉ cửa sổ trên màn hình này
+vi	Окна: %1	Cửa sổ: %1
+vi	Окно перемещено	Đã chuyển cửa sổ
+vi	Окно уже на экране	Cửa sổ đã ở trên màn hình này
+vi	Операция выполнена	Thao tác hoàn tất
+vi	Операция не подтверждена	Thao tác chưa được xác nhận
+vi	Операция недоступна или её результат не подтверждён	Thao tác không khả dụng hoặc kết quả chưa được xác nhận
+vi	Основной	Chính
+vi	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Lịch chính và phụ, ngày đầu tuần và thời gian báo trước. Các sự kiện được giữ lại.
+vi	Основной календарь	Lịch chính
+vi	Основной календарь недоступен; показан григорианский	Lịch chính không khả dụng; hiển thị lịch Gregory
+vi	Оставшееся время	Thời gian còn lại
+vi	Осталось %1%	Còn %1%
+vi	Островки выбранной панели	Các đảo của bảng đã chọn
+vi	Островки и их порядок	Các đảo và thứ tự
+vi	Островок	Đảo
+vi	Отдельная иконка для каждого окна	Biểu tượng riêng cho mỗi cửa sổ
+vi	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Các công tắc này không ẩn đảo riêng hoặc cảnh báo trong viên. Trên bảng hẹp chỉ hiển thị biểu tượng vừa chỗ.
+vi	Отдельные панели Smooth не найдены	Không tìm thấy bảng Smooth riêng
+vi	Отключить профиль «%1»?	Ngắt kết nối hồ sơ “%1”?
+vi	Отключён	Đã ngắt kết nối
+vi	Отключённый экран	Màn hình đã ngắt kết nối
+vi	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify sẽ mở. Chỉ gửi tên bài hát và nghệ sĩ; lời bài hát tùy thuộc vào khả năng cung cấp của dịch vụ.
+vi	Открытая сеть	Mạng mở
+vi	Открытие не подтверждено: обнови экспорт или проверь приложение	Điều hướng chưa được xác nhận: hãy làm mới tệp xuất hoặc kiểm tra ứng dụng
+vi	Открыть Dolphin	Mở Dolphin
+vi	Открыть Spotify	Mở Spotify
+vi	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Mở tác vụ đã chọn trong %1? Không gửi yêu cầu đến mô hình.
+vi	Открыть задачу	Mở tác vụ
+vi	Открыть корзину	Mở Thùng rác
+vi	Открыть корзину в файловом менеджере	Mở Thùng rác trong trình quản lý tệp
+vi	Открыть локальную папку выбранного проекта?	Mở thư mục không gian làm việc cục bộ của dự án đã chọn?
+vi	Открыть настройки автозапуска KDE	Mở cài đặt khởi động KDE
+vi	Открыть профиль GitHub: %1	Mở hồ sơ GitHub: %1
+vi	Открыть системные настройки	Mở cài đặt hệ thống
+vi	Открыть этот поиск в KRunner	Mở tìm kiếm này trong KRunner
+vi	Отображение календаря и время напоминания	Hiển thị lịch và thời điểm nhắc nhở
+vi	Отображение лимитов ИИ	Hiển thị hạn mức AI
+vi	Отображение уведомлений и музыки	Hiển thị thông báo và nhạc
+vi	Оформление и закрепления импортированы	Đã nhập giao diện và mục ghim
+vi	Очистить	Xóa
+vi	Очистить недавние приложения	Xóa ứng dụng gần đây
+vi	Очистить недавние приложения Smooth?	Xóa các ứng dụng Smooth gần đây?
+vi	Очистить поиск	Xóa tìm kiếm
+vi	Очистка и перемещение доступны в файловом менеджере.	Dọn sạch và di chuyển tệp có sẵn trong trình quản lý tệp.
+vi	Ошибка	Thất bại
+vi	Панели по мониторам	Bảng theo màn hình
+vi	Панель KDE	Bảng KDE
+vi	Панель изменилась. Обновите список.	Bảng đã thay đổi. Hãy làm mới danh sách.
+vi	Панель не найдена. Измените обои штатными средствами KDE.	Không tìm thấy bảng. Hãy đổi hình nền trong cài đặt màn hình nền gốc của KDE.
+vi	Папка закреплений	Thư mục ứng dụng ghim
+vi	Папка локальных экспортов лимитов ИИ	Thư mục xuất hạn mức AI cục bộ
+vi	Папка проекта	Thư mục không gian làm việc
+vi	Папка снимков экрана	Thư mục ảnh chụp màn hình
+vi	Первый	Đầu tiên
+vi	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Công tắc mục người dùng chỉ thay đổi cờ Hidden. Khởi chạy còn phụ thuộc các điều kiện khác. Hãy quản lý mục hệ thống và tập lệnh khởi động trong trình sửa gốc của KDE.
+vi	Переместить на экран	Chuyển sang màn hình
+vi	Переместить окно	Chuyển cửa sổ
+vi	Перемещение окна не подтверждено	Chưa xác nhận chuyển cửa sổ
+vi	Перерыв завершён	Đã hết giờ nghỉ
+vi	Переставить островки мышью	Sắp xếp lại các đảo bằng chuột
+vi	Перетащи файлы сюда	Thả tệp vào đây
+vi	Перетащите на экран	Kéo sang màn hình
+vi	Период: %1 — %2	Khoảng thời gian: %1 — %2
+vi	Плавные анимации	Hoạt ảnh mượt mà
+vi	Плавные переходы	Chuyển tiếp mượt mà
+vi	Плитки	Ô
+vi	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Ô hoặc danh sách ứng dụng, kích thước và chế độ bảng chữ cái. Ứng dụng ẩn và mục gần đây được giữ lại.
+vi	По нажатию на часы — только календарь	Đồng hồ chỉ mở lịch
+vi	По островкам	Vừa khít các đảo
+vi	По расписанию	Đã lên lịch
+vi	По центру	Giữa
+vi	По центру панели	Ở giữa bảng
+vi	Поведение окон и дока	Hành vi cửa sổ và dock
+vi	Погода рядом с часами	Thời tiết bên cạnh đồng hồ
+vi	Подготовить обновление	Chuẩn bị cập nhật
+vi	Подготовка QR…	Đang chuẩn bị QR…
+vi	Подключить .ics	Kết nối .ics
+vi	Подключить локальный календарь iCalendar	Kết nối iCalendar cục bộ
+vi	Подключить профиль «%1»?	Kết nối hồ sơ “%1”?
+vi	Подменю недоступно	Menu phụ không khả dụng
+vi	Подписанное обновление выполняется…	Đang thực hiện cập nhật có chữ ký…
+vi	Подписанные обновления Smooth	Bản cập nhật Smooth đã ký
+vi	Подписки iCalendar (HTTPS)	Đăng ký iCalendar (HTTPS)
+vi	Подписки ещё не проверены.	Chưa kiểm tra các đăng ký.
+vi	Подпись Ed25519 проверена. Пакет ещё не загружен.	Đã xác minh chữ ký Ed25519. Chưa tải gói xuống.
+vi	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Đã xác minh chữ ký và SHA-256. Đã lưu bản phát hành nhưng chưa cài đặt.
+vi	Подтвердить	Xác nhận
+vi	Поиск KDE не ответил	Tìm kiếm KDE không phản hồi
+vi	Поиск KDE…	Đang tìm trong KDE…
+vi	Поиск в интернете	Tìm kiếm web
+vi	Поиск по имени или PID…	Tìm theo tên hoặc PID…
+vi	Поиск приложения…	Tìm ứng dụng…
+vi	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Chỉ tìm tên tệp trong thư mục đã chọn. Chấp thuận đọc từng tệp xuất riêng.
+vi	Поиск файлов, настроек и веб — KRunner	Tìm tệp, cài đặt và web — KRunner
+vi	Поисковая система и вид Пуска	Công cụ tìm kiếm và giao diện Bắt đầu
+vi	Показаны не все данные. Откройте настройки KDE для полного списка.	Một số dữ liệu không khả dụng. Hãy mở cài đặt KDE để xem danh sách đầy đủ.
+vi	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Hồ sơ đã lưu và mạng được NetworkManager lưu đệm. Hãy mở cài đặt KDE để thêm mạng, nhập mật khẩu hoặc xóa hồ sơ.
+vi	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Chỉ hiển thị thiết bị đã ghép đôi. Kết nối, ngắt kết nối và ghép đôi trong cài đặt Bluetooth KDE.
+vi	Показатели GPU, батарея и значки	Đồng hồ đo GPU, pin và biểu tượng
+vi	Показать все приложения (%1)	Hiện tất cả ứng dụng (%1)
+vi	Показать недавние файлы	Hiện tệp gần đây
+vi	Показать файл .desktop	Hiện tệp .desktop
+vi	Показать ярлык приложения	Hiện lối tắt ứng dụng
+vi	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Hiện lượt tải xuống hoàn tất (cục bộ, mặc định tắt)
+vi	Показывать завершённые загрузки на панели	Hiện lượt tải xuống hoàn tất trên bảng
+vi	Показывать закреплённые	Hiện ứng dụng đã ghim
+vi	Показывать название приложения в капсуле	Hiện tên ứng dụng trong viên
+vi	Показывать недавние файлы KDE	Hiện tệp KDE gần đây
+vi	Показывать новые снимки из выбранной папки	Hiện ảnh chụp màn hình mới từ thư mục đã chọn
+vi	Показывать установленные игры Steam (локально)	Hiện trò chơi Steam đã cài đặt (cục bộ)
+vi	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Chỉ hiện luồng cục bộ đã xác nhận; không có chỉ báo không có nghĩa là thiết bị đã tắt.
+vi	Полная дата	Ngày đầy đủ
+vi	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE chưa xác nhận chế độ toàn màn hình. Áp dụng quy tắc viên thông thường.
+vi	Полный	Đầy đủ
+vi	Полный просмотр недоступен: запись изменилась или защищена.	Xem trước đầy đủ không khả dụng: mục đã thay đổi hoặc được bảo vệ.
+vi	Положение и скрытие панели	Vị trí và ẩn bảng
+vi	Получать события из настроенных подписок	Lấy sự kiện từ đăng ký đã cấu hình
+vi	Порядок быстрых переключателей	Thứ tự công tắc nhanh
+vi	Порядок и состав быстрых плиток.	Thứ tự và lựa chọn ô nhanh.
+vi	Почасовой прогноз	Dự báo theo giờ
+vi	Правила	Quy tắc
+vi	Правила и отображение уведомлений	Quy tắc và hiển thị thông báo
+vi	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Quy tắc ứng dụng chỉ ảnh hưởng đến viên Smooth. Thông báo hệ thống KDE không thay đổi. Chọn quy tắc bên cạnh ứng dụng trong lịch sử thông báo.
+vi	Прежние обои восстановлены	Đã khôi phục hình nền trước đó
+vi	При 20% и ниже	Khi ở mức 20% trở xuống
+vi	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Lần mở tiếp theo, KDE sẽ đặt menu gần phần tử bảng đã chọn.
+vi	При событии, музыке или таймере капсула появится снова	Viên sẽ hiện lại khi có sự kiện, nhạc hoặc bộ hẹn giờ
+vi	Приблизительное активное время	Thời gian hoạt động ước tính
+vi	Приватность и статистика	Quyền riêng tư và thống kê
+vi	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Ứng dụng chỉ bị ẩn trong menu Bắt đầu. Tìm kiếm và mục ghim không đổi.
+vi	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Ứng dụng %1–%2 trên %3 · nhấp trái để tiến, nhấp phải để lùi
+vi	Приложения и Пуск	Ứng dụng và Bắt đầu
+vi	Применить к выбранному дисплею	Áp dụng cho màn hình đã chọn
+vi	Примерное исчерпание: %1	Ước tính hết hạn: %1
+vi	Приостановить / возобновить	Tạm ngưng / tiếp tục
+vi	Присоединиться к встрече	Tham gia cuộc họp
+vi	Проверить	Kiểm tra
+vi	Проверка выбранного файла…	Đang xác thực tệp đã chọn…
+vi	Проверка или загрузка подписанного релиза…	Đang kiểm tra hoặc tải bản phát hành đã ký…
+vi	Проверь импортируемые настройки	Xem lại cài đặt sẽ nhập
+vi	Проверять локальную папку релизов	Kiểm tra thư mục bản phát hành cục bộ
+vi	Проверяю запись…	Đang kiểm tra mục…
+vi	Прогноз на 7 дней	Dự báo 7 ngày
+vi	Прогноз на выбранный день	Dự báo ngày đã chọn
+vi	Прозрачное стекло (%):	Độ trong suốt kính (%):
+vi	Прозрачный фон отдельной панели Smooth	Nền trong suốt của bảng Smooth riêng
+vi	Просмотр выбранной записи	Xem trước mục đã chọn
+vi	Профиль Codex	Hồ sơ Codex
+vi	Процент батареи	Phần trăm pin
+vi	Процессы	Tiến trình
+vi	Прочее	Khác
+vi	Работают %1 · ожидают %2 · завершили %3	%1 đang chạy · %2 đang chờ · %3 hoàn tất
+vi	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Màn hình nền ảo “%1” sẽ bị xóa. Các cửa sổ có thể được chuyển sang màn hình nền khác.
+vi	Рабочий стол изменился. Повторите действие.	Màn hình nền đã thay đổi. Hãy lặp lại thao tác.
+vi	Раздел	Phân vùng
+vi	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Cấu hình kích thước lịch sử và lưu giữ trong Klipper. Ghim Smooth không thay đổi các cài đặt đó.
+vi	Размер меню	Kích thước menu Bắt đầu
+vi	Размер меню, закреплённые и скрытые приложения	Kích thước menu, ứng dụng ghim và ứng dụng ẩn
+vi	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Chú thích chỉ áp dụng cho tệp đã chọn. Lưu bản sao SVG độc lập mới; tệp gốc không thay đổi.
+vi	Размещать островки по трём группам	Đặt đảo vào ba nhóm
+vi	Разобрать	Phân tích
+vi	Разрешена	Đã bật
+vi	Разрешить доступ к открытому SmoothClipboard	Cho phép truy cập SmoothClipboard đã mở khóa
+vi	Разрешить запись автозапуска	Bật mục khởi động
+vi	Рамка стекла	Viền kính
+vi	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Nhận dạng mã trong thông báo được mở rõ ràng (chỉ sao chép khi có yêu cầu)
+vi	Режим пустой капсулы	Chế độ viên nhàn rỗi
+vi	Релиз изменился. Проверьте обновления заново.	Bản phát hành đã thay đổi. Hãy kiểm tra cập nhật lại.
+vi	Ресурсы системы	Tài nguyên hệ thống
+vi	Ручной размер	Kích thước tùy chỉnh
+vi	Ручной размер меняется в редакторе панели KDE.	Thay đổi chiều dài tùy chỉnh trong trình sửa bảng KDE.
+vi	С данными GPU	Có dữ liệu GPU
+vi	Самый израсходованный	Dùng nhiều nhất
+vi	Сброс: %1	Đặt lại: %1
+vi	Сбросить настройки раздела «%1»?	Đặt lại cài đặt trong “%1”?
+vi	Сбросить раздел	Đặt lại mục
+vi	Сведения Bluetooth недоступны	Thông tin Bluetooth không khả dụng
+vi	Сведения недоступны	Thông tin không khả dụng
+vi	Свернуть список	Thu gọn danh sách
+vi	Сверху слева	Trên trái
+vi	Сверху справа	Trên phải
+vi	Сводка Smooth	Tóm tắt Smooth
+vi	Свой рисунок	Ảnh tùy chỉnh
+vi	Свой текст	Văn bản tùy chỉnh
+vi	Свой текст капсулы	Văn bản viên tùy chỉnh
+vi	Своя	Tùy chỉnh
+vi	Свёрнуто	Đã thu gọn
+vi	Сейчас играет	Đang phát
+vi	Сеть · отправка	Mạng · gửi
+vi	Сеть · приём	Mạng · nhận
+vi	Синий	Xanh dương
+vi	Синхронизация подписок выключена.	Đồng bộ đăng ký đã tắt.
+vi	Системные настройки	Cài đặt hệ thống
+vi	Системные настройки и диспетчер задач	Cài đặt hệ thống và trình quản lý tác vụ
+vi	Системные показатели	Chỉ số hệ thống
+vi	Системный или непроверенный процесс	Tiến trình hệ thống hoặc chưa xác minh
+vi	Системный трей	Khay hệ thống
+vi	Системный трей: %1 значков	Khay hệ thống: %1 biểu tượng
+vi	Скачать проверенный пакет	Tải gói đã xác minh xuống
+vi	Скорость %1%/ч · прогноз к сбросу %2%	Tốc độ %1%/giờ · dự báo lúc đặt lại %2%
+vi	Скорость диска	Tốc độ ổ đĩa
+vi	Скругление углов (%)	Bo góc (%)
+vi	Скрывать при касании окна	Tránh cửa sổ
+vi	Скрывать уведомления Smooth поверх полноэкранного окна	Ẩn thông báo Smooth trên cửa sổ toàn màn hình
+vi	Скрыт	Đã ẩn
+vi	Скрыта	Đã ẩn
+vi	Скрытие	Hiển thị
+vi	Скрытые приложения	Ứng dụng ẩn
+vi	Скрыть запись автозапуска	Ẩn mục khởi động
+vi	Скрыть из меню приложений	Ẩn khỏi Bắt đầu
+vi	Скрыть приложение в капсуле	Tắt tiếng ứng dụng trong Smooth
+vi	Скрыть текущее в капсуле	Bỏ qua thông báo Smooth hiện tại
+vi	Скрыть уведомления	Ẩn thông báo
+vi	Следующие приложения	Ứng dụng tiếp theo
+vi	Смена раскладки не подтверждена	Chưa xác nhận thay đổi bố cục bàn phím
+vi	Сменить .ics	Đổi .ics
+vi	Смешанное состояние	Trạng thái hỗn hợp
+vi	Смонтирован	Đã gắn kết
+vi	Смонтировать и открыть выбранный съёмный раздел?	Gắn kết và mở phân vùng tháo rời đã chọn?
+vi	Снизу слева	Dưới trái
+vi	Снизу справа	Dưới phải
+vi	Снимок профиля	Ảnh chụp trạng thái hồ sơ
+vi	Снять закрепление выбранной записи в Klipper?	Bỏ ghim mục đã chọn trong Klipper?
+vi	Событие…	Sự kiện…
+vi	События за выбранный период: %1	Sự kiện trong khoảng đã chọn: %1
+vi	События: %1	Sự kiện: %1
+vi	Содержимое корзины будет удалено без возможности восстановления.	Nội dung Thùng rác sẽ bị xóa vĩnh viễn.
+vi	Содержимое:	Nội dung:
+vi	Создать новый рабочий стол в конце списка?	Tạo màn hình nền ảo ở cuối danh sách?
+vi	Создать папку закреплений	Tạo thư mục ứng dụng ghim
+vi	Состояние неизвестно	Không rõ trạng thái
+vi	Состояние профиля подтверждено	Đã xác nhận trạng thái hồ sơ
+vi	Состояние системы	Trạng thái hệ thống
+vi	Сохранено	Đã lưu
+vi	Сохранить в KWallet	Lưu trong KWallet
+vi	Сохранить итоги задач ИИ	Lưu tổng kết tác vụ AI
+vi	Сохранить копию	Lưu bản sao
+vi	Сохранить настройки Smooth	Lưu cài đặt Smooth
+vi	Сохранить новую размеченную копию SVG	Lưu bản sao SVG có chú thích mới
+vi	Сохранить островки выбранной панели	Lưu đảo của bảng đã chọn
+vi	Сохранённые сети Wi-Fi	Mạng Wi-Fi đã lưu
+vi	Список событий сокращён до 500 записей.	Danh sách sự kiện giới hạn 500 mục.
+vi	Спокойные анимации без прыжков	Hoạt ảnh nhẹ nhàng không nảy
+vi	Средняя кнопка закрывает окно	Nhấp giữa để đóng cửa sổ
+vi	Ссылки	Liên kết
+vi	Старт	Bắt đầu
+vi	Старые локальные	Cục bộ kiểu cũ
+vi	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Mục ghim cục bộ kiểu cũ không mã hóa. Không tự động di chuyển. Chỉ xem, sao chép hoặc xóa mục hiện có ở đây.
+vi	Статус устарел	Trạng thái đã cũ
+vi	Стоматолог завтра в 15:30	Nha sĩ ngày mai lúc 15:30
+vi	Стоп	Dừng
+vi	Сторона экрана	Cạnh màn hình
+vi	Сумма по умолчанию	Tổng theo mặc định
+vi	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	StatusNotifierWatcher hiện có không khả dụng. Khay gốc không thay đổi.
+vi	Существующих профилей нет. Создание доступно в настройках KDE.	Không có hồ sơ hiện có. Tạo hồ sơ trong cài đặt KDE.
+vi	Счётчики сообщений по заголовкам приложений	Nhãn tin nhắn từ tiêu đề cửa sổ ứng dụng
+vi	Таймер: 1ч 30м, 90 сек…	Hẹn giờ: 1g 30p, 90 giây…
+vi	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Mọi cài đặt nhóm đảo, giao diện, menu Bắt đầu, đơn vị nhiệt độ và ngày đầu tuần trong tệp cũng sẽ được áp dụng.
+vi	Текст композиции	Lời bài hát
+vi	Текст скрыт	Văn bản đã ẩn
+vi	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Kết nối mạng hiện tại có thể bị gián đoạn. NetworkManager quản lý các hồ sơ đã lưu khác.
+vi	Текущие	Hiện tại
+vi	Тема и прозрачность	Chủ đề và độ trong suốt
+vi	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Chủ đề, màu nhấn, kính, góc, viền, bóng, hoạt ảnh và phông chữ.
+vi	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Chủ đề: %1, độ trong suốt: %2%. Thư mục và mục ghim sẽ được thay thế. Không nhập dữ liệu cá nhân và công tắc riêng tư.
+vi	Температура CPU: %1	Nhiệt độ CPU: %1
+vi	Температура: %1	Nhiệt độ: %1
+vi	Тени островков (%)	Bóng đảo (%)
+vi	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Bóng mặc định tắt. Tương phản cao giữ viền dễ nhìn mà không cần bóng.
+vi	Тихий режим капсулы	Viên yên tĩnh
+vi	Тишина	Im lặng
+vi	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Chỉ cài đặt Smooth. Mục ghim, dữ liệu cá nhân, nguồn riêng tư và cài đặt KDE không thay đổi.
+vi	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Chỉ khoảng trống giữa các đảo. Cuộn trên biểu tượng, bảng mở và thanh trượt vẫn hoạt động như trước.
+vi	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Chỉ tiến trình của người dùng hiện tại. Không thể kết thúc tiến trình được bảo vệ hoặc chưa xác minh. CPU là tỷ lệ tổng công suất hệ thống; RAM có thể gồm trang dùng chung.
+vi	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Chỉ thiết bị tháo rời, không phải thiết bị hệ thống. Không cưỡng ép đẩy ra hoặc ngắt ổ đĩa lân cận.
+vi	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Chỉ hình nền hiện tại và tệp cục bộ bạn chọn. Màn hình khác và kiểu kính không thay đổi.
+vi	Только уже сохранённые профили; ключи и пароли не читаются.	Chỉ hồ sơ đã lưu hiện có; không đọc khóa và mật khẩu.
+vi	Тонировка стекла (%)	Sắc kính (%)
+vi	Точка	Chấm
+vi	Требуется ручное восстановление пакета.	Cần khôi phục gói theo cách thủ công.
+vi	Трей KDE недоступен	Khay KDE không khả dụng
+vi	У кнопки Пуск	Tại nút Bắt đầu
+vi	Уведомление изменилось или код устарел	Thông báo đã thay đổi hoặc mã hết hạn
+vi	Уведомления · %1	Thông báo · %1
+vi	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Các góc chỉ áp dụng bên trong bảng Smooth đang mở trên màn hình của bảng. Khi đóng, thông báo vẫn ở trong viên. Dùng cài đặt KDE để đặt vị trí biểu ngữ hệ thống.
+vi	Удалится только локальный список Smooth, не история KDE.	Chỉ xóa danh sách Smooth cục bộ, không xóa lịch sử KDE.
+vi	Удалить выбранную закреплённую запись?	Xóa mục ghim đã chọn?
+vi	Удалить локальную статистику	Xóa thống kê cục bộ
+vi	Удалить рабочий стол?	Xóa màn hình nền ảo?
+vi	Удалить текущий рабочий стол	Xóa màn hình nền ảo hiện tại
+vi	Удалённый источник обновлений не настроен или выключен.	Nguồn cập nhật từ xa chưa được cấu hình hoặc đã tắt.
+vi	Укажи название и время ЧЧ:ММ	Nhập tên và thời gian HH:MM
+vi	Управление музыкой в капсуле	Điều khiển nhạc trong viên
+vi	Управление панелями недоступно; используйте редактор KDE	Điều khiển bảng không khả dụng; hãy dùng trình sửa bảng KDE
+vi	Установить выбранные обои только на этом мониторе?	Chỉ đặt hình nền đã chọn trên màn hình này?
+vi	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Cài đặt phiên bản có chữ ký %1 và chỉ khởi động lại giao diện Plasma? Nếu thất bại, phiên bản trước sẽ được khôi phục.
+vi	Установлена версия %1	Đã cài đặt phiên bản %1
+vi	Установлено %1 · релиз %2	Đã cài đặt %1 · bản phát hành %2
+vi	Устройств: %1	Thiết bị: %1
+vi	Устройства Bluetooth KDE	Thiết bị Bluetooth KDE
+vi	Учитывать режим энергосбережения	Tuân theo chế độ tiết kiệm điện
+vi	Учтено за неделю: %1 · дней с данными: %2/7	Đã ghi tuần này: %1 · ngày có dữ liệu: %2/7
+vi	Учёт времени приложений (локально)	Theo dõi sử dụng ứng dụng (cục bộ)
+vi	Файл настроек не подходит	Tệp cài đặt không hợp lệ
+vi	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Xác thực tệp thất bại. Cần tệp xuất cục bộ mới với các trường đã biết và thư mục không gian làm việc khả dụng.
+vi	Файлы добавлены в закладки	Đã thêm tệp vào dấu trang
+vi	Файлы и изображения KDE	Tệp và ảnh KDE
+vi	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper lưu tệp và ảnh. Cấu hình lưu giữ qua các phiên và giới hạn lịch sử trong KDE; không bảo đảm mã hóa.
+vi	Файлы из Klipper	Tệp từ Klipper
+vi	Файлы из индекса KDE	Tệp từ chỉ mục KDE
+vi	Физический источник по умолчанию	Nguồn vật lý mặc định
+vi	Физический источник по умолчанию недоступен	Nguồn vật lý mặc định không khả dụng
+vi	Фокус завершён: %1 мин.	Đã hoàn thành tập trung: %1 phút
+vi	Формат времени	Định dạng giờ
+vi	Формат даты	Định dạng ngày
+vi	Формат часов, секунды и дата	Định dạng đồng hồ, giây và ngày
+vi	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Định dạng đồng hồ, ngày và viên nhàn rỗi. Văn bản tùy chỉnh được giữ lại.
+vi	Цвет акцента	Màu nhấn
+vi	Цвет акцента (#RRGGBB):	Màu nhấn (#RRGGBB):
+vi	Цвет стекла по обоям	Màu kính từ hình nền
+vi	Часть подписок недоступна. Показаны только полученные события.	Một số đăng ký không khả dụng. Chỉ hiển thị sự kiện đã lấy được.
+vi	Часть профилей не успела обновиться	Một số hồ sơ chưa cập nhật kịp
+vi	Часы и календарь	Đồng hồ và lịch
+vi	Часы и капсула	Đồng hồ và viên
+vi	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Giá trị cao hơn làm kính đậm hơn. Sắc đảo giới hạn trong 30–95%.
+vi	Числа показывают	Số hiển thị
+vi	Читаю…	Đang đọc…
+vi	Чтение диска	Đọc ổ đĩa
+vi	Шрифт Inter (только Smooth)	Phông chữ Inter (chỉ Smooth)
+vi	Шрифт Smooth	Phông chữ Smooth
+vi	Шрифт Smooth: %1	Phông chữ Smooth: %1
+vi	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Phông chữ chỉ thay đổi trong Smooth; phông hệ thống KDE không đổi.
+vi	Экран Plasma %1	Màn hình Plasma %1
+vi	Экспорт и импорт оформления	Xuất và nhập giao diện
+vi	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Tệp xuất tổng kết chỉ chứa số tác vụ theo nhà cung cấp và trạng thái, không có ID, đường dẫn hay token. Sự tồn tại tác vụ chỉ do tệp xuất đã chọn xác nhận.
+vi	Экспорт оформления	Xuất giao diện
+vi	Экспорт только числа задач	Chỉ xuất số lượng tác vụ
+vi	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Tệp xuất đã cũ: hành động không khả dụng. Hãy chuẩn bị tệp xuất mới.
+vi	Эскиз недоступен	Ảnh thu nhỏ không khả dụng
+vi	Эта панель заблокирована или экран недоступен. Изменения отключены.	Bảng này đang khóa hoặc màn hình của nó không khả dụng. Không thể thay đổi.
+vi	Это недавние публичные события, а не календарь вкладов.	Đây là sự kiện công khai gần đây, không phải lịch đóng góp.
+vi	Эффекты рабочего стола	Hiệu ứng màn hình nền
+vi	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Nguồn được chỉ định rõ trong calendar-subscriptions.json. Chỉ đọc; không ghi vào lịch.
+vi	Ядро не отвечает	Lõi không phản hồi
+vi	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Ngôn ngữ chỉ thay đổi giao diện Smooth. Hộp thoại KDE gốc giữ ngôn ngữ hệ thống.
+vi	Яркость внешних дисплеев	Độ sáng màn hình ngoài
+vi	не показывать	đã tắt tiếng
+vi	только число	chỉ số lượng
+vi	эта панель	bảng này
+vi	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  nhập để tìm kiếm
+vi	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — chọn, Space — xem trước, Enter — sao chép. Ctrl+P — ghim. Dán thủ công bằng Ctrl+V trong ứng dụng mong muốn.
+vi	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: chọn; phím cách: xem trước; Enter: sao chép và đóng. Nhấn Ctrl+V trong cửa sổ đích.

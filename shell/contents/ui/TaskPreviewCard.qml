@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import QtQuick
 import QtQuick.Controls as QQC2
+import QtQuick.Window
+import "WindowDragLogic.js" as WindowDrag
 import QtQml.Models
 import org.kde.plasma.core as PlasmaCore
 import org.kde.kirigami as Kirigami
@@ -22,6 +24,79 @@ Item {
     property int windowPid: 0
     property var monitorNames: []
     property bool allowMonitorMove: false
+    // Drag from the regular thumbnail too; keep the menu button context-only.
+    property bool allowMonitorDrag: false
+    property var monitorScreens: Qt.application.screens
+    readonly property bool canDragMove:(allowMonitorDrag||allowMonitorMove)&&validUuid&&windowPid>0&&monitorNames.length>1
+    property var moveGesture:null
+    property bool movingPreview:false
+    property bool movedThisPress:false
+    function cancelMoveGesture(){
+        const wasMoving=movingPreview
+        moveGesture=null;movingPreview=false
+        if(wasMoving)monitorMenuChanged(false)
+    }
+    function beginMoveGesture(x,y){
+        cancelMoveGesture()
+        movedThisPress=false
+        if(!canDragMove)return
+        const globalOrigin=mapToGlobal(0,0),globalPress=mapToGlobal(x,y)
+        moveGesture={uuid:String(windowId),pid:windowPid,x:x,y:y,origin:globalOrigin,press:globalPress,
+            width:width,height:height,screen:String(card.Screen.name??""),
+            screens:WindowDrag.snapshot(monitorScreens),names:JSON.stringify(monitorNames)}
+    }
+    function updateMoveGesture(x,y){
+        const g=moveGesture
+        if(!g||!canDragMove||!WindowDrag.sameWindow(g,String(windowId),windowPid)){cancelMoveGesture();return}
+        if(!movingPreview&&Math.hypot(x-g.x,y-g.y)>=u(14)){
+            movedThisPress=true;movingPreview=true;forceActiveFocus();monitorMenuChanged(true)
+        }
+        if(movingPreview){dragPoint=Qt.point(x,y)}
+    }
+    property point dragPoint:Qt.point(-1,-1)
+    function finishMoveGesture(x,y){
+        const g=moveGesture
+        let destination=""
+        if(movingPreview&&canDragMove&&WindowDrag.sameWindow(g,String(windowId),windowPid)&&g.names===JSON.stringify(monitorNames)){
+            // Existing explicit in-card targets remain available even when platform coordinates are unavailable.
+            const local=dropFlow.mapFromItem(card,x,y)
+            for(let i=0;i<dropRepeater.count;++i){
+                const item=dropRepeater.itemAt(i)
+                if(item&&local.x>=item.x&&local.x<item.x+item.width&&local.y>=item.y&&local.y<item.y+item.height){
+                    destination=item.modelData;break
+                }
+            }
+            if(!destination&&(x<0||y<0||x>=width||y>=height))
+                destination=WindowDrag.direct(g,WindowDrag.snapshot(monitorScreens),mapToGlobal(x,y),mapToGlobal(0,0),Qt.size(width,height))
+        }
+        cancelMoveGesture()
+        if(destination&&monitorNames.includes(destination)&&WindowDrag.sameWindow(g,String(windowId),windowPid))
+            moveRequested(g.uuid,g.pid,destination)
+    }
+    onCanDragMoveChanged: if(!canDragMove)cancelMoveGesture()
+    onVisibleChanged: if(!visible)cancelMoveGesture()
+    onWindowPidChanged: {if(moveGesture)movedThisPress=true;cancelMoveGesture()}
+    property var menuTarget:null
+    property bool touchMenu:false
+    function openMonitorMenu(fromTouch){
+        if(!canMove&&!canInteractiveMove&&!(fromTouch&&canDragMove))return false
+        menuTarget={uuid:String(windowId),pid:windowPid,names:JSON.stringify(monitorNames)}
+        touchMenu=fromTouch
+        screenMenu.popup();return true
+    }
+    function chooseMonitor(output){
+        const g=menuTarget
+        if(!WindowDrag.sameWindow(g,String(windowId),windowPid)||g.names!==JSON.stringify(monitorNames))return false
+        if(!output&&canInteractiveMove){interactiveMoveRequested(g.uuid,g.pid);return true}
+        if(output&&(canMove||(touchMenu&&canDragMove))&&monitorNames.includes(output)){
+            moveRequested(g.uuid,g.pid,output);return true
+        }
+        return false
+    }
+    function touchOverControl(p){
+        const contains=(item)=>item.visible&&p.x>=item.x&&p.x<item.x+item.width&&p.y>=item.y&&p.y<item.y+item.height
+        return contains(screenButton)||contains(closeControl)
+    }
     property bool allowInteractiveMove:false
     signal interactiveMoveRequested(string uuid,int pid)
     readonly property bool canInteractiveMove:allowInteractiveMove&&validUuid&&windowPid>0
@@ -31,7 +106,7 @@ Item {
     readonly property bool validUuid: typeof windowId === "string" && /^\{?[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\}?$/i.test(windowId)
     signal closeRequested()
     signal activated()
-    onWindowIdChanged: if (wayland.active) wayland.reloadSource()
+    onWindowIdChanged: {if(moveGesture)movedThisPress=true;cancelMoveGesture();if (wayland.active) wayland.reloadSource()}
     implicitWidth: 188
     implicitHeight: 141
     activeFocusOnTab: true
@@ -41,8 +116,8 @@ Item {
     Keys.onSpacePressed: activated()
     Keys.onDeletePressed: if (closeable) closeRequested()
     Keys.onEscapePressed:function(event) {
-        if (dragProxy.Drag.active) {
-            dragProxy.Drag.cancel();dragProxy.Drag.active=false;card.monitorMenuChanged(false)
+        if (card.moveGesture) {
+            card.movedThisPress=true;card.cancelMoveGesture()
             event.accepted=true
         } else event.accepted=false
     }
@@ -76,7 +151,9 @@ Item {
             anchors.fill: parent
             active: card.captureEnabled && card.validUuid
             asynchronous: true
-            visible: status === Loader.Ready && (item?.available ?? false)
+            // PipeWire only starts rendering while visible. Keep the
+            // fallback above this item until the first frame arrives.
+            visible: active && status === Loader.Ready
             function reloadSource() {
                 source = ""
                 if (active) setSource("TaskPreviewPipeWire.qml", {windowUuid: String(card.windowId)})
@@ -128,44 +205,51 @@ Item {
         elide: Text.ElideRight
     }
 
+    TapHandler {
+        id:previewTouch
+        acceptedDevices:PointerDevice.TouchScreen
+        gesturePolicy:TapHandler.DragThreshold
+        property bool held:false
+        property bool overControl:false
+        property var pressedIdentity:null
+        onPressedChanged:if(pressed){
+            held=false;overControl=card.touchOverControl(point.position)
+            pressedIdentity={uuid:String(card.windowId),pid:card.windowPid}
+        }
+        onLongPressed:if(!overControl&&WindowDrag.sameWindow(pressedIdentity,String(card.windowId),card.windowPid)){
+            held=true;card.openMonitorMenu(true)
+        }
+        onTapped:if(!held&&!overControl&&!card.touchOverControl(point.position)&&
+            pressedIdentity&&pressedIdentity.uuid===String(card.windowId)&&pressedIdentity.pid===card.windowPid)
+                card.activated()
+    }
     MouseArea {
         id: mouse
         anchors.fill: parent
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton | Qt.MiddleButton
-        cursorShape: Qt.PointingHandCursor
-        onClicked: function(e) { if (e.button === Qt.MiddleButton && card.closeable) card.closeRequested(); else if (e.button === Qt.LeftButton) card.activated() }
+        cursorShape: card.movingPreview ? Qt.ClosedHandCursor : Qt.ArrowCursor
+        // A pressed preview keeps its local Qt pointer grab until release; no global grabs,
+        // fake input or external drag payloads. Esc/cancellation never submits a move.
+        preventStealing:card.canDragMove
+        onPressed:e=>{
+            if(e.source!==Qt.MouseEventNotSynthesized){e.accepted=false;return}
+            card.movedThisPress=false
+            if(e.button===Qt.LeftButton)card.beginMoveGesture(e.x,e.y)
+        }
+        onPositionChanged:e=>{if(pressed&&card.moveGesture)card.updateMoveGesture(e.x,e.y)}
+        onReleased:e=>{if(e.button===Qt.LeftButton)card.finishMoveGesture(e.x,e.y)}
+        onCanceled:card.cancelMoveGesture()
+        onClicked: function(e) {
+            if(e.button===Qt.MiddleButton&&card.closeable)card.closeRequested()
+            else if(e.button===Qt.LeftButton&&!card.movedThisPress)card.activated()
+        }
     }
 
-    // Internal, user-started drag only; same-window token never leaves this popup.
-    Item {
-        id:dragProxy
-        width:1;height:1
-        Drag.source:dragProxy
-        Drag.keys:["smooth-window-output"]
-        Drag.supportedActions:Qt.MoveAction
-    }
-    DragHandler {
-        id:moveDrag
-        enabled:card.canMove
-        target:null
-        acceptedButtons:Qt.LeftButton
-        onTranslationChanged:if(active){dragProxy.x=centroid.position.x;dragProxy.y=centroid.position.y}
-        onActiveChanged:{
-            if(active) {
-                card.forceActiveFocus()
-                dragProxy.x=centroid.position.x;dragProxy.y=centroid.position.y
-                dragProxy.Drag.active=true;card.monitorMenuChanged(true)
-            } else if(dragProxy.Drag.active) {
-                dragProxy.Drag.drop();dragProxy.Drag.active=false;card.monitorMenuChanged(false)
-            }
-        }
-        onCanceled:{dragProxy.Drag.cancel();dragProxy.Drag.active=false;card.monitorMenuChanged(false)}
-    }
     Rectangle {
         id:dropZones
         z:3
-        visible:dragProxy.Drag.active && card.canMove
+        visible:card.movingPreview && card.canDragMove
         anchors.left:thumb.left;anchors.right:thumb.right
         anchors.verticalCenter:thumb.verticalCenter
         height:Math.min(thumb.height,card.u(64))
@@ -174,27 +258,20 @@ Item {
             anchors.fill:parent;anchors.margins:4;spacing:2
             AdaptiveText {font.family:card.typeface;width:parent.width;text:qsTr("Перетащите на экран");horizontalAlignment:Text.AlignHCenter;wrapMode:Text.WrapAtWordBoundaryOrAnywhere;color:"white";font.pixelSize:card.px(10)}
             Flow {
+                id:dropFlow
                 width:parent.width;spacing:2
                 Repeater {
+                    id:dropRepeater
                     model:card.monitorNames.slice(0,6)
                     Rectangle {
                         required property string modelData
                         width:Math.max(42,Math.floor((parent.width-2*Math.min(card.monitorNames.length-1,2))/Math.min(card.monitorNames.length,3)))
                         height:card.u(card.monitorNames.length>3?19:31);radius:5
-                        color:monitorDrop.containsDrag?"#795cf6":"#504466"
+                        readonly property point hoverPoint:dropFlow.mapFromItem(card,card.dragPoint.x,card.dragPoint.y)
+                        color:card.movingPreview&&hoverPoint.x>=x&&hoverPoint.x<x+width&&hoverPoint.y>=y&&hoverPoint.y<y+height?"#795cf6":"#504466"
                         border.color:card.accent
                         AdaptiveText {font.family:card.typeface;anchors.fill:parent;anchors.margins:2;text:parent.modelData;textFormat:Text.PlainText;elide:Text.ElideRight;horizontalAlignment:Text.AlignHCenter;verticalAlignment:Text.AlignVCenter;color:"white";font.pixelSize:card.px(10)}
-                        DropArea {
-                            id:monitorDrop;anchors.fill:parent;keys:["smooth-window-output"]
-                            onEntered:function(e){if(e.source!==dragProxy)e.accepted=false}
-                            onDropped:function(e){
-                                if(e.source!==dragProxy||!card.canMove)return
-                                const target=parent.modelData
-                                if(!card.monitorNames.includes(target))return
-                                card.moveRequested(String(card.windowId),card.windowPid,target)
-                                e.accept(Qt.MoveAction)
-                            }
-                        }
+
                     }
                 }
             }
@@ -210,31 +287,37 @@ Item {
         Accessible.name:card.canInteractiveMove?qsTr("Переместить окно"):qsTr("Переместить на экран")
         QQC2.ToolTip.visible:hovered
         QQC2.ToolTip.text:Accessible.name
-        onClicked:screenMenu.popup()
+        onClicked:card.openMonitorMenu(false)
         QQC2.Menu {
             id:screenMenu
             onOpened:card.monitorMenuChanged(true)
-            onClosed:card.monitorMenuChanged(false)
+            onClosed:{
+                card.monitorMenuChanged(false)
+                // MenuItem.triggered and closing order can differ between Qt styles.
+                const previous=card.menuTarget
+                Qt.callLater(()=>{if(!screenMenu.visible&&card.menuTarget===previous){card.menuTarget=null;card.touchMenu=false}})
+            }
             QQC2.MenuItem {
                 visible:card.canInteractiveMove;enabled:card.canInteractiveMove
                 text:qsTr("Переместить окно")
                 icon.name:"transform-move"
-                onTriggered: card.interactiveMoveRequested(String(card.windowId),card.windowPid)
+                onTriggered: card.chooseMonitor("")
             }
             Instantiator {
-                model:card.canMove?card.monitorNames:[]
+                model:(card.canMove||(card.touchMenu&&card.canDragMove))?card.monitorNames:[]
                 onObjectAdded:(index,item)=>screenMenu.insertItem(index+1,item)
                 onObjectRemoved:(index,item)=>screenMenu.removeItem(item)
                 delegate: QQC2.MenuItem {
                     required property string modelData
                     text:modelData
-                    onTriggered: card.moveRequested(String(card.windowId),card.windowPid,modelData)
+                    onTriggered: card.chooseMonitor(modelData)
                 }
             }
         }
     }
 
     Rectangle {
+        id:closeControl
         anchors.top: parent.top
         anchors.right: parent.right
         anchors.margins: 7
@@ -249,7 +332,14 @@ Item {
             anchors.fill: parent
             hoverEnabled: true
             cursorShape: Qt.PointingHandCursor
+            acceptedButtons:Qt.LeftButton
+            onPressed:e=>{if(e.source!==Qt.MouseEventNotSynthesized)e.accepted=false}
             onClicked: card.closeRequested()
+        }
+        TapHandler{
+            acceptedDevices:PointerDevice.TouchScreen
+            gesturePolicy:TapHandler.DragThreshold
+            onTapped:if(closeControl.visible&&card.closeable)card.closeRequested()
         }
     }
 }

@@ -1,0 +1,764 @@
+lang	source	translation
+tr	%1 · вклады: %2	%1 · katkılar: %2
+tr	%1 · события: %2	%1 · etkinlikler: %2
+tr	%1 КБ/с	%1 KB/sn
+tr	%1 МБ/с	%1 MB/sn
+tr	%1 активных, %2 профилей	%1 etkin, %2 profil
+tr	%1 д. 	%1 gün 
+tr	%1 ч %2 мин.	%1 sa %2 dk
+tr	%1 ч. %2 мин.	%1 sa. %2 dk.
+tr	%1ч %2м	%1sa %2dk
+tr	+5 мин.	+5 dk
+tr	12 часов	12 saat
+tr	15 мин.	15 dk.
+tr	24 часа	24 saat
+tr	25 мин.	25 dk.
+tr	25 минут	25 dakika
+tr	30 дней	30 gün
+tr	5 мин.	5 dk.
+tr	60 мин.	60 dk.
+tr	7 дней	7 gün
+tr	< 1 мин.	< 1 dk.
+tr	<1м	<1dk
+tr	API раскладки KDE недоступен	KDE klavye düzeni API’si kullanılamıyor
+tr	AQI (EU)	AQI (AB)
+tr	AQI (US)	AQI (ABD)
+tr	Bluetooth	Bluetooth
+tr	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, piller, ağ ve diskler
+tr	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter seçili öğeyi kopyalar ve pencereyi kapatır. Hedef pencerede Ctrl+V tuşlarına basın.
+tr	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU değeri, gözlemlenen en yüksek DRM istemci etkinliğidir; uygulamanın toplam değeri değildir. Paylaşılan istemciler, desteklenmeyen sürücüler ve kullanılamayan sayaçlar “—” olarak gösterilir. Disk yalnızca depolama okuma ve yazma sayaçlarını gösterir; süreç başına ağ verisi kullanılamaz.
+tr	GPU: %1   Батарея: %2	GPU: %1   Pil: %2
+tr	GitHub · %1 публичных событий	GitHub · %1 herkese açık etkinlik
+tr	GitHub · вклады: %1	GitHub · katkılar: %1
+tr	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS ve update.json dosyasındaki güvenilen açık anahtar. Otomatik indirme veya kurulum yapılmaz.
+tr	KDE	KDE
+tr	KDE отклонил изменение или дисплей отключён.	KDE değişikliği reddetti veya ekranın bağlantısı kesildi.
+tr	KWallet	KWallet
+tr	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet kullanılamıyor veya kilitli; sabitlenen öğeler gizli. SmoothClipboard kilidini elle açın. Şifrelenmemiş yedek yöntem kullanılmaz.
+tr	KWin: запрос живого размытия активен	KWin: canlı bulanıklaştırma isteği etkin
+tr	MPRIS недоступен	MPRIS kullanılamıyor
+tr	NetworkManager недоступен	NetworkManager kullanılamıyor
+tr	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager kullanılamıyor. KDE ağ ayarlarını kullanın.
+tr	OCR изображения	Görsel OCR
+tr	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR kullanılamıyor: Tesseract ve dil paketleri gerekli.
+tr	OCR: выбрать сохранённый файл	OCR: kayıtlı dosyayı seç
+tr	QR для текста или ссылки	Metin veya bağlantı için QR kodu
+tr	QR недоступен: запись изменилась или защищена.	QR kullanılamıyor: öğe değişti veya koruma altında.
+tr	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 doğrulandı; kararlı panel devre dışıyken yerel betik ile ayrı kurulum yapın. Etkin test paneli değişmedi.
+tr	Smooth	Smooth
+tr	Smooth %1	Smooth %1
+tr	Spectacle	Spectacle
+tr	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks kullanılamıyor. Dolphin’deki Aygıtlar bölümünü veya KDE’nin yerel aygıt yöneticisini kullanın.
+tr	VPN / WireGuard	VPN / WireGuard
+tr	VPN, точка доступа, ночной цвет	VPN, erişim noktası, Gece Işığı
+tr	Wi-Fi/WWAN включены	Wi-Fi/WWAN etkin
+tr	Wi-Fi/WWAN выключены	Wi-Fi/WWAN devre dışı
+tr	Windows	Pencereler
+tr	Автоматически показывать устройства	Aygıtları otomatik göster
+tr	Автоматически проверять подписанные обновления	İmzalı güncellemeleri otomatik denetle
+tr	Аккаунт не указан	Hesap belirtilmedi
+tr	Активен	Etkin
+tr	Акцент из системной темы / обоев KDE	KDE sistem temasından / duvar kâğıdından vurgu rengi
+tr	Аудиосервис недоступен	Ses hizmeti kullanılamıyor
+tr	А–Я / A–Z	A–Z / А–Я
+tr	Баланс по экспорту: %1	Dışa aktarılan bakiye: %1
+tr	Батареи	Piller
+tr	Батареи не обнаружены	Pil bulunamadı
+tr	Батарея одновременно с погодой	Hava durumunun yanında pil
+tr	Батарея рядом с часами	Saatin yanında pil
+tr	Без данных погоды показывается дата	Tarih, hava durumu verisi olmadan gösteriliyor
+tr	Без доп. столбца	Ek sütun yok
+tr	Без рамки	Kenarlık kapalı
+tr	Безопасно размонтировать выбранный раздел?	Seçilen disk bölümünün bağlantısı güvenle kaldırılsın mı?
+tr	Белый	Beyaz
+tr	Ближайшие сети (кэш)	Yakındaki ağlar (önbellekte)
+tr	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Yalnızca Hidden bayrağı değişir. Özgün dosya özel bir yedeğe kaydedilir.
+tr	Буфер и файлы	Pano ve dosyalar
+tr	Буфер обмена, QR и OCR	Pano, QR ve OCR
+tr	Быстрые переключатели	Hızlı anahtarlar
+tr	В окне ИИ	Yapay zekâ panelinde
+tr	В папку…	Klasöre ekle…
+tr	Введите не менее трёх символов	En az üç karakter girin
+tr	Вернуть прежние обои	Önceki duvar kâğıdını geri yükle
+tr	Вероятность осадков	Yağış olasılığı
+tr	Вид меню Пуск	Başlat menüsü görünümü
+tr	Вид музыкальной капсулы, длительность и позиция уведомлений.	Müzik kapsülünün görünümü, bildirim süresi ve konumu.
+tr	Вид островка	Ada görünümü
+tr	Вид показателей	Gösterge görünümü
+tr	Видеокарты	Ekran kartları
+tr	Видеокарты не обнаружены	Ekran kartı bulunamadı
+tr	Видимость, порядок и группы островков.	Adaların görünürlüğü, sırası ve grupları.
+tr	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Erişim noktasını açmak mevcut Wi-Fi bağlantısını kesebilir. Devam edilsin mi?
+tr	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Wi-Fi ve mobil geniş bant etkinleştirilsin mi? Her iki radyo da açılacaktır.
+tr	Включить звук физического микрофона по умолчанию?	Varsayılan fiziksel mikrofonun sesi açılsın mı?
+tr	Внешнее кольцо — короткий период, внутреннее — недельный.	Dış halka: en kısa dönem; iç halka: en yakın haftalık dönem.
+tr	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	KDE parlaklık denetimi doğrulanmış harici ekran bulunamadı.
+tr	Волна появления островков	Ada açılış dalgası
+tr	Волна при входе указателя (если KDE не сообщает о появлении)	İşaretçi girdiğinde açılış dalgası (KDE açılış sinyali vermiyorsa)
+tr	Воспроизвести или поставить на паузу	Oynat veya duraklat
+tr	Восстановить прежние обои только на этом мониторе?	Önceki duvar kâğıdı yalnızca bu monitörde geri yüklensin mi?
+tr	Время показа уведомления (сек.)	Bildirim gösterim süresi (sn.)
+tr	Время работы: %1	Çalışma süresi: %1
+tr	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	KWalletManager’da boş olmayan parolalı özel bir SmoothClipboard cüzdanını elle oluşturun ve kilidini açın. İçinde başka veri saklamayın: uygulama cüzdanın tamamına erişir. En fazla 20 öğe / 64 KiB. Kullanılamadığında kayıt yapılmaz.
+tr	Все плееры исключены	Tüm oynatıcılar hariç tutuldu
+tr	Все по центру	Tümü ortada
+tr	Все приложения — категории	Tüm uygulamalar — kategoriler
+tr	Все приложения — по алфавиту	Tüm uygulamalar — alfabetik
+tr	Все процессы	Tüm süreçler
+tr	Встреча	Toplantı
+tr	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Yerleşik Plasma araç takımları, sistem tepsisinin yerel ayarlarından ayrı olarak yapılandırılır.
+tr	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Yerleşik dosya ve görsel önizlemesi kullanılamıyor. Klipper’ı kullanın.
+tr	Вся сторона экрана	Ekran kenarını doldur
+tr	Второй календарь недоступен	İkinci takvim kullanılamıyor
+tr	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Yalnızca yerel kimlik ve durum içeren özel hazırlanmış smooth-agent-targets-v1 JSON dosyasını seçin. Smooth, konuşma geçmişini, hesapları veya proje içeriklerini okumaz.
+tr	Выбор цвета	Renk seçici
+tr	Выбранные	Seçildi
+tr	Выбранный плеер исключён	Seçilen oynatıcı hariç tutuldu
+tr	Выбранный плеер недоступен	Seçilen oynatıcı kullanılamıyor
+tr	Выбрано	Seçildi
+tr	Выбрать другой рисунок	Başka bir görsel seçin
+tr	Выбрать изображение	Bir görsel seçin
+tr	Выбрать изображение для OCR	OCR için görsel seçin
+tr	Выбрать локальное изображение	Yerel görsel seçin
+tr	Выбрать локальные обои	Yerel duvar kâğıdı seçin
+tr	Выбрать локальный текст LRC	Yerel LRC dosyası seçin
+tr	Выбрать локальный экспорт задач ИИ	Yerel yapay zekâ görev dışa aktarımını seçin
+tr	Выбрать медиаплеер	Medya oynatıcısını seçin
+tr	Выбрать рисунок кнопки Пуск	Başlat düğmesi görselini seçin
+tr	Выбрать шрифт Smooth	Smooth yazı tipini seçin
+tr	Выбрать шрифт…	Yazı tipi seçin…
+tr	Выбрать экспорт задач	Görev dışa aktarımını seçin
+tr	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Wi-Fi ve mobil geniş bant kapatılsın mı? Bağlantınız kesilebilir. Ethernet ve Bluetooth değişmez.
+tr	Выразительная	Daha net
+tr	Выход приложения	Uygulama çıkışı
+tr	Где показывать аккаунт	Hesabın gösterileceği yer
+tr	Где показывать новые уведомления	Yeni bildirimleri göster
+tr	Горячие клавиши Smooth	Smooth kısayolları
+tr	Горячие клавиши: %1 активны, %2 недоступны	Kısayollar: %1 etkin, %2 kullanılamıyor
+tr	Громкость плеера	Oynatıcı ses düzeyi
+tr	Громкость приложения	Uygulama ses düzeyi
+tr	Громкость приложения недоступна	Uygulama ses düzeyi kullanılamıyor
+tr	Группа / процесс	Grup / süreç
+tr	Группировать аккаунты по сервису	Hesapları hizmete göre grupla
+tr	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Pencere gruplama, fare tekerleği, masaüstü değiştirme ve Çöp Kutusu görünürlüğü.
+tr	Группы приложений	Uygulama grupları
+tr	Данные Bluetooth недоступны	Bluetooth verileri kullanılamıyor
+tr	Данные GPU недоступны	GPU verileri kullanılamıyor
+tr	Данные батареи недоступны	Pil verileri kullanılamıyor
+tr	Действие недоступно	Eylem kullanılamıyor
+tr	Действие с экспортом задач не подтверждено	Görev dışa aktarım eylemi doğrulanmadı
+tr	Действия приложения	Uygulama eylemleri
+tr	Действия с рабочими столами	Sanal masaüstü eylemleri
+tr	День недели и число	Haftanın günü ve gün
+tr	Диск · запись	Disk · yazma
+tr	Диск · чтение	Disk · okuma
+tr	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disk: %1  ·  Pil: %2  ·  CPU: %3 °C
+tr	Диск: свободно %1, занято %2	Disk: %1 boş, %2 kullanılıyor
+tr	Длина панели	Panel uzunluğu
+tr	Для CalDAV и редактирования используйте календарь KDE.	CalDAV ve düzenleme için KDE takvimini kullanın.
+tr	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Çıkarmadan önce disk bölümlerinin bağlantısını kaldırın. Düğme kullanılamıyorsa yerel aygıt yöneticisini kullanın.
+tr	Дней подряд	Ardışık günler
+tr	Дней с данными: %1/%2	Verili günler: %1/%2
+tr	До полного заряда	Tam şarj olana kadar
+tr	До разряда	Pil boşalana kadar
+tr	Добавить рабочий стол?	Sanal masaüstü eklensin mi?
+tr	Дополнительные горячие клавиши Smooth (только свободные)	Ek Smooth kısayolları (yalnızca atanmamış olanlar)
+tr	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Ek yerel Codex, Claude ve T3 dışa aktarımları: ~/.config/smooth-plasma/ai-status.json. Açıkça dosya seçilmeden hiçbir şey okunmaz.
+tr	Дополнительные плитки	Ek kutucuklar
+tr	Дополнительные системные плитки	Ek sistem kutucukları
+tr	Достигнут лимит KWallet: 20 записей / 64 КиБ	KWallet sınırına ulaşıldı: 20 öğe / 64 KiB
+tr	Доступен	Kullanılabilir
+tr	Другой провайдер	Diğer sağlayıcı
+tr	Единицы температуры	Sıcaklık birimleri
+tr	Жесты сенсорного экрана	Dokunmatik ekran hareketleri
+tr	Живое размытие	Canlı bulanıklaştırma
+tr	Живое размытие недоступно; используется локальный фон	Canlı bulanıklaştırma kullanılamıyor; yerel duvar kâğıdı arka planı kullanılıyor
+tr	Живой спектр только выходного звука (локально)	Yalnızca ses çıkışının canlı spektrumu (yerel)
+tr	Жёлтый	Sarı
+tr	Завершения ИИ в капсуле	Kapsülde tamamlanan yapay zekâ görevleri
+tr	Завершить выбранный процесс	Seçilen süreci sonlandır
+tr	Завершить процесс	Süreci sonlandır
+tr	Заглушить физический микрофон по умолчанию?	Varsayılan fiziksel mikrofon sessize alınsın mı?
+tr	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	%1 sürümü (%2 MB), kurulum yapılmadan yerel bir klasöre indirilsin mi?
+tr	Загрузить историю	Geçmişi yükle
+tr	Загрузить старые записи	Eski sabitlenenleri yükle
+tr	Загрузка…	Yükleniyor…
+tr	Задача %1	Görev %1
+tr	Закрепить %1	%1 öğesini sabitle
+tr	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Seçilen öğe Klipper’a sabitlensin mi? Gizli verileri sabitlemeyin. KDE, öğeyi oturumlar arasında şifrelemeden saklayabilir.
+tr	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Seçilen metin, kilidi açık özel SmoothClipboard cüzdanına sabitlensin mi? Bu cüzdana başka veri koymayın; KWallet tüm cüzdana erişim verir. Erişim yoksa hiçbir şey kaydedilmez.
+tr	Закрепить локальные файлы	Yerel dosyaları sabitle
+tr	Закрепление недоступно. Откройте Klipper.	Sabitleme kullanılamıyor. Klipper’ı açın.
+tr	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Dosyaları ve görselleri sabitlemek için Klipper’ın daha yeni sürümü gerekir. KDE ayarlarını kullanın.
+tr	Закреплённые записи KWallet обновлены	KWallet’ta sabitlenen öğeler güncellendi
+tr	Закреплённые записи обновлены	Sabitlenen öğeler yenilendi
+tr	Закреплённые файлы	Sabitlenen dosyalar
+tr	Закрыть просмотр	Önizlemeyi kapat
+tr	Закрыть уведомление	Bildirimi kapat
+tr	Записи изменились; обнови список KWallet	Sabitlenenler değişti; KWallet listesini yenileyin
+tr	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Öğe Klipper’da seçildi. Elle yapıştırın (Ctrl+V).
+tr	Запись есть	Kayıt mevcut
+tr	Запись изменилась или защищена	Öğe değişti veya koruma altında
+tr	Запись на диск	Diske yazma
+tr	Запись недоступна. Откройте Klipper.	Öğe kullanılamıyor. Klipper’ı açın.
+tr	Запоминать выбор в поиске	Arama seçimlerini hatırla
+tr	Запоминать выбранные приложения при поиске (локально)	Aramada seçilen uygulamaları hatırla (yerel)
+tr	Запрос выполнен	İstek tamamlandı
+tr	Запрошено закрепление в Klipper.	Klipper’a sabitleme istendi.
+tr	Запрошено открытие в локальном приложении	Yerel uygulamada açma istendi
+tr	Запрошено снятие закрепления в Klipper.	Klipper’dan sabitlemeyi kaldırma istendi.
+tr	Запусти любой MPRIS-плеер	Herhangi bir MPRIS oynatıcısını başlatın
+tr	Заряд Bluetooth и съёмные носители	Bluetooth pili ve çıkarılabilir depolama
+tr	Заряжена	Şarj edildi
+tr	Защита неизвестна	Güvenlik bilinmiyor
+tr	Защищённое копирование не подтверждено	Korumalı kopyalama doğrulanamadı
+tr	Защищённое копирование недоступно; обычное копирование кода отключено.	Korumalı kopyalama kullanılamıyor; normal kod kopyalama devre dışı.
+tr	Знак Smooth	Smooth işareti
+tr	Значки и числа	Simgeler ve sayılar
+tr	Значок звука рядом с часами	Saatin yanında ses simgesi
+tr	Значок сети рядом с часами	Saatin yanında ağ simgesi
+tr	ИИ	Yapay zekâ
+tr	ИИ · %1	Yapay zekâ · %1
+tr	ИИ: завершили %1	Yapay zekâ: %1 tamamlandı
+tr	ИИ: завершили %1, ошибок %2	Yapay zekâ: %1 tamamlandı, %2 başarısız
+tr	ИИ: ожидают ответа %1	Yapay zekâ: %1 yanıt bekliyor
+tr	Игры Steam	Steam oyunları
+tr	Извлечь размонтированное съёмное устройство?	Bağlantısı kaldırılan çıkarılabilir aygıt dışarı çıkarılsın mı?
+tr	Изменение не подтверждено; проверьте настройки KDE	Değişiklik doğrulanmadı; KDE ayarlarını denetleyin
+tr	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Değişiklikler, düğmeye bastıktan sonra yalnızca seçilen ekrana uygulanır.
+tr	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Masaüstü değişikliği doğrulanmadı. Geçerli durumunu denetleyin.
+tr	Измените обои штатными средствами KDE.	Duvar kâğıdını KDE’nin yerel masaüstü ayarlarından değiştirin.
+tr	Изображение из Klipper	Klipper’dan görsel
+tr	Изображение не удалось открыть	Görsel açılamadı
+tr	Изображение недоступно	Görsel kullanılamıyor
+tr	Изображение слишком велико или недоступно.	Görsel çok büyük veya kullanılamıyor.
+tr	Израсходовано	Kullanılan
+tr	Израсходовано %1%	Kullanılan: %1%
+tr	Импорт настроек Smooth	Smooth ayarlarını içe aktar
+tr	Импорт оформления	Görünümü içe aktar
+tr	Индикаторы микрофона и камеры	Mikrofon ve kamera göstergeleri
+tr	Индикаторы панели и часы	Panel göstergeleri ve saat
+tr	Исключения	Hariç tutulanlar
+tr	Исключён	Hariç tutuldu
+tr	Исключённые плееры	Hariç tutulan oynatıcılar
+tr	Используется в локальном аудио/видеопотоке	Yerel ses/video akışında kullanılıyor
+tr	Используется история KDE; Smooth её не сохраняет.	KDE geçmişini kullanır; Smooth bunu saklamaz.
+tr	История выбора удалена	Seçim geçmişi silindi
+tr	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Geçmiş yalnızca istendiğinde yüklenir. Smooth bunu saklamaz; bilinen sır ve kod kalıpları gizlenir.
+tr	История изменилась или запись защищена	Geçmiş değişti veya kayıt koruma altında
+tr	История изменилась. Выберите запись заново.	Geçmiş değişti. Öğeyi yeniden seçin.
+tr	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Geçmiş Klipper’da kalır. Dosyalar ve görseller yalnızca isteğinizle açılır.
+tr	Источники подписок не настроены или выключены.	Abonelik kaynakları yapılandırılmamış veya devre dışı.
+tr	Итог фокуса в уведомлении	Odak özeti bildirimi
+tr	Итоги сохранены без ID и путей	Özet kimlikler ve yollar olmadan kaydedildi
+tr	Как в Windows	Windows gibi
+tr	Как в системе	Sistemi izle
+tr	Как сейчас	Şimdiki gibi
+tr	Какой лимит показывать	Gösterilecek sınır
+tr	Календарь KDE	KDE takvimi
+tr	Календарь вкладов GitHub не настроен или недоступен.	GitHub katkı takvimi yapılandırılmamış veya kullanılamıyor.
+tr	Календарь подключён	Takvim bağlandı
+tr	Календарь, таймер, фокус	Takvim, zamanlayıcı, odak
+tr	Камера рядом с часами (при использовании)	Saatin yanında kamera (kullanılıyorsa)
+tr	Капсула:	Kapsül:
+tr	Капсула: активные микрофон и камера	Kapsül: etkin mikrofon ve kamera
+tr	Капсула: изменение громкости	Kapsül: ses düzeyi değişiklikleri
+tr	Капсула: количество новых уведомлений	Kapsül: okunmamış bildirim sayısı
+tr	Капсула: управление музыкой при наведении	Kapsül: üzerine gelince medya kontrolleri
+tr	Капсула: ход воспроизведения	Kapsül: oynatma ilerlemesi
+tr	Квоты и задачи ИИ	Yapay zekâ kotaları ve görevleri
+tr	Клик переключает окна группы	Tıklama gruplanmış pencereler arasında döner
+tr	Клик текущего рабочего стола открывает обзор	Geçerli masaüstüne tıklamak Genel Bakış’ı açar
+tr	Кнопка Пуск	Başlat düğmesi
+tr	Кнопка Пуск и место открытия	Başlat düğmesi ve konumu
+tr	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Seçilen bildirimin kodu yalnızca alındıktan sonraki 45 saniye içinde kopyalanabilir. Klipper’a, geçmişten hariç tutmak için gizli işareti gönderilir; pano eşitleme hizmetleri bunu başka aygıtlarla paylaşabilir.
+tr	Код не найден	Kod bulunamadı
+tr	Код подтверждения скрыт	Doğrulama kodu gizlendi
+tr	Код скопирован	Kod kopyalandı
+tr	Колесо меняет громкость приложения	Tekerlek uygulama ses düzeyini değiştirir
+tr	Колесо над пустой частью панели	Boş panel alanında fare tekerleği
+tr	Колесо переключает окна группы	Fare tekerleği gruplanmış pencereler arasında döner
+tr	Колесо переключает рабочие столы	Tekerlek sanal masaüstleri arasında geçiş yapar
+tr	Кольцо на аккаунт	Hesap başına bir halka
+tr	Команда KWin недоступна. Откройте настройки.	KWin eylemi kullanılamıyor. Ayarları açın.
+tr	Команда выполнена. Проверяем состояние.	Komut tamamlandı. Durum denetleniyor.
+tr	Команда недоступна на этой системе	Komut bu sistemde kullanılamıyor
+tr	Команда передана KWin; состояние обновляется.	Eylem KWin’e gönderildi; durum yenileniyor.
+tr	Компактный	Kompakt
+tr	Контрастное оформление	Yüksek karşıtlıklı görünüm
+tr	Копировать код	Kodu kopyala
+tr	Копия сохранена	Kopyalama kaydedildi
+tr	Корзина KDE недоступна	KDE Çöp Kutusu kullanılamıyor
+tr	Корзина в панели приложений	Dock’ta Çöp Kutusu
+tr	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Dış gruplar panel kenarlarında, orta grup ortada kalır. Yer dar olduğunda gruplar birbirine yaklaşır ve bazı ikincil adalar geçici olarak gizlenir. Olağan sıra korunur.
+tr	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth sınırı: Klipper’da 64 sabitlenen kayıt. Bir öğenin sabitlemesini kaldırın.
+tr	Лимиты Claude	Claude sınırları
+tr	Лимиты Codex	Codex sınırları
+tr	Локальная навигация недоступна на этой системе.	Yerel gezinme bu sistemde kullanılamıyor.
+tr	Локальная папка стабильных релизов не настроена	Yerel kararlı sürüm dizini yapılandırılmamış
+tr	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	İşaretçi ayrılırken yerel görsel işaret. Paneli gizleyip gizlememeye ve zamanına KDE karar verir.
+tr	Локальная статистика времени приложений (выключено по умолчанию)	Yerel uygulama kullanım süresi istatistikleri (varsayılan olarak kapalı)
+tr	Локальное обновление доступно	Yerel güncelleme mevcut
+tr	Локальные данные агентов	Yerel ajan verileri
+tr	Локальные задачи ИИ	Yerel yapay zekâ görevleri
+tr	Локальные и подписанные обновления	Yerel ve imzalı güncellemeler
+tr	Локальные обновления Smooth	Yerel Smooth güncellemeleri
+tr	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Yerel Telegram, Discord ve WhatsApp rozetleri; KDE’nin yerel rozetleri önceliklidir.
+tr	Локальные экспорты и прогноз	Yerel dışa aktarımlar ve tahmin
+tr	Локальный аудиосервис недоступен	Yerel ses hizmeti kullanılamıyor
+tr	Локальный просмотр недоступен. Откройте запись в Klipper.	Yerel önizleme kullanılamıyor. Öğeyi Klipper’da açın.
+tr	Локальный релиз: %1	Yerel sürüm: %1
+tr	Лёгкая обратная волна в режиме автоскрытия	Otomatik gizleme kipinde hafif ters dalga
+tr	Медиаплеер	Medya oynatıcısı
+tr	Менеджер программ	Yazılım yöneticisi
+tr	Меньше	Daha az
+tr	Меню пусто	Menü boş
+tr	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Yalnızca mevcut özel Smooth panelleri değiştirilir. KDE panel düzenleyicisinden panel ekleyin veya başka monitöre taşıyın.
+tr	Место открытия Пуска	Başlat menüsü konumu
+tr	Микрофон рядом с часами (при использовании)	Saatin yanında mikrofon (kullanılıyorsa)
+tr	Модель недавних файлов KDE недоступна	KDE son dosyalar modeli kullanılamıyor
+tr	Модель неизвестна	Model bilinmiyor
+tr	Модуль поиска KDE недоступен	KDE arama modülü kullanılamıyor
+tr	Мониторинг	İzleme
+tr	Музыка и капсула	Müzik ve kapsül
+tr	На панели показываются до 4 выбранных устройств.	Panelde seçilen en fazla 4 aygıt görünür.
+tr	Наблюдение: %1	Gözlemlenen: %1
+tr	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Varsayılan yük, ekran kartları arasındaki en yüksek değerdir; bellek ve sıcaklık ilk kartı kullanır. “—” verinin kullanılamadığını belirtir.
+tr	Нагрузка: %1 · VRAM: %2 / %3	Yük: %1 · VRAM: %2 / %3
+tr	Назад к истории	Geçmişe dön
+tr	Названия и числа	Adlar ve sayılar
+tr	Найдены панели Smooth: %1	Bulunan Smooth panelleri: %1
+tr	Найти в истории…	Geçmişi ara…
+tr	Найти настройку…	Ayar bul…
+tr	Найти панели Smooth	Smooth panellerini bul
+tr	Найти песню и текст в Spotify	Spotify’da şarkıyı ve sözlerini bul
+tr	Найти приложение или посчитать выражение…	Uygulama bul veya ifade hesapla…
+tr	Напоминания из подключённых календарей	Bağlı takvimlerden anımsatıcılar
+tr	Напомнить за (мин.)	Önceden anımsat (dk.)
+tr	Настройки KDE	KDE ayarları
+tr	Настройки Smooth	Smooth ayarları
+tr	Настройки выбранной панели применены	Seçilen panel ayarları uygulandı
+tr	Настройки дисплеев KDE	KDE ekran ayarları
+tr	Настройки истории Klipper	Klipper geçmiş ayarları
+tr	Настройки меню	Başlat menüsü ayarları
+tr	Настройки не найдены	Ayar bulunamadı
+tr	Настройки недоступны. Открой настройки Klipper в системном трее.	Ayarlar kullanılamıyor. Sistem tepsisinden Klipper ayarlarını açın.
+tr	Настройки ночного цвета KDE	KDE Gece Işığı ayarları
+tr	Настройки рабочих столов KDE	KDE sanal masaüstü ayarları
+tr	Настройки раздела восстановлены	Bölüm ayarları geri yüklendi
+tr	Настройки сети KDE	KDE ağ ayarları
+tr	Настройки уведомлений KDE	KDE bildirim ayarları
+tr	Настройки хранения Klipper	Klipper saklama ayarları
+tr	Настройки экрана	Ekran ayarları
+tr	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Yerel gezinme doğrulanmadı; yalnızca denetlenen çalışma alanı klasörü açılabilir.
+tr	Не менее указанного числа дней: начало серии неизвестно.	En az bu kadar gün: serinin başlangıcı bilinmiyor.
+tr	Не смонтирован	Bağlantısı kaldırıldı
+tr	Не удалось восстановить настройки раздела	Bölüm ayarları geri yüklenemedi
+tr	Не удалось добавить папку	Klasör eklenemedi
+tr	Не удалось запустить безопасное обновление.	Güvenli güncelleme başlatılamadı.
+tr	Не удалось изменить звук; обновите список	Ses değiştirilemedi; listeyi yenileyin
+tr	Не удалось обновить подписки.	Abonelikler yenilenemedi.
+tr	Не удалось открыть выбранный поиск KDE	Seçilen KDE araması açılamadı
+tr	Не удалось открыть или изменить закреплённые записи	Sabitlenen öğeler okunamadı veya değiştirilemedi
+tr	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Bağlantı doğrulanamadı. KDE ayarlarında ağı denetleyin.
+tr	Не удалось проверить подписанный релиз.	İmzalı sürüm doğrulanamadı.
+tr	Не удалось распознать длительность	Süre tanınamadı
+tr	Не удалось сохранить итоги; выбери новый JSON-файл	Özet kaydedilemedi; yeni bir JSON dosyası seçin
+tr	Не удалось сохранить: выбери новое имя SVG	Kaydedilemedi: yeni bir SVG dosya adı seçin
+tr	Не удалось сохранить; выбери новый файл .json	Kaydedilemedi; yeni bir .json dosyası seçin
+tr	Не удалось удалить историю	Geçmiş silinemedi
+tr	Неактивно	Boşta
+tr	Недавние приложения Smooth	Son Smooth uygulamaları
+tr	Недавние файлы KDE	Son KDE dosyaları
+tr	Недавние файлы недоступны	Son dosyalar kullanılamıyor
+tr	Недавние файлы этого приложения	Bu uygulamanın son dosyaları
+tr	Некорректный ответ аудиосервиса	Geçersiz ses hizmeti yanıtı
+tr	Некорректный ответ ядра	Geçersiz çekirdek yanıtı
+tr	Некорректный файл лимитов	Geçersiz sınır dosyası
+tr	Некоторые значки временно недоступны	Bazı simgeler geçici olarak kullanılamıyor
+tr	Неполный календарь: неизвестные дни оставлены пустыми.	Eksik takvim: bilinmeyen günler boş bırakılır.
+tr	Непрозрачность (%):	Opaklık (%):
+tr	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Kaydedilmemiş veriler kaybolabilir. Yalnızca düzgün sonlandırma için SIGTERM gönderilir.
+tr	Нет активных аудиопотоков	Etkin ses akışı yok
+tr	Нет актуальных данных	Güncel veri yok
+tr	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Veri yok = “—”. Aktarım hızı ölçekleri geçmişe otomatik uyarlanır.
+tr	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Ek simge yok. Seçmek için Yapılandır’ı seçin.
+tr	Нет доступного плеера	Kullanılabilir oynatıcı yok
+tr	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Önbellekte liste yok. Ağları KDE’de bulun.
+tr	Нет доступных действий KDE	Kullanılabilir KDE eylemi yok
+tr	Нет доступных плееров	Kullanılabilir oynatıcı yok
+tr	Нет задач в экспорте	Dışa aktarımda görev yok
+tr	Нет закреплённых записей	Sabitlenen öğe yok
+tr	Нет записей за этот день	O gün hiçbir şey kaydedilmedi
+tr	Нет недавних файлов KDE	Son KDE dosyası yok
+tr	Нет отображаемых приложений	Görünür uygulama yok
+tr	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Bağlı kaynak yok. Yerel JSON: ~/.config/smooth-plasma/limits.json; API anahtarı veya istek kullanılmaz.
+tr	Нет подключённых устройств с данными о заряде.	Pil verisi olan bağlı aygıt yok.
+tr	Нет подходящих записей	Eşleşen kayıt yok
+tr	Нет подходящих процессов	Eşleşen süreç yok
+tr	Нет подходящих системных инструментов	Eşleşen sistem aracı yok
+tr	Нет приложений в этой категории	Bu kategoride uygulama yok
+tr	Нет скрытых приложений	Gizli uygulama yok
+tr	Нет сохранённых профилей Wi-Fi	Kayıtlı Wi-Fi profili yok
+tr	Нет съёмных носителей	Çıkarılabilir ortam yok
+tr	Нет уведомлений KDE	KDE bildirimi yok
+tr	Нет устройств с доступным зарядом	Pil düzeyi bildiren aygıt yok
+tr	Ничего не найдено в KDE	KDE sonucu bulunamadı
+tr	Новая задача…	Yeni görev…
+tr	Новые уведомления KDE	Yeni KDE bildirimleri
+tr	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Gece Işığı: yerel KWin eylemiyle askıya alma/sürdürme. Diğer engelleyiciler etkin kalabilir.
+tr	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+tr	Оба приложения останутся закреплёнными.	Her iki uygulama da sabitlenmiş kalacaktır.
+tr	Обновить и перезапустить	Güncelle ve yeniden başlat
+tr	Обновление (сек):	Yenileme (sn.):
+tr	Обновление не прошло. Предыдущая версия восстановлена.	Güncelleme başarısız oldu. Önceki sürüm geri yüklendi.
+tr	Обновление подписок…	Abonelikler yenileniyor…
+tr	Обновления Smooth	Smooth güncellemeleri
+tr	Обои изменены на этом мониторе	Bu monitörde duvar kâğıdı değişti
+tr	Обои или монитор изменились. Обновите список.	Duvar kâğıdı veya monitör değişti. Listeyi yenileyin.
+tr	Обои этого монитора	Bu monitördeki duvar kâğıdı
+tr	Обычная	Normal
+tr	Одиночные процессы	Tekil süreçler
+tr	Ожидает	Bekliyor
+tr	Ожидание…	Bekleniyor…
+tr	Окна только с этого монитора	Yalnızca bu monitördeki pencereler
+tr	Окна: %1	Pencereler: %1
+tr	Окно перемещено	Pencere taşındı
+tr	Окно уже на экране	Pencere zaten bu ekranda
+tr	Операция выполнена	İşlem tamamlandı
+tr	Операция не подтверждена	İşlem doğrulanmadı
+tr	Операция недоступна или её результат не подтверждён	İşlem kullanılamıyor veya sonucu doğrulanmadı
+tr	Основной	Birincil
+tr	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Birincil ve ikincil takvimler, haftanın ilk günü ve anımsatma ön süresi. Etkinlikler korunur.
+tr	Основной календарь	Birincil takvim
+tr	Основной календарь недоступен; показан григорианский	Birincil takvim kullanılamıyor; Miladi takvim gösteriliyor
+tr	Осталось %1%	%1% kaldı
+tr	Островки выбранной панели	Seçilen panelin adaları
+tr	Островки и их порядок	Adalar ve sıraları
+tr	Островок	Ada
+tr	Отдельная иконка для каждого окна	Her pencere için ayrı simge
+tr	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Bu anahtarlar ayrı adaları veya kapsül uyarılarını gizlemez. Dar panellerde yalnızca sığan simgeler görüntülenir.
+tr	Отдельные панели Smooth не найдены	Özel Smooth paneli bulunamadı
+tr	Отключить профиль «%1»?	“%1” profilinin bağlantısı kesilsin mi?
+tr	Отключён	Bağlantı kesildi
+tr	Отключённый экран	Bağlantısı kesilmiş ekran
+tr	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Spotify açılacak. Yalnızca şarkı adı ve sanatçı gönderilir; sözler hizmetteki kullanılabilirliğe bağlıdır.
+tr	Открытая сеть	Açık ağ
+tr	Открытие не подтверждено: обнови экспорт или проверь приложение	Gezinme doğrulanmadı: dışa aktarımı yenileyin veya uygulamayı denetleyin
+tr	Открыть Dolphin	Dolphin’i aç
+tr	Открыть Spotify	Spotify’ı aç
+tr	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Seçilen görev %1 uygulamasında açılsın mı? Modele istek gönderilmez.
+tr	Открыть задачу	Görevi aç
+tr	Открыть корзину	Çöp Kutusu’nu aç
+tr	Открыть корзину в файловом менеджере	Çöp kutusunu dosya yöneticisinde aç
+tr	Открыть локальную папку выбранного проекта?	Seçilen projenin yerel çalışma alanı klasörü açılsın mı?
+tr	Открыть настройки автозапуска KDE	KDE başlangıç ayarlarını aç
+tr	Открыть профиль GitHub: %1	GitHub profilini aç: %1
+tr	Открыть системные настройки	Sistem ayarlarını aç
+tr	Открыть этот поиск в KRunner	Bu aramayı KRunner’da aç
+tr	Отображение календаря и время напоминания	Takvim görünümü ve anımsatma zamanı
+tr	Отображение лимитов ИИ	Yapay zekâ kotası görünümü
+tr	Отображение уведомлений и музыки	Bildirim ve müzik görünümü
+tr	Оформление и закрепления импортированы	Görünüm ve sabitlenenler içe aktarıldı
+tr	Очистить недавние приложения	Son uygulamaları temizle
+tr	Очистить недавние приложения Smooth?	Son Smooth uygulamaları temizlensin mi?
+tr	Очистка и перемещение доступны в файловом менеджере.	Boşaltma ve dosya taşıma, dosya yöneticisinde kullanılabilir.
+tr	Ошибка	Başarısız
+tr	Панели по мониторам	Monitöre göre paneller
+tr	Панель KDE	KDE paneli
+tr	Панель изменилась. Обновите список.	Panel değişti. Listeyi yenileyin.
+tr	Панель не найдена. Измените обои штатными средствами KDE.	Panel bulunamadı. Duvar kâğıdını KDE’nin yerel masaüstü ayarlarından değiştirin.
+tr	Папка закреплений	Sabitlenen uygulamalar klasörü
+tr	Папка локальных экспортов лимитов ИИ	Yerel yapay zekâ kota dışa aktarım klasörü
+tr	Папка проекта	Çalışma alanı klasörü
+tr	Папка снимков экрана	Ekran görüntüleri klasörü
+tr	Первый	İlk
+tr	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Kullanıcı kaydı anahtarları yalnızca Hidden bayrağını değiştirir. Başlatma başka koşullara da bağlıdır. Sistem kayıtlarını ve başlangıç betiklerini KDE’nin yerel düzenleyicisinde yönetin.
+tr	Переместить на экран	Ekrana taşı
+tr	Перемещение окна не подтверждено	Pencerenin taşındığı doğrulanmadı
+tr	Перерыв завершён	Mola tamamlandı
+tr	Переставить островки мышью	Adaları fareyle yeniden sırala
+tr	Перетащи файлы сюда	Dosyaları buraya bırakın
+tr	Перетащите на экран	Ekrana sürükle
+tr	Период: %1 — %2	Dönem: %1 — %2
+tr	Плавные анимации	Smooth animasyonları
+tr	Плавные переходы	Smooth geçişleri
+tr	Плитки	Kutucuklar
+tr	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Uygulama kutucukları veya liste, boyut ve alfabetik kip. Gizli uygulamalar ve son kayıtlar korunur.
+tr	По нажатию на часы — только календарь	Saat yalnızca takvimi açar
+tr	По островкам	Adaları sığdır
+tr	По расписанию	Planlandı
+tr	По центру	Orta
+tr	По центру панели	Panelin ortasında
+tr	Поведение окон и дока	Pencere ve dock davranışı
+tr	Погода рядом с часами	Saatin yanında hava durumu
+tr	Подготовить обновление	Güncellemeyi hazırla
+tr	Подготовка QR…	QR hazırlanıyor…
+tr	Подключить .ics	.ics bağla
+tr	Подключить локальный календарь iCalendar	Yerel iCalendar bağla
+tr	Подключить профиль «%1»?	“%1” profiline bağlanılsın mı?
+tr	Подменю недоступно	Alt menü kullanılamıyor
+tr	Подписанное обновление выполняется…	İmzalı güncelleme sürüyor…
+tr	Подписанные обновления Smooth	İmzalı Smooth güncellemeleri
+tr	Подписки iCalendar (HTTPS)	iCalendar abonelikleri (HTTPS)
+tr	Подписки ещё не проверены.	Abonelikler henüz denetlenmedi.
+tr	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519 imzası doğrulandı. Paket henüz indirilmedi.
+tr	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	İmza ve SHA-256 doğrulandı. Sürüm kaydedildi ancak kurulmadı.
+tr	Поиск KDE не ответил	KDE araması yanıt vermedi
+tr	Поиск KDE…	KDE aranıyor…
+tr	Поиск в интернете	Web araması
+tr	Поиск по имени или PID…	Ada veya PID’ye göre ara…
+tr	Поиск приложения…	Uygulamaları ara…
+tr	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Yalnızca seçilen klasörde dosya adlarını arar. Her dışa aktarımın okunmasını ayrı ayrı onaylayın.
+tr	Поиск файлов, настроек и веб — KRunner	Dosyaları, ayarları ve web’i ara — KRunner
+tr	Поисковая система и вид Пуска	Arama motoru ve Başlat görünümü
+tr	Показаны не все данные. Откройте настройки KDE для полного списка.	Bazı veriler kullanılamıyor. Tüm liste için KDE ayarlarını açın.
+tr	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Kaydedilen profiller ve NetworkManager tarafından önbelleğe alınan ağlar. Yeni ağlar, parolalar veya profilleri kaldırmak için KDE ayarlarını açın.
+tr	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Yalnızca eşleştirilmiş aygıtlar gösterilir. KDE Bluetooth ayarlarından bağlanın, bağlantıyı kesin ve eşleştirin.
+tr	Показатели GPU, батарея и значки	GPU göstergeleri, pil ve simgeler
+tr	Показать все приложения (%1)	Tüm uygulamaları göster (%1)
+tr	Показать недавние файлы	Son dosyaları göster
+tr	Показать файл .desktop	.desktop dosyasını göster
+tr	Показать ярлык приложения	Uygulama kısayolunu göster
+tr	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Tamamlanan indirmeleri göster (yerel, varsayılan olarak kapalı)
+tr	Показывать завершённые загрузки на панели	Tamamlanan indirmeleri panelde göster
+tr	Показывать закреплённые	Sabitlenen uygulamaları göster
+tr	Показывать название приложения в капсуле	Kapsülde uygulama adını göster
+tr	Показывать недавние файлы KDE	Son KDE dosyalarını göster
+tr	Показывать новые снимки из выбранной папки	Seçilen klasördeki yeni ekran görüntülerini göster
+tr	Показывать установленные игры Steam (локально)	Yüklü Steam oyunlarını göster (yerel)
+tr	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Yalnızca doğrulanmış yerel akışlar gösterilir; gösterge olmaması aygıtın kapalı olduğu anlamına gelmez.
+tr	Полная дата	Tam tarih
+tr	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE tam ekran kipini doğrulamadı. Normal kapsül kuralları geçerlidir.
+tr	Полный	Tam
+tr	Полный просмотр недоступен: запись изменилась или защищена.	Tam önizleme kullanılamıyor: öğe değişti veya koruma altında.
+tr	Положение и скрытие панели	Panel konumu ve gizleme
+tr	Получать события из настроенных подписок	Yapılandırılan aboneliklerden etkinlikleri al
+tr	Порядок быстрых переключателей	Hızlı anahtar sırası
+tr	Порядок и состав быстрых плиток.	Hızlı kutucukların sırası ve seçimi.
+tr	Почасовой прогноз	Saatlik tahmin
+tr	Правила	Kurallar
+tr	Правила и отображение уведомлений	Bildirim kuralları ve görünümü
+tr	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Uygulama kuralları yalnızca Smooth kapsülünü etkiler. KDE sistem bildirimleri değişmez. Bildirim geçmişinde uygulamanın yanından bir kural seçin.
+tr	Прежние обои восстановлены	Önceki duvar kâğıdı geri yüklendi
+tr	При 20% и ниже	20% veya altında
+tr	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Sonraki açılışta KDE, menüyü seçilen panel öğesinin yanına yerleştirir.
+tr	При событии, музыке или таймере капсула появится снова	Kapsül etkinlik, müzik veya zamanlayıcı olduğunda geri gelir
+tr	Приблизительное активное время	Yaklaşık etkin süre
+tr	Приватность и статистика	Gizlilik ve istatistikler
+tr	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Uygulama yalnızca Başlat’ta gizlenir. Arama ve sabitlenenler değişmez.
+tr	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Uygulamalar %1–%2 / %3 · sol tıklama ileri, sağ tıklama geri
+tr	Приложения и Пуск	Uygulamalar ve Başlat
+tr	Применить к выбранному дисплею	Seçilen ekrana uygula
+tr	Примерное исчерпание: %1	Tahmini tükenme: %1
+tr	Приостановить / возобновить	Askıya al / sürdür
+tr	Присоединиться к встрече	Toplantıya katıl
+tr	Проверить	Denetle
+tr	Проверка выбранного файла…	Seçilen dosya doğrulanıyor…
+tr	Проверка или загрузка подписанного релиза…	İmzalı sürüm denetleniyor veya indiriliyor…
+tr	Проверь импортируемые настройки	İçe aktarılacak ayarları gözden geçirin
+tr	Проверять локальную папку релизов	Yerel sürüm dizinini denetle
+tr	Проверяю запись…	Öğe denetleniyor…
+tr	Прогноз на 7 дней	7 günlük tahmin
+tr	Прогноз на выбранный день	Seçilen günün tahmini
+tr	Прозрачное стекло (%):	Cam saydamlığı (%):
+tr	Прозрачный фон отдельной панели Smooth	Ayrı Smooth panelinin saydam arka planı
+tr	Просмотр выбранной записи	Seçilen öğeyi önizle
+tr	Профиль Codex	Codex profili
+tr	Процент батареи	Pil yüzdesi
+tr	Процессы	Süreçler
+tr	Работают %1 · ожидают %2 · завершили %3	%1 çalışıyor · %2 bekliyor · %3 tamamlandı
+tr	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	“%1” sanal masaüstü kaldırılacaktır. Pencereleri diğer masaüstlerine taşınabilir.
+tr	Рабочий стол изменился. Повторите действие.	Masaüstü değişti. Eylemi yineleyin.
+tr	Раздел	Disk bölümü
+tr	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Geçmişin boyutunu ve kalıcılığını Klipper’da yapılandırın. Smooth sabitlemesi bu ayarları değiştirmez.
+tr	Размер меню	Başlat menüsü boyutu
+tr	Размер меню, закреплённые и скрытые приложения	Menü boyutu, sabitlenen ve gizlenen uygulamalar
+tr	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	İşaretleme yalnızca seçilen dosyaya uygulanır. Yeni, kendi kendine yeterli bir SVG kopyası kaydedilir; özgün dosya değişmez.
+tr	Размещать островки по трём группам	Adaları üç gruba yerleştir
+tr	Разобрать	Ayrıştır
+tr	Разрешена	Etkin
+tr	Разрешить доступ к открытому SmoothClipboard	Kilidi açık SmoothClipboard’a erişime izin ver
+tr	Разрешить запись автозапуска	Başlangıç kaydını etkinleştir
+tr	Рамка стекла	Cam kenarlığı
+tr	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Açıkça açılan bildirimlerde kodları tanı (yalnızca istendiğinde kopyala)
+tr	Режим пустой капсулы	Boşta kapsül kipi
+tr	Релиз изменился. Проверьте обновления заново.	Sürüm değişti. Güncellemeleri yeniden denetleyin.
+tr	Ресурсы системы	Sistem kaynakları
+tr	Ручной размер	Özel boyut
+tr	Ручной размер меняется в редакторе панели KDE.	Özel uzunluğu KDE’nin panel düzenleyicisinde değiştirin.
+tr	С данными GPU	GPU verileriyle
+tr	Самый израсходованный	En çok kullanılanlar
+tr	Сброс: %1	Sıfırlanır: %1
+tr	Сбросить настройки раздела «%1»?	“%1” ayarları sıfırlansın mı?
+tr	Сбросить раздел	Bölümü sıfırla
+tr	Сведения Bluetooth недоступны	Bluetooth bilgisi kullanılamıyor
+tr	Сведения недоступны	Bilgi kullanılamıyor
+tr	Свернуть список	Listeyi daralt
+tr	Сверху слева	Sol üst
+tr	Сверху справа	Sağ üst
+tr	Сводка Smooth	Smooth özeti
+tr	Свой рисунок	Özel görsel
+tr	Свой текст	Özel metin
+tr	Свой текст капсулы	Özel kapsül metni
+tr	Своя	Özel
+tr	Свёрнуто	Daraltıldı
+tr	Сейчас играет	Şu an oynatılıyor
+tr	Сеть · отправка	Ağ · gönderme
+tr	Сеть · приём	Ağ · alma
+tr	Синхронизация подписок выключена.	Abonelik eşitlemesi devre dışı.
+tr	Системные настройки	Sistem ayarları
+tr	Системные настройки и диспетчер задач	Sistem ayarları ve görev yöneticisi
+tr	Системные показатели	Sistem göstergeleri
+tr	Системный или непроверенный процесс	Sistem süreci veya doğrulanmamış süreç
+tr	Системный трей	Sistem tepsisi
+tr	Системный трей: %1 значков	Sistem tepsisi: %1 simge
+tr	Скачать проверенный пакет	Doğrulanmış paketi indir
+tr	Скорость %1%/ч · прогноз к сбросу %2%	Hız %1%/sa · sıfırlama zamanı tahmini %2%
+tr	Скорость диска	Disk hızı
+tr	Скругление углов (%)	Köşeleri yuvarlat (%)
+tr	Скрывать уведомления Smooth поверх полноэкранного окна	Tam ekran pencere üzerindeki Smooth bildirimlerini gizle
+tr	Скрыт	Gizli
+tr	Скрыта	Gizli
+tr	Скрытые приложения	Gizli uygulamalar
+tr	Скрыть запись автозапуска	Başlangıç kaydını gizle
+tr	Скрыть из меню приложений	Başlat’tan gizle
+tr	Скрыть приложение в капсуле	Smooth’ta uygulamayı sessize al
+tr	Скрыть текущее в капсуле	Geçerli Smooth bildirimini kapat
+tr	Скрыть уведомления	Bildirimleri gizle
+tr	Следующие приложения	Sonraki uygulamalar
+tr	Смена раскладки не подтверждена	Klavye düzeni değişikliği doğrulanmadı
+tr	Сменить .ics	.ics değiştir
+tr	Смешанное состояние	Karma durum
+tr	Смонтирован	Bağlandı
+tr	Смонтировать и открыть выбранный съёмный раздел?	Seçilen çıkarılabilir disk bölümü bağlanıp açılsın mı?
+tr	Снизу слева	Sol alt
+tr	Снизу справа	Sağ alt
+tr	Снимок профиля	Profil anlık görüntüsü
+tr	Снять закрепление выбранной записи в Klipper?	Klipper’da seçilen öğenin sabitlemesi kaldırılsın mı?
+tr	Событие…	Etkinlik…
+tr	События за выбранный период: %1	Seçilen dönemdeki etkinlikler: %1
+tr	События: %1	Etkinlikler: %1
+tr	Содержимое корзины будет удалено без возможности восстановления.	Çöp Kutusu’nun içeriği kalıcı olarak silinecektir.
+tr	Содержимое:	İçerik:
+tr	Создать новый рабочий стол в конце списка?	Listenin sonunda sanal masaüstü oluşturulsun mu?
+tr	Создать папку закреплений	Sabitlenen uygulamalar klasörü oluştur
+tr	Состояние неизвестно	Durum bilinmiyor
+tr	Состояние профиля подтверждено	Profil durumu doğrulandı
+tr	Состояние системы	Sistem durumu
+tr	Сохранить в KWallet	KWallet’a kaydet
+tr	Сохранить итоги задач ИИ	Yapay zekâ görev özetini kaydet
+tr	Сохранить копию	Kopyasını kaydet
+tr	Сохранить настройки Smooth	Smooth ayarlarını kaydet
+tr	Сохранить новую размеченную копию SVG	Açıklamalı yeni SVG kopyası kaydet
+tr	Сохранить островки выбранной панели	Seçilen panel adalarını kaydet
+tr	Сохранённые сети Wi-Fi	Kayıtlı Wi-Fi ağları
+tr	Список событий сокращён до 500 записей.	Etkinlik listesi 500 kayıtla sınırlıdır.
+tr	Спокойные анимации без прыжков	Zıplamasız sakin animasyonlar
+tr	Средняя кнопка закрывает окно	Orta tıklama pencereyi kapatır
+tr	Ссылки	Bağlantılar
+tr	Старт	Başlat
+tr	Старые локальные	Eski yerel
+tr	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Eski şifrelenmemiş yerel sabitlenenler. Otomatik olarak taşınmazlar. Burada yalnızca mevcut öğeleri görüntüleyin, kopyalayın veya kaldırın.
+tr	Статус устарел	Durum güncel değil
+tr	Стоматолог завтра в 15:30	Diş hekimi yarın 15:30
+tr	Сторона экрана	Ekran kenarı
+tr	Сумма по умолчанию	Varsayılan olarak toplam
+tr	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Mevcut StatusNotifierWatcher kullanılamıyor. Yerel sistem tepsisi değişmez.
+tr	Существующих профилей нет. Создание доступно в настройках KDE.	Mevcut profil yok. KDE ayarlarında bir profil oluşturun.
+tr	Счётчики сообщений по заголовкам приложений	Uygulama pencere başlıklarından ileti rozetleri
+tr	Таймер: 1ч 30м, 90 сек…	Zamanlayıcı: 1 sa 30 dk, 90 sn…
+tr	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Dosyadaki ada grubu, görünüm, Başlat menüsü, sıcaklık birimi ve haftanın ilk günü ayarları da uygulanır.
+tr	Текст композиции	Şarkı sözleri
+tr	Текст скрыт	Metin gizli
+tr	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Geçerli ağ bağlantısı kesilebilir. Diğer kayıtlı profilleri NetworkManager yönetir.
+tr	Текущие	Geçerli
+tr	Тема и прозрачность	Tema ve saydamlık
+tr	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, vurgu, cam, köşeler, kenarlık, gölgeler, animasyonlar ve yazı tipi.
+tr	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, saydamlık: %2%. Klasörler ve sabitlenenler değiştirilecektir. Kişisel veriler ve özel anahtarlar içe aktarılmayacaktır.
+tr	Температура CPU: %1	CPU sıcaklığı: %1
+tr	Температура: %1	Sıcaklık: %1
+tr	Тени островков (%)	Ada gölgeleri (%)
+tr	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Gölgeler varsayılan olarak kapalıdır. Yüksek karşıtlık, gölgesiz okunabilir kenarlığı korur.
+tr	Тихий режим капсулы	Sessiz kapsül
+tr	Тишина	Sessizlik
+tr	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Yalnızca Smooth ayarları. Sabitlenenler, kişisel veriler, özel kaynaklar ve KDE ayarları değişmez.
+tr	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Yalnızca adalar arasındaki boşluklar. Simgelerin, açık panellerin ve kaydırıcıların üzerinde kaydırma eskisi gibi çalışır.
+tr	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Yalnızca geçerli kullanıcının süreçleri. Korumalı ve doğrulanmamış süreçler sonlandırılamaz. CPU, toplam sistem kapasitesindeki paydır; RAM ortak bellek sayfalarını içerebilir.
+tr	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Yalnızca sistem dışı, çıkarılabilir aygıtlar. Zorla çıkarma veya komşu disklerin bağlantısını kesme yapılmaz.
+tr	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Yalnızca geçerli duvar kâğıdı ve seçtiğiniz yerel dosya. Diğer ekranlar ve cam stili değişmez.
+tr	Только уже сохранённые профили; ключи и пароли не читаются.	Yalnızca mevcut kayıtlı profiller; anahtarlar ve parolalar okunmaz.
+tr	Тонировка стекла (%)	Cam renk tonu (%)
+tr	Точка	Nokta
+tr	Требуется ручное восстановление пакета.	Paketin elle geri yüklenmesi gerekiyor.
+tr	Трей KDE недоступен	KDE sistem tepsisi kullanılamıyor
+tr	У кнопки Пуск	Başlat düğmesinde
+tr	Уведомление изменилось или код устарел	Bildirim değişti veya kodun süresi doldu
+tr	Уведомления · %1	Bildirimler · %1
+tr	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Köşeler yalnızca kendi ekranındaki açık Smooth panelinin içinde geçerlidir. Kapalıyken bildirimler kapsülde kalır. Sistem bildirimlerinin konumu için KDE ayarlarını kullanın.
+tr	Удалится только локальный список Smooth, не история KDE.	KDE geçmişi değil, yalnızca yerel Smooth listesi temizlenecektir.
+tr	Удалить выбранную закреплённую запись?	Seçilen sabitlenmiş öğe kaldırılsın mı?
+tr	Удалить локальную статистику	Yerel istatistikleri sil
+tr	Удалить рабочий стол?	Sanal masaüstü kaldırılsın mı?
+tr	Удалить текущий рабочий стол	Geçerli sanal masaüstünü kaldır
+tr	Удалённый источник обновлений не настроен или выключен.	Uzak güncelleme kaynağı yapılandırılmamış veya devre dışı.
+tr	Укажи название и время ЧЧ:ММ	Bir ad ve SS:DD biçiminde saat girin
+tr	Управление музыкой в капсуле	Kapsüldeki müzik kontrolleri
+tr	Управление панелями недоступно; используйте редактор KDE	Panel kontrolleri kullanılamıyor; KDE’nin panel düzenleyicisini kullanın
+tr	Установить выбранные обои только на этом мониторе?	Seçilen duvar kâğıdı yalnızca bu monitörde ayarlansın mı?
+tr	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	İmzalı %1 sürümü kurulsun ve yalnızca Plasma kabuğu yeniden başlatılsın mı? Hata durumunda önceki sürüm geri yüklenir.
+tr	Установлена версия %1	%1 sürümü kuruldu
+tr	Установлено %1 · релиз %2	Kurulu %1 · sürüm %2
+tr	Устройств: %1	Aygıtlar: %1
+tr	Устройства Bluetooth KDE	KDE Bluetooth aygıtları
+tr	Учитывать режим энергосбережения	Güç tasarrufu kipine uy
+tr	Учтено за неделю: %1 · дней с данными: %2/7	Bu hafta kaydedilen: %1 · verili günler: %2/7
+tr	Учёт времени приложений (локально)	Uygulama kullanım takibi (yerel)
+tr	Файл настроек не подходит	Geçersiz ayar dosyası
+tr	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Dosya doğrulaması başarısız. Bilinen alanlara ve kullanılabilir çalışma alanı klasörlerine sahip yeni yerel dışa aktarım gerekir.
+tr	Файлы добавлены в закладки	Dosyalar yer imlerine eklendi
+tr	Файлы и изображения KDE	KDE dosyaları ve görselleri
+tr	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper dosyaları ve görselleri saklar. Oturumlar arası saklama ve geçmiş sınırını KDE’de yapılandırın; şifreleme garanti edilmez.
+tr	Файлы из Klipper	Klipper dosyaları
+tr	Файлы из индекса KDE	KDE dizinindeki dosyalar
+tr	Физический источник по умолчанию	Varsayılan fiziksel kaynak
+tr	Физический источник по умолчанию недоступен	Varsayılan fiziksel kaynak kullanılamıyor
+tr	Фокус завершён: %1 мин.	Odak tamamlandı: %1 dk.
+tr	Формат времени	Saat biçimi
+tr	Формат часов, секунды и дата	Saat biçimi, saniye ve tarih
+tr	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Saat, tarih ve boşta kapsülü biçimleri. Özel metin korunur.
+tr	Цвет акцента	Vurgu rengi
+tr	Цвет акцента (#RRGGBB):	Vurgu rengi (#RRGGBB):
+tr	Цвет стекла по обоям	Duvar kâğıdından cam rengi
+tr	Часть подписок недоступна. Показаны только полученные события.	Bazı abonelikler kullanılamıyor. Yalnızca alınan etkinlikler gösterilir.
+tr	Часть профилей не успела обновиться	Bazı profiller zamanında güncellenmedi
+tr	Часы и календарь	Saat ve takvim
+tr	Часы и капсула	Saat ve kapsül
+tr	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Daha yüksek değerler camı daha yoğun yapar. Ada renk tonu 30–95% ile sınırlıdır.
+tr	Числа показывают	Sayıları göster
+tr	Читаю…	Okunuyor…
+tr	Чтение диска	Diskten okuma
+tr	Шрифт Inter (только Smooth)	Inter yazı tipi (yalnızca Smooth)
+tr	Шрифт Smooth	Smooth yazı tipi
+tr	Шрифт Smooth: %1	Smooth yazı tipi: %1
+tr	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Yazı tipi yalnızca Smooth’ta değişir; KDE sistem yazı tipi değişmez.
+tr	Экран Plasma %1	Plasma ekranı %1
+tr	Экспорт и импорт оформления	Görünümü dışa ve içe aktar
+tr	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Özet dışa aktarımı yalnızca sağlayıcıya ve duruma göre görev sayılarını içerir; kimlik, yol veya belirteç içermez. Görevin varlığı yalnızca seçilen dışa aktarım tarafından bildirilir.
+tr	Экспорт оформления	Görünümü dışa aktar
+tr	Экспорт только числа задач	Yalnızca görev sayılarını dışa aktar
+tr	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Dışa aktarım güncel değil: eylemler kullanılamıyor. Yeni dışa aktarım hazırlayın.
+tr	Эскиз недоступен	Küçük resim kullanılamıyor
+tr	Эта панель заблокирована или экран недоступен. Изменения отключены.	Bu panel kilitli veya ekranı kullanılamıyor. Değişiklikler devre dışı.
+tr	Это недавние публичные события, а не календарь вкладов.	Bunlar son herkese açık etkinliklerdir; katkı takvimi değildir.
+tr	Эффекты рабочего стола	Masaüstü efektleri
+tr	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	calendar-subscriptions.json dosyasındaki açık kaynaklar. Salt okunur; takvime yazılmaz.
+tr	Ядро не отвечает	Çekirdek yanıt vermiyor
+tr	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Dil yalnızca Smooth arayüzünü değiştirir. KDE’nin yerel iletişim kutuları sistem dilini korur.
+tr	Яркость внешних дисплеев	Harici ekran parlaklığı
+tr	не показывать	sessizde
+tr	только число	yalnızca sayı
+tr	эта панель	bu panel
+tr	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  aramak için yazın
+tr	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — seç, Boşluk — önizle, Enter — kopyala. Ctrl+P — sabitle. İstediğiniz uygulamada Ctrl+V ile elle yapıştırın.
+tr	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: seç; boşluk: önizle; Enter: kopyala ve kapat. Hedef pencerede Ctrl+V tuşlarına basın.

@@ -22,15 +22,15 @@ ColumnLayout{
         visible:pane.expanded;Layout.fillWidth:true;Layout.minimumWidth:0
         RowLayout{Layout.fillWidth:true;Layout.minimumWidth:0
             Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Вид островка");color:colors.fg;wrapMode:Text.WordWrap}
-            SmoothComboBox{Layout.maximumWidth:Math.max(100,pane.width*.6);textRole:"label";valueRole:"key";model:[{label:i18n("Как сейчас"),key:"current"},{label:i18n("Только кольца"),key:"rings"},{label:i18n("Кольцо на аккаунт"),key:"apart"},{label:i18n("Числа"),key:"numbers"},{label:i18n("Значки и числа"),key:"marks"},{label:i18n("Названия и числа"),key:"names"}];currentIndex:Math.max(0,indexOfValue(pane.detailMode));onActivated:pane.detailRequested(currentValue)}
+            SmoothComboBox{Layout.maximumWidth:Math.max(100,pane.width*.6);textRole:"label";valueRole:"key";model:[{label:i18n("Как сейчас"),key:"current"},{label:i18n("Только кольца"),key:"rings"},{label:i18n("Кольцо на аккаунт"),key:"apart"},{label:i18n("Числа"),key:"numbers"},{label:i18n("Значки и числа"),key:"marks"},{label:i18n("Названия и числа"),key:"names"}];syncKey:pane.detailMode;onActivated:pane.detailRequested(currentValue)}
         }
         RowLayout{Layout.fillWidth:true;Layout.minimumWidth:0
             Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Какой лимит показывать");color:colors.fg;wrapMode:Text.WordWrap}
-            SmoothComboBox{Layout.maximumWidth:Math.max(100,pane.width*.6);enabled:!pane.both;textRole:"label";valueRole:"key";model:[{label:i18n("Первый"),key:"first"},{label:i18n("Самый израсходованный"),key:"fullest"},{label:i18n("Сессия"),key:"session"},{label:i18n("Неделя"),key:"week"}];currentIndex:Math.max(0,indexOfValue(pane.windowMode));onActivated:pane.windowRequested(currentValue)}
+            SmoothComboBox{Layout.maximumWidth:Math.max(100,pane.width*.6);enabled:!pane.both;textRole:"label";valueRole:"key";model:[{label:i18n("Первый"),key:"first"},{label:i18n("Самый израсходованный"),key:"fullest"},{label:i18n("Сессия"),key:"session"},{label:i18n("Неделя"),key:"week"}];syncKey:pane.windowMode;onActivated:pane.windowRequested(currentValue)}
         }
         RowLayout{Layout.fillWidth:true;Layout.minimumWidth:0
             Text{Layout.fillWidth:true;Layout.minimumWidth:0;text:i18n("Числа показывают");color:colors.fg;wrapMode:Text.WordWrap}
-            SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Остаток"),key:"left"},{label:i18n("Израсходовано"),key:"used"}];currentIndex:Math.max(0,indexOfValue(pane.countMode));onActivated:pane.countRequested(currentValue)}
+            SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("Остаток"),key:"left"},{label:i18n("Израсходовано"),key:"used"}];syncKey:pane.countMode;onActivated:pane.countRequested(currentValue)}
         }
         SmoothCheckBox{Layout.fillWidth:true;text:i18n("Сессия и неделя вместе");checked:pane.both;onToggled:pane.bothRequested(checked)}
         AdaptiveText{Layout.fillWidth:true;visible:pane.both;text:i18n("Внешнее кольцо — короткий период, внутреннее — недельный.");color:colors.muted;wrapMode:Text.WordWrap}
@@ -40,7 +40,7 @@ ColumnLayout{
             required property var modelData;Layout.fillWidth:true;Layout.minimumWidth:0
             AiQuotaMark{provider:modelData.provider;label:modelData.label;ink:colors.fg;Layout.preferredWidth:18;Layout.preferredHeight:18}
             AdaptiveText{Layout.fillWidth:true;Layout.minimumWidth:0;text:modelData.label+" · "+modelData.maker;textFormat:Text.PlainText;color:colors.fg;elide:Text.ElideRight}
-            SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("На панели"),key:"bar"},{label:i18n("В окне ИИ"),key:"panel"},{label:i18n("Скрыт"),key:"hidden"}];currentIndex:Math.max(0,indexOfValue(modelData.seat));onActivated:pane.seatRequested(modelData.key,currentValue)}
+            SmoothComboBox{textRole:"label";valueRole:"key";model:[{label:i18n("На панели"),key:"bar"},{label:i18n("В окне ИИ"),key:"panel"},{label:i18n("Скрыт"),key:"hidden"}];syncKey:modelData.seat;onActivated:pane.seatRequested(modelData.key,currentValue)}
         }}
     }
 }

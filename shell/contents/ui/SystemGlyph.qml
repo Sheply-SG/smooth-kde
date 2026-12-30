@@ -16,7 +16,8 @@ Item {
         "configure":"sliders","view-dashboard":"dashboard","clock":"clock","chronometer":"timer","view-calendar":"calendar",
         "weather-clear":"sun","preferences-desktop-wallpaper":"picture","smooth-clipboard-local-folder":"folder","drive-harddisk":"disk","network-transmit-receive":"transfer","video-display":"monitor","user-desktop":"monitor",
         "battery":"battery","bluetooth":"bluetooth","input-keyboard":"keyboard","virtual-desktops":"dashboard",
-        "display-brightness":"sun","audio-input-microphone":"microphone","camera-web":"camera"
+        "display-brightness":"sun","audio-input-microphone":"microphone","camera-web":"camera",
+        "media-skip-backward":"mediaPrevious","media-skip-forward":"mediaNext","media-playback-start":"mediaPlay","media-playback-pause":"mediaPause"
     })[name]||""
     readonly property bool valid:!!kind||nativeIcon.valid
     implicitWidth:24;implicitHeight:24
@@ -82,6 +83,14 @@ Item {
             case "microphone":
                 c.beginPath();c.moveTo(9,6);c.quadraticCurveTo(9,3,12,3);c.quadraticCurveTo(15,3,15,6);c.lineTo(15,11);c.quadraticCurveTo(15,14,12,14);c.quadraticCurveTo(9,14,9,11);c.closePath();c.stroke()
                 c.beginPath();c.moveTo(6,11);c.quadraticCurveTo(6,17,12,17);c.quadraticCurveTo(18,17,18,11);c.stroke();line(12,17,12,21);line(9,21,15,21);break
+            case "mediaPrevious":
+                c.fillRect(4,5,2.4,14);path([19,5,8,12,19,19],true,true);break
+            case "mediaNext":
+                path([5,5,16,12,5,19],true,true);c.fillRect(17.6,5,2.4,14);break
+            case "mediaPlay":
+                path([7,4.5,20,12,7,19.5],true,true);break
+            case "mediaPause":
+                c.fillRect(6,5,4,14);c.fillRect(14,5,4,14);break
             case "camera":
                 box(3,7,12,10);path([15,10,21,7,21,17,15,14],false,false);break
             }

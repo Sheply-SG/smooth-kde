@@ -236,38 +236,49 @@ pub struct Sample {
     network_devices:Option<Vec<DeviceRate>>,disk_devices:Option<Vec<DeviceRate>>,
     batteries:Option<Vec<Battery>>,gpus:Option<Vec<Gpu>>,
 }
+// Full callers retain the legacy sample. Panel callers explicitly request only shown meters.
+const CPU:u8=1; const RAM:u8=2; const NET:u8=4; const DISK:u8=8; const BAT:u8=16; const GPU:u8=32; const PANEL_ALL:u8=63;
 pub fn sample()->Sample{sample_from(Path::new("/proc"),Path::new("/sys"),Duration::from_millis(250))}
-fn sample_from(proc:&Path,sys:&Path,interval:Duration)->Sample{
-    let c1=read(proc.join("stat")).as_deref().and_then(cpu);
-    let nt1=read(proc.join("net/dev"));let dt1=read(proc.join("diskstats"));
+pub fn panel_sample(mask:u8)->Option<Sample>{
+    if mask==0||mask>PANEL_ALL{return None}
+    Some(sample_scoped(Path::new("/proc"),Path::new("/sys"),Duration::from_millis(250),mask,false))
+}
+fn sample_from(proc:&Path,sys:&Path,interval:Duration)->Sample{sample_scoped(proc,sys,interval,PANEL_ALL,true)}
+fn sample_scoped(proc:&Path,sys:&Path,interval:Duration,mask:u8,details:bool)->Sample{
+    let want=|bit|mask&bit!=0;
+    let c1=want(CPU).then(||read(proc.join("stat"))).flatten().as_deref().and_then(cpu);
+    let nt1=want(NET).then(||read(proc.join("net/dev"))).flatten();let dt1=want(DISK).then(||read(proc.join("diskstats"))).flatten();
     let start=Instant::now();
-    thread::sleep(interval);
-    let c2=read(proc.join("stat")).as_deref().and_then(cpu);
-    let nt2=read(proc.join("net/dev"));let dt2=read(proc.join("diskstats"));
+    if want(CPU|NET|DISK){thread::sleep(interval);}
+    let c2=want(CPU).then(||read(proc.join("stat"))).flatten().as_deref().and_then(cpu);
+    let nt2=want(NET).then(||read(proc.join("net/dev"))).flatten();let dt2=want(DISK).then(||read(proc.join("diskstats"))).flatten();
     let elapsed=start.elapsed().as_secs_f64();
-    let n1=nt1.as_deref().map(network);let d1=dt1.as_deref().map(diskstats);
-    let n2=nt2.as_deref().map(network);let d2=dt2.as_deref().map(diskstats);
     let alln1=nt1.as_deref().map(network_all);let alld1=dt1.as_deref().map(diskstats_all);
-    let network_devices=nt2.as_deref().map(network_all).map(|b|device_rates(alln1.as_ref(),&b,elapsed,default_nic,
+    let alln2=nt2.as_deref().map(network_all);let alld2=dt2.as_deref().map(diskstats_all);
+    let n1=alln1.as_ref().map(|m|m.iter().filter(|(k,_)|default_nic(k)).map(|(k,v)|(k.clone(),*v)).collect());
+    let n2=alln2.as_ref().map(|m|m.iter().filter(|(k,_)|default_nic(k)).map(|(k,v)|(k.clone(),*v)).collect());
+    let d1=alld1.as_ref().map(|m|m.iter().filter(|(k,_)|default_disk(k)).map(|(k,v)|(k.clone(),*v)).collect());
+    let d2=alld2.as_ref().map(|m|m.iter().filter(|(k,_)|default_disk(k)).map(|(k,v)|(k.clone(),*v)).collect());
+    let network_devices=alln2.as_ref().map(|b|device_rates(alln1.as_ref(),b,elapsed,default_nic,
       |n|{let p=sys.join("class/net").join(n);if p.join("device").exists(){Some("hardware")}else if n=="lo"{Some("loopback")}else if p.exists(){Some("virtual")}else{None}},
       |n|text(sys.join("class/net").join(n).join("operstate"))));
     // /sys/block contains whole block devices, not partitions. If that directory
     // cannot be read, use the conservative legacy whole-disk set only.
-    let whole=dirs(&sys.join("block"));
-    let disk_devices=dt2.as_deref().map(diskstats_all).map(|b|{
+    let whole=want(DISK).then(||dirs(&sys.join("block"))).flatten();
+    let disk_devices=alld2.map(|b|{
         let b:Net=b.into_iter().filter(|(n,_)|whole.as_ref().map_or_else(||default_disk(n),|v|v.iter().any(|(id,_)|id==n))).collect();
         device_rates(alld1.as_ref(),&b,elapsed,default_disk,
           |n|{let p=sys.join("block").join(n);if p.join("device").exists(){Some("hardware")}else if p.exists(){Some("virtual")}else{None}},|_|None)
     });
-    let b=batteries(sys);let g=gpus(sys);
+    let b=want(BAT).then(||batteries(sys)).flatten();let g=want(GPU).then(||gpus(sys)).flatten();
     let battery=b.as_ref().and_then(|v|{
         let a:Vec<_>=v.iter().filter_map(|x|x.capacity).collect();
         (!a.is_empty()).then(||a.iter().sum::<f64>()/a.len() as f64)
     });
     let gpu=g.as_ref().and_then(|v|v.iter().filter_map(|x|x.busy).reduce(f64::max));
-    Sample{cpu:c1.zip(c2).and_then(|(a,b)|cpu_delta(a,b)),ram:read(proc.join("meminfo")).as_deref().and_then(mem),
+    Sample{cpu:c1.zip(c2).and_then(|(a,b)|cpu_delta(a,b)),ram:want(RAM).then(||read(proc.join("meminfo"))).flatten().as_deref().and_then(mem),
         net:n1.zip(n2).and_then(|(a,b)|rates(&a,&b,elapsed)),disk:d1.zip(d2).and_then(|(a,b)|rates(&a,&b,elapsed)),
-        battery,gpu,temp:temperature(sys),uptime:read(proc.join("uptime")).as_deref().and_then(uptime),
+        battery,gpu,temp:details.then(||temperature(sys)).flatten(),uptime:details.then(||read(proc.join("uptime"))).flatten().as_deref().and_then(uptime),
         network_devices,disk_devices,batteries:b,gpus:g}
 }
 impl Sample{
@@ -338,6 +349,22 @@ impl Sample{
         let s=sample_from(&f.0.join("proc"),&f.0.join("sys"),Duration::from_millis(1));let d=s.disk_devices.unwrap();let n=s.network_devices.unwrap();
         assert_eq!(d.len(),2);assert!(!d.iter().any(|v|v.name=="sda1"));assert!(d.iter().find(|v|v.name=="sda").unwrap().aggregate);assert!(!d.iter().find(|v|v.name=="loop0").unwrap().aggregate);
         assert_eq!(n[0].state.as_deref(),Some("up"));assert_eq!(n[1].kind,Some("virtual"));assert!(!n[1].aggregate);assert_eq!(s.uptime,Some(55.5));
+    }
+    #[test]fn panel_demand_is_bounded_and_skips_unrequested_fields(){
+        assert!(panel_sample(0).is_none());assert!(panel_sample(64).is_none());
+        let f=Fixture::new();
+        f.write("proc/meminfo","MemTotal: 1048576 kB\nMemAvailable: 524288 kB\n");
+        f.write("proc/uptime","42.5 10.1");
+        f.write("proc/net/dev","eth0: 100 0 0 0 0 0 0 0 50 0 0 0 0 0 0 0\n");
+        f.write("proc/diskstats","8 0 sda 1 0 2 0 1 0 4 0 0 0 0\n");
+        f.write("sys/class/power_supply/BAT0/type","Battery");f.write("sys/class/power_supply/BAT0/capacity","50");
+        f.write("sys/class/drm/card0/device/gpu_busy_percent","35");
+        let p=sample_scoped(&f.0.join("proc"),&f.0.join("sys"),Duration::ZERO,RAM|BAT,false);
+        assert_eq!(p.ram,Some((1048576,524288)));assert_eq!(p.battery,Some(50.0));
+        assert!(p.network_devices.is_none()&&p.disk_devices.is_none()&&p.gpus.is_none()&&p.uptime.is_none()&&p.temp.is_none());
+        let full=sample_scoped(&f.0.join("proc"),&f.0.join("sys"),Duration::ZERO,PANEL_ALL,true);
+        assert_eq!(full.ram,p.ram);assert_eq!(full.battery,p.battery);assert_eq!(full.uptime,Some(42.5));
+        assert!(full.network_devices.is_some()&&full.disk_devices.is_some()&&full.gpus.is_some());
     }
     #[test]fn full_fixture_json(){
         let f=Fixture::new();

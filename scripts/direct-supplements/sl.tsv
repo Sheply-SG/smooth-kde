@@ -1,0 +1,767 @@
+lang	source	translation
+sl	%1 · вклады: %2	%1 · prispevki: %2
+sl	%1 · события: %2	%1 · dogodki: %2
+sl	%1 КБ/с	%1 KB/s
+sl	%1 МБ/с	%1 MB/s
+sl	%1 активных, %2 профилей	%1 dejavnih, %2 profilov
+sl	%1 д. 	%1 d. 
+sl	%1 ч %2 мин.	%1 h %2 min
+sl	%1 ч. %2 мин.	%1 h %2 min
+sl	%1ч %2м	%1h %2m
+sl	+5 мин.	+5 min
+sl	12 часов	12 ur
+sl	15 мин.	15 min
+sl	24 часа	24 ur
+sl	25 мин.	25 min
+sl	25 минут	25 minut
+sl	30 дней	30 dni
+sl	5 мин.	5 min
+sl	60 мин.	60 min
+sl	7 дней	7 dni
+sl	< 1 мин.	< 1 min
+sl	<1м	<1m
+sl	API раскладки KDE недоступен	API razporeditve tipkovnice KDE ni na voljo
+sl	AQI (EU)	IKZ (EU)
+sl	AQI (US)	IKZ (ZDA)
+sl	Bluetooth	Bluetooth
+sl	CPU, RAM, GPU, батареи, сеть и диски	CPE, RAM, GPE, baterije, omrežje in diski
+sl	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter kopira izbrani vnos in zapre okno. V ciljnem oknu pritisnite Ctrl+V.
+sl	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPE: največja opažena dejavnost odjemalca DRM, ne skupna vrednost aplikacije. Odjemalci v skupni rabi, nepodprti gonilniki in nedostopni števci so označeni z »—«. Disk: samo števci branja in pisanja; omrežni podatki po procesih niso na voljo.
+sl	GPU: %1   Батарея: %2	GPE: %1   Baterija: %2
+sl	GitHub · %1 публичных событий	GitHub · %1 javnih dogodkov
+sl	GitHub · вклады: %1	GitHub · prispevki: %1
+sl	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS in zaupanja vreden javni ključ iz update.json. Brez samodejnega prenosa ali namestitve.
+sl	KDE	KDE
+sl	KDE отклонил изменение или дисплей отключён.	KDE je zavrnil spremembo ali pa je bil zaslon odklopljen.
+sl	KWallet	KWallet
+sl	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet ni na voljo ali je zaklenjen; pripeti elementi so skriti. Ročno odklenite SmoothClipboard. Brez šifriranja se nič ne shrani.
+sl	KWin: запрос живого размытия активен	KWin: dejavna zahteva za živo zameglitev
+sl	MPRIS недоступен	MPRIS ni na voljo
+sl	NetworkManager недоступен	NetworkManager ni na voljo
+sl	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager ni na voljo. Uporabite nastavitve omrežja KDE.
+sl	OCR изображения	OCR slike
+sl	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR ni na voljo: potrebni so Tesseract in jezikovni paketi.
+sl	OCR: выбрать сохранённый файл	OCR: izberite shranjeno datoteko
+sl	QR для текста или ссылки	Koda QR za besedilo ali povezavo
+sl	QR недоступен: запись изменилась или защищена.	QR ni na voljo: element je spremenjen ali zaščiten.
+sl	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 preverjen; namestite ločeno z lokalnim skriptom, medtem ko je stabilni pult onemogočen. Dejavni preizkusni pult ostane nespremenjen.
+sl	Smooth	Smooth
+sl	Smooth %1	Smooth %1
+sl	Spectacle	Spectacle
+sl	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks ni na voljo. Uporabite Naprave v Dolphinu ali izvorni upravljalnik naprav KDE.
+sl	VPN / WireGuard	VPN / WireGuard
+sl	VPN, точка доступа, ночной цвет	VPN, dostopna točka in nočna svetloba
+sl	Wi-Fi/WWAN включены	Wi-Fi/WWAN omogočena
+sl	Wi-Fi/WWAN выключены	Wi-Fi/WWAN onemogočena
+sl	Windows	Okna
+sl	Автоматически показывать устройства	Samodejno prikaži naprave
+sl	Автоматически проверять подписанные обновления	Samodejno preverjaj podpisane posodobitve
+sl	Аккаунт не указан	Račun ni naveden
+sl	Активен	Dejavno
+sl	Акцент из системной темы / обоев KDE	Poudarna barva iz sistemske teme KDE ali ozadja
+sl	Аудиосервис недоступен	Zvočna storitev ni na voljo
+sl	А–Я / A–Z	A–Z / А–Я
+sl	Баланс по экспорту: %1	Izvoženo stanje: %1
+sl	Батареи	Baterije
+sl	Батареи не обнаружены	Zaznanih ni nobenih baterij
+sl	Батарея одновременно с погодой	Baterija ob vremenu
+sl	Батарея рядом с часами	Baterija ob uri
+sl	Без данных погоды показывается дата	Datum je prikazan brez vremenskih podatkov
+sl	Без доп. столбца	Brez dodatnega stolpca
+sl	Без рамки	Brez obrobe
+sl	Безопасно размонтировать выбранный раздел?	Varno odklopim izbrani razdelek?
+sl	Белый	Bela
+sl	Ближайшие сети (кэш)	Bližnja omrežja (iz predpomnilnika)
+sl	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Spremeni se samo zastavica Hidden. Izvirna datoteka je shranjena v zasebni varnostni kopiji.
+sl	Буфер и файлы	Odložišče in datoteke
+sl	Буфер обмена, QR и OCR	Odložišče, QR in OCR
+sl	Быстрые переключатели	Hitra preklopna stikala
+sl	В окне ИИ	V pultu AI
+sl	В папку…	Dodaj v mapo…
+sl	Введите не менее трёх символов	Vnesite vsaj tri znake
+sl	Вернуть прежние обои	Obnovi prejšnje ozadje
+sl	Вероятность осадков	Verjetnost padavin
+sl	Вид меню Пуск	Videz menija Start
+sl	Вид музыкальной капсулы, длительность и позиция уведомлений.	Videz glasbene kapsule, trajanje in položaj obvestil.
+sl	Вид островка	Videz otočkov
+sl	Вид показателей	Prikaz merilnikov
+sl	Видеокарты	Grafične kartice
+sl	Видеокарты не обнаружены	Zaznanih ni nobenih grafičnih kartic
+sl	Видимость, порядок и группы островков.	Vidnost, vrstni red in skupine otočkov.
+sl	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Omogočanje dostopne točke lahko prekine trenutno povezavo Wi-Fi. Nadaljujem?
+sl	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Omogočim Wi-Fi in mobilno širokopasovno povezavo? Omogočena bosta oba radijska vmesnika.
+sl	Включить звук физического микрофона по умолчанию?	Znova vključim privzeti fizični mikrofon?
+sl	Внешнее кольцо — короткий период, внутреннее — недельный.	Zunanji obroč: najkrajše obdobje; notranji obroč: najbližje tedensko obdobje.
+sl	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Ni najdenih zunanjih zaslonov s preverjenim nadzorom svetlosti KDE.
+sl	Волна появления островков	Val prikaza otočkov
+sl	Волна при входе указателя (если KDE не сообщает о появлении)	Val ob vstopu kazalca (če KDE ne javi prikaza)
+sl	Воспроизвести или поставить на паузу	Predvajaj ali premor
+sl	Восстановить прежние обои только на этом мониторе?	Obnovim prejšnje ozadje samo na tem monitorju?
+sl	Время показа уведомления (сек.)	Trajanje prikaza obvestil (s)
+sl	Время работы: %1	Čas delovanja: %1
+sl	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Ročno ustvarite namensko denarnico SmoothClipboard z nepraznim geslom v KWalletManager in jo odklenite. Vanjo ne shranjujte drugih podatkov: aplikacija dobi dostop do celotne denarnice. Največ 20 elementov / 64 KiB. Če ni na voljo, se nič ne shrani.
+sl	Все плееры исключены	Vsi predvajalniki so izključeni
+sl	Все по центру	Vse na sredini
+sl	Все приложения — категории	Vse aplikacije — po kategorijah
+sl	Все приложения — по алфавиту	Vse aplikacije — po abecedi
+sl	Все процессы	Vsi procesi
+sl	Встреча	Sestanek
+sl	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Vgrajeni gradniki Plasma se nastavljajo ločeno v izvornih nastavitvah sistemske vrstice.
+sl	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Vgrajeni predogled datotek in slik ni na voljo. Uporabite Klipper.
+sl	Вся сторона экрана	Zapolni rob zaslona
+sl	Второй календарь недоступен	Sekundarni koledar ni na voljo
+sl	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Izberite posebej pripravljen JSON smooth-agent-targets-v1 samo z lokalnimi ID-ji in stanji. Smooth ne bere zgodovine pogovorov, računov ali vsebine projektov.
+sl	Выбор цвета	Izbirnik barve
+sl	Выбранные	Izbrano
+sl	Выбранный плеер исключён	Izbrani predvajalnik je izključen
+sl	Выбранный плеер недоступен	Izbrani predvajalnik ni na voljo
+sl	Выбрано	Izbrano
+sl	Выбрать другой рисунок	Izberi drugo sliko
+sl	Выбрать изображение	Izberi sliko
+sl	Выбрать изображение для OCR	Izberi sliko za OCR
+sl	Выбрать локальное изображение	Izberi lokalno sliko
+sl	Выбрать локальные обои	Izberi lokalno ozadje
+sl	Выбрать локальный текст LRC	Izberi lokalno datoteko LRC
+sl	Выбрать локальный экспорт задач ИИ	Izberi lokalni izvoz nalog AI
+sl	Выбрать медиаплеер	Izberi večpredstavnostni predvajalnik
+sl	Выбрать рисунок кнопки Пуск	Izberi sliko gumba Start
+sl	Выбрать шрифт Smooth	Izberi pisavo Smooth
+sl	Выбрать шрифт…	Izberi pisavo…
+sl	Выбрать экспорт задач	Izberi izvoz nalog
+sl	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Onemogočim Wi-Fi in mobilno širokopasovno povezavo? Povezava se lahko prekine. Ethernet in Bluetooth ostaneta nespremenjena.
+sl	Выразительная	Bolj prosojno
+sl	Выход приложения	Izhod aplikacije
+sl	Где показывать аккаунт	Kje prikazati račun
+sl	Где показывать новые уведомления	Prikaži nova obvestila
+sl	Горячие клавиши Smooth	Bližnjice Smooth
+sl	Горячие клавиши: %1 активны, %2 недоступны	Bližnjice: %1 dejavnih, %2 nedostopnih
+sl	Громкость плеера	Glasnost predvajalnika
+sl	Громкость приложения	Glasnost aplikacije
+sl	Громкость приложения недоступна	Glasnost aplikacije ni na voljo
+sl	Группа / процесс	Skupina / proces
+sl	Группировать аккаунты по сервису	Združi račune po storitvah
+sl	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Združevanje oken, kolesce miške, preklapljanje namizij in vidnost smetnjaka.
+sl	Группы приложений	Skupine aplikacij
+sl	Данные Bluetooth недоступны	Podatki Bluetooth niso na voljo
+sl	Данные GPU недоступны	Podatki GPE niso na voljo
+sl	Данные батареи недоступны	Podatki o bateriji niso na voljo
+sl	Действие недоступно	Dejanje ni na voljo
+sl	Действие с экспортом задач не подтверждено	Dejanje z izvozom nalog ni potrjeno
+sl	Действия приложения	Dejanja aplikacije
+sl	Действия с рабочими столами	Dejanja navideznega namizja
+sl	День недели и число	Dan v tednu in dan v mesecu
+sl	Диск · запись	Disk · pisanje
+sl	Диск · чтение	Disk · branje
+sl	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Disk: %1  ·  Baterija: %2  ·  CPE: %3 °C
+sl	Диск: свободно %1, занято %2	Disk: %1 prostih, %2 uporabljenih
+sl	Длина панели	Dolžina pulta
+sl	Для CalDAV и редактирования используйте календарь KDE.	Za CalDAV in urejanje uporabite koledar KDE.
+sl	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Pred izvrženjem odklopite razdelke. Če gumb ni na voljo, uporabite izvorni upravljalnik naprav.
+sl	Дней подряд	Zaporedni dnevi
+sl	Дней с данными: %1/%2	Dnevi s podatki: %1/%2
+sl	До полного заряда	Do polne napolnjenosti
+sl	До разряда	Do izpraznitve
+sl	Добавить рабочий стол?	Dodam navidezno namizje?
+sl	Дополнительные горячие клавиши Smooth (только свободные)	Dodatne bližnjice Smooth (samo nedodeljene)
+sl	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Dodatni lokalni izvozi Codex, Claude in T3: ~/.config/smooth-plasma/ai-status.json. Brez izrecno izbrane datoteke se nič ne bere.
+sl	Дополнительные плитки	Dodatne ploščice
+sl	Дополнительные системные плитки	Dodatne sistemske ploščice
+sl	Достигнут лимит KWallet: 20 записей / 64 КиБ	Dosežena omejitev KWallet: 20 elementov / 64 KiB
+sl	Доступен	Na voljo
+sl	Другой провайдер	Drug ponudnik
+sl	Единицы температуры	Temperaturne enote
+sl	Жесты сенсорного экрана	Poteze zaslona na dotik
+sl	Живое размытие	Živa zameglitev
+sl	Живое размытие недоступно; используется локальный фон	Živa zameglitev ni na voljo; uporablja se lokalno ozadje
+sl	Живой спектр только выходного звука (локально)	Živi spekter samo zvočnega izhoda (lokalno)
+sl	Жёлтый	Rumena
+sl	Завершения ИИ в капсуле	Dokončane naloge AI v kapsuli
+sl	Завершить выбранный процесс	Končaj izbrani proces
+sl	Завершить процесс	Končaj proces
+sl	Заглушить физический микрофон по умолчанию?	Utišam privzeti fizični mikrofon?
+sl	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Prenesem različico %1 (%2 MB) v lokalno mapo brez namestitve?
+sl	Загрузить историю	Naloži zgodovino
+sl	Загрузить старые записи	Naloži stare pripete elemente
+sl	Загрузка…	Nalaganje…
+sl	Задача %1	Naloga %1
+sl	Закрепить %1	Pripni %1
+sl	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Pripnem izbrani element v Klipper? Ne pripenjajte zaupnih podatkov. KDE lahko element ohrani med sejami brez šifriranja.
+sl	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Pripnem izbrano besedilo v namensko odklenjeno denarnico SmoothClipboard? Vanjo ne shranjujte drugih podatkov; KWallet omogoči dostop do celotne denarnice. Brez dostopa se nič ne shrani.
+sl	Закрепить локальные файлы	Pripni lokalne datoteke
+sl	Закрепление недоступно. Откройте Klipper.	Pripenjanje ni na voljo. Odprite Klipper.
+sl	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Pripenjanje datotek in slik zahteva novejšo različico Klipperja. Uporabite nastavitve KDE.
+sl	Закреплённые записи KWallet обновлены	Pripeti elementi KWallet posodobljeni
+sl	Закреплённые записи обновлены	Pripeti elementi osveženi
+sl	Закреплённые файлы	Pripete datoteke
+sl	Закрыть просмотр	Zapri predogled
+sl	Закрыть уведомление	Opusti obvestilo
+sl	Записи изменились; обнови список KWallet	Pripeti elementi so se spremenili; osvežite seznam KWallet
+sl	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Element je izbran v Klipperju. Prilepite ročno (Ctrl+V).
+sl	Запись есть	Vnos že obstaja
+sl	Запись изменилась или защищена	Element je spremenjen ali zaščiten
+sl	Запись на диск	Pisanje na disk
+sl	Запись недоступна. Откройте Klipper.	Element ni na voljo. Odprite Klipper.
+sl	Запоминать выбор в поиске	Zapomni si izbire iskanja
+sl	Запоминать выбранные приложения при поиске (локально)	Zapomni si izbrane aplikacije pri iskanju (lokalno)
+sl	Запрос выполнен	Zahteva dokončana
+sl	Запрошено закрепление в Klipper.	Zahtevano pripenjanje v Klipperju.
+sl	Запрошено открытие в локальном приложении	Zahtevano odpiranje v lokalni aplikaciji
+sl	Запрошено снятие закрепления в Klipper.	Zahtevano odpenjanje v Klipperju.
+sl	Запусти любой MPRIS-плеер	Zaženi kateri koli predvajalnik MPRIS
+sl	Заряд Bluetooth и съёмные носители	Baterija Bluetooth in odstranljivi pomnilnik
+sl	Заряжена	Napolnjeno
+sl	Защита неизвестна	Varnost neznana
+sl	Защищённое копирование не подтверждено	Zaščitenega kopiranja ni bilo mogoče potrditi
+sl	Защищённое копирование недоступно; обычное копирование кода отключено.	Zaščiteno kopiranje ni na voljo; običajno kopiranje kode je onemogočeno.
+sl	Знак Smooth	Znak Smooth
+sl	Значки и числа	Simboli in številke
+sl	Значок звука рядом с часами	Ikona zvoka ob uri
+sl	Значок сети рядом с часами	Ikona omrežja ob uri
+sl	ИИ	AI
+sl	ИИ · %1	AI · %1
+sl	ИИ: завершили %1	AI: %1 dokončanih nalog
+sl	ИИ: завершили %1, ошибок %2	AI: %1 dokončanih, %2 neuspelih
+sl	ИИ: ожидают ответа %1	AI: %1 čaka na odgovor
+sl	Игры Steam	Igre Steam
+sl	Извлечь размонтированное съёмное устройство?	Izvržem odklopljeno odstranljivo napravo?
+sl	Изменение не подтверждено; проверьте настройки KDE	Sprememba ni potrjena; preverite nastavitve KDE
+sl	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Spremembe veljajo samo za izbrani zaslon po pritisku gumba.
+sl	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Sprememba namizja ni potrjena. Preverite njegovo trenutno stanje.
+sl	Измените обои штатными средствами KDE.	Spremenite ozadje v izvornih nastavitvah namizja KDE.
+sl	Изображение из Klipper	Slika iz Klipperja
+sl	Изображение не удалось открыть	Slike ni bilo mogoče odpreti
+sl	Изображение недоступно	Slika ni na voljo
+sl	Изображение слишком велико или недоступно.	Slika je prevelika ali ni na voljo.
+sl	Израсходовано	Porabljeno
+sl	Израсходовано %1%	%1% porabljeno
+sl	Импорт настроек Smooth	Uvozi nastavitve Smooth
+sl	Импорт оформления	Uvozi videz
+sl	Индикаторы микрофона и камеры	Indikatorji mikrofona in kamere
+sl	Индикаторы панели и часы	Indikatorji pulta in ura
+sl	Исключения	Izključitve
+sl	Исключён	Izključeno
+sl	Исключённые плееры	Izključeni predvajalniki
+sl	Используется в локальном аудио/видеопотоке	V uporabi v lokalnem zvočnem ali videotokovu
+sl	Используется история KDE; Smooth её не сохраняет.	Uporablja zgodovino KDE; Smooth je ne shranjuje.
+sl	История выбора удалена	Zgodovina izbire izbrisana
+sl	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Zgodovina se naloži samo na zahtevo. Smooth je ne shranjuje; znani vzorci skrivnosti in kod so skriti.
+sl	История изменилась или запись защищена	Zgodovina se je spremenila ali je vnos zaščiten
+sl	История изменилась. Выберите запись заново.	Zgodovina se je spremenila. Znova izberite element.
+sl	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Zgodovina ostane v Klipperju. Datoteke in slike se odprejo samo na vašo zahtevo.
+sl	Источники подписок не настроены или выключены.	Viri naročnin niso nastavljeni ali so onemogočeni.
+sl	Итог фокуса в уведомлении	Obvestilo s povzetkom osredotočenosti
+sl	Итоги сохранены без ID и путей	Povzetek shranjen brez ID-jev in poti
+sl	Как в Windows	Kot v Windows
+sl	Как в системе	Sledi sistemu
+sl	Как сейчас	Kot zdaj
+sl	Какой лимит показывать	Katero omejitev prikazati
+sl	Календарь KDE	Koledar KDE
+sl	Календарь вкладов GitHub не настроен или недоступен.	Koledar prispevkov GitHub ni nastavljen ali ni na voljo.
+sl	Календарь подключён	Koledar povezan
+sl	Календарь, таймер, фокус	Koledar, časovnik in osredotočenost
+sl	Камера рядом с часами (при использовании)	Kamera ob uri (med uporabo)
+sl	Капсула:	Kapsula:
+sl	Капсула: активные микрофон и камера	Kapsula: dejavni mikrofon in kamera
+sl	Капсула: изменение громкости	Kapsula: spremembe glasnosti
+sl	Капсула: количество новых уведомлений	Kapsula: število neprebranih obvestil
+sl	Капсула: управление музыкой при наведении	Kapsula: večpredstavnostni kontrolniki ob prehodu kazalca
+sl	Капсула: ход воспроизведения	Kapsula: napredek predvajanja
+sl	Квоты и задачи ИИ	Kvote in naloge AI
+sl	Клик переключает окна группы	Klik prehaja med združenimi okni
+sl	Клик текущего рабочего стола открывает обзор	Klik na trenutno namizje odpre pregled
+sl	Кнопка Пуск	Gumb Start
+sl	Кнопка Пуск и место открытия	Gumb Start in umestitev
+sl	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Kodo izbranega obvestila je mogoče kopirati samo v 45 sekundah po prejemu. Klipper prejme oznako skrivnosti za izključitev iz zgodovine; storitve sinhronizacije odložišča jo lahko delijo z drugimi napravami.
+sl	Код не найден	Koda ni najdena
+sl	Код подтверждения скрыт	Potrditvena koda skrita
+sl	Код скопирован	Koda kopirana
+sl	Колесо меняет громкость приложения	Kolesce spreminja glasnost aplikacije
+sl	Колесо над пустой частью панели	Kolesce miške nad praznim prostorom pulta
+sl	Колесо переключает окна группы	Kolesce prehaja med združenimi okni
+sl	Колесо переключает рабочие столы	Kolesce preklaplja navidezna namizja
+sl	Кольцо на аккаунт	En obroč na račun
+sl	Команда KWin недоступна. Откройте настройки.	Dejanje KWin ni na voljo. Odprite nastavitve.
+sl	Команда выполнена. Проверяем состояние.	Ukaz dokončan. Preverjanje stanja.
+sl	Команда недоступна на этой системе	Ukaz v tem sistemu ni na voljo
+sl	Команда передана KWin; состояние обновляется.	Dejanje poslano v KWin; osveževanje stanja.
+sl	Компактный	Kompaktno
+sl	Контрастное оформление	Videz z visokim kontrastom
+sl	Копировать код	Kopiraj kodo
+sl	Копия сохранена	Kopija shranjena
+sl	Корзина KDE недоступна	Smetnjak KDE ni na voljo
+sl	Корзина в панели приложений	Smetnjak v sidrišču
+sl	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Zunanji skupini ostajata na robovih pulta, sredinska skupina pa na sredini. Ob pomanjkanju prostora se skupine približajo in nekateri sekundarni otočki začasno skrijejo. Običajni vrstni red ostane.
+sl	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Omejitev Smooth: 64 pripetih vnosov Klipperja. Odpnite en element.
+sl	Лимиты Claude	Omejitve Claude
+sl	Лимиты Codex	Omejitve Codex
+sl	Локальная навигация недоступна на этой системе.	Lokalno krmarjenje v tem sistemu ni na voljo.
+sl	Локальная папка стабильных релизов не настроена	Lokalna mapa stabilnih izdaj ni nastavljena
+sl	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Lokalni učinek ob odhodu kazalca. KDE določi, ali in kdaj se pult skrije.
+sl	Локальная статистика времени приложений (выключено по умолчанию)	Lokalna statistika časa uporabe aplikacij (privzeto izklopljena)
+sl	Локальное обновление доступно	Na voljo je lokalna posodobitev
+sl	Локальные данные агентов	Lokalni podatki agentov
+sl	Локальные задачи ИИ	Lokalne naloge AI
+sl	Локальные и подписанные обновления	Lokalne in podpisane posodobitve
+sl	Локальные обновления Smooth	Lokalne posodobitve Smooth
+sl	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Lokalne značke Telegrama, Discorda in WhatsAppa; prednost imajo izvorne značke KDE.
+sl	Локальные экспорты и прогноз	Lokalni izvozi in napoved
+sl	Локальный аудиосервис недоступен	Lokalna zvočna storitev ni na voljo
+sl	Локальный просмотр недоступен. Откройте запись в Klipper.	Lokalni predogled ni na voljo. Odprite element v Klipperju.
+sl	Локальный релиз: %1	Lokalna izdaja: %1
+sl	Лёгкая обратная волна в режиме автоскрытия	Nežen povratni val v načinu samodejnega skrivanja
+sl	Медиаплеер	Večpredstavnostni predvajalnik
+sl	Менеджер программ	Upravljalnik programske opreme
+sl	Меньше	Manj
+sl	Меню пусто	Meni je prazen
+sl	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Spremenijo se samo obstoječi namenski pulti Smooth. Dodajanje ali premikanje pulta na drug monitor izvedite v urejevalniku pultov KDE.
+sl	Место открытия Пуска	Umestitev menija Start
+sl	Микрофон рядом с часами (при использовании)	Mikrofon ob uri (med uporabo)
+sl	Модель недавних файлов KDE недоступна	Model nedavnih datotek KDE ni na voljo
+sl	Модель неизвестна	Model neznan
+sl	Модуль поиска KDE недоступен	Modul iskanja KDE ni na voljo
+sl	Мониторинг	Spremljanje
+sl	Музыка и капсула	Glasba in kapsula
+sl	На панели показываются до 4 выбранных устройств.	Na pultu se pojavijo največ 4 izbrane naprave.
+sl	Наблюдение: %1	Opaženo: %1
+sl	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Privzeta obremenitev je največja med grafičnimi karticami; pomnilnik in temperatura se nanašata na prvo kartico. »—« pomeni nedostopne podatke.
+sl	Нагрузка: %1 · VRAM: %2 / %3	Obremenitev: %1 · VRAM: %2 / %3
+sl	Назад к истории	Nazaj v zgodovino
+sl	Названия и числа	Imena in številke
+sl	Найдены панели Smooth: %1	Najdeni pulti Smooth: %1
+sl	Найти в истории…	Išči po zgodovini…
+sl	Найти настройку…	Poišči nastavitev…
+sl	Найти панели Smooth	Poišči pulte Smooth
+sl	Найти песню и текст в Spotify	Poišči skladbo in besedilo v Spotifyju
+sl	Найти приложение или посчитать выражение…	Poišči aplikacijo ali izračunaj izraz…
+sl	Напоминания из подключённых календарей	Opomniki iz povezanih koledarjev
+sl	Напомнить за (мин.)	Opomni pred (min)
+sl	Настройки KDE	Nastavitve KDE
+sl	Настройки Smooth	Nastavitve Smooth
+sl	Настройки выбранной панели применены	Nastavitve izbranega pulta uporabljene
+sl	Настройки дисплеев KDE	Nastavitve zaslonov KDE
+sl	Настройки истории Klipper	Nastavitve zgodovine Klipperja
+sl	Настройки меню	Nastavitve menija Start
+sl	Настройки не найдены	Ni najdenih nastavitev
+sl	Настройки недоступны. Открой настройки Klipper в системном трее.	Nastavitve niso na voljo. Odprite nastavitve Klipperja iz sistemske vrstice.
+sl	Настройки ночного цвета KDE	Nastavitve nočne svetlobe KDE
+sl	Настройки рабочих столов KDE	Nastavitve navideznih namizij KDE
+sl	Настройки раздела восстановлены	Nastavitve razdelka obnovljene
+sl	Настройки сети KDE	Nastavitve omrežja KDE
+sl	Настройки уведомлений KDE	Nastavitve obvestil KDE
+sl	Настройки хранения Klipper	Nastavitve hranjenja zgodovine Klipperja
+sl	Настройки экрана	Nastavitve zaslona
+sl	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Izvorno krmarjenje ni preverjeno; odpreti je mogoče samo preverjeno mapo delovnega prostora.
+sl	Не менее указанного числа дней: начало серии неизвестно.	Vsaj toliko dni: začetek niza ni znan.
+sl	Не смонтирован	Odklopljeno
+sl	Не удалось восстановить настройки раздела	Nastavitev razdelka ni bilo mogoče obnoviti
+sl	Не удалось добавить папку	Mape ni bilo mogoče dodati
+sl	Не удалось запустить безопасное обновление.	Varne posodobitve ni bilo mogoče zagnati.
+sl	Не удалось изменить звук; обновите список	Zvoka ni bilo mogoče spremeniti; osvežite seznam
+sl	Не удалось обновить подписки.	Naročnin ni bilo mogoče osvežiti.
+sl	Не удалось открыть выбранный поиск KDE	Izbranega iskanja KDE ni bilo mogoče odpreti
+sl	Не удалось открыть или изменить закреплённые записи	Pripetih elementov ni bilo mogoče prebrati ali spremeniti
+sl	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Povezave ni bilo mogoče potrditi. Preverite omrežje v nastavitvah KDE.
+sl	Не удалось проверить подписанный релиз.	Podpisane izdaje ni bilo mogoče preveriti.
+sl	Не удалось распознать длительность	Trajanja ni bilo mogoče prepoznati
+sl	Не удалось сохранить итоги; выбери новый JSON-файл	Povzetka ni bilo mogoče shraniti; izberite novo datoteko JSON
+sl	Не удалось сохранить: выбери новое имя SVG	Shranjevanje ni uspelo: izberite novo ime datoteke SVG
+sl	Не удалось сохранить; выбери новый файл .json	Shranjevanje ni uspelo; izberite novo datoteko .json
+sl	Не удалось удалить историю	Zgodovine ni bilo mogoče izbrisati
+sl	Неактивно	Mirovanje
+sl	Недавние приложения Smooth	Nedavne aplikacije Smooth
+sl	Недавние файлы KDE	Nedavne datoteke KDE
+sl	Недавние файлы недоступны	Nedavne datoteke niso na voljo
+sl	Недавние файлы этого приложения	Nedavne datoteke te aplikacije
+sl	Некорректный ответ аудиосервиса	Neveljaven odgovor zvočne storitve
+sl	Некорректный ответ ядра	Neveljaven odgovor jedra
+sl	Некорректный файл лимитов	Neveljavna datoteka omejitev
+sl	Некоторые значки временно недоступны	Nekatere ikone začasno niso na voljo
+sl	Неполный календарь: неизвестные дни оставлены пустыми.	Nepopoln koledar: neznani dnevi ostanejo prazni.
+sl	Непрозрачность (%):	Neprosojnost (%):
+sl	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Neshranjeni podatki se lahko izgubijo. Pošlje se samo signal SIGTERM za urejeno zaustavitev.
+sl	Нет активных аудиопотоков	Ni dejavnih zvočnih tokov
+sl	Нет актуальных данных	Ni trenutnih podatkov
+sl	Нет данных	Ni podatkov
+sl	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Brez podatkov = »—«. Merila hitrosti prenosa se samodejno prilagajajo zgodovini.
+sl	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Ni dodatnih ikon. Za njihovo izbiro izberite Nastavi.
+sl	Нет доступного плеера	Ni razpoložljivega predvajalnika
+sl	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Ni predpomnjenega seznama. Poiščite omrežja v KDE.
+sl	Нет доступных действий KDE	Ni razpoložljivih dejanj KDE
+sl	Нет доступных плееров	Ni razpoložljivih predvajalnikov
+sl	Нет задач в экспорте	V izvozu ni nalog
+sl	Нет закреплённых записей	Ni pripetih elementov
+sl	Нет записей за этот день	Za ta dan ni nič zabeleženo
+sl	Нет недавних файлов KDE	Ni nedavnih datotek KDE
+sl	Нет отображаемых приложений	Ni vidnih aplikacij
+sl	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Ni povezanih virov. Lokalni JSON: ~/.config/smooth-plasma/limits.json; ključi API in zahteve se ne uporabljajo.
+sl	Нет подключённых устройств с данными о заряде.	Ni povezanih naprav s podatki o bateriji.
+sl	Нет подходящих записей	Ni ujemajočih se vnosov
+sl	Нет подходящих процессов	Ni ujemajočih se procesov
+sl	Нет подходящих системных инструментов	Ni ujemajočih se sistemskih orodij
+sl	Нет приложений в этой категории	V tej kategoriji ni aplikacij
+sl	Нет скрытых приложений	Ni skritih aplikacij
+sl	Нет сохранённых профилей Wi-Fi	Ni shranjenih profilov Wi-Fi
+sl	Нет съёмных носителей	Ni odstranljivih medijev
+sl	Нет уведомлений KDE	Ni obvestil KDE
+sl	Нет устройств с доступным зарядом	Nobena naprava ne poroča o napolnjenosti baterije
+sl	Ничего не найдено в KDE	Ni najdenih zadetkov KDE
+sl	Новая задача…	Nova naloga…
+sl	Новые уведомления KDE	Nova obvestila KDE
+sl	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Nočna svetloba: začasno ustavite ali nadaljujte prek izvornega dejanja KWin. Drugi zaviralci lahko ostanejo dejavni.
+sl	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+sl	Оба приложения останутся закреплёнными.	Obe aplikaciji bosta ostali pripeti.
+sl	Обзор	Pregled
+sl	Обновить и перезапустить	Posodobi in znova zaženi
+sl	Обновление (сек):	Osveži (s):
+sl	Обновление не прошло. Предыдущая версия восстановлена.	Posodobitev ni uspela. Prejšnja različica je bila obnovljena.
+sl	Обновление подписок…	Osveževanje naročnin…
+sl	Обновления Smooth	Posodobitve Smooth
+sl	Обои изменены на этом мониторе	Ozadje na tem monitorju spremenjeno
+sl	Обои или монитор изменились. Обновите список.	Ozadje ali monitor se je spremenil. Osvežite seznam.
+sl	Обои этого монитора	Ozadje tega monitorja
+sl	Обычная	Običajno
+sl	Одиночные процессы	Posamezni procesi
+sl	Ожидает	Čaka
+sl	Ожидание…	Čakanje…
+sl	Окна только с этого монитора	Samo okna na tem monitorju
+sl	Окна: %1	Okna: %1
+sl	Окно перемещено	Okno premaknjeno
+sl	Окно уже на экране	Okno je že na tem zaslonu
+sl	Операция выполнена	Operacija dokončana
+sl	Операция не подтверждена	Operacija ni potrjena
+sl	Операция недоступна или её результат не подтверждён	Operacija ni na voljo ali njen rezultat ni potrjen
+sl	Основной	Primarni
+sl	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Primarni in sekundarni koledar, prvi dan tedna in čas predhodnih opomnikov. Dogodki se ohranijo.
+sl	Основной календарь	Primarni koledar
+sl	Основной календарь недоступен; показан григорианский	Primarni koledar ni na voljo; prikazan je gregorijanski koledar
+sl	Осталось %1%	%1% preostalo
+sl	Островки выбранной панели	Otočki izbranega pulta
+sl	Островки и их порядок	Otočki in njihov vrstni red
+sl	Островок	Otoček
+sl	Отдельная иконка для каждого окна	Ločena ikona za vsako okno
+sl	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Ta stikala ne skrivajo ločenih otočkov ali opozoril kapsule. Na ozkih pultih so prikazane samo ikone, ki se prilegajo.
+sl	Отдельные панели Smooth не найдены	Ni najdenih namenskih pultov Smooth
+sl	Отключить профиль «%1»?	Odklopim profil »%1«?
+sl	Отключён	Odklopljeno
+sl	Отключённый экран	Odklopljen zaslon
+sl	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Odprl se bo Spotify. Posredujeta se le naslov skladbe in izvajalec; besedilo je odvisno od razpoložljivosti v storitvi.
+sl	Открытая сеть	Odpri omrežje
+sl	Открытие не подтверждено: обнови экспорт или проверь приложение	Krmarjenje ni potrjeno: osvežite izvoz ali preverite aplikacijo
+sl	Открыть Dolphin	Odpri Dolphin
+sl	Открыть Spotify	Odpri Spotify
+sl	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Odprem izbrano nalogo v %1? Modelu ne bo poslana nobena zahteva.
+sl	Открыть задачу	Odpri nalogo
+sl	Открыть корзину	Odpri smetnjak
+sl	Открыть корзину в файловом менеджере	Odpri smetnjak v upravljalniku datotek
+sl	Открыть локальную папку выбранного проекта?	Odprem lokalno mapo delovnega prostora izbranega projekta?
+sl	Открыть настройки автозапуска KDE	Odpri nastavitve zagona KDE
+sl	Открыть профиль GitHub: %1	Odpri profil GitHub: %1
+sl	Открыть системные настройки	Odpri sistemske nastavitve
+sl	Открыть этот поиск в KRunner	Odpri to iskanje v KRunnerju
+sl	Отображение календаря и время напоминания	Prikaz koledarja in čas opomnikov
+sl	Отображение лимитов ИИ	Prikaz kvot AI
+sl	Отображение уведомлений и музыки	Prikaz obvestil in glasbe
+sl	Оформление и закрепления импортированы	Videz in pripeti elementi uvoženi
+sl	Очистить недавние приложения	Počisti nedavne aplikacije
+sl	Очистить недавние приложения Smooth?	Počistim nedavne aplikacije Smooth?
+sl	Очистка и перемещение доступны в файловом менеджере.	Praznjenje in premikanje datotek je na voljo v upravljalniku datotek.
+sl	Ошибка	Neuspešno
+sl	Панели по мониторам	Pulti po monitorjih
+sl	Панель KDE	Pult KDE
+sl	Панель изменилась. Обновите список.	Pult se je spremenil. Osvežite seznam.
+sl	Панель не найдена. Измените обои штатными средствами KDE.	Pult ni najden. Spremenite ozadje v izvornih nastavitvah namizja KDE.
+sl	Папка закреплений	Mapa pripetih aplikacij
+sl	Папка локальных экспортов лимитов ИИ	Mapa lokalnega izvoza omejitev AI
+sl	Папка проекта	Mapa delovnega prostora
+sl	Папка снимков экрана	Mapa posnetkov zaslona
+sl	Первый	Prvi
+sl	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Stikala uporabniških vnosov spremenijo samo zastavico Hidden. Zagon je odvisen tudi od drugih pogojev. Sistemske vnose in zagonske skripte upravljajte v izvornem urejevalniku KDE.
+sl	Переместить на экран	Premakni na zaslon
+sl	Перемещение окна не подтверждено	Premik okna ni potrjen
+sl	Перерыв завершён	Odmor končan
+sl	Переставить островки мышью	Preuredi otočke z miško
+sl	Перетащи файлы сюда	Spustite datoteke sem
+sl	Перетащите на экран	Povleci na zaslon
+sl	Период: %1 — %2	Obdobje: %1 — %2
+sl	Плавные анимации	Animacije Smooth
+sl	Плавные переходы	Prehodi Smooth
+sl	Плитки	Ploščice
+sl	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Ploščice ali seznam aplikacij, velikost in abecedni način. Skrite aplikacije in nedavni vnosi se ohranijo.
+sl	По нажатию на часы — только календарь	Ura odpre samo koledar
+sl	По островкам	Prilagodi otočkom
+sl	По расписанию	Načrtovano
+sl	По центру	Sredina
+sl	По центру панели	Na sredini pulta
+sl	Поведение окон и дока	Vedenje oken in sidrišča
+sl	Погода рядом с часами	Vreme ob uri
+sl	Подготовить обновление	Pripravi posodobitev
+sl	Подготовка QR…	Priprava QR…
+sl	Подключить .ics	Poveži .ics
+sl	Подключить локальный календарь iCalendar	Poveži lokalni iCalendar
+sl	Подключить профиль «%1»?	Povežem profil »%1«?
+sl	Подменю недоступно	Podmeni ni na voljo
+sl	Подписанное обновление выполняется…	Poteka podpisana posodobitev…
+sl	Подписанные обновления Smooth	Podpisane posodobitve Smooth
+sl	Подписки iCalendar (HTTPS)	Naročnine iCalendar (HTTPS)
+sl	Подписки ещё не проверены.	Naročnine še niso bile preverjene.
+sl	Подпись Ed25519 проверена. Пакет ещё не загружен.	Podpis Ed25519 preverjen. Paket še ni prenesen.
+sl	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Podpis in SHA-256 preverjena. Izdaja je shranjena, vendar ni nameščena.
+sl	Поиск KDE не ответил	Iskanje KDE se ni odzvalo
+sl	Поиск KDE…	Iskanje po KDE…
+sl	Поиск в интернете	Spletno iskanje
+sl	Поиск по имени или PID…	Išči po imenu ali PID…
+sl	Поиск приложения…	Išči aplikacije…
+sl	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Išče samo imena datotek v izbrani mapi. Branje vsakega izvoza odobrite posebej.
+sl	Поиск файлов, настроек и веб — KRunner	Išči datoteke, nastavitve in po spletu — KRunner
+sl	Поисковая система и вид Пуска	Iskalnik in videz menija Start
+sl	Показаны не все данные. Откройте настройки KDE для полного списка.	Nekateri podatki niso na voljo. Odprite nastavitve KDE za popoln seznam.
+sl	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Shranjeni profili in predpomnjena omrežja NetworkManagerja. Za nova omrežja, gesla ali odstranjevanje profilov odprite nastavitve KDE.
+sl	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Prikazane so samo seznanjene naprave. Povezovanje, prekinjanje povezave in seznanjanje opravite v nastavitvah Bluetooth KDE.
+sl	Показатели GPU, батарея и значки	Merilniki GPE, baterija in ikone
+sl	Показать все приложения (%1)	Prikaži vse aplikacije (%1)
+sl	Показать недавние файлы	Prikaži nedavne datoteke
+sl	Показать файл .desktop	Prikaži datoteko .desktop
+sl	Показать ярлык приложения	Prikaži bližnjico aplikacije
+sl	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Prikaži dokončane prenose (lokalno, privzeto izklopljeno)
+sl	Показывать завершённые загрузки на панели	Prikaži dokončane prenose na pultu
+sl	Показывать закреплённые	Prikaži pripete aplikacije
+sl	Показывать название приложения в капсуле	Prikaži ime aplikacije v kapsuli
+sl	Показывать недавние файлы KDE	Prikaži nedavne datoteke KDE
+sl	Показывать новые снимки из выбранной папки	Prikaži nove posnetke zaslona iz izbrane mape
+sl	Показывать установленные игры Steam (локально)	Prikaži nameščene igre Steam (lokalno)
+sl	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Prikazani so samo potrjeni lokalni tokovi; odsoten indikator ne pomeni, da je naprava izklopljena.
+sl	Полная дата	Polni datum
+sl	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	KDE ni potrdil celozaslonskega načina. Veljajo običajna pravila kapsule.
+sl	Полный	Polno
+sl	Полный просмотр недоступен: запись изменилась или защищена.	Polni predogled ni na voljo: element je spremenjen ali zaščiten.
+sl	Положение и скрытие панели	Položaj in skrivanje pulta
+sl	Получать события из настроенных подписок	Pridobi dogodke iz nastavljenih naročnin
+sl	Порядок быстрых переключателей	Vrstni red hitrih stikal
+sl	Порядок и состав быстрых плиток.	Vrstni red in izbor hitrih ploščic.
+sl	Почасовой прогноз	Urna napoved
+sl	Правила	Pravila
+sl	Правила и отображение уведомлений	Pravila in prikaz obvestil
+sl	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Pravila aplikacij vplivajo samo na kapsulo Smooth. Sistemska obvestila KDE se ne spremenijo. Izberite pravilo ob aplikaciji v zgodovini obvestil.
+sl	Прежние обои восстановлены	Prejšnje ozadje obnovljeno
+sl	При 20% и ниже	Pri 20% ali manj
+sl	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Ob naslednjem odprtju bo KDE postavil meni ob izbrani element pulta.
+sl	При событии, музыке или таймере капсула появится снова	Kapsula se vrne ob dogodkih, glasbi ali časovnikih
+sl	Приблизительное активное время	Približen dejavni čas
+sl	Приватность и статистика	Zasebnost in statistika
+sl	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Aplikacija je skrita samo v meniju Start. Iskanje in pripeti elementi ostanejo nespremenjeni.
+sl	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Aplikacije %1–%2 od %3 · levi klik naprej, desni klik nazaj
+sl	Приложения и Пуск	Aplikacije in Start
+sl	Применить к выбранному дисплею	Uporabi na izbranem zaslonu
+sl	Примерное исчерпание: %1	Predvideno izčrpanje: %1
+sl	Приостановить / возобновить	Začasno ustavi / nadaljuj
+sl	Присоединиться к встрече	Pridruži se sestanku
+sl	Проверить	Preveri
+sl	Проверка выбранного файла…	Preverjanje izbrane datoteke…
+sl	Проверка или загрузка подписанного релиза…	Preverjanje ali prenos podpisane izdaje…
+sl	Проверь импортируемые настройки	Preglejte nastavitve za uvoz
+sl	Проверять локальную папку релизов	Preveri lokalno mapo izdaj
+sl	Проверяю запись…	Preverjanje elementa…
+sl	Прогноз на 7 дней	7-dnevna napoved
+sl	Прогноз на выбранный день	Napoved za izbrani dan
+sl	Прозрачное стекло (%):	Prosojnost stekla (%):
+sl	Прозрачный фон отдельной панели Smooth	Prosojno ozadje samostojnega pulta Smooth
+sl	Просмотр выбранной записи	Predogled izbranega elementa
+sl	Профиль Codex	Profil Codex
+sl	Процент батареи	Odstotek baterije
+sl	Процессы	Procesi
+sl	Работают %1 · ожидают %2 · завершили %3	%1 se izvaja · %2 čaka · %3 dokončanih
+sl	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Navidezno namizje »%1« bo odstranjeno. Njegova okna bodo morda premaknjena na druga namizja.
+sl	Рабочий стол изменился. Повторите действие.	Namizje se je spremenilo. Ponovite dejanje.
+sl	Раздел	Razdelek
+sl	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Velikost in obstojnost zgodovine nastavite v Klipperju. Pripenjanje Smooth teh nastavitev ne spreminja.
+sl	Размер меню	Velikost menija Start
+sl	Размер меню, закреплённые и скрытые приложения	Velikost menija, pripete in skrite aplikacije
+sl	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Opombe veljajo samo za izbrano datoteko. Shrani se nova samostojna kopija SVG; izvirnik ostane nespremenjen.
+sl	Размещать островки по трём группам	Razporedi otočke v tri skupine
+sl	Разобрать	Razčleni
+sl	Разрешена	Omogočeno
+sl	Разрешить доступ к открытому SmoothClipboard	Dovoli dostop do odklenjene SmoothClipboard
+sl	Разрешить запись автозапуска	Omogoči zagonski vnos
+sl	Рамка стекла	Obroba stekla
+sl	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Prepoznaj kode v izrecno odprtih obvestilih (kopiranje samo na zahtevo)
+sl	Режим пустой капсулы	Način mirujoče kapsule
+sl	Релиз изменился. Проверьте обновления заново.	Izdaja se je spremenila. Znova preverite posodobitve.
+sl	Ресурсы системы	Sistemski viri
+sl	Ручной размер	Velikost po meri
+sl	Ручной размер меняется в редакторе панели KDE.	Spremenite dolžino po meri v urejevalniku pultov KDE.
+sl	С данными GPU	S podatki GPE
+sl	Самый израсходованный	Najpogosteje uporabljeno
+sl	Сброс: %1	Ponastavitev: %1
+sl	Сбросить настройки раздела «%1»?	Ponastavim nastavitve v »%1«?
+sl	Сбросить раздел	Ponastavi razdelek
+sl	Сведения Bluetooth недоступны	Informacije Bluetooth niso na voljo
+sl	Сведения недоступны	Informacije niso na voljo
+sl	Свернуть список	Strni seznam
+sl	Сверху слева	Zgoraj levo
+sl	Сверху справа	Zgoraj desno
+sl	Сводка Smooth	Povzetek Smooth
+sl	Свой рисунок	Slika po meri
+sl	Свой текст	Besedilo po meri
+sl	Свой текст капсулы	Besedilo kapsule po meri
+sl	Своя	Po meri
+sl	Свёрнуто	Strnjeno
+sl	Сейчас играет	Se predvaja
+sl	Сеть · отправка	Omrežje · oddajanje
+sl	Сеть · приём	Omrežje · prejemanje
+sl	Синхронизация подписок выключена.	Sinhronizacija naročnin je onemogočena.
+sl	Системные настройки	Sistemske nastavitve
+sl	Системные настройки и диспетчер задач	Sistemske nastavitve in upravljalnik opravil
+sl	Системные показатели	Sistemske metrike
+sl	Системный или непроверенный процесс	Sistemski ali nepreverjen proces
+sl	Системный трей	Sistemska vrstica
+sl	Системный трей: %1 значков	Sistemska vrstica: %1 ikon
+sl	Скачать проверенный пакет	Prenesi preverjeni paket
+sl	Скорость %1%/ч · прогноз к сбросу %2%	Stopnja %1%/h · napoved ob ponastavitvi %2%
+sl	Скорость диска	Hitrost diska
+sl	Скругление углов (%)	Zaobljenost vogalov (%)
+sl	Скрывать уведомления Smooth поверх полноэкранного окна	Skrij obvestila Smooth nad celozaslonskim oknom
+sl	Скрыт	Skrito
+sl	Скрыта	Skrito
+sl	Скрытые приложения	Skrite aplikacije
+sl	Скрыть запись автозапуска	Skrij zagonski vnos
+sl	Скрыть из меню приложений	Skrij iz menija Start
+sl	Скрыть приложение в капсуле	Utišaj aplikacijo v Smooth
+sl	Скрыть текущее в капсуле	Opusti trenutno obvestilo Smooth
+sl	Скрыть уведомления	Skrij obvestila
+sl	Следующие приложения	Naslednje aplikacije
+sl	Смена раскладки не подтверждена	Sprememba razporeditve tipkovnice ni potrjena
+sl	Сменить .ics	Spremeni .ics
+sl	Смешанное состояние	Mešano stanje
+sl	Смонтирован	Priklopljeno
+sl	Смонтировать и открыть выбранный съёмный раздел?	Priklopim in odprem izbrani odstranljivi razdelek?
+sl	Снизу слева	Spodaj levo
+sl	Снизу справа	Spodaj desno
+sl	Снимок профиля	Posnetek stanja profila
+sl	Снять закрепление выбранной записи в Klipper?	Odpnem izbrani element v Klipperju?
+sl	Событие…	Dogodek…
+sl	События за выбранный период: %1	Dogodki v izbranem obdobju: %1
+sl	События: %1	Dogodki: %1
+sl	Содержимое корзины будет удалено без возможности восстановления.	Vsebina smetnjaka bo trajno izbrisana.
+sl	Содержимое:	Vsebina:
+sl	Создать новый рабочий стол в конце списка?	Ustvarim navidezno namizje na koncu seznama?
+sl	Создать папку закреплений	Ustvari mapo pripetih aplikacij
+sl	Состояние неизвестно	Stanje neznano
+sl	Состояние профиля подтверждено	Stanje profila potrjeno
+sl	Состояние системы	Stanje sistema
+sl	Сохранено	Shranjeno
+sl	Сохранить в KWallet	Shrani v KWallet
+sl	Сохранить итоги задач ИИ	Shrani povzetek nalog AI
+sl	Сохранить копию	Shrani kopijo
+sl	Сохранить настройки Smooth	Shrani nastavitve Smooth
+sl	Сохранить новую размеченную копию SVG	Shrani novo opremljeno kopijo SVG z opombami
+sl	Сохранить островки выбранной панели	Shrani otočke izbranega pulta
+sl	Сохранённые сети Wi-Fi	Shranjena omrežja Wi-Fi
+sl	Список событий сокращён до 500 записей.	Seznam dogodkov je omejen na 500 vnosov.
+sl	Спокойные анимации без прыжков	Mirne animacije brez poskakovanj
+sl	Средняя кнопка закрывает окно	Srednji klik zapre okno
+sl	Ссылки	Povezave
+sl	Старт	Start
+sl	Старые локальные	Stari lokalni
+sl	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Stari nešifrirani lokalni pripeti elementi. Ne preselijo se samodejno. Tukaj lahko obstoječe elemente samo pregledate, kopirate ali odstranite.
+sl	Статус устарел	Stanje je zastarelo
+sl	Стоматолог завтра в 15:30	Zobozdravnik jutri ob 15:30
+sl	Сторона экрана	Rob zaslona
+sl	Сумма по умолчанию	Privzeto skupaj
+sl	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Obstoječi StatusNotifierWatcher ni na voljo. Izvorna sistemska vrstica ostane nespremenjena.
+sl	Существующих профилей нет. Создание доступно в настройках KDE.	Ni obstoječih profilov. Ustvarite enega v nastavitvah KDE.
+sl	Счётчики сообщений по заголовкам приложений	Značke sporočil iz naslovov oken aplikacij
+sl	Таймер: 1ч 30м, 90 сек…	Časovnik: 1h 30m, 90 s…
+sl	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Uporabljene bodo tudi nastavitve skupin otočkov, videza, menija Start, temperaturnih enot in prvega dne tedna, vključene v datoteko.
+sl	Текст композиции	Besedilo pesmi
+sl	Текст скрыт	Besedilo skrito
+sl	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Trenutna omrežna povezava se lahko prekine. Druge shranjene profile upravlja NetworkManager.
+sl	Текущие	Trenutno
+sl	Тема и прозрачность	Tema in prosojnost
+sl	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, poudarek, steklo, vogali, obroba, sence, animacije in pisava.
+sl	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, prosojnost: %2%. Mape in pripeti elementi bodo zamenjani. Osebni podatki in zasebna stikala ne bodo uvoženi.
+sl	Температура CPU: %1	Temperatura CPE: %1
+sl	Температура: %1	Temperatura: %1
+sl	Тени островков (%)	Sence otočkov (%)
+sl	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Sence so privzeto izklopljene. Visoki kontrast ohrani berljivo obrobo brez senc.
+sl	Тихий режим капсулы	Tiha kapsula
+sl	Тишина	Tišina
+sl	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Samo nastavitve Smooth. Pripeti elementi, osebni podatki, zasebni viri in nastavitve KDE ostanejo nespremenjeni.
+sl	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Samo vrzeli med otočki. Drsenje nad ikonami, odprtimi pulti in drsniki deluje kot prej.
+sl	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Samo procesi trenutnega uporabnika. Zaščitenih in nepreverjenih procesov ni mogoče končati. CPE je delež celotne zmogljivosti sistema; RAM lahko vključuje strani v skupni rabi.
+sl	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Samo odstranljive nesistemske naprave. Brez prisilnega izvrženja ali odklapljanja sosednjih diskov.
+sl	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Samo trenutno ozadje in izbrana lokalna datoteka. Drugi zasloni in slog stekla ostanejo nespremenjeni.
+sl	Только уже сохранённые профили; ключи и пароли не читаются.	Samo obstoječi shranjeni profili; ključi in gesla se ne berejo.
+sl	Тонировка стекла (%)	Odtenek stekla (%)
+sl	Точка	Pika
+sl	Требуется ручное восстановление пакета.	Paket je treba obnoviti ročno.
+sl	Трей KDE недоступен	Sistemska vrstica KDE ni na voljo
+sl	У кнопки Пуск	Pri gumbu Start
+sl	Уведомление изменилось или код устарел	Obvestilo se je spremenilo ali je koda potekla
+sl	Уведомления · %1	Obvestila · %1
+sl	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Vogali se upoštevajo samo znotraj odprtega pulta Smooth na njegovem zaslonu. Ko je zaprt, obvestila ostanejo v kapsuli. Za položaj sistemskih pasic uporabite nastavitve KDE.
+sl	Удалится только локальный список Smooth, не история KDE.	Počiščen bo samo lokalni seznam Smooth, ne zgodovina KDE.
+sl	Удалить выбранную закреплённую запись?	Odstranim izbrani pripeti element?
+sl	Удалить локальную статистику	Izbriši lokalno statistiko
+sl	Удалить рабочий стол?	Odstranim navidezno namizje?
+sl	Удалить текущий рабочий стол	Odstrani trenutno navidezno namizje
+sl	Удалённый источник обновлений не настроен или выключен.	Vir oddaljenih posodobitev ni nastavljen ali je onemogočen.
+sl	Укажи название и время ЧЧ:ММ	Vnesite ime in čas HH:MM
+sl	Управление музыкой в капсуле	Glasbeni kontrolniki v kapsuli
+sl	Управление панелями недоступно; используйте редактор KDE	Kontrolniki pulta niso na voljo; uporabite urejevalnik pultov KDE
+sl	Установить выбранные обои только на этом мониторе?	Nastavim izbrano ozadje samo na tem monitorju?
+sl	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Namestim podpisano različico %1 in znova zaženem le lupino Plasma? Ob napaki bo obnovljena prejšnja različica.
+sl	Установлена версия %1	Različica %1 je nameščena
+sl	Установлено %1 · релиз %2	Nameščeno %1 · izdaja %2
+sl	Устройств: %1	Naprave: %1
+sl	Устройства Bluetooth KDE	Naprave Bluetooth KDE
+sl	Учитывать режим энергосбережения	Upoštevaj način varčevanja z energijo
+sl	Учтено за неделю: %1 · дней с данными: %2/7	Zabeleženo ta teden: %1 · dnevi s podatki: %2/7
+sl	Учёт времени приложений (локально)	Spremljanje uporabe aplikacij (lokalno)
+sl	Файл настроек не подходит	Neveljavna datoteka nastavitev
+sl	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Preverjanje datoteke ni uspelo. Potreben je nov lokalni izvoz z znanimi polji in razpoložljivimi mapami delovnega prostora.
+sl	Файлы добавлены в закладки	Datoteke dodane med zaznamke
+sl	Файлы и изображения KDE	Datoteke in slike KDE
+sl	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Klipper shranjuje datoteke in slike. Hranjenje med sejami in omejitev zgodovine nastavite v KDE; šifriranje ni zagotovljeno.
+sl	Файлы из Klipper	Datoteke iz Klipperja
+sl	Файлы из индекса KDE	Datoteke iz kazala KDE
+sl	Физический источник по умолчанию	Privzeti fizični vir
+sl	Физический источник по умолчанию недоступен	Privzeti fizični vir ni na voljo
+sl	Фокус завершён: %1 мин.	Osredotočenost dokončana: %1 min
+sl	Формат времени	Oblika časa
+sl	Формат часов, секунды и дата	Oblika ure, sekunde in datum
+sl	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Oblike ure, datuma in mirujoče kapsule. Besedilo po meri se ohrani.
+sl	Цвет акцента	Poudarna barva
+sl	Цвет акцента (#RRGGBB):	Poudarna barva (#RRGGBB):
+sl	Цвет стекла по обоям	Barva stekla iz ozadja
+sl	Часть подписок недоступна. Показаны только полученные события.	Nekatere naročnine niso na voljo. Prikazani so samo pridobljeni dogodki.
+sl	Часть профилей не успела обновиться	Nekateri profili niso bili pravočasno posodobljeni
+sl	Часы и календарь	Ura in koledar
+sl	Часы и капсула	Ura in kapsula
+sl	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Večje vrednosti naredijo steklo manj prosojno. Odtenek otočkov je omejen na 30–95%.
+sl	Числа показывают	Številke prikazujejo
+sl	Читаю…	Branje…
+sl	Чтение диска	Branje diska
+sl	Шрифт Inter (только Smooth)	Pisava Inter (samo Smooth)
+sl	Шрифт Smooth	Pisava Smooth
+sl	Шрифт Smooth: %1	Pisava Smooth: %1
+sl	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Pisava se spremeni samo v Smooth; sistemska pisava KDE ostane nespremenjena.
+sl	Экран Plasma %1	Zaslon Plasma %1
+sl	Экспорт и импорт оформления	Izvoz in uvoz videza
+sl	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Izvoz povzetka vsebuje samo število nalog po ponudniku in stanju, brez ID-jev, poti ali žetonov. Obstoj nalog je potrjen samo z izbranim izvozom.
+sl	Экспорт оформления	Izvozi videz
+sl	Экспорт только числа задач	Izvozi samo število nalog
+sl	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Izvoz je zastarel: dejanja niso na voljo. Pripravite nov izvoz.
+sl	Эскиз недоступен	Sličica ni na voljo
+sl	Эта панель заблокирована или экран недоступен. Изменения отключены.	Ta pult je zaklenjen ali njegov zaslon ni na voljo. Spremembe so onemogočene.
+sl	Это недавние публичные события, а не календарь вкладов.	To so nedavni javni dogodki, ne koledar prispevkov.
+sl	Эффекты рабочего стола	Učinki namizja
+sl	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Izrecni viri iz calendar-subscriptions.json. Samo branje; brez zapisovanja v koledar.
+sl	Ядро не отвечает	Jedro se ne odziva
+sl	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Jezik spremeni samo vmesnik Smooth. Izvorna pogovorna okna KDE ohranijo jezik sistema.
+sl	Яркость внешних дисплеев	Svetlost zunanjega zaslona
+sl	не показывать	utišano
+sl	только число	samo število
+sl	эта панель	ta pult
+sl	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  tipkajte za iskanje
+sl	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — izberi, preslednica — predogled, Enter — kopiraj. Ctrl+P — pripni. Ročno prilepite s Ctrl+V v želeni aplikaciji.
+sl	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: izbira; preslednica: predogled; Enter: kopiraj in zapri. V ciljnem oknu pritisnite Ctrl+V.

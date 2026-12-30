@@ -1,0 +1,765 @@
+lang	source	translation
+hu	%1 · вклады: %2	%1 · hozzájárulások: %2
+hu	%1 · события: %2	%1 · események: %2
+hu	%1 КБ/с	%1 KB/s
+hu	%1 МБ/с	%1 MB/s
+hu	%1 активных, %2 профилей	%1 aktív, %2 profil
+hu	%1 д. 	%1 n. 
+hu	%1 ч %2 мин.	%1 ó %2 p.
+hu	%1 ч. %2 мин.	%1 ó. %2 p.
+hu	%1ч %2м	%1ó %2p
+hu	+5 мин.	+5 perc
+hu	12 часов	12 óra
+hu	15 мин.	15 perc
+hu	24 часа	24 óra
+hu	25 мин.	25 perc
+hu	25 минут	25 perc
+hu	30 дней	30 nap
+hu	5 мин.	5 perc
+hu	60 мин.	60 perc
+hu	7 дней	7 nap
+hu	< 1 мин.	< 1 perc
+hu	<1м	<1p
+hu	API раскладки KDE недоступен	A KDE billentyűzetkiosztás API-ja nem érhető el
+hu	AQI (EU)	AQI (EU)
+hu	AQI (US)	AQI (US)
+hu	Bluetooth	Bluetooth
+hu	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, akkumulátorok, hálózat és lemezek
+hu	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Az Enter kimásolja a kijelölt elemet, és bezárja az ablakot. A célablakban nyomja meg a Ctrl+V billentyűkombinációt.
+hu	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU — a megfigyelt DRM-kliens csúcsaktivitása, nem az alkalmazás összesített értéke. Megosztott kliensek, nem támogatott illesztőprogramok és nem elérhető számlálók — „—”. Lemez — csak a tároló olvasási és írási számlálói; folyamatonkénti hálózati adatok nem érhetők el.
+hu	GPU: %1   Батарея: %2	GPU: %1   Akkumulátor: %2
+hu	GitHub · %1 публичных событий	GitHub · %1 nyilvános esemény
+hu	GitHub · вклады: %1	GitHub · hozzájárulások: %1
+hu	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS és megbízható nyilvános kulcs az update.json fájlból. Nincs automatikus letöltés és telepítés.
+hu	KDE	KDE
+hu	KDE отклонил изменение или дисплей отключён.	A KDE elutasította a módosítást, vagy a kijelző le van választva.
+hu	KWallet	KWallet
+hu	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	A KWallet nem érhető el vagy zárva van; a bejegyzések rejtve vannak. Nyissa meg kézzel a SmoothClipboardot. Titkosítás nélkül nincs mentés.
+hu	KWin: запрос живого размытия активен	KWin: az élő elmosás kérése aktív
+hu	MPRIS недоступен	Az MPRIS nem érhető el
+hu	NetworkManager недоступен	A NetworkManager nem érhető el
+hu	NetworkManager недоступен. Используйте настройки сети KDE.	A NetworkManager nem érhető el. Használja a KDE hálózati beállításait.
+hu	OCR изображения	Képek OCR-felismerése
+hu	OCR недоступен: нужен tesseract с языковыми пакетами.	Az OCR nem érhető el: a tesseract és a nyelvi csomagok szükségesek.
+hu	OCR: выбрать сохранённый файл	OCR: mentett fájl kiválasztása
+hu	QR для текста или ссылки	QR-kód szöveghez vagy hivatkozáshoz
+hu	QR недоступен: запись изменилась или защищена.	A QR nem érhető el: a bejegyzés megváltozott vagy védett.
+hu	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	Az SHA-256 ellenőrizve; a telepítés külön, helyi parancsfájllal történik, kikapcsolt stabil panel mellett. Az aktív tesztpanel nem változik.
+hu	Smooth	Smooth
+hu	Smooth %1	Smooth %1
+hu	Spectacle	Spectacle
+hu	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	Az UDisks nem érhető el. Használja a Dolphin „Eszközök” szakaszát vagy a KDE beépített kezelőjét.
+hu	VPN / WireGuard	VPN / WireGuard
+hu	VPN, точка доступа, ночной цвет	VPN, hozzáférési pont, éjszakai szín
+hu	Wi-Fi/WWAN включены	Wi-Fi/WWAN bekapcsolva
+hu	Wi-Fi/WWAN выключены	Wi-Fi/WWAN kikapcsolva
+hu	Windows	Ablakok
+hu	Автоматически показывать устройства	Eszközök automatikus megjelenítése
+hu	Автоматически проверять подписанные обновления	Aláírt frissítések automatikus ellenőrzése
+hu	Аккаунт не указан	Nincs megadva fiók
+hu	Активен	Aktív
+hu	Акцент из системной темы / обоев KDE	Kiemelőszín a rendszertémából / KDE háttérképből
+hu	Аудиосервис недоступен	A hangszolgáltatás nem érhető el
+hu	А–Я / A–Z	A–Z / A–Z
+hu	Баланс по экспорту: %1	Egyenleg az export alapján: %1
+hu	Батареи	Akkumulátorok
+hu	Батареи не обнаружены	Nem található akkumulátor
+hu	Батарея одновременно с погодой	Akkumulátor az időjárással együtt
+hu	Батарея рядом с часами	Akkumulátor az óra mellett
+hu	Без данных погоды показывается дата	Időjárási adatok hiányában a dátum jelenik meg
+hu	Без доп. столбца	További oszlop nélkül
+hu	Без рамки	Keret nélkül
+hu	Безопасно размонтировать выбранный раздел?	Biztonságosan leválasztja a kiválasztott partíciót?
+hu	Белый	Fehér
+hu	Ближайшие сети (кэш)	Közeli hálózatok (gyorsítótár)
+hu	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Csak a Hidden jelző módosul, az eredeti fájl privát biztonsági másolatban marad.
+hu	Буфер и файлы	Vágólap és fájlok
+hu	Буфер обмена, QR и OCR	Vágólap, QR és OCR
+hu	Быстрые переключатели	Gyorskapcsolók
+hu	В окне ИИ	Az MI ablakában
+hu	В папку…	Mappába…
+hu	Введите не менее трёх символов	Adjon meg legalább három karaktert
+hu	Вернуть прежние обои	Korábbi háttérkép visszaállítása
+hu	Вероятность осадков	Csapadék valószínűsége
+hu	Вид меню Пуск	Start menü nézete
+hu	Вид музыкальной капсулы, длительность и позиция уведомлений.	A zenei kapszula megjelenése, az értesítések időtartama és helye.
+hu	Вид островка	Sziget megjelenése
+hu	Вид показателей	Mutatók megjelenése
+hu	Видеокарты	Videokártyák
+hu	Видеокарты не обнаружены	Nem található videokártya
+hu	Видимость, порядок и группы островков.	A szigetek láthatósága, sorrendje és csoportjai.
+hu	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	A hozzáférési pont bekapcsolása megszakíthatja a jelenlegi Wi-Fi-kapcsolatot. Folytatja?
+hu	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Bekapcsolja a Wi-Fi-t és a mobilhálózatot? Mindkét rádiós kapcsolat engedélyezve lesz.
+hu	Включить звук физического микрофона по умолчанию?	Feloldja az alapértelmezett fizikai mikrofon némítását?
+hu	Внешнее кольцо — короткий период, внутреннее — недельный.	Külső gyűrű — rövid időszak, belső — heti.
+hu	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Nem található KDE által igazolt fényerőszabályozású külső kijelző.
+hu	Волна появления островков	Szigetek megjelenési hulláma
+hu	Волна при входе указателя (если KDE не сообщает о появлении)	Hullám a mutató belépésekor (ha a KDE nem jelzi a megjelenést)
+hu	Воспроизвести или поставить на паузу	Lejátszás vagy szüneteltetés
+hu	Восстановить прежние обои только на этом мониторе?	Visszaállítja a korábbi háttérképet csak ezen a monitoron?
+hu	Время показа уведомления (сек.)	Értesítés megjelenítési ideje (mp)
+hu	Время работы: %1	Üzemidő: %1
+hu	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Hozzon létre kézzel külön SmoothClipboard-tárcát nem üres jelszóval a KWalletManagerben, majd nyissa meg. Ne tároljon benne más adatot: az alkalmazás hozzáfér az egész tárcához. Legfeljebb 20 bejegyzés / 64 KiB. Hozzáférés nélkül nincs mentés.
+hu	Все плееры исключены	Minden lejátszó ki van zárva
+hu	Все по центру	Minden középen
+hu	Все приложения — категории	Minden alkalmazás — kategóriák szerint
+hu	Все приложения — по алфавиту	Minden alkalmazás — ábécésorrendben
+hu	Все процессы	Minden folyamat
+hu	Встреча	Találkozó
+hu	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	A beépített Plasma-modulok külön állíthatók be a natív rendszertálca beállításaiban.
+hu	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	A beépített fájl- és képnézet nem érhető el. Használja a Klippert.
+hu	Вся сторона экрана	A képernyő teljes oldala
+hu	Второй календарь недоступен	A második naptár nem érhető el
+hu	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Válasszon külön előkészített smooth-agent-targets-v1 JSON-fájlt, csak helyi azonosítókkal és állapotokkal. A Smooth nem olvassa a beszélgetési előzményeket, fiókokat vagy projekttartalmakat.
+hu	Выбор цвета	Színválasztás
+hu	Выбранные	Kiválasztottak
+hu	Выбранный плеер исключён	A kiválasztott lejátszó ki van zárva
+hu	Выбранный плеер недоступен	A kiválasztott lejátszó nem érhető el
+hu	Выбрано	Kiválasztva
+hu	Выбрать другой рисунок	Másik ábra kiválasztása
+hu	Выбрать изображение	Kép kiválasztása
+hu	Выбрать изображение для OCR	Kép kiválasztása OCR-hez
+hu	Выбрать локальное изображение	Helyi kép kiválasztása
+hu	Выбрать локальные обои	Helyi háttérkép kiválasztása
+hu	Выбрать локальный текст LRC	Helyi LRC-szöveg kiválasztása
+hu	Выбрать локальный экспорт задач ИИ	Helyi MI-feladatexport kiválasztása
+hu	Выбрать медиаплеер	Médialejátszó kiválasztása
+hu	Выбрать рисунок кнопки Пуск	Start gomb ábrájának kiválasztása
+hu	Выбрать шрифт Smooth	Smooth betűtípus kiválasztása
+hu	Выбрать шрифт…	Betűtípus kiválasztása…
+hu	Выбрать экспорт задач	Feladatexport kiválasztása
+hu	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Kikapcsolja a Wi-Fi-t és a mobilhálózatot? A kapcsolat megszakadhat. Az Ethernet és a Bluetooth változatlan marad.
+hu	Выразительная	Kifejező
+hu	Выход приложения	Kilépés az alkalmazásból
+hu	Где показывать аккаунт	Fiók megjelenítési helye
+hu	Где показывать новые уведомления	Új értesítések megjelenítési helye
+hu	Горячие клавиши Smooth	Smooth gyorsbillentyűk
+hu	Горячие клавиши: %1 активны, %2 недоступны	Gyorsbillentyűk: %1 aktív, %2 nem érhető el
+hu	Громкость плеера	Lejátszó hangereje
+hu	Громкость приложения	Alkalmazás hangereje
+hu	Громкость приложения недоступна	Az alkalmazás hangereje nem érhető el
+hu	Группа / процесс	Csoport / folyamat
+hu	Группировать аккаунты по сервису	Fiókok csoportosítása szolgáltatásonként
+hu	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Ablakok csoportosítása, egérgörgő, asztalváltás és a kuka láthatósága.
+hu	Группы приложений	Alkalmazáscsoportok
+hu	Данные Bluetooth недоступны	Bluetooth-adatok nem érhetők el
+hu	Данные GPU недоступны	GPU-adatok nem érhetők el
+hu	Данные батареи недоступны	Akkumulátoradatok nem érhetők el
+hu	Действие недоступно	A művelet nem érhető el
+hu	Действие с экспортом задач не подтверждено	A feladatexport művelete nincs megerősítve
+hu	Действия приложения	Alkalmazásműveletek
+hu	Действия с рабочими столами	Asztalműveletek
+hu	День недели и число	A hét napja és dátum
+hu	Диск · запись	Lemez · írás
+hu	Диск · чтение	Lemez · olvasás
+hu	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Lemez: %1  ·  Akkumulátor: %2  ·  CPU: %3 °C
+hu	Диск: свободно %1, занято %2	Lemez: szabad %1, foglalt %2
+hu	Длина панели	Panel hossza
+hu	Для CalDAV и редактирования используйте календарь KDE.	CalDAV-hoz és szerkesztéshez használja a KDE naptárát.
+hu	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Eltávolítás előtt válassza le a partíciókat. Ha a gomb nem érhető el, használja a beépített eszközkezelőt.
+hu	Дней подряд	Egymást követő napok
+hu	Дней с данными: %1/%2	Adatokkal rendelkező napok: %1/%2
+hu	До полного заряда	Teljes feltöltésig
+hu	До разряда	Lemerülésig
+hu	Добавить рабочий стол?	Hozzáad egy asztalt?
+hu	Дополнительные горячие клавиши Smooth (только свободные)	További Smooth gyorsbillentyűk (csak szabadok)
+hu	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	További helyi Codex-, Claude- és T3-exportok: ~/.config/smooth-plasma/ai-status.json. Kifejezetten kiválasztott fájl nélkül semmi nem kerül beolvasásra.
+hu	Дополнительные плитки	További csempék
+hu	Дополнительные системные плитки	További rendszercsempék
+hu	Достигнут лимит KWallet: 20 записей / 64 КиБ	A KWallet korlátja elérve: 20 bejegyzés / 64 KiB
+hu	Доступен	Elérhető
+hu	Другой провайдер	Másik szolgáltató
+hu	Единицы температуры	Hőmérsékleti mértékegységek
+hu	Жесты сенсорного экрана	Érintőképernyős kézmozdulatok
+hu	Живое размытие	Élő elmosás
+hu	Живое размытие недоступно; используется локальный фон	Az élő elmosás nem érhető el; helyi háttér használata
+hu	Живой спектр только выходного звука (локально)	Csak a kimeneti hang élő spektruma (helyben)
+hu	Жёлтый	Sárga
+hu	Завершения ИИ в капсуле	MI-feladatok befejezése a kapszulában
+hu	Завершить выбранный процесс	Kiválasztott folyamat leállítása
+hu	Завершить процесс	Folyamat leállítása
+hu	Заглушить физический микрофон по умолчанию?	Némítja az alapértelmezett fizikai mikrofont?
+hu	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Letölti a %1 verziót (%2 MB) egy helyi mappába telepítés nélkül?
+hu	Загрузить историю	Előzmények betöltése
+hu	Загрузить старые записи	Régi bejegyzések betöltése
+hu	Загрузка…	Betöltés…
+hu	Задача %1	Feladat %1
+hu	Закрепить %1	%1 rögzítése
+hu	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Rögzíti a kiválasztott bejegyzést a Klipperben? Ne rögzítsen bizalmas adatokat. A KDE titkosítás nélkül megőrizheti a bejegyzést a munkamenetek között.
+hu	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Rögzíti a kiválasztott szöveget a külön megnyitott SmoothClipboardban? Ne tároljon más adatot ebben a tárcában; a KWallet hozzáférést biztosít a teljes tárcához. Hozzáférés nélkül nincs mentés.
+hu	Закрепить локальные файлы	Helyi fájlok rögzítése
+hu	Закрепление недоступно. Откройте Klipper.	A rögzítés nem érhető el. Nyissa meg a Klippert.
+hu	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	A fájlok és képek rögzítéséhez újabb Klipper-verzió szükséges. Használja a KDE beállításait.
+hu	Закреплённые записи KWallet обновлены	A rögzített KWallet-bejegyzések frissítve
+hu	Закреплённые записи обновлены	A rögzített bejegyzések frissítve
+hu	Закреплённые файлы	Rögzített fájlok
+hu	Закрыть просмотр	Előnézet bezárása
+hu	Закрыть уведомление	Értesítés bezárása
+hu	Записи изменились; обнови список KWallet	A bejegyzések megváltoztak; frissítse a KWallet-listát
+hu	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	A bejegyzés kiválasztva a Klipperben. Illessze be kézzel (Ctrl+V).
+hu	Запись есть	A bejegyzés létezik
+hu	Запись изменилась или защищена	A bejegyzés megváltozott vagy védett
+hu	Запись на диск	Lemezre írás
+hu	Запись недоступна. Откройте Klipper.	A bejegyzés nem érhető el. Nyissa meg a Klippert.
+hu	Запоминать выбор в поиске	Keresési választás megjegyzése
+hu	Запоминать выбранные приложения при поиске (локально)	A kereséskor kiválasztott alkalmazások megjegyzése (helyben)
+hu	Запрос выполнен	A kérés teljesítve
+hu	Запрошено закрепление в Klipper.	Rögzítés kérése elküldve a Klippernek.
+hu	Запрошено открытие в локальном приложении	Megnyitás kérése elküldve a helyi alkalmazásnak
+hu	Запрошено снятие закрепления в Klipper.	Rögzítés feloldásának kérése elküldve a Klippernek.
+hu	Запусти любой MPRIS-плеер	Indítson el egy tetszőleges MPRIS-lejátszót
+hu	Заряд Bluetooth и съёмные носители	Bluetooth-töltöttség és cserélhető adathordozók
+hu	Заряжена	Feltöltve
+hu	Защита неизвестна	A védelem ismeretlen
+hu	Защищённое копирование не подтверждено	A védett másolás nincs megerősítve
+hu	Защищённое копирование недоступно; обычное копирование кода отключено.	A védett másolás nem érhető el; a kód szokásos másolása letiltva.
+hu	Знак Smooth	Smooth jel
+hu	Значки и числа	Ikonok és számok
+hu	Значок звука рядом с часами	Hangikon az óra mellett
+hu	Значок сети рядом с часами	Hálózati ikon az óra mellett
+hu	ИИ	MI
+hu	ИИ · %1	MI · %1
+hu	ИИ: завершили %1	MI: %1 befejeződött
+hu	ИИ: завершили %1, ошибок %2	MI: %1 befejeződött, %2 hiba
+hu	ИИ: ожидают ответа %1	MI: %1 válaszra vár
+hu	Игры Steam	Steam-játékok
+hu	Извлечь размонтированное съёмное устройство?	Eltávolítja a leválasztott cserélhető eszközt?
+hu	Изменение не подтверждено; проверьте настройки KDE	A módosítás nincs megerősítve; ellenőrizze a KDE beállításait
+hu	Изменение применяется только к выбранному дисплею после нажатия кнопки.	A módosítás a gomb megnyomása után csak a kiválasztott kijelzőre érvényes.
+hu	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Az asztalváltás nincs megerősítve. Ellenőrizze a jelenlegi állapotot.
+hu	Измените обои штатными средствами KDE.	Módosítsa a háttérképet a KDE beépített eszközeivel.
+hu	Изображение из Klipper	Kép a Klipperből
+hu	Изображение не удалось открыть	A kép nem nyitható meg
+hu	Изображение недоступно	A kép nem érhető el
+hu	Изображение слишком велико или недоступно.	A kép túl nagy vagy nem érhető el.
+hu	Израсходовано	Felhasználva
+hu	Израсходовано %1%	Felhasználva %1%
+hu	Импорт настроек Smooth	Smooth beállítások importálása
+hu	Импорт оформления	Megjelenés importálása
+hu	Индикаторы микрофона и камеры	Mikrofon- és kamerajelzők
+hu	Индикаторы панели и часы	Paneljelzők és óra
+hu	Исключения	Kivételek
+hu	Исключён	Kizárva
+hu	Исключённые плееры	Kizárt lejátszók
+hu	Используется в локальном аудио/видеопотоке	Helyi hang-/videófolyamban használatban
+hu	Используется история KDE; Smooth её не сохраняет.	A KDE előzményeit használja; a Smooth nem tárolja azokat.
+hu	История выбора удалена	A kiválasztási előzmények törölve
+hu	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Az előzmények csak gombnyomásra töltődnek be. A Smooth nem tárolja őket; az ismert minták alapján a titkok és kódok rejtve maradnak.
+hu	История изменилась или запись защищена	Az előzmények megváltoztak vagy a bejegyzés védett
+hu	История изменилась. Выберите запись заново.	Az előzmények megváltoztak. Válassza ki újra a bejegyzést.
+hu	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Az előzmények a Klipperben maradnak. A fájlok és képek csak az Ön választása alapján nyílnak meg.
+hu	Источники подписок не настроены или выключены.	A feliratkozási források nincsenek beállítva vagy ki vannak kapcsolva.
+hu	Итог фокуса в уведомлении	Fókusz eredménye az értesítésben
+hu	Итоги сохранены без ID и путей	Eredmények azonosítók és útvonalak nélkül mentve
+hu	Как в Windows	Mint a Windowsban
+hu	Как в системе	Mint a rendszerben
+hu	Как сейчас	Mint most
+hu	Какой лимит показывать	Megjelenítendő korlát
+hu	Календарь KDE	KDE naptár
+hu	Календарь вкладов GitHub не настроен или недоступен.	A GitHub hozzájárulási naptára nincs beállítva vagy nem érhető el.
+hu	Календарь подключён	Naptár csatlakoztatva
+hu	Календарь, таймер, фокус	Naptár, időzítő, fókusz
+hu	Камера рядом с часами (при использовании)	Kamera az óra mellett (használat közben)
+hu	Капсула:	Kapszula:
+hu	Капсула: активные микрофон и камера	Kapszula: aktív mikrofon és kamera
+hu	Капсула: изменение громкости	Kapszula: hangerőváltozás
+hu	Капсула: количество новых уведомлений	Kapszula: új értesítések száma
+hu	Капсула: управление музыкой при наведении	Kapszula: zenevezérlés rámutatáskor
+hu	Капсула: ход воспроизведения	Kapszula: lejátszás állása
+hu	Квоты и задачи ИИ	MI-kvóták és feladatok
+hu	Клик переключает окна группы	Kattintás vált a csoport ablakai között
+hu	Клик текущего рабочего стола открывает обзор	Kattintás az aktuális asztalon megnyitja az áttekintést
+hu	Кнопка Пуск	Start gomb
+hu	Кнопка Пуск и место открытия	Start gomb és megnyitási hely
+hu	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	A kód csak a kiválasztott értesítés kézhezvételét követő 45 másodpercben másolható. A Klipper titkos jelölést kap az előzményekből való kizárás érdekében; a vágólap-szinkronizálási szolgáltatások más eszközöknek továbbíthatják a kódot.
+hu	Код не найден	A kód nem található
+hu	Код подтверждения скрыт	A megerősítő kód elrejtve
+hu	Код скопирован	A kód másolva
+hu	Колесо меняет громкость приложения	A görgő az alkalmazás hangerejét módosítja
+hu	Колесо над пустой частью панели	Görgő a panel üres részén
+hu	Колесо переключает окна группы	A görgő vált a csoport ablakai között
+hu	Колесо переключает рабочие столы	A görgő vált az asztalok között
+hu	Кольцо на аккаунт	Gyűrű fiókonként
+hu	Команда KWin недоступна. Откройте настройки.	A KWin parancsa nem érhető el. Nyissa meg a beállításokat.
+hu	Команда выполнена. Проверяем состояние.	A parancs végrehajtva. Állapot ellenőrzése.
+hu	Команда недоступна на этой системе	A parancs ezen a rendszeren nem érhető el
+hu	Команда передана KWin; состояние обновляется.	A parancs elküldve a KWinnek; az állapot frissül.
+hu	Компактный	Kompakt
+hu	Контрастное оформление	Kontrasztos megjelenés
+hu	Копировать код	Kód másolása
+hu	Копия сохранена	Másolat mentve
+hu	Корзина KDE недоступна	A KDE kukája nem érhető el
+hu	Корзина в панели приложений	Kuka az alkalmazáspanelen
+hu	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	A szélső csoportok a panel szélein, a középső középen helyezkedik el. Kevés hely esetén a csoportok közelednek, és néhány másodlagos sziget átmenetileg elrejtőzik. A szokásos sorrend megmarad.
+hu	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth-korlát: 64 rögzített Klipper-bejegyzés. Oldja fel egy bejegyzés rögzítését.
+hu	Лимиты Claude	Claude-korlátok
+hu	Лимиты Codex	Codex-korlátok
+hu	Локальная навигация недоступна на этой системе.	A helyi navigáció nem érhető el ezen a rendszeren.
+hu	Локальная папка стабильных релизов не настроена	A stabil kiadások helyi mappája nincs beállítva
+hu	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Helyi jelzés a mutató távozásakor. Az elrejtést és annak időzítését a KDE határozza meg.
+hu	Локальная статистика времени приложений (выключено по умолчанию)	Helyi alkalmazáshasználati statisztika (alapértelmezetten kikapcsolva)
+hu	Локальное обновление доступно	Helyi frissítés érhető el
+hu	Локальные данные агентов	Helyi ügynökadatok
+hu	Локальные задачи ИИ	Helyi MI-feladatok
+hu	Локальные и подписанные обновления	Helyi és aláírt frissítések
+hu	Локальные обновления Smooth	Smooth helyi frissítései
+hu	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Helyi Telegram-, Discord- és WhatsApp-számlálók; a KDE natív számlálói elsőbbséget élveznek.
+hu	Локальные экспорты и прогноз	Helyi exportok és előrejelzés
+hu	Локальный аудиосервис недоступен	A helyi hangszolgáltatás nem érhető el
+hu	Локальный просмотр недоступен. Откройте запись в Klipper.	A helyi előnézet nem érhető el. Nyissa meg a bejegyzést a Klipperben.
+hu	Локальный релиз: %1	Helyi kiadás: %1
+hu	Лёгкая обратная волна в режиме автоскрытия	Enyhe fordított hullám automatikus elrejtési módban
+hu	Медиаплеер	Médialejátszó
+hu	Менеджер программ	Alkalmazáskezelő
+hu	Меньше	Kevesebb
+hu	Меню пусто	A menü üres
+hu	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Csak a már létező külön Smooth-panelek módosulnak. A panel hozzáadása és másik monitorra helyezése a KDE panelszerkesztőjében történik.
+hu	Место открытия Пуска	Start menü megnyitási helye
+hu	Микрофон рядом с часами (при использовании)	Mikrofon az óra mellett (használat közben)
+hu	Модель недавних файлов KDE недоступна	A KDE legutóbbi fájljainak modellje nem érhető el
+hu	Модель неизвестна	Ismeretlen modell
+hu	Модуль поиска KDE недоступен	A KDE keresőmodulja nem érhető el
+hu	Мониторинг	Megfigyelés
+hu	Музыка и капсула	Zene és kapszula
+hu	На панели показываются до 4 выбранных устройств.	A panelen legfeljebb 4 kiválasztott eszköz jelenik meg.
+hu	Наблюдение: %1	Megfigyelés: %1
+hu	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Alapértelmezett terhelés — a videokártyák közül a legnagyobb; memória és hőmérséklet — az első kártyáé. A „—” azt jelenti, hogy nincs adat.
+hu	Нагрузка: %1 · VRAM: %2 / %3	Terhelés: %1 · VRAM: %2 / %3
+hu	Назад к истории	Vissza az előzményekhez
+hu	Названия и числа	Nevek és számok
+hu	Найдены панели Smooth: %1	Smooth-panelek találhatók: %1
+hu	Найти в истории…	Keresés az előzményekben…
+hu	Найти настройку…	Beállítás keresése…
+hu	Найти панели Smooth	Smooth-panelek keresése
+hu	Найти песню и текст в Spotify	Dal és dalszöveg keresése a Spotifyon
+hu	Найти приложение или посчитать выражение…	Alkalmazás keresése vagy kifejezés kiszámítása…
+hu	Напоминания из подключённых календарей	Emlékeztetők a csatlakoztatott naptárakból
+hu	Напомнить за (мин.)	Emlékeztetés előtte (perc)
+hu	Настройки KDE	KDE beállításai
+hu	Настройки Smooth	Smooth beállításai
+hu	Настройки выбранной панели применены	A kiválasztott panel beállításai alkalmazva
+hu	Настройки дисплеев KDE	KDE kijelzőbeállításai
+hu	Настройки истории Klipper	Klipper előzményeinek beállításai
+hu	Настройки меню	Menübeállítások
+hu	Настройки не найдены	Nem található beállítás
+hu	Настройки недоступны. Открой настройки Klipper в системном трее.	A beállítások nem érhetők el. Nyissa meg a Klipper beállításait a rendszertálcán.
+hu	Настройки ночного цвета KDE	KDE éjszakai színbeállításai
+hu	Настройки рабочих столов KDE	KDE asztalbeállításai
+hu	Настройки раздела восстановлены	A szakasz beállításai visszaállítva
+hu	Настройки сети KDE	KDE hálózati beállításai
+hu	Настройки уведомлений KDE	KDE értesítési beállításai
+hu	Настройки хранения Klipper	Klipper tárolási beállításai
+hu	Настройки экрана	Képernyőbeállítások
+hu	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	A natív navigáció nincs megerősítve; csak az ellenőrzött projektmappa nyitható meg.
+hu	Не менее указанного числа дней: начало серии неизвестно.	Legalább a megadott számú nap: a sorozat kezdete ismeretlen.
+hu	Не смонтирован	Nincs csatolva
+hu	Не удалось восстановить настройки раздела	A szakasz beállításait nem sikerült visszaállítani
+hu	Не удалось добавить папку	A mappát nem sikerült hozzáadni
+hu	Не удалось запустить безопасное обновление.	Nem sikerült elindítani a biztonságos frissítést.
+hu	Не удалось изменить звук; обновите список	A hangot nem sikerült módosítani; frissítse a listát
+hu	Не удалось обновить подписки.	Az előfizetéseket nem sikerült frissíteni.
+hu	Не удалось открыть выбранный поиск KDE	A kiválasztott KDE-keresést nem sikerült megnyitni
+hu	Не удалось открыть или изменить закреплённые записи	A rögzített bejegyzéseket nem sikerült megnyitni vagy módosítani
+hu	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	A kapcsolatot nem sikerült megerősíteni. Ellenőrizze a hálózatot a KDE beállításaiban.
+hu	Не удалось проверить подписанный релиз.	Az aláírt kiadást nem sikerült ellenőrizni.
+hu	Не удалось распознать длительность	Az időtartamot nem sikerült felismerni
+hu	Не удалось сохранить итоги; выбери новый JSON-файл	Az eredményeket nem sikerült menteni; válasszon új JSON-fájlt
+hu	Не удалось сохранить: выбери новое имя SVG	Nem sikerült menteni: válasszon új SVG-fájlnevet
+hu	Не удалось сохранить; выбери новый файл .json	Nem sikerült menteni; válasszon új .json fájlt
+hu	Не удалось удалить историю	Az előzményeket nem sikerült törölni
+hu	Неактивно	Inaktív
+hu	Недавние приложения Smooth	Smooth legutóbbi alkalmazásai
+hu	Недавние файлы KDE	KDE legutóbbi fájljai
+hu	Недавние файлы недоступны	A legutóbbi fájlok nem érhetők el
+hu	Недавние файлы этого приложения	Az alkalmazás legutóbbi fájljai
+hu	Некорректный ответ аудиосервиса	Érvénytelen hangszolgáltatási válasz
+hu	Некорректный ответ ядра	Érvénytelen magválasz
+hu	Некорректный файл лимитов	Érvénytelen korlátfájl
+hu	Некоторые значки временно недоступны	Egyes ikonok átmenetileg nem érhetők el
+hu	Неполный календарь: неизвестные дни оставлены пустыми.	Hiányos naptár: az ismeretlen napok üresen maradtak.
+hu	Непрозрачность (%):	Átlátszatlanság (%):
+hu	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	A nem mentett adatok elveszhetnek. Csak kíméletes SIGTERM jelzés kerül elküldésre.
+hu	Нет активных аудиопотоков	Nincs aktív hangfolyam
+hu	Нет актуальных данных	Nincs aktuális adat
+hu	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Nincs adat = „—”. Az átviteli sebesség skálája automatikusan igazodik az előzményekhez.
+hu	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Nincsenek további ikonok. Kattintson a „Beállítás” gombra a kiválasztásukhoz.
+hu	Нет доступного плеера	Nincs elérhető lejátszó
+hu	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Nincs elérhető lista a gyorsítótárban. Keressen hálózatokat a KDE-ben.
+hu	Нет доступных действий KDE	Nincsenek elérhető KDE-műveletek
+hu	Нет доступных плееров	Nincsenek elérhető lejátszók
+hu	Нет задач в экспорте	Nincsenek feladatok az exportban
+hu	Нет закреплённых записей	Nincsenek rögzített bejegyzések
+hu	Нет записей за этот день	Nincsenek bejegyzések ezen a napon
+hu	Нет недавних файлов KDE	Nincsenek legutóbbi KDE-fájlok
+hu	Нет отображаемых приложений	Nincsenek megjeleníthető alkalmazások
+hu	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Nincsenek csatlakoztatott források. Helyi JSON ~/.config/smooth-plasma/limits.json; API-kulcsok és kérések használata nélkül.
+hu	Нет подключённых устройств с данными о заряде.	Nincsenek töltöttségi adatokkal rendelkező csatlakoztatott eszközök.
+hu	Нет подходящих записей	Nincsenek megfelelő bejegyzések
+hu	Нет подходящих процессов	Nincsenek megfelelő folyamatok
+hu	Нет подходящих системных инструментов	Nincsenek megfelelő rendszereszközök
+hu	Нет приложений в этой категории	Nincsenek alkalmazások ebben a kategóriában
+hu	Нет скрытых приложений	Nincsenek rejtett alkalmazások
+hu	Нет сохранённых профилей Wi-Fi	Nincsenek mentett Wi-Fi-profilok
+hu	Нет съёмных носителей	Nincsenek cserélhető adathordozók
+hu	Нет уведомлений KDE	Nincsenek KDE-értesítések
+hu	Нет устройств с доступным зарядом	Nincsenek elérhető töltöttségű eszközök
+hu	Ничего не найдено в KDE	Nincs találat a KDE-ben
+hu	Новая задача…	Új feladat…
+hu	Новые уведомления KDE	Új KDE-értesítések
+hu	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Éjszakai szín: átmeneti szüneteltetés / folytatás KWin rendszerparanccsal. Más korlátozások aktívak maradhatnak.
+hu	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+hu	Оба приложения останутся закреплёнными.	Mindkét alkalmazás rögzítve marad.
+hu	Обновить и перезапустить	Frissítés és újraindítás
+hu	Обновление (сек):	Frissítés (mp):
+hu	Обновление не прошло. Предыдущая версия восстановлена.	A frissítés sikertelen. Az előző verzió visszaállt.
+hu	Обновление подписок…	Előfizetések frissítése…
+hu	Обновления Smooth	Smooth frissítések
+hu	Обои изменены на этом мониторе	A háttérkép megváltozott ezen a monitoron
+hu	Обои или монитор изменились. Обновите список.	A háttérkép vagy a monitor megváltozott. Frissítse a listát.
+hu	Обои этого монитора	Ezen monitor háttérképe
+hu	Обычная	Szokásos
+hu	Одиночные процессы	Egyedi folyamatok
+hu	Ожидает	Várakozik
+hu	Ожидание…	Várakozás…
+hu	Окна только с этого монитора	Csak ezen monitor ablakai
+hu	Окна: %1	Ablakok: %1
+hu	Окно перемещено	Az ablak áthelyezve
+hu	Окно уже на экране	Az ablak már a képernyőn van
+hu	Операция выполнена	Művelet végrehajtva
+hu	Операция не подтверждена	A művelet nincs megerősítve
+hu	Операция недоступна или её результат не подтверждён	A művelet nem érhető el vagy az eredménye nincs megerősítve
+hu	Основной	Elsődleges
+hu	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Elsődleges és másodlagos naptár, a hét első napja, emlékeztető ideje. Az események megmaradnak.
+hu	Основной календарь	Elsődleges naptár
+hu	Основной календарь недоступен; показан григорианский	Az elsődleges naptár nem érhető el; a Gergely-naptár jelenik meg
+hu	Осталось %1%	Hátralévő %1%
+hu	Островки выбранной панели	A kiválasztott panel szigetei
+hu	Островки и их порядок	Szigetek és sorrendjük
+hu	Островок	Sziget
+hu	Отдельная иконка для каждого окна	Külön ikon minden ablakhoz
+hu	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Ezek a kapcsolók nem rejtik el a különálló szigeteket és a kapszula figyelmeztetéseit. A keskeny panelen csak az elférő ikonok láthatók.
+hu	Отдельные панели Smooth не найдены	Nem találhatók külön Smooth-panelek
+hu	Отключить профиль «%1»?	Leválasztja a(z) „%1” profilt?
+hu	Отключён	Kikapcsolva
+hu	Отключённый экран	Leválasztott kijelző
+hu	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Megnyílik a Spotify. Csak a cím és az előadó kerül továbbításra; a dalszöveg a szolgáltatásban való elérhetőségtől függ.
+hu	Открытая сеть	Nyílt hálózat
+hu	Открытие не подтверждено: обнови экспорт или проверь приложение	A megnyitás nincs megerősítve: frissítse az exportot vagy ellenőrizze az alkalmazást
+hu	Открыть Dolphin	Dolphin megnyitása
+hu	Открыть Spotify	Spotify megnyitása
+hu	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Megnyitja a kiválasztott feladatot a(z) %1 alkalmazásban? Nem küldünk kérést a modellnek.
+hu	Открыть задачу	Feladat megnyitása
+hu	Открыть корзину	Kuka megnyitása
+hu	Открыть корзину в файловом менеджере	Kuka megnyitása a fájlkezelőben
+hu	Открыть локальную папку выбранного проекта?	Megnyitja a kiválasztott projekt helyi mappáját?
+hu	Открыть настройки автозапуска KDE	KDE automatikus indítási beállításainak megnyitása
+hu	Открыть профиль GitHub: %1	GitHub-profil megnyitása: %1
+hu	Открыть системные настройки	Rendszerbeállítások megnyitása
+hu	Открыть этот поиск в KRunner	E keresés megnyitása a KRunnerben
+hu	Отображение календаря и время напоминания	Naptár megjelenítése és emlékeztető ideje
+hu	Отображение лимитов ИИ	MI-korlátok megjelenítése
+hu	Отображение уведомлений и музыки	Értesítések és zene megjelenítése
+hu	Оформление и закрепления импортированы	Megjelenés és rögzített elemek importálva
+hu	Очистить недавние приложения	Legutóbbi alkalmazások törlése
+hu	Очистить недавние приложения Smooth?	Törli a Smooth legutóbbi alkalmazásait?
+hu	Очистка и перемещение доступны в файловом менеджере.	A törlés és áthelyezés a fájlkezelőben érhető el.
+hu	Ошибка	Hiba
+hu	Панели по мониторам	Panelek monitoronként
+hu	Панель KDE	KDE-panel
+hu	Панель изменилась. Обновите список.	A panel megváltozott. Frissítse a listát.
+hu	Панель не найдена. Измените обои штатными средствами KDE.	A panel nem található. Módosítsa a háttérképet a KDE beépített eszközeivel.
+hu	Папка закреплений	Rögzített elemek mappája
+hu	Папка локальных экспортов лимитов ИИ	Helyi MI-korlátexportok mappája
+hu	Папка проекта	Projektmappa
+hu	Папка снимков экрана	Képernyőképek mappája
+hu	Первый	Első
+hu	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	A felhasználói bejegyzések kapcsolói csak a Hidden jelzőt módosítják. A tényleges indítás más feltételektől is függ. A rendszerbejegyzések és indítási parancsfájlok a KDE beépített szerkesztőjében kezelhetők.
+hu	Переместить на экран	Áthelyezés képernyőre
+hu	Перемещение окна не подтверждено	Az ablak áthelyezése nincs megerősítve
+hu	Перерыв завершён	A szünet befejeződött
+hu	Переставить островки мышью	Szigetek átrendezése egérrel
+hu	Перетащи файлы сюда	Húzza ide a fájlokat
+hu	Перетащите на экран	Húzza a képernyőre
+hu	Период: %1 — %2	Időszak: %1 — %2
+hu	Плавные анимации	Sima animációk
+hu	Плавные переходы	Sima átmenetek
+hu	Плитки	Csempék
+hu	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Csempék vagy alkalmazáslista, méret és ábécés mód. A rejtett alkalmazások és a legutóbbi bejegyzések megmaradnak.
+hu	По нажатию на часы — только календарь	Az órára kattintva — csak naptár
+hu	По островкам	Szigetenként
+hu	По расписанию	Ütemezés szerint
+hu	По центру	Középen
+hu	По центру панели	A panel közepén
+hu	Поведение окон и дока	Ablakok és dokk viselkedése
+hu	Погода рядом с часами	Időjárás az óra mellett
+hu	Подготовить обновление	Frissítés előkészítése
+hu	Подготовка QR…	QR előkészítése…
+hu	Подключить .ics	.ics csatlakoztatása
+hu	Подключить локальный календарь iCalendar	Helyi iCalendar-naptár csatlakoztatása
+hu	Подключить профиль «%1»?	Csatlakoztatja a(z) „%1” profilt?
+hu	Подменю недоступно	Az almenü nem érhető el
+hu	Подписанное обновление выполняется…	Aláírt frissítés folyamatban…
+hu	Подписанные обновления Smooth	Aláírt Smooth-frissítések
+hu	Подписки iCalendar (HTTPS)	iCalendar-előfizetések (HTTPS)
+hu	Подписки ещё не проверены.	Az előfizetések még nincsenek ellenőrizve.
+hu	Подпись Ed25519 проверена. Пакет ещё не загружен.	Az Ed25519 aláírás ellenőrizve. A csomag még nincs letöltve.
+hu	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Az aláírás és az SHA-256 ellenőrizve. A kiadás mentve, de nincs telepítve.
+hu	Подтвердить	Megerősítés
+hu	Поиск KDE не ответил	A KDE keresője nem válaszolt
+hu	Поиск KDE…	KDE-keresés…
+hu	Поиск в интернете	Keresés az interneten
+hu	Поиск по имени или PID…	Keresés név vagy PID alapján…
+hu	Поиск приложения…	Alkalmazás keresése…
+hu	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Keresés csak fájlnevek alapján a kiválasztott mappában. Engedélyezze külön-külön az exportok olvasását.
+hu	Поиск файлов, настроек и веб — KRunner	Fájlok, beállítások és web keresése — KRunner
+hu	Поисковая система и вид Пуска	Keresőmotor és a Start megjelenése
+hu	Показаны не все данные. Откройте настройки KDE для полного списка.	Nem minden adat jelenik meg. A teljes listához nyissa meg a KDE beállításait.
+hu	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	A NetworkManager gyorsítótárában mentett profilok és hálózatok jelennek meg. Új hálózathoz, jelszóhoz vagy profiltörléshez nyissa meg a KDE beállításait.
+hu	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Kizárólag párosított eszközök jelennek meg. A csatlakozás, leválasztás és párosítás a KDE Bluetooth-beállításaiban történik.
+hu	Показатели GPU, батарея и значки	GPU-mutatók, akkumulátor és ikonok
+hu	Показать все приложения (%1)	Minden alkalmazás megjelenítése (%1)
+hu	Показать недавние файлы	Legutóbbi fájlok megjelenítése
+hu	Показать файл .desktop	.desktop fájl megjelenítése
+hu	Показать ярлык приложения	Alkalmazás parancsikonjának megjelenítése
+hu	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Befejezett letöltések megjelenítése (helyben, alapértelmezetten kikapcsolva)
+hu	Показывать завершённые загрузки на панели	Befejezett letöltések megjelenítése a panelen
+hu	Показывать закреплённые	Rögzített elemek megjelenítése
+hu	Показывать название приложения в капсуле	Alkalmazás nevének megjelenítése a kapszulában
+hu	Показывать недавние файлы KDE	KDE legutóbbi fájljainak megjelenítése
+hu	Показывать новые снимки из выбранной папки	Új képernyőképek megjelenítése a kiválasztott mappából
+hu	Показывать установленные игры Steam (локально)	Telepített Steam-játékok megjelenítése (helyben)
+hu	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Csak megerősített helyi adatfolyamok jelennek meg; a jelző hiánya nem jelenti azt, hogy az eszköz ki van kapcsolva.
+hu	Полная дата	Teljes dátum
+hu	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	A KDE nem erősítette meg a teljes képernyős módot. A kapszula szokásos szabályai érvényesek.
+hu	Полный	Teljes
+hu	Полный просмотр недоступен: запись изменилась или защищена.	A teljes előnézet nem érhető el: a bejegyzés megváltozott vagy védett.
+hu	Положение и скрытие панели	Panel elhelyezése és elrejtése
+hu	Получать события из настроенных подписок	Események fogadása a beállított előfizetésekből
+hu	Порядок быстрых переключателей	Gyorskapcsolók sorrendje
+hu	Порядок и состав быстрых плиток.	Gyorscsempék sorrendje és összetétele.
+hu	Почасовой прогноз	Óránkénti előrejelzés
+hu	Правила	Szabályok
+hu	Правила и отображение уведомлений	Értesítések szabályai és megjelenítése
+hu	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Az alkalmazásszabályok csak a Smooth kapszulájában érvényesek. A KDE rendszerszintű értesítései nem változnak. Válasszon szabályt az alkalmazás mellett az értesítési listában.
+hu	Прежние обои восстановлены	Korábbi háttérkép visszaállítva
+hu	При 20% и ниже	20% vagy alacsonyabb szintnél
+hu	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	A következő megnyitáskor a KDE a kiválasztott panelelem mellett helyezi el a menüt.
+hu	При событии, музыке или таймере капсула появится снова	Esemény, zene vagy időzítő esetén a kapszula újra megjelenik
+hu	Приблизительное активное время	Becsült aktív idő
+hu	Приватность и статистика	Adatvédelem és statisztika
+hu	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Az alkalmazás csak a menüben rejtett. A keresés és a rögzítések megmaradtak.
+hu	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Alkalmazások: %1–%2 / %3 · bal kattintás előre, jobb kattintás vissza
+hu	Приложения и Пуск	Alkalmazások és Start
+hu	Применить к выбранному дисплею	Alkalmazás a kiválasztott kijelzőre
+hu	Примерное исчерпание: %1	Becsült kimerülés: %1
+hu	Приостановить / возобновить	Szüneteltetés / folytatás
+hu	Присоединиться к встрече	Csatlakozás a találkozóhoz
+hu	Проверить	Ellenőrzés
+hu	Проверка выбранного файла…	Kiválasztott fájl ellenőrzése…
+hu	Проверка или загрузка подписанного релиза…	Aláírt kiadás ellenőrzése vagy letöltése…
+hu	Проверь импортируемые настройки	Ellenőrizze az importált beállításokat
+hu	Проверять локальную папку релизов	Kiadások helyi mappájának ellenőrzése
+hu	Проверяю запись…	Bejegyzés ellenőrzése…
+hu	Прогноз на 7 дней	7 napos előrejelzés
+hu	Прогноз на выбранный день	Előrejelzés a kiválasztott napra
+hu	Прозрачное стекло (%):	Átlátszó üveg (%):
+hu	Прозрачный фон отдельной панели Smooth	Külön Smooth-panel átlátszó háttere
+hu	Просмотр выбранной записи	Kiválasztott bejegyzés előnézete
+hu	Профиль Codex	Codex-profil
+hu	Процент батареи	Akkumulátor százaléka
+hu	Процессы	Folyamatok
+hu	Работают %1 · ожидают %2 · завершили %3	Fut %1 · várakozik %2 · befejezve %3
+hu	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	A(z) „%1” asztal törlődik. Ablakai más asztalokra kerülhetnek.
+hu	Рабочий стол изменился. Повторите действие.	Az asztal megváltozott. Ismételje meg a műveletet.
+hu	Раздел	Szakasz
+hu	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Az előzmények mérete és megőrzése a Klipperben állítható be. A Smooth rögzítése nem módosítja a Klipper beállításait.
+hu	Размер меню	Menüméret
+hu	Размер меню, закреплённые и скрытые приложения	Menüméret, rögzített és rejtett alkalmazások
+hu	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Csak a kiválasztott fájl jelölhető meg. Új, önálló SVG-másolat kerül mentésre; az eredeti változatlan.
+hu	Размещать островки по трём группам	Szigetek elhelyezése három csoportban
+hu	Разобрать	Csoport felbontása
+hu	Разрешена	Engedélyezve
+hu	Разрешить доступ к открытому SmoothClipboard	Hozzáférés engedélyezése a megnyitott SmoothClipboardhoz
+hu	Разрешить запись автозапуска	Automatikus indítási bejegyzés engedélyezése
+hu	Рамка стекла	Üvegkeret
+hu	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Kódok felismerése a kifejezetten megnyitott értesítésekben (másolás csak gombnyomásra)
+hu	Режим пустой капсулы	Üres kapszula módja
+hu	Релиз изменился. Проверьте обновления заново.	A kiadás megváltozott. Ellenőrizze újra a frissítéseket.
+hu	Ресурсы системы	Rendszererőforrások
+hu	Ручной размер	Kézi méret
+hu	Ручной размер меняется в редакторе панели KDE.	A kézi méret a KDE panelszerkesztőjében módosítható.
+hu	С данными GPU	GPU-adatokkal
+hu	Самый израсходованный	Leginkább felhasznált
+hu	Сброс: %1	Visszaállítás: %1
+hu	Сбросить настройки раздела «%1»?	Visszaállítja a(z) „%1” szakasz beállításait?
+hu	Сбросить раздел	Szakasz visszaállítása
+hu	Сведения Bluetooth недоступны	Bluetooth-információk nem érhetők el
+hu	Сведения недоступны	Az információk nem érhetők el
+hu	Свернуть список	Lista összecsukása
+hu	Сверху слева	Bal felső
+hu	Сверху справа	Jobb felső
+hu	Сводка Smooth	Smooth-összefoglaló
+hu	Свой рисунок	Saját ábra
+hu	Свой текст	Saját szöveg
+hu	Свой текст капсулы	Saját kapszulaszöveg
+hu	Своя	Saját
+hu	Свёрнуто	Összecsukva
+hu	Сейчас играет	Most játszott
+hu	Сеть · отправка	Hálózat · küldés
+hu	Сеть · приём	Hálózat · fogadás
+hu	Синхронизация подписок выключена.	Az előfizetések szinkronizálása ki van kapcsolva.
+hu	Системные настройки	Rendszerbeállítások
+hu	Системные настройки и диспетчер задач	Rendszerbeállítások és feladatkezelő
+hu	Системные показатели	Rendszermutatók
+hu	Системный или непроверенный процесс	Rendszerfolyamat vagy nem ellenőrzött folyamat
+hu	Системный трей	Rendszertálca
+hu	Системный трей: %1 значков	Rendszertálca: %1 ikon
+hu	Скачать проверенный пакет	Ellenőrzött csomag letöltése
+hu	Скорость %1%/ч · прогноз к сбросу %2%	Ütem %1%/óra · előrejelzés a visszaállításig %2%
+hu	Скорость диска	Lemezsebesség
+hu	Скругление углов (%)	Sarkok lekerekítése (%)
+hu	Скрывать уведомления Smooth поверх полноэкранного окна	Smooth értesítések elrejtése teljes képernyős ablak felett
+hu	Скрыт	Rejtett
+hu	Скрыта	Rejtett
+hu	Скрытые приложения	Rejtett alkalmazások
+hu	Скрыть запись автозапуска	Automatikus indítási bejegyzés elrejtése
+hu	Скрыть из меню приложений	Elrejtés az alkalmazásmenüből
+hu	Скрыть приложение в капсуле	Alkalmazás elrejtése a kapszulában
+hu	Скрыть текущее в капсуле	Aktuális elem elrejtése a kapszulában
+hu	Скрыть уведомления	Értesítések elrejtése
+hu	Следующие приложения	Következő alkalmazások
+hu	Смена раскладки не подтверждена	A kiosztásváltás nincs megerősítve
+hu	Сменить .ics	.ics cseréje
+hu	Смешанное состояние	Vegyes állapot
+hu	Смонтирован	Csatolva
+hu	Смонтировать и открыть выбранный съёмный раздел?	Csatolja és megnyitja a kiválasztott cserélhető partíciót?
+hu	Снизу слева	Bal alsó
+hu	Снизу справа	Jobb alsó
+hu	Снимок профиля	Profil-pillanatkép
+hu	Снять закрепление выбранной записи в Klipper?	Feloldja a kiválasztott bejegyzés rögzítését a Klipperben?
+hu	Событие…	Esemény…
+hu	События за выбранный период: %1	Események a kiválasztott időszakban: %1
+hu	События: %1	Események: %1
+hu	Содержимое корзины будет удалено без возможности восстановления.	A kuka tartalma helyreállítási lehetőség nélkül törlődik.
+hu	Содержимое:	Tartalom:
+hu	Создать новый рабочий стол в конце списка?	Létrehoz egy új asztalt a lista végén?
+hu	Создать папку закреплений	Rögzített elemek mappájának létrehozása
+hu	Состояние неизвестно	Ismeretlen állapot
+hu	Состояние профиля подтверждено	A profil állapota megerősítve
+hu	Состояние системы	Rendszerállapot
+hu	Сохранить в KWallet	Mentés a KWalletbe
+hu	Сохранить итоги задач ИИ	MI-feladateredmények mentése
+hu	Сохранить копию	Másolat mentése
+hu	Сохранить настройки Smooth	Smooth beállítások mentése
+hu	Сохранить новую размеченную копию SVG	Új, megjelölt SVG-másolat mentése
+hu	Сохранить островки выбранной панели	Kiválasztott panel szigeteinek mentése
+hu	Сохранённые сети Wi-Fi	Mentett Wi-Fi-hálózatok
+hu	Список событий сокращён до 500 записей.	Az eseménylista 500 bejegyzésre csökkentve.
+hu	Спокойные анимации без прыжков	Nyugodt animációk ugrások nélkül
+hu	Средняя кнопка закрывает окно	A középső gomb bezárja az ablakot
+hu	Ссылки	Hivatkozások
+hu	Старт	Start menü
+hu	Старые локальные	Régi helyi bejegyzések
+hu	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Régi helyi bejegyzések titkosítás nélkül. Nem kerülnek át automatikusan. Itt csak megtekintheti, másolhatja vagy törölheti a korábbi bejegyzéseket.
+hu	Статус устарел	Elavult állapot
+hu	Стоматолог завтра в 15:30	Fogorvos holnap 15:30-kor
+hu	Сторона экрана	Képernyő oldala
+hu	Сумма по умолчанию	Alapértelmezett összeg
+hu	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	A meglévő StatusNotifierWatcher nem érhető el. A natív rendszertálca változatlan.
+hu	Существующих профилей нет. Создание доступно в настройках KDE.	Nincsenek meglévő profilok. Létrehozás a KDE beállításaiban érhető el.
+hu	Счётчики сообщений по заголовкам приложений	Üzenetszámlálók az alkalmazásablakok címei alapján
+hu	Таймер: 1ч 30м, 90 сек…	Időzítő: 1ó 30p, 90 mp…
+hu	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	A fájlban megadott szigetcsoport-, megjelenés-, Start-, hőmérsékleti mértékegység- és a hét első napjára vonatkozó beállítások is alkalmazásra kerülnek.
+hu	Текст композиции	Dalszöveg
+hu	Текст скрыт	Szöveg elrejtve
+hu	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	A jelenlegi hálózati kapcsolat megszakadhat. A NetworkManager kezeli a többi mentett profilt.
+hu	Текущие	Aktuálisak
+hu	Тема и прозрачность	Téma és átlátszóság
+hu	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Téma, kiemelőszín, üveg, lekerekítés, keret, árnyékok, animációk és betűtípus.
+hu	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Téma: %1, átlátszóság: %2%. A mappák és rögzített elemek lecserélődnek. Személyes adatok és adatvédelmi kapcsolók nem kerülnek importálásra.
+hu	Температура CPU: %1	CPU-hőmérséklet: %1
+hu	Температура: %1	Hőmérséklet: %1
+hu	Тени островков (%)	Szigetek árnyéka (%)
+hu	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Az árnyékok alapértelmezetten ki vannak kapcsolva. A kontrasztos mód árnyék nélkül is jól látható keretet biztosít.
+hu	Тихий режим капсулы	Kapszula csendes módja
+hu	Тишина	Csend
+hu	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Csak a Smooth beállításai. A rögzített elemek, személyes adatok, privát források és KDE-beállítások nem változnak.
+hu	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Csak a szigetek közötti rések. Az ikonok, nyitott panelek és csúszkák feletti görgő ugyanúgy működik, mint korábban.
+hu	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Csak az aktuális felhasználó folyamatai. A védett és nem megerősített folyamatok nem állíthatók le. CPU — a rendszer teljes kapacitásának aránya; a RAM megosztott lapokat is tartalmazhat.
+hu	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Csak cserélhető, nem rendszereszközök. Kényszerített eltávolítás és szomszédos lemezek leválasztása nem történik.
+hu	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Csak a jelenlegi háttérkép és az Ön által kiválasztott helyi fájl. Más képernyők és az üveg stílusa változatlan.
+hu	Только уже сохранённые профили; ключи и пароли не читаются.	Csak a már mentett profilok; a kulcsok és jelszavak nem kerülnek beolvasásra.
+hu	Тонировка стекла (%)	Üveg árnyalása (%)
+hu	Точка	Pont
+hu	Требуется ручное восстановление пакета.	A csomagot kézzel kell helyreállítani.
+hu	Трей KDE недоступен	A KDE rendszertálca nem érhető el
+hu	У кнопки Пуск	A Start gombnál
+hu	Уведомление изменилось или код устарел	Az értesítés megváltozott vagy a kód lejárt
+hu	Уведомления · %1	Értesítések · %1
+hu	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	A sarkok csak a megnyitott Smooth-panelre vonatkoznak a saját képernyőjén. Amíg a panel zárva van, az értesítés a kapszulában marad. A rendszerértesítési sávok helye a KDE beállításaiban módosítható.
+hu	Удалится только локальный список Smooth, не история KDE.	Csak a Smooth helyi listája törlődik, a KDE előzményei nem.
+hu	Удалить выбранную закреплённую запись?	Törli a kiválasztott rögzített bejegyzést?
+hu	Удалить локальную статистику	Helyi statisztika törlése
+hu	Удалить рабочий стол?	Törli az asztalt?
+hu	Удалить текущий рабочий стол	Aktuális asztal törlése
+hu	Удалённый источник обновлений не настроен или выключен.	A távoli frissítési forrás nincs beállítva vagy ki van kapcsolva.
+hu	Укажи название и время ЧЧ:ММ	Adja meg a nevet és az időt ÓÓ:PP formátumban
+hu	Управление музыкой в капсуле	Zenevezérlés a kapszulában
+hu	Управление панелями недоступно; используйте редактор KDE	A panelkezelés nem érhető el; használja a KDE szerkesztőjét
+hu	Установить выбранные обои только на этом мониторе?	Beállítja a kiválasztott háttérképet csak ezen a monitoron?
+hu	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Telepíti az aláírt %1 verziót, és csak a Plasma felületét indítja újra? Hiba esetén az előző verzió visszaáll.
+hu	Установлена версия %1	A(z) %1 verzió telepítve
+hu	Установлено %1 · релиз %2	Telepítve: %1 · kiadás %2
+hu	Устройств: %1	Eszközök: %1
+hu	Устройства Bluetooth KDE	KDE Bluetooth-eszközök
+hu	Учитывать режим энергосбережения	Energiatakarékos mód figyelembevétele
+hu	Учтено за неделю: %1 · дней с данными: %2/7	Heti összesítés: %1 · adatokkal rendelkező napok: %2/7
+hu	Учёт времени приложений (локально)	Alkalmazáshasználati idő követése (helyben)
+hu	Файл настроек не подходит	A beállításfájl nem megfelelő
+hu	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	A fájl nem ment át az ellenőrzésen. Friss helyi export szükséges ismert mezőkkel és elérhető projektmappákkal.
+hu	Файлы добавлены в закладки	Fájlok hozzáadva a könyvjelzőkhöz
+hu	Файлы и изображения KDE	KDE-fájlok és képek
+hu	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	A fájlokat és képeket a Klipper tárolja. A munkamenetek közötti megőrzés és az előzménykorlát a KDE-ben állítható be; a titkosítás nem garantált.
+hu	Файлы из Klipper	Fájlok a Klipperből
+hu	Файлы из индекса KDE	Fájlok a KDE indexéből
+hu	Физический источник по умолчанию	Alapértelmezett fizikai bemenet
+hu	Физический источник по умолчанию недоступен	Az alapértelmezett fizikai bemenet nem érhető el
+hu	Фокус завершён: %1 мин.	Fókusz befejezve: %1 perc
+hu	Формат времени	Időformátum
+hu	Формат часов, секунды и дата	Óraformátum, másodpercek és dátum
+hu	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Óra, dátum és üres kapszula formátuma. A felhasználói szöveg megmarad.
+hu	Цвет акцента	Kiemelőszín
+hu	Цвет акцента (#RRGGBB):	Kiemelőszín (#RRGGBB):
+hu	Цвет стекла по обоям	Üvegszín a háttérkép alapján
+hu	Часть подписок недоступна. Показаны только полученные события.	Néhány előfizetés nem érhető el. Csak a beérkezett események jelennek meg.
+hu	Часть профилей не успела обновиться	Néhány profil nem frissült időben
+hu	Часы и календарь	Óra és naptár
+hu	Часы и капсула	Óra és kapszula
+hu	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Minél nagyobb az érték, annál tömörebb az üveg. A szigetek árnyalása 30–95%-ra korlátozott.
+hu	Числа показывают	A számok ezt mutatják
+hu	Читаю…	Olvasás…
+hu	Чтение диска	Lemezolvasás
+hu	Шрифт Inter (только Smooth)	Inter betűtípus (csak Smooth)
+hu	Шрифт Smooth	Smooth betűtípus
+hu	Шрифт Smooth: %1	Smooth betűtípus: %1
+hu	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	A betűtípus csak a Smooth-ban változik; a KDE rendszerbetűtípusa nem módosul.
+hu	Экран Plasma %1	Plasma képernyő %1
+hu	Экспорт и импорт оформления	Megjelenés exportálása és importálása
+hu	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Az eredményexport csak a feladatok számát tartalmazza szolgáltatónként és állapotonként, azonosítók, útvonalak és tokenek nélkül. A feladat meglétét a szolgáltatónál csak a kiválasztott export igazolja.
+hu	Экспорт оформления	Megjelenés exportálása
+hu	Экспорт только числа задач	Csak a feladatok számának exportálása
+hu	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Az export elavult: a műveletek nem érhetők el. Készítsen új exportot.
+hu	Эскиз недоступен	A bélyegkép nem érhető el
+hu	Эта панель заблокирована или экран недоступен. Изменения отключены.	Ez a panel zárolva van, vagy a képernyő nem érhető el. A módosítások letiltva.
+hu	Это недавние публичные события, а не календарь вкладов.	Ezek legutóbbi nyilvános események, nem hozzájárulási naptár.
+hu	Эффекты рабочего стола	Asztali effektek
+hu	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Kifejezetten megadott források a calendar-subscriptions.json fájlból. Csak olvasás, naptárba írás nélkül.
+hu	Ядро не отвечает	A mag nem válaszol
+hu	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	A nyelv csak a Smooth felületét módosítja. A KDE rendszerpárbeszédei a rendszer nyelvén maradnak.
+hu	Яркость внешних дисплеев	Külső kijelzők fényereje
+hu	не показывать	ne jelenjen meg
+hu	только число	csak szám
+hu	эта панель	ez a panel
+hu	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  gépeljen a kereséshez
+hu	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — választás, Space — előnézet, Enter — másolás. Ctrl+P — rögzítés. Illessze be kézzel a Ctrl+V billentyűkombinációval a kívánt alkalmazásban.
+hu	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: kijelölés; szóköz: előnézet; Enter: másolás és bezárás. A célablakban nyomja meg a Ctrl+V billentyűkombinációt.

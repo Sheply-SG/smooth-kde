@@ -22,6 +22,28 @@ T.ComboBox {
     leftPadding: padding + (mirrored ? indicator.width + spacing : 0)
     rightPadding: padding + (mirrored ? 0 : indicator.width + spacing)
     readonly property real rowHeight: Math.max(colors.unit(32), colors.line(12) + colors.unit(12))
+    // External selection for translated/dynamic JS models. Native ComboBox may
+    // reset to index 0 when a model's labels are rebuilt even with the same keys.
+    // Opt-in per control; never emit activated or write any external state here.
+    property var syncKey: undefined
+    property int syncIndex: -2 // -2 is unmanaged; -1 is an intentional empty selection.
+    readonly property int syncWanted: {
+        if (syncKey === undefined) return syncIndex
+        const rows=model,ready=count
+        if (!ready) return 0
+        if (typeof rows?.findIndex!=="function") return Math.max(0,indexOfValue(syncKey))
+        return Math.max(0,rows.findIndex(row=>valueRole ? !!row&&row[valueRole]===syncKey : row===syncKey))
+    }
+    function reconcileSelection(){
+        const wanted=syncWanted
+        if(wanted>=-1&&wanted<count&&currentIndex!==wanted)currentIndex=wanted
+    }
+    function queueSelectionSync(){if(syncWanted>=-1&&selectionSync)selectionSync.restart()}
+    Timer{id:selectionSync;interval:0;repeat:false;onTriggered:control.reconcileSelection()}
+    Component.onCompleted:queueSelectionSync()
+    onSyncWantedChanged:queueSelectionSync()
+    onModelChanged:queueSelectionSync()
+    onCountChanged:queueSelectionSync()
     readonly property color ink: colors.fg
     readonly property color popupInk: colors.fg
     readonly property color focusRing: colors.contrast ? colors.border : colors.accentColor

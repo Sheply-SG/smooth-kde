@@ -3,7 +3,7 @@ import QtQuick
 import QtQuick.Layouts
 import org.kde.notificationmanager as Notifications
 import org.kde.plasma.plasmoid
-RowLayout {
+HomeValueRow {
     id: focus
  ThemePalette{id:colors}
     property date now: new Date()
@@ -44,8 +44,13 @@ RowLayout {
         changed(0)
     }
     Notifications.Settings { id: settings }
-    Text { text: qsTr("Фокус"); color: colors.fg; font.bold: true }
-    Text {Layout.minimumWidth:0;wrapMode:Text.WrapAtWordBoundaryOrAnywhere; text: focus.remaining ? Math.floor(focus.remaining/60)+":"+("0"+focus.remaining%60).slice(-2) : qsTr("Не беспокоить"); color: focus.accent; Layout.fillWidth: true }
-    GlassSpin { id: focusMinutes; from: 1; to: 120; value: 25; enabled: focus.remaining===0 }
-    GlassButton { text: focus.remaining ? qsTr("Стоп") : qsTr("Фокус"); onClicked: focus.remaining ? focus.stop() : focus.start(focusMinutes.value) }
+    title:qsTr("Фокус")
+    value:focus.remaining?Math.floor(focus.remaining/60)+":"+("0"+focus.remaining%60).slice(-2):qsTr("Не беспокоить")
+    valueColor:focus.accent
+    valueSize:colors.px(12)
+    wrapValue:true
+    actions:[
+    GlassSpin { id:focusMinutes;from:1;to:120;value:25;enabled:focus.remaining===0;width:Math.min(implicitWidth,parent.width);height:implicitHeight },
+    ActionButton { text:focus.remaining?qsTr("Стоп"):qsTr("Фокус");onClicked:focus.remaining?focus.stop():focus.start(focusMinutes.value) }
+    ]
 }

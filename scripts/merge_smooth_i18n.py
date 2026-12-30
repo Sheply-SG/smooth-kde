@@ -11,6 +11,13 @@ g=a.generated.resolve();stage=a.package_stage.resolve()
 if not stage.is_dir() or (stage/"Cargo.toml").exists():raise SystemExit("Use a separate package staging root, not the project checkout")
 m=json.loads((g/"source-manifest.json").read_text())
 files=list((g/"qml-source").rglob("*.qml"))
+language_paths={"shell/contents/ui/SmoothLanguage.js","plasmoid/contents/ui/SmoothLanguage.js"}
+language_manifest=json.loads((g/"language-manifest.json").read_text())
+if language_manifest.get("format")!=1 or set(language_manifest.get("assets",{}))!=language_paths:raise SystemExit("Invalid generated language manifest")
+for rel,digest in language_manifest["assets"].items():
+    src=g/"qml-source"/rel
+    if src.is_symlink() or not src.is_file() or hashlib.sha256(src.read_bytes()).hexdigest()!=digest:raise SystemExit("Generated language asset mismatch: "+rel)
+    files.append(src)
 if not files:raise SystemExit("No translated QML")
 planned=[]
 for src in files:
@@ -22,4 +29,4 @@ for src in files:
     planned.append((src,dst))
 # Every destination is verified before any write.
 for src,dst in planned:dst.write_bytes(src.read_bytes())
-print(f"Verified and merged {len(planned)} QML files into package staging only")
+print(f"Verified and merged {len(planned)} translated QML/language files into package staging only")

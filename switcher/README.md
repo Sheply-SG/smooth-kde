@@ -19,10 +19,9 @@ copyright Chris Holland (2020) and Nate Graham (2023). The Smooth layout is
 independent GPL-3.0-or-later, consistent with the project license.
 
 Live KWin integration requires a Plasma Wayland/X11 session. The isolated SDK
-on isolated test host does not contain org.kde.kwin; a QML syntax check is not a live
-KWin compositor test.
+used for source syntax checking may not contain org.kde.kwin; a QML syntax check is not a live KWin compositor test. Native theme cache refresh depends on KWin selection or a later normal session.
 
-## Placement and selection (0.29)
+## Положение и выбор / Placement and selection (0.29)
 
 By default, the existing centered layout and click-only mouse selection stay unchanged.
 Optional explicit install choices (only the Smooth theme package is modified):
@@ -60,3 +59,23 @@ identical to Windows Smooth's pointer-screen rule. See KWin 6.7
 выбор движением мыши, `click` — только кликом. Окна текущего монитора выбираются
 в системных настройках KDE (Управление окнами → Переключение задач → фильтр
 по экрану → Текущий экран). Smooth не изменяет настройки KWin.
+
+## Current application / Окна одного приложения (0.31)
+
+The original Smooth “Alt and the key above Tab” mode has a native KWin
+equivalent. In System Settings → Window Management → Task Switcher → Current
+Application, configure Forward and Reverse (typically Alt+` and Shift+Alt+`,
+depending on layout). This is the compositor's real current-application
+switcher, not title matching. The same KDE settings page offers the separate
+alternative switcher configuration and screen/desktop/activity filters.
+Smooth does not register duplicate global shortcuts or edit KWin settings.
+See [official Task Switcher handbook](https://docs.kde.org/stable_kf6/en/kwin/kcontrol/kwintabbox/).
+
+В режиме поиска Home/End выбирают первое/последнее совпадение; Enter, клик и
+закрытие доступны только совпавшим окнам. Неподходящие миниатюры остаются
+приглушёнными, поскольку модель и отпускание Alt принадлежат KWin. Это не
+замена нативной модели отфильтрованным списком.
+
+## Localized switcher (0.32.1)
+The release bundle contains the generated static 40-locale switcher dictionary, six exact labels per locale. Unlike the independent Smooth applet language setting, the KWin-hosted switcher follows the native Qt system locale (English fallback for unsupported locales). Source-only installation generates the same dictionary and localized QML in its temporary staging area; no global translator or KWin setting is changed. The 240 values and the exact six call-site replacement are checked against the generated TS files.
+Русский: переключатель следует системному языку Qt/KWin; выбор языка апплета Smooth не меняет KWin. Все шесть строк локализованы, а клавиатура, расположение и настройки окон остаются штатными.

@@ -1,6 +1,18 @@
 {
-  "KPlugin": {"Id":"online.zombold.smoothplasma.panel","Name":"Smooth Plasma Panel","Name[ru]":"Smooth Plasma — панель","Description":"A new bottom panel; existing panels are untouched","Description[ru]":"Новая нижняя панель; существующие панели не изменяются","Icon":"preferences-desktop-theme","Version":"0.2.0","License":"GPL-3.0-only","EnabledByDefault":true},
-  "X-Plasma-Shell":"plasma-desktop",
-  "X-Plasma-ContainmentCategories":["panel"],
-  "KPackageStructure":"Plasma/LayoutTemplate"
+  "KPlugin": {
+    "Id": "online.zombold.smoothplasma.panel",
+    "Name": "Smooth Plasma Panel",
+    "Name[ru]": "Smooth Plasma — панель",
+    "Description": "A new bottom panel; existing panels are untouched",
+    "Description[ru]": "Новая нижняя панель; существующие панели не изменяются",
+    "Icon": "preferences-desktop-theme",
+    "Version": "0.32.3",
+    "License": "GPL-3.0-only",
+    "EnabledByDefault": true
+  },
+  "X-Plasma-Shell": "plasma-desktop",
+  "X-Plasma-ContainmentCategories": [
+    "panel"
+  ],
+  "KPackageStructure": "Plasma/LayoutTemplate"
 }

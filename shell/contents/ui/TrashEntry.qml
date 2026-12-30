@@ -111,7 +111,7 @@ Item {
     MouseArea{
         id:hit;anchors.fill:parent
         hoverEnabled:true;acceptedButtons:Qt.LeftButton|Qt.RightButton
-        cursorShape:entry.canAct?Qt.PointingHandCursor:Qt.ArrowCursor
+        cursorShape:Qt.ArrowCursor
         onClicked:e=>{
             if(!entry.canAct)return
             entry.forceActiveFocus()

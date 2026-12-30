@@ -5,6 +5,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Dialogs as QD
 ColumnLayout {
     id: root
+    property int inkChoice:0
     property url source: ""
     property var strokes: []
     property bool busy: false
@@ -46,7 +47,7 @@ ColumnLayout {
     RowLayout {Layout.minimumWidth:0;
         visible: picture.status === Image.Ready
         Layout.fillWidth: true
-        SmoothComboBox { id: ink; model: [i18n("Красный"), i18n("Жёлтый"), i18n("Синий"), i18n("Белый")] }
+        SmoothComboBox { id: ink; model: [i18n("Красный"), i18n("Жёлтый"), i18n("Синий"), i18n("Белый")];syncIndex:root.inkChoice;onActivated:root.inkChoice=currentIndex }
         GlassButton { text: i18n("Отмена"); enabled: root.strokes.length > 0 && !root.busy; onClicked: { root.strokes = root.strokes.slice(0,-1); overlay.requestPaint() } }
         GlassButton { text: i18n("Сохранить копию"); enabled: root.strokes.length > 0 && !root.busy; onClicked: saver.open() }
     }

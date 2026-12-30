@@ -1,0 +1,767 @@
+lang	source	translation
+lt	%1 · вклады: %2	%1 · indėliai: %2
+lt	%1 · события: %2	%1 · įvykiai: %2
+lt	%1 КБ/с	%1 KB/s
+lt	%1 МБ/с	%1 MB/s
+lt	%1 активных, %2 профилей	%1 aktyvių, %2 profilių
+lt	%1 д. 	%1 d. 
+lt	%1 ч %2 мин.	%1 val. %2 min.
+lt	%1 ч. %2 мин.	%1 val. %2 min.
+lt	%1ч %2м	%1v %2m
+lt	+5 мин.	+5 min.
+lt	12 часов	12 valandų
+lt	15 мин.	15 min.
+lt	24 часа	24 valandos
+lt	25 мин.	25 min.
+lt	25 минут	25 minutės
+lt	30 дней	30 dienų
+lt	5 мин.	5 min.
+lt	60 мин.	60 min.
+lt	7 дней	7 dienos
+lt	< 1 мин.	< 1 min.
+lt	<1м	<1m
+lt	API раскладки KDE недоступен	KDE klaviatūros išdėstymo API nepasiekiama
+lt	AQI (EU)	AQI (EU)
+lt	AQI (US)	AQI (US)
+lt	Bluetooth	Bluetooth
+lt	CPU, RAM, GPU, батареи, сеть и диски	CPU, RAM, GPU, baterijos, tinklas ir diskai
+lt	Enter копирует выбранную запись и закрывает окно. В целевом окне нажмите Ctrl+V.	Enter nukopijuoja pasirinktą elementą ir užveria langą. Paskirties lange paspauskite Ctrl+V.
+lt	GPU — пик наблюдаемой активности DRM-клиента, не сумма по приложению. Общие клиенты, неподдерживаемые драйверы и недоступные счётчики — «—». Диск — только счётчики чтения и записи в хранилище; сеть по процессам недоступна.	GPU — didžiausias stebėtas DRM kliento aktyvumas, ne programos suma. Bendri klientai, nepalaikomos tvarkyklės ir nepasiekiami skaitikliai — „—“. Diskas — tik saugyklos skaitymo ir rašymo skaitikliai; tinklo duomenys pagal procesus nepasiekiami.
+lt	GPU: %1   Батарея: %2	GPU: %1   Baterija: %2
+lt	GitHub · %1 публичных событий	GitHub · %1 viešų įvykių
+lt	GitHub · вклады: %1	GitHub · indėliai: %1
+lt	HTTPS и доверенный открытый ключ из update.json. Автоматической загрузки и установки нет.	HTTPS ir patikimas viešasis raktas iš update.json. Nėra automatinio atsisiuntimo ir diegimo.
+lt	KDE	KDE
+lt	KDE отклонил изменение или дисплей отключён.	KDE atmetė pakeitimą arba ekranas atjungtas.
+lt	KWallet	KWallet
+lt	KWallet недоступен или закрыт; записи скрыты. Открой SmoothClipboard вручную. Сохранение без шифрования не выполняется.	KWallet nepasiekiama arba uždaryta; įrašai paslėpti. Atverkite SmoothClipboard rankiniu būdu. Be šifravimo neišsaugoma.
+lt	KWin: запрос живого размытия активен	KWin: aktyvi dinaminio suliejimo užklausa
+lt	MPRIS недоступен	MPRIS nepasiekiama
+lt	NetworkManager недоступен	NetworkManager nepasiekiama
+lt	NetworkManager недоступен. Используйте настройки сети KDE.	NetworkManager nepasiekiama. Naudokite KDE tinklo nuostatas.
+lt	OCR изображения	Vaizdų OCR
+lt	OCR недоступен: нужен tesseract с языковыми пакетами.	OCR nepasiekiamas: reikia tesseract ir kalbų paketų.
+lt	OCR: выбрать сохранённый файл	OCR: pasirinkti išsaugotą failą
+lt	QR для текста или ссылки	QR tekstui arba nuorodai
+lt	QR недоступен: запись изменилась или защищена.	QR nepasiekiamas: įrašas pakeistas arba apsaugotas.
+lt	SHA-256 проверен; установка отдельно через локальный скрипт, при отключённой стабильной панели. Активная тестовая панель не изменяется.	SHA-256 patikrintas; diegimas atskirai per vietinį scenarijų, išjungus stabilią skydelio versiją. Aktyvus bandomasis skydelis nekeičiamas.
+lt	Smooth	Smooth
+lt	Smooth %1	Smooth %1
+lt	Spectacle	Spectacle
+lt	UDisks недоступен. Используйте раздел «Устройства» Dolphin или штатный диспетчер KDE.	UDisks nepasiekiama. Naudokite Dolphin skiltį „Įrenginiai“ arba įprastą KDE tvarkytuvę.
+lt	VPN / WireGuard	VPN / WireGuard
+lt	VPN, точка доступа, ночной цвет	VPN, prieigos taškas, naktinė spalva
+lt	Wi-Fi/WWAN включены	Wi-Fi/WWAN įjungta
+lt	Wi-Fi/WWAN выключены	Wi-Fi/WWAN išjungta
+lt	Windows	Langai
+lt	Автоматически показывать устройства	Automatiškai rodyti įrenginius
+lt	Автоматически проверять подписанные обновления	Automatiškai tikrinti pasirašytus naujinimus
+lt	Аккаунт не указан	Paskyra nenurodyta
+lt	Активен	Aktyvus
+lt	Акцент из системной темы / обоев KDE	Akcentas iš sistemos temos / KDE fono
+lt	Аудиосервис недоступен	Garso paslauga nepasiekiama
+lt	А–Я / A–Z	A–Ž / A–Z
+lt	Баланс по экспорту: %1	Likutis pagal eksportą: %1
+lt	Батареи	Baterijos
+lt	Батареи не обнаружены	Baterijų nerasta
+lt	Батарея одновременно с погодой	Baterija kartu su orais
+lt	Батарея рядом с часами	Baterija šalia laikrodžio
+lt	Без данных погоды показывается дата	Nesant orų duomenų rodoma data
+lt	Без доп. столбца	Be papildomo stulpelio
+lt	Без рамки	Be rėmelio
+lt	Безопасно размонтировать выбранный раздел?	Saugiai atjungti pasirinktą skaidinį?
+lt	Белый	Balta
+lt	Ближайшие сети (кэш)	Artimiausi tinklai (podėlis)
+lt	Будет изменён только флаг Hidden, исходный файл сохранится в закрытой резервной копии.	Bus pakeista tik Hidden žyma, pradinis failas bus išsaugotas privačioje atsarginėje kopijoje.
+lt	Буфер и файлы	Iškarpinė ir failai
+lt	Буфер обмена, QR и OCR	Iškarpinė, QR ir OCR
+lt	Быстрые переключатели	Spartieji jungikliai
+lt	В окне ИИ	DI lange
+lt	В папку…	Į aplanką…
+lt	Введите не менее трёх символов	Įveskite bent tris simbolius
+lt	Вернуть прежние обои	Atkurti ankstesnį foną
+lt	Вероятность осадков	Kritulių tikimybė
+lt	Вид меню Пуск	Pradžios meniu rodinys
+lt	Вид музыкальной капсулы, длительность и позиция уведомлений.	Muzikos kapsulės išvaizda, pranešimų trukmė ir vieta.
+lt	Вид островка	Salelės išvaizda
+lt	Вид показателей	Rodiklių rodinys
+lt	Видеокарты	Vaizdo plokštės
+lt	Видеокарты не обнаружены	Vaizdo plokščių nerasta
+lt	Видимость, порядок и группы островков.	Salelių matomumas, tvarka ir grupės.
+lt	Включение точки доступа может отключить текущее Wi-Fi соединение. Продолжить?	Įjungus prieigos tašką gali nutrūkti esamas Wi-Fi ryšys. Tęsti?
+lt	Включить Wi-Fi и мобильную сеть? Обе радиосвязи будут разрешены.	Įjungti Wi-Fi ir mobilųjį tinklą? Abu radijo ryšiai bus leidžiami.
+lt	Включить звук физического микрофона по умолчанию?	Įjungti numatytojo fizinio mikrofono garsą?
+lt	Внешнее кольцо — короткий период, внутреннее — недельный.	Išorinis žiedas — trumpas laikotarpis, vidinis — savaitė.
+lt	Внешние дисплеи с подтверждённым управлением яркостью KDE не обнаружены.	Išorinių ekranų su patvirtintu KDE ryškumo valdymu nerasta.
+lt	Волна появления островков	Salelių atsiradimo banga
+lt	Волна при входе указателя (если KDE не сообщает о появлении)	Banga užvedus žymeklį (jei KDE nepraneša apie atsiradimą)
+lt	Воспроизвести или поставить на паузу	Leisti arba pristabdyti
+lt	Восстановить прежние обои только на этом мониторе?	Atkurti ankstesnį foną tik šiame monitoriuje?
+lt	Время показа уведомления (сек.)	Pranešimo rodymo laikas (sek.)
+lt	Время работы: %1	Veikimo laikas: %1
+lt	Вручную создай отдельный кошелёк SmoothClipboard с непустым паролем в KWalletManager и открой его. Не храни в нём другие данные: приложение получает доступ ко всему этому кошельку. До 20 записей / 64 КиБ. При недоступности сохранения нет.	Rankiniu būdu sukurkite atskirą SmoothClipboard piniginę su netuščiu slaptažodžiu KWalletManager programoje ir ją atverkite. Nelaikykite joje kitų duomenų: programa gauna prieigą prie visos piniginės. Iki 20 įrašų / 64 KiB. Nesant prieigos neišsaugoma.
+lt	Все плееры исключены	Visi grotuvai pašalinti
+lt	Все по центру	Viskas centre
+lt	Все приложения — категории	Visos programos — kategorijomis
+lt	Все приложения — по алфавиту	Visos programos — abėcėlės tvarka
+lt	Все процессы	Visi procesai
+lt	Встреча	Susitikimas
+lt	Встроенные виджеты Plasma настраиваются отдельно через параметры штатного системного трея.	Integruotieji Plasma valdikliai konfigūruojami atskirai per įprasto sistemos dėklo nuostatas.
+lt	Встроенный просмотр файлов и изображений недоступен. Используйте Klipper.	Integruota failų ir vaizdų peržiūra nepasiekiama. Naudokite Klipper.
+lt	Вся сторона экрана	Visa ekrano kraštinė
+lt	Второй календарь недоступен	Antras kalendorius nepasiekiamas
+lt	Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Pasirinkite specialiai paruoštą smooth-agent-targets-v1 JSON tik su vietiniais ID ir būsenomis. Smooth neskaito pokalbių istorijos, paskyrų ar projektų turinio.
+lt	Выбор цвета	Spalvos pasirinkimas
+lt	Выбранные	Pasirinkti
+lt	Выбранный плеер исключён	Pasirinktas grotuvas pašalintas
+lt	Выбранный плеер недоступен	Pasirinktas grotuvas nepasiekiamas
+lt	Выбрано	Pasirinkta
+lt	Выбрать другой рисунок	Pasirinkti kitą piešinį
+lt	Выбрать изображение	Pasirinkti paveikslą
+lt	Выбрать изображение для OCR	Pasirinkti vaizdą OCR atpažinimui
+lt	Выбрать локальное изображение	Pasirinkti vietinį vaizdą
+lt	Выбрать локальные обои	Pasirinkti vietinį foną
+lt	Выбрать локальный текст LRC	Pasirinkti vietinį LRC tekstą
+lt	Выбрать локальный экспорт задач ИИ	Pasirinkti vietinį DI užduočių eksportą
+lt	Выбрать медиаплеер	Pasirinkti medijos grotuvą
+lt	Выбрать рисунок кнопки Пуск	Pasirinkti pradžios mygtuko piešinį
+lt	Выбрать шрифт Smooth	Pasirinkti Smooth šriftą
+lt	Выбрать шрифт…	Pasirinkti šriftą…
+lt	Выбрать экспорт задач	Pasirinkti užduočių eksportą
+lt	Выключить Wi-Fi и мобильную сеть? Соединение может прерваться. Ethernet и Bluetooth не изменятся.	Išjungti Wi-Fi ir mobilųjį tinklą? Ryšys gali nutrūkti. Ethernet ir Bluetooth nepasikeis.
+lt	Выразительная	Išraiškinga
+lt	Выход приложения	Išeiti iš programos
+lt	Где показывать аккаунт	Kur rodyti paskyrą
+lt	Где показывать новые уведомления	Kur rodyti naujus pranešimus
+lt	Горячие клавиши Smooth	Smooth spartieji klavišai
+lt	Горячие клавиши: %1 активны, %2 недоступны	Spartieji klavišai: %1 aktyvūs, %2 nepasiekiami
+lt	Громкость плеера	Grotuvo garsumas
+lt	Громкость приложения	Programos garsumas
+lt	Громкость приложения недоступна	Programos garsumas nepasiekiamas
+lt	Группа / процесс	Grupė / procesas
+lt	Группировать аккаунты по сервису	Grupuoti paskyras pagal paslaugą
+lt	Группировка окон, колесо мыши, переключение рабочих столов и видимость корзины.	Langų grupavimas, pelės ratukas, darbalaukių perjungimas ir šiukšlinės matomumas.
+lt	Группы приложений	Programų grupės
+lt	Данные Bluetooth недоступны	Bluetooth duomenys nepasiekiami
+lt	Данные GPU недоступны	GPU duomenys nepasiekiami
+lt	Данные батареи недоступны	Baterijos duomenys nepasiekiami
+lt	Действие недоступно	Veiksmas nepasiekiamas
+lt	Действие с экспортом задач не подтверждено	Veiksmas su užduočių eksportu nepatvirtintas
+lt	Действия приложения	Programos veiksmai
+lt	Действия с рабочими столами	Darbalaukių veiksmai
+lt	День недели и число	Savaitės diena ir data
+lt	Диск · запись	Diskas · rašymas
+lt	Диск · чтение	Diskas · skaitymas
+lt	Диск: %1  ·  Батарея: %2  ·  CPU: %3 °C	Diskas: %1  ·  Baterija: %2  ·  CPU: %3 °C
+lt	Диск: свободно %1, занято %2	Diskas: laisva %1, užimta %2
+lt	Длина панели	Skydelio ilgis
+lt	Для CalDAV и редактирования используйте календарь KDE.	CalDAV ir redagavimui naudokite KDE kalendorių.
+lt	Для извлечения размонтируйте разделы. Если кнопка недоступна, используйте штатный диспетчер устройств.	Norėdami išimti, atjunkite skaidinius. Jei mygtukas nepasiekiamas, naudokite įprastą įrenginių tvarkytuvę.
+lt	Дней подряд	Dienų iš eilės
+lt	Дней с данными: %1/%2	Dienų su duomenimis: %1/%2
+lt	До полного заряда	Iki pilno įkrovimo
+lt	До разряда	Iki išsikrovimo
+lt	Добавить рабочий стол?	Pridėti darbalaukį?
+lt	Дополнительные горячие клавиши Smooth (только свободные)	Papildomi Smooth spartieji klavišai (tik laisvi)
+lt	Дополнительные локальные экспорты Codex, Claude и T3: ~/.config/smooth-plasma/ai-status.json. Без явно выбранного файла ничего не читается.	Papildomi vietiniai Codex, Claude ir T3 eksportai: ~/.config/smooth-plasma/ai-status.json. Be aiškiai pasirinkto failo niekas neskaitoma.
+lt	Дополнительные плитки	Papildomos plytelės
+lt	Дополнительные системные плитки	Papildomos sistemos plytelės
+lt	Достигнут лимит KWallet: 20 записей / 64 КиБ	Pasiekta KWallet riba: 20 įrašų / 64 KiB
+lt	Доступен	Pasiekiamas
+lt	Другой провайдер	Kitas tiekėjas
+lt	Единицы температуры	Temperatūros vienetai
+lt	Жесты сенсорного экрана	Jutiklinio ekrano gestai
+lt	Живое размытие	Dinaminis suliejimas
+lt	Живое размытие недоступно; используется локальный фон	Dinaminis suliejimas nepasiekiamas; naudojamas vietinis fonas
+lt	Живой спектр только выходного звука (локально)	Gyvas tik išvesties garso spektras (vietinis)
+lt	Жёлтый	Geltona
+lt	Завершения ИИ в капсуле	DI užbaigimai kapsulėje
+lt	Завершить выбранный процесс	Užbaigti pasirinktą procesą
+lt	Завершить процесс	Užbaigti procesą
+lt	Заглушить физический микрофон по умолчанию?	Nutildyti numatytąjį fizinį mikrofoną?
+lt	Загрузить версию %1 (%2 МБ) в локальную папку без установки?	Atsisiųsti versiją %1 (%2 MB) į vietinį aplanką nediegiant?
+lt	Загрузить историю	Įkelti istoriją
+lt	Загрузить старые записи	Įkelti senus įrašus
+lt	Загрузка…	Įkeliama…
+lt	Задача %1	Užduotis %1
+lt	Закрепить %1	Prisegti %1
+lt	Закрепить выбранную запись в Klipper? Не закрепляйте конфиденциальные данные. KDE может сохранить запись между сеансами без шифрования.	Prisegti pasirinktą įrašą Klipper programoje? Neprisekite konfidencialių duomenų. KDE gali išsaugoti įrašą tarp seansų be šifravimo.
+lt	Закрепить выбранный текст в отдельном открытом SmoothClipboard? Не храни в этом кошельке другие данные; доступ KWallet предоставляется ко всему кошельку. Без доступа сохранения не будет.	Prisegti pasirinktą tekstą atskiroje atviroje SmoothClipboard piniginėje? Nelaikykite joje kitų duomenų; KWallet suteikiama prieiga prie visos piniginės. Be prieigos neišsaugoma.
+lt	Закрепить локальные файлы	Prisegti vietinius failus
+lt	Закрепление недоступно. Откройте Klipper.	Prisegimas nepasiekiamas. Atverkite Klipper.
+lt	Закрепление файлов и изображений требует новой версии Klipper. Используйте настройки KDE.	Failų ir vaizdų prisegimui reikia naujesnės Klipper versijos. Naudokite KDE nuostatas.
+lt	Закреплённые записи KWallet обновлены	Prisegti KWallet įrašai atnaujinti
+lt	Закреплённые записи обновлены	Prisegti įrašai atnaujinti
+lt	Закреплённые файлы	Prisegti failai
+lt	Закрыть просмотр	Užverti peržiūrą
+lt	Закрыть уведомление	Užverti pranešimą
+lt	Записи изменились; обнови список KWallet	Įrašai pasikeitė; atnaujinkite KWallet sąrašą
+lt	Запись выбрана в Klipper. Вставьте вручную (Ctrl+V).	Įrašas pasirinktas Klipper programoje. Įdėkite rankiniu būdu (Ctrl+V).
+lt	Запись есть	Įrašas yra
+lt	Запись изменилась или защищена	Įrašas pakeistas arba apsaugotas
+lt	Запись на диск	Rašymas į diską
+lt	Запись недоступна. Откройте Klipper.	Įrašas nepasiekiamas. Atverkite Klipper.
+lt	Запоминать выбор в поиске	Įsiminti paieškos pasirinkimą
+lt	Запоминать выбранные приложения при поиске (локально)	Įsiminti paieškoje pasirinktas programas (vietiškai)
+lt	Запрос выполнен	Užklausa įvykdyta
+lt	Запрошено закрепление в Klipper.	Išsiųsta prisegimo užklausa į Klipper.
+lt	Запрошено открытие в локальном приложении	Išsiųsta atvėrimo vietinėje programoje užklausa
+lt	Запрошено снятие закрепления в Klipper.	Išsiųsta atsegimo užklausa į Klipper.
+lt	Запусти любой MPRIS-плеер	Paleiskite bet kurį MPRIS grotuvą
+lt	Заряд Bluetooth и съёмные носители	Bluetooth įkrova ir keičiamosios laikmenos
+lt	Заряжена	Įkrauta
+lt	Защита неизвестна	Apsauga nežinoma
+lt	Защищённое копирование не подтверждено	Apsaugotas kopijavimas nepatvirtintas
+lt	Защищённое копирование недоступно; обычное копирование кода отключено.	Apsaugotas kopijavimas nepasiekiamas; įprastas kodo kopijavimas išjungtas.
+lt	Знак Smooth	Smooth ženklas
+lt	Значки и числа	Piktogramos ir skaičiai
+lt	Значок звука рядом с часами	Garso piktograma šalia laikrodžio
+lt	Значок сети рядом с часами	Tinklo piktograma šalia laikrodžio
+lt	ИИ	DI
+lt	ИИ · %1	DI · %1
+lt	ИИ: завершили %1	DI: užbaigta %1
+lt	ИИ: завершили %1, ошибок %2	DI: užbaigta %1, klaidų %2
+lt	ИИ: ожидают ответа %1	DI: atsakymo laukia %1
+lt	Игры Steam	Steam žaidimai
+lt	Извлечь размонтированное съёмное устройство?	Išimti atjungtą keičiamąjį įrenginį?
+lt	Изменение не подтверждено; проверьте настройки KDE	Pakeitimas nepatvirtintas; patikrinkite KDE nuostatas
+lt	Изменение применяется только к выбранному дисплею после нажатия кнопки.	Pakeitimas taikomas tik pasirinktam ekranui paspaudus mygtuką.
+lt	Изменение рабочего стола не подтверждено. Проверьте текущее состояние.	Darbalaukio pakeitimas nepatvirtintas. Patikrinkite dabartinę būseną.
+lt	Измените обои штатными средствами KDE.	Pakeiskite foną įprastomis KDE priemonėmis.
+lt	Изображение из Klipper	Vaizdas iš Klipper
+lt	Изображение не удалось открыть	Nepavyko atverti vaizdo
+lt	Изображение недоступно	Vaizdas nepasiekiamas
+lt	Изображение слишком велико или недоступно.	Vaizdas per didelis arba nepasiekiamas.
+lt	Израсходовано	Panaudota
+lt	Израсходовано %1%	Panaudota %1%
+lt	Импорт настроек Smooth	Importuoti Smooth nuostatas
+lt	Импорт оформления	Importuoti apipavidalinimą
+lt	Индикаторы микрофона и камеры	Mikrofono ir kameros indikatoriai
+lt	Индикаторы панели и часы	Skydelio indikatoriai ir laikrodis
+lt	Исключения	Išimtys
+lt	Исключён	Pašalintas
+lt	Исключённые плееры	Pašalinti grotuvai
+lt	Используется в локальном аудио/видеопотоке	Naudojamas vietiniame garso / vaizdo sraute
+lt	Используется история KDE; Smooth её не сохраняет.	Naudojama KDE istorija; Smooth jos nesaugo.
+lt	История выбора удалена	Pasirinkimų istorija ištrinta
+lt	История загружается только по кнопке. Не хранится в Smooth; секреты и коды по известным признакам скрываются.	Istorija įkeliama tik paspaudus mygtuką. Smooth jos nesaugo; slapti duomenys ir kodai slepiami pagal žinomus požymius.
+lt	История изменилась или запись защищена	Istorija pasikeitė arba įrašas apsaugotas
+lt	История изменилась. Выберите запись заново.	Istorija pasikeitė. Pasirinkite įrašą dar kartą.
+lt	История остаётся в Klipper. Файлы и изображения открываются только по вашему выбору.	Istorija lieka Klipper programoje. Failai ir vaizdai atveriami tik jums pasirinkus.
+lt	Источники подписок не настроены или выключены.	Prenumeratų šaltiniai nesukonfigūruoti arba išjungti.
+lt	Итог фокуса в уведомлении	Susikaupimo rezultatas pranešime
+lt	Итоги сохранены без ID и путей	Rezultatai išsaugoti be ID ir kelių
+lt	Как в Windows	Kaip Windows
+lt	Как в системе	Kaip sistemoje
+lt	Как сейчас	Kaip dabar
+lt	Какой лимит показывать	Kurią ribą rodyti
+lt	Календарь KDE	KDE kalendorius
+lt	Календарь вкладов GitHub не настроен или недоступен.	GitHub indėlių kalendorius nesukonfigūruotas arba nepasiekiamas.
+lt	Календарь подключён	Kalendorius prijungtas
+lt	Календарь, таймер, фокус	Kalendorius, laikmatis, susikaupimas
+lt	Камера рядом с часами (при использовании)	Kamera šalia laikrodžio (naudojant)
+lt	Капсула:	Kapsulė:
+lt	Капсула: активные микрофон и камера	Kapsulė: aktyvūs mikrofonas ir kamera
+lt	Капсула: изменение громкости	Kapsulė: garsumo keitimas
+lt	Капсула: количество новых уведомлений	Kapsulė: naujų pranešimų skaičius
+lt	Капсула: управление музыкой при наведении	Kapsulė: muzikos valdymas užvedus žymeklį
+lt	Капсула: ход воспроизведения	Kapsulė: atkūrimo eiga
+lt	Квоты и задачи ИИ	DI kvotos ir užduotys
+lt	Клик переключает окна группы	Spustelėjimas perjungia grupės langus
+lt	Клик текущего рабочего стола открывает обзор	Spustelėjus dabartinį darbalaukį atveriama apžvalga
+lt	Кнопка Пуск	Pradžios mygtukas
+lt	Кнопка Пуск и место открытия	Pradžios mygtukas ir atvėrimo vieta
+lt	Код можно скопировать только 45 секунд после получения выбранного уведомления. Klipper получает метку секрета для исключения из истории; службы синхронизации буфера могут передать код другим устройствам.	Kodą galima nukopijuoti tik per 45 sekundes po pasirinkto pranešimo gavimo. Klipper gauna slaptumo žymą, kad įrašas nepatektų į istoriją; iškarpinės sinchronizavimo paslaugos gali perduoti kodą kitiems įrenginiams.
+lt	Код не найден	Kodas nerastas
+lt	Код подтверждения скрыт	Patvirtinimo kodas paslėptas
+lt	Код скопирован	Kodas nukopijuotas
+lt	Колесо меняет громкость приложения	Ratukas keičia programos garsumą
+lt	Колесо над пустой частью панели	Ratukas virš tuščios skydelio dalies
+lt	Колесо переключает окна группы	Ratukas perjungia grupės langus
+lt	Колесо переключает рабочие столы	Ratukas perjungia darbalaukius
+lt	Кольцо на аккаунт	Žiedas kiekvienai paskyrai
+lt	Команда KWin недоступна. Откройте настройки.	KWin komanda nepasiekiama. Atverkite nuostatas.
+lt	Команда выполнена. Проверяем состояние.	Komanda įvykdyta. Tikrinama būsena.
+lt	Команда недоступна на этой системе	Komanda šioje sistemoje nepasiekiama
+lt	Команда передана KWin; состояние обновляется.	Komanda perduota KWin; būsena atnaujinama.
+lt	Компактный	Kompaktiškas
+lt	Контрастное оформление	Kontrastingas apipavidalinimas
+lt	Копировать код	Kopijuoti kodą
+lt	Копия сохранена	Kopija išsaugota
+lt	Корзина KDE недоступна	KDE šiukšlinė nepasiekiama
+lt	Корзина в панели приложений	Šiukšlinė programų skydelyje
+lt	Крайние группы у границ панели, средняя по центру. Когда места мало, группы сближаются, а часть второстепенных островков временно скрывается. Обычный порядок сохраняется.	Kraštinės grupės prie skydelio kraštų, vidurinė centre. Kai trūksta vietos, grupės suartėja, o kai kurios antrinės salelės laikinai paslepiamos. Įprasta tvarka išlieka.
+lt	Лимит Smooth: 64 закреплённые записи Klipper. Снимите закрепление с одной записи.	Smooth riba: 64 prisegti Klipper įrašai. Atsekite vieną įrašą.
+lt	Лимиты Claude	Claude limitai
+lt	Лимиты Codex	Codex limitai
+lt	Локальная навигация недоступна на этой системе.	Vietinė navigacija šioje sistemoje nepasiekiama.
+lt	Локальная папка стабильных релизов не настроена	Vietinis stabilių leidimų aplankas nesukonfigūruotas
+lt	Локальная подсказка при уходе указателя. Само скрытие и его время определяет KDE.	Vietinė užuomina patraukus žymeklį. Slėpimą ir jo laiką nustato KDE.
+lt	Локальная статистика времени приложений (выключено по умолчанию)	Vietinė programų naudojimo laiko statistika (pagal numatymą išjungta)
+lt	Локальное обновление доступно	Pasiekiamas vietinis naujinimas
+lt	Локальные данные агентов	Vietiniai agentų duomenys
+lt	Локальные задачи ИИ	Vietinės DI užduotys
+lt	Локальные и подписанные обновления	Vietiniai ir pasirašyti naujinimai
+lt	Локальные обновления Smooth	Vietiniai Smooth naujinimai
+lt	Локальные счётчики Telegram, Discord и WhatsApp; штатные счётчики KDE имеют приоритет.	Vietiniai Telegram, Discord ir WhatsApp skaitikliai; įprasti KDE skaitikliai turi pirmenybę.
+lt	Локальные экспорты и прогноз	Vietiniai eksportai ir prognozė
+lt	Локальный аудиосервис недоступен	Vietinė garso paslauga nepasiekiama
+lt	Локальный просмотр недоступен. Откройте запись в Klipper.	Vietinė peržiūra nepasiekiama. Atverkite įrašą Klipper programoje.
+lt	Локальный релиз: %1	Vietinis leidimas: %1
+lt	Лёгкая обратная волна в режиме автоскрытия	Lengva atvirkštinė banga automatinio slėpimo režimu
+lt	Медиаплеер	Medijos grotuvas
+lt	Менеджер программ	Programų tvarkytuvė
+lt	Меньше	Mažiau
+lt	Меню пусто	Meniu tuščias
+lt	Меняются только уже существующие отдельные панели Smooth. Добавление и перенос панели на другой монитор выполняются в редакторе KDE.	Keičiami tik jau esami atskiri Smooth skydeliai. Skydelio pridėjimas ir perkėlimas į kitą monitorių atliekami KDE redaktoriuje.
+lt	Место открытия Пуска	Pradžios meniu atvėrimo vieta
+lt	Микрофон рядом с часами (при использовании)	Mikrofonas šalia laikrodžio (naudojant)
+lt	Модель недавних файлов KDE недоступна	KDE naujausių failų modelis nepasiekiamas
+lt	Модель неизвестна	Modelis nežinomas
+lt	Модуль поиска KDE недоступен	KDE paieškos modulis nepasiekiamas
+lt	Мониторинг	Stebėjimas
+lt	Музыка и капсула	Muzika ir kapsulė
+lt	На панели показываются до 4 выбранных устройств.	Skydelyje rodoma iki 4 pasirinktų įrenginių.
+lt	Наблюдение: %1	Stebėjimas: %1
+lt	Нагрузка по умолчанию — максимум по видеокартам; память и температура — первая карта. «—» означает отсутствие данных.	Numatytoji apkrova — didžiausia iš vaizdo plokščių; atmintis ir temperatūra — pirmosios plokštės. „—“ reiškia duomenų nebuvimą.
+lt	Нагрузка: %1 · VRAM: %2 / %3	Apkrova: %1 · VRAM: %2 / %3
+lt	Назад к истории	Grįžti į istoriją
+lt	Названия и числа	Pavadinimai ir skaičiai
+lt	Найдены панели Smooth: %1	Rasta Smooth skydelių: %1
+lt	Найти в истории…	Ieškoti istorijoje…
+lt	Найти настройку…	Rasti nuostatą…
+lt	Найти панели Smooth	Rasti Smooth skydelius
+lt	Найти песню и текст в Spotify	Rasti dainą ir žodžius Spotify
+lt	Найти приложение или посчитать выражение…	Rasti programą arba apskaičiuoti reiškinį…
+lt	Напоминания из подключённых календарей	Priminimai iš prijungtų kalendorių
+lt	Напомнить за (мин.)	Priminti prieš (min.)
+lt	Настройки KDE	KDE nuostatos
+lt	Настройки Smooth	Smooth nuostatos
+lt	Настройки выбранной панели применены	Pasirinkto skydelio nuostatos pritaikytos
+lt	Настройки дисплеев KDE	KDE ekranų nuostatos
+lt	Настройки истории Klipper	Klipper istorijos nuostatos
+lt	Настройки меню	Meniu nuostatos
+lt	Настройки не найдены	Nuostatų nerasta
+lt	Настройки недоступны. Открой настройки Klipper в системном трее.	Nuostatos nepasiekiamos. Atverkite Klipper nuostatas sistemos dėkle.
+lt	Настройки ночного цвета KDE	KDE naktinės spalvos nuostatos
+lt	Настройки рабочих столов KDE	KDE darbalaukių nuostatos
+lt	Настройки раздела восстановлены	Skilties nuostatos atkurtos
+lt	Настройки сети KDE	KDE tinklo nuostatos
+lt	Настройки уведомлений KDE	KDE pranešimų nuostatos
+lt	Настройки хранения Klipper	Klipper saugyklos nuostatos
+lt	Настройки экрана	Ekrano nuostatos
+lt	Нативная навигация не подтверждена; можно открыть только проверенную папку проекта.	Integruota navigacija nepatvirtinta; galima atverti tik patikrintą projekto aplanką.
+lt	Не менее указанного числа дней: начало серии неизвестно.	Ne mažiau nei nurodytas dienų skaičius: sekos pradžia nežinoma.
+lt	Не смонтирован	Neprijungtas
+lt	Не удалось восстановить настройки раздела	Nepavyko atkurti skilties nuostatų
+lt	Не удалось добавить папку	Nepavyko pridėti aplanko
+lt	Не удалось запустить безопасное обновление.	Nepavyko pradėti saugaus atnaujinimo.
+lt	Не удалось изменить звук; обновите список	Nepavyko pakeisti garso; atnaujinkite sąrašą
+lt	Не удалось обновить подписки.	Nepavyko atnaujinti prenumeratų.
+lt	Не удалось открыть выбранный поиск KDE	Nepavyko atverti pasirinktos KDE paieškos
+lt	Не удалось открыть или изменить закреплённые записи	Nepavyko atverti arba pakeisti prisegtų įrašų
+lt	Не удалось подтвердить подключение. Проверьте сеть в настройках KDE.	Nepavyko patvirtinti ryšio. Patikrinkite tinklą KDE nuostatose.
+lt	Не удалось проверить подписанный релиз.	Nepavyko patikrinti pasirašyto leidimo.
+lt	Не удалось распознать длительность	Nepavyko atpažinti trukmės
+lt	Не удалось сохранить итоги; выбери новый JSON-файл	Nepavyko išsaugoti rezultatų; pasirinkite naują JSON failą
+lt	Не удалось сохранить: выбери новое имя SVG	Nepavyko išsaugoti: pasirinkite naują SVG pavadinimą
+lt	Не удалось сохранить; выбери новый файл .json	Nepavyko išsaugoti; pasirinkite naują .json failą
+lt	Не удалось удалить историю	Nepavyko ištrinti istorijos
+lt	Неактивно	Neaktyvu
+lt	Недавние приложения Smooth	Naujausios Smooth programos
+lt	Недавние файлы KDE	Naujausi KDE failai
+lt	Недавние файлы недоступны	Naujausi failai nepasiekiami
+lt	Недавние файлы этого приложения	Naujausi šios programos failai
+lt	Некорректный ответ аудиосервиса	Netinkamas garso paslaugos atsakymas
+lt	Некорректный ответ ядра	Netinkamas branduolio atsakymas
+lt	Некорректный файл лимитов	Netinkamas ribų failas
+lt	Некоторые значки временно недоступны	Kai kurios piktogramos laikinai nepasiekiamos
+lt	Неполный календарь: неизвестные дни оставлены пустыми.	Nepilnas kalendorius: nežinomos dienos paliktos tuščios.
+lt	Непрозрачность (%):	Neskaidrumas (%):
+lt	Несохранённые данные могут быть потеряны. Отправляется только мягкий SIGTERM.	Neišsaugoti duomenys gali būti prarasti. Siunčiamas tik švelnus SIGTERM.
+lt	Нет активных аудиопотоков	Nėra aktyvių garso srautų
+lt	Нет актуальных данных	Nėra aktualių duomenų
+lt	Нет данных = «—». Для скорости передачи шкала автоматически подстраивается к истории.	Nėra duomenų = „—“. Perdavimo spartos skalė automatiškai pritaikoma pagal istoriją.
+lt	Нет дополнительных значков. Нажмите «Настроить», чтобы выбрать их состав.	Nėra papildomų piktogramų. Spauskite „Konfigūruoti“, kad jas pasirinktumėte.
+lt	Нет доступного плеера	Nėra pasiekiamo grotuvo
+lt	Нет доступного списка в кэше. Выполните поиск сетей в KDE.	Podėlyje nėra pasiekiamo sąrašo. Atlikite tinklų paiešką KDE.
+lt	Нет доступных действий KDE	Nėra pasiekiamų KDE veiksmų
+lt	Нет доступных плееров	Nėra pasiekiamų grotuvų
+lt	Нет задач в экспорте	Eksporte nėra užduočių
+lt	Нет закреплённых записей	Nėra prisegtų įrašų
+lt	Нет записей за этот день	Nėra šios dienos įrašų
+lt	Нет недавних файлов KDE	Nėra naujausių KDE failų
+lt	Нет отображаемых приложений	Nėra rodomų programų
+lt	Нет подключённых источников. Локальный JSON ~/.config/smooth-plasma/limits.json; ключи и запросы к API не используются.	Nėra prijungtų šaltinių. Vietinis JSON ~/.config/smooth-plasma/limits.json; API raktai ir užklausos nenaudojami.
+lt	Нет подключённых устройств с данными о заряде.	Nėra prijungtų įrenginių su įkrovos duomenimis.
+lt	Нет подходящих записей	Nėra tinkamų įrašų
+lt	Нет подходящих процессов	Nėra tinkamų procesų
+lt	Нет подходящих системных инструментов	Nėra tinkamų sistemos įrankių
+lt	Нет приложений в этой категории	Šioje kategorijoje programų nėra
+lt	Нет скрытых приложений	Nėra paslėptų programų
+lt	Нет сохранённых профилей Wi-Fi	Nėra išsaugotų Wi-Fi profilių
+lt	Нет съёмных носителей	Nėra keičiamųjų laikmenų
+lt	Нет уведомлений KDE	Nėra KDE pranešimų
+lt	Нет устройств с доступным зарядом	Nėra įrenginių su pasiekiama įkrovos informacija
+lt	Ничего не найдено в KDE	KDE nieko nerasta
+lt	Новая задача…	Nauja užduotis…
+lt	Новые уведомления KDE	Nauji KDE pranešimai
+lt	Ночной цвет: временная приостановка / возобновление системной командой KWin. Другие блокировки могут остаться активными.	Naktinė spalva: laikinas pristabdymas / atnaujinimas KWin sistemos komanda. Kiti blokavimai gali likti aktyvūs.
+lt	ОЗУ: %1 / %2 ГБ	RAM: %1 / %2 GB
+lt	Оба приложения останутся закреплёнными.	Abi programos liks prisegtos.
+lt	Обзор	Apžvalga
+lt	Обновить и перезапустить	Atnaujinti ir paleisti iš naujo
+lt	Обновление (сек):	Atnaujinimas (sek.):
+lt	Обновление не прошло. Предыдущая версия восстановлена.	Atnaujinti nepavyko. Ankstesnė versija atkurta.
+lt	Обновление подписок…	Atnaujinamos prenumeratos…
+lt	Обновления Smooth	Smooth naujinimai
+lt	Обои изменены на этом мониторе	Fonas šiame monitoriuje pakeistas
+lt	Обои или монитор изменились. Обновите список.	Fonas arba monitorius pasikeitė. Atnaujinkite sąrašą.
+lt	Обои этого монитора	Šio monitoriaus fonas
+lt	Обычная	Įprasta
+lt	Одиночные процессы	Pavieniai procesai
+lt	Ожидает	Laukia
+lt	Ожидание…	Laukiama…
+lt	Окна только с этого монитора	Langai tik iš šio monitoriaus
+lt	Окна: %1	Langai: %1
+lt	Окно перемещено	Langas perkeltas
+lt	Окно уже на экране	Langas jau ekrane
+lt	Операция выполнена	Operacija atlikta
+lt	Операция не подтверждена	Operacija nepatvirtinta
+lt	Операция недоступна или её результат не подтверждён	Operacija nepasiekiama arba jos rezultatas nepatvirtintas
+lt	Основной	Pagrindinis
+lt	Основной и второй календарь, первый день недели, время напоминания. События остаются.	Pagrindinis ir antras kalendorius, pirmoji savaitės diena, priminimo laikas. Įvykiai išlieka.
+lt	Основной календарь	Pagrindinis kalendorius
+lt	Основной календарь недоступен; показан григорианский	Pagrindinis kalendorius nepasiekiamas; rodomas Grigaliaus
+lt	Осталось %1%	Liko %1%
+lt	Островки выбранной панели	Pasirinkto skydelio salelės
+lt	Островки и их порядок	Salelės ir jų tvarka
+lt	Островок	Salelė
+lt	Отдельная иконка для каждого окна	Atskira piktograma kiekvienam langui
+lt	Отдельные островки и предупреждения капсулы не скрываются этими переключателями. В узкой панели видны только помещающиеся значки.	Atskiros salelės ir kapsulės įspėjimai šiais jungikliais neslepiami. Siaurame skydelyje matomos tik telpančios piktogramos.
+lt	Отдельные панели Smooth не найдены	Atskirų Smooth skydelių nerasta
+lt	Отключить профиль «%1»?	Atjungti profilį „%1“?
+lt	Отключён	Išjungtas
+lt	Отключённый экран	Atjungtas ekranas
+lt	Откроется Spotify. Передаются только название и исполнитель; текст зависит от доступности в сервисе.	Bus atidarytas Spotify. Perduodamas tik dainos pavadinimas ir atlikėjas; žodžiai priklauso nuo jų prieinamumo paslaugoje.
+lt	Открытая сеть	Atviras tinklas
+lt	Открытие не подтверждено: обнови экспорт или проверь приложение	Atvėrimas nepatvirtintas: atnaujinkite eksportą arba patikrinkite programą
+lt	Открыть Dolphin	Atverti Dolphin
+lt	Открыть Spotify	Atidaryti Spotify
+lt	Открыть выбранную задачу в приложении %1? Запрос модели не отправляется.	Atverti pasirinktą užduotį programoje %1? Užklausa modeliui nesiunčiama.
+lt	Открыть задачу	Atverti užduotį
+lt	Открыть корзину	Atverti šiukšlinę
+lt	Открыть корзину в файловом менеджере	Atverti šiukšlinę failų tvarkytuvėje
+lt	Открыть локальную папку выбранного проекта?	Atverti pasirinkto projekto vietinį aplanką?
+lt	Открыть настройки автозапуска KDE	Atverti KDE automatinio paleidimo nuostatas
+lt	Открыть профиль GitHub: %1	Atverti GitHub profilį: %1
+lt	Открыть системные настройки	Atverti sistemos nuostatas
+lt	Открыть этот поиск в KRunner	Atverti šią paiešką KRunner
+lt	Отображение календаря и время напоминания	Kalendoriaus rodymas ir priminimo laikas
+lt	Отображение лимитов ИИ	DI ribų rodymas
+lt	Отображение уведомлений и музыки	Pranešimų ir muzikos rodymas
+lt	Оформление и закрепления импортированы	Apipavidalinimas ir prisegti elementai importuoti
+lt	Очистить недавние приложения	Išvalyti naujausias programas
+lt	Очистить недавние приложения Smooth?	Išvalyti naujausias Smooth programas?
+lt	Очистка и перемещение доступны в файловом менеджере.	Valymas ir perkėlimas pasiekiami failų tvarkytuvėje.
+lt	Ошибка	Klaida
+lt	Панели по мониторам	Skydeliai pagal monitorius
+lt	Панель KDE	KDE skydelis
+lt	Панель изменилась. Обновите список.	Skydelis pasikeitė. Atnaujinkite sąrašą.
+lt	Панель не найдена. Измените обои штатными средствами KDE.	Skydelis nerastas. Pakeiskite foną įprastomis KDE priemonėmis.
+lt	Папка закреплений	Prisegtų elementų aplankas
+lt	Папка локальных экспортов лимитов ИИ	Vietinių DI ribų eksportų aplankas
+lt	Папка проекта	Projekto aplankas
+lt	Папка снимков экрана	Ekrano kopijų aplankas
+lt	Первый	Pirmas
+lt	Перейти	Pereiti
+lt	Переключатели записей пользователя изменяют только флаг Hidden. Фактический запуск зависит и от других условий. Системные записи и сценарии запуска управляются в штатном редакторе KDE.	Naudotojo įrašų jungikliai keičia tik Hidden žymą. Faktinis paleidimas priklauso ir nuo kitų sąlygų. Sistemos įrašai ir paleidimo scenarijai valdomi įprastame KDE redaktoriuje.
+lt	Переместить на экран	Perkelti į ekraną
+lt	Перемещение окна не подтверждено	Lango perkėlimas nepatvirtintas
+lt	Перерыв завершён	Pertrauka baigta
+lt	Переставить островки мышью	Pertvarkyti saleles pele
+lt	Перетащи файлы сюда	Vilkite failus čia
+lt	Перетащите на экран	Vilkite į ekraną
+lt	Период: %1 — %2	Laikotarpis: %1 — %2
+lt	Плавные анимации	Sklandžios animacijos
+lt	Плавные переходы	Sklandūs perėjimai
+lt	Плитки	Plytelės
+lt	Плитки или список приложений, размер и режим алфавита. Скрытые приложения и недавние записи сохраняются.	Plytelės arba programų sąrašas, dydis ir abėcėlinis režimas. Paslėptos programos ir naujausi įrašai išlieka.
+lt	По нажатию на часы — только календарь	Paspaudus laikrodį — tik kalendorius
+lt	По островкам	Pagal saleles
+lt	По расписанию	Pagal tvarkaraštį
+lt	По центру	Centre
+lt	По центру панели	Skydelio centre
+lt	Поведение окон и дока	Langų ir doko elgsena
+lt	Погода рядом с часами	Orai šalia laikrodžio
+lt	Подготовить обновление	Paruošti naujinimą
+lt	Подготовка QR…	Ruošiamas QR…
+lt	Подключить .ics	Prijungti .ics
+lt	Подключить локальный календарь iCalendar	Prijungti vietinį iCalendar kalendorių
+lt	Подключить профиль «%1»?	Prijungti profilį „%1“?
+lt	Подменю недоступно	Submeniu nepasiekiamas
+lt	Подписанное обновление выполняется…	Vykdomas pasirašytas atnaujinimas…
+lt	Подписанные обновления Smooth	Pasirašyti Smooth naujinimai
+lt	Подписки iCalendar (HTTPS)	iCalendar prenumeratos (HTTPS)
+lt	Подписки ещё не проверены.	Prenumeratos dar nepatikrintos.
+lt	Подпись Ed25519 проверена. Пакет ещё не загружен.	Ed25519 parašas patikrintas. Paketas dar neatsisiųstas.
+lt	Подпись и SHA-256 проверены. Релиз сохранён, но не установлен.	Parašas ir SHA-256 patikrinti. Leidimas išsaugotas, bet neįdiegtas.
+lt	Поиск KDE не ответил	KDE paieška neatsakė
+lt	Поиск KDE…	KDE paieška…
+lt	Поиск в интернете	Paieška internete
+lt	Поиск по имени или PID…	Ieškoti pagal pavadinimą arba PID…
+lt	Поиск приложения…	Ieškoti programos…
+lt	Поиск только по именам файлов в выбранной папке. Разрешите чтение каждого экспорта отдельно.	Ieškoma tik pagal failų pavadinimus pasirinktame aplanke. Leiskite skaityti kiekvieną eksportą atskirai.
+lt	Поиск файлов, настроек и веб — KRunner	Failų, nuostatų ir žiniatinklio paieška — KRunner
+lt	Поисковая система и вид Пуска	Paieškos sistema ir pradžios meniu išvaizda
+lt	Показаны не все данные. Откройте настройки KDE для полного списка.	Rodomi ne visi duomenys. Visą sąrašą rasite atvėrę KDE nuostatas.
+lt	Показаны сохранённые профили и сети из кэша NetworkManager. Для новой сети, пароля или удаления профиля откройте настройки KDE.	Rodomi išsaugoti profiliai ir tinklai iš NetworkManager podėlio. Naujam tinklui, slaptažodžiui arba profilio ištrynimui atverkite KDE nuostatas.
+lt	Показаны только сопряжённые устройства. Подключение, отключение и сопряжение выполняются в настройках Bluetooth KDE.	Rodomi tik susieti įrenginiai. Prijungimas, atjungimas ir susiejimas atliekami KDE Bluetooth nuostatose.
+lt	Показатели GPU, батарея и значки	GPU rodikliai, baterija ir piktogramos
+lt	Показать все приложения (%1)	Rodyti visas programas (%1)
+lt	Показать недавние файлы	Rodyti naujausius failus
+lt	Показать файл .desktop	Rodyti .desktop failą
+lt	Показать ярлык приложения	Rodyti programos nuorodą
+lt	Показывать завершённые загрузки (локально, выкл. по умолчанию)	Rodyti užbaigtus atsisiuntimus (vietiškai, pagal numatymą išjungta)
+lt	Показывать завершённые загрузки на панели	Rodyti užbaigtus atsisiuntimus skydelyje
+lt	Показывать закреплённые	Rodyti prisegtus
+lt	Показывать название приложения в капсуле	Rodyti programos pavadinimą kapsulėje
+lt	Показывать недавние файлы KDE	Rodyti naujausius KDE failus
+lt	Показывать новые снимки из выбранной папки	Rodyti naujas ekrano kopijas iš pasirinkto aplanko
+lt	Показывать установленные игры Steam (локально)	Rodyti įdiegtus Steam žaidimus (vietiškai)
+lt	Показываются только подтверждённые локальные потоки; отсутствие индикатора не означает, что устройство выключено.	Rodomi tik patvirtinti vietiniai srautai; indikatoriaus nebuvimas nereiškia, kad įrenginys išjungtas.
+lt	Полная дата	Visa data
+lt	Полноэкранный режим не подтверждён KDE. Используются обычные правила капсулы.	Viso ekrano režimas KDE nepatvirtintas. Naudojamos įprastos kapsulės taisyklės.
+lt	Полный	Pilnas
+lt	Полный просмотр недоступен: запись изменилась или защищена.	Visa peržiūra nepasiekiama: įrašas pakeistas arba apsaugotas.
+lt	Положение и скрытие панели	Skydelio padėtis ir slėpimas
+lt	Получать события из настроенных подписок	Gauti įvykius iš sukonfigūruotų prenumeratų
+lt	Порядок быстрых переключателей	Sparčiųjų jungiklių tvarka
+lt	Порядок и состав быстрых плиток.	Sparčiųjų plytelių tvarka ir sudėtis.
+lt	Почасовой прогноз	Valandinė prognozė
+lt	Правила	Taisyklės
+lt	Правила и отображение уведомлений	Pranešimų taisyklės ir rodymas
+lt	Правила приложений действуют только в капсуле Smooth. Общесистемные уведомления KDE не меняются. Выберите правило рядом с приложением в списке уведомлений.	Programų taisyklės galioja tik Smooth kapsulėje. Sisteminiai KDE pranešimai nekeičiami. Pasirinkite taisyklę šalia programos pranešimų sąraše.
+lt	Прежние обои восстановлены	Ankstesnis fonas atkurtas
+lt	При 20% и ниже	Esant 20% ir mažiau
+lt	При следующем открытии KDE разместит меню рядом с выбранным элементом панели.	Kitą kartą atvėrus, KDE išdėstys meniu šalia pasirinkto skydelio elemento.
+lt	При событии, музыке или таймере капсула появится снова	Atsiradus įvykiui, muzikai ar laikmačiui kapsulė vėl pasirodys
+lt	Приблизительное активное время	Apytikslis aktyvus laikas
+lt	Приватность и статистика	Privatumas ir statistika
+lt	Приложение скрыто только в меню. Поиск и закрепления сохранены.	Programa paslėpta tik meniu. Paieška ir prisegimai išsaugoti.
+lt	Приложения %1–%2 из %3 · ЛКМ вперёд, ПКМ назад	Programos %1–%2 iš %3 · kairysis pelės mygtukas pirmyn, dešinysis atgal
+lt	Приложения и Пуск	Programos ir pradžios meniu
+lt	Применить к выбранному дисплею	Taikyti pasirinktam ekranui
+lt	Примерное исчерпание: %1	Apytikslis išnaudojimas: %1
+lt	Приостановить / возобновить	Pristabdyti / tęsti
+lt	Присоединиться к встрече	Prisijungti prie susitikimo
+lt	Проверить	Patikrinti
+lt	Проверка выбранного файла…	Tikrinamas pasirinktas failas…
+lt	Проверка или загрузка подписанного релиза…	Tikrinamas arba atsisiunčiamas pasirašytas leidimas…
+lt	Проверь импортируемые настройки	Patikrinkite importuojamas nuostatas
+lt	Проверять локальную папку релизов	Tikrinti vietinį leidimų aplanką
+lt	Проверяю запись…	Tikrinamas įrašas…
+lt	Прогноз на 7 дней	7 dienų prognozė
+lt	Прогноз на выбранный день	Pasirinktos dienos prognozė
+lt	Прозрачное стекло (%):	Skaidrus stiklas (%):
+lt	Прозрачный фон отдельной панели Smooth	Skaidrus atskiro Smooth skydelio fonas
+lt	Просмотр выбранной записи	Pasirinkto įrašo peržiūra
+lt	Профиль Codex	Codex profilis
+lt	Процент батареи	Baterijos procentas
+lt	Процессы	Procesai
+lt	Работают %1 · ожидают %2 · завершили %3	Vykdoma %1 · laukia %2 · užbaigta %3
+lt	Рабочий стол «%1» будет удалён. Его окна могут быть перемещены на другие рабочие столы.	Darbalaukis „%1“ bus ištrintas. Jo langai gali būti perkelti į kitus darbalaukius.
+lt	Рабочий стол изменился. Повторите действие.	Darbalaukis pasikeitė. Pakartokite veiksmą.
+lt	Раздел	Skiltis
+lt	Размер и сохранение истории настраиваются в Klipper. Закрепление Smooth не меняет его настройки.	Istorijos dydis ir išsaugojimas konfigūruojami Klipper. Smooth prisegimas nekeičia jo nuostatų.
+lt	Размер меню	Meniu dydis
+lt	Размер меню, закреплённые и скрытые приложения	Meniu dydis, prisegtos ir paslėptos programos
+lt	Разметка только выбранного файла. Сохраняется новая самостоятельная SVG-копия; оригинал не изменяется.	Žymimas tik pasirinktas failas. Išsaugoma nauja savarankiška SVG kopija; originalas nekeičiamas.
+lt	Размещать островки по трём группам	Išdėstyti saleles trimis grupėmis
+lt	Разобрать	Išgrupuoti
+lt	Разрешена	Leidžiama
+lt	Разрешить доступ к открытому SmoothClipboard	Leisti prieigą prie atviros SmoothClipboard piniginės
+lt	Разрешить запись автозапуска	Leisti automatinio paleidimo įrašą
+lt	Рамка стекла	Stiklo rėmelis
+lt	Распознавать коды в явно открытых уведомлениях (только копирование по кнопке)	Atpažinti kodus aiškiai atvertuose pranešimuose (kopijuoti tik mygtuku)
+lt	Режим пустой капсулы	Tuščios kapsulės režimas
+lt	Релиз изменился. Проверьте обновления заново.	Leidimas pasikeitė. Dar kartą patikrinkite naujinimus.
+lt	Ресурсы системы	Sistemos ištekliai
+lt	Ручной размер	Rankinis dydis
+lt	Ручной размер меняется в редакторе панели KDE.	Rankinis dydis keičiamas KDE skydelio redaktoriuje.
+lt	С данными GPU	Su GPU duomenimis
+lt	Самый израсходованный	Labiausiai išnaudotas
+lt	Сброс: %1	Atstatymas: %1
+lt	Сбросить настройки раздела «%1»?	Atstatyti skilties „%1“ nuostatas?
+lt	Сбросить раздел	Atstatyti skiltį
+lt	Сведения Bluetooth недоступны	Bluetooth informacija nepasiekiama
+lt	Сведения недоступны	Informacija nepasiekiama
+lt	Свернуть список	Suskleisti sąrašą
+lt	Сверху слева	Viršuje kairėje
+lt	Сверху справа	Viršuje dešinėje
+lt	Сводка Smooth	Smooth suvestinė
+lt	Свой рисунок	Savas piešinys
+lt	Свой текст	Savas tekstas
+lt	Свой текст капсулы	Savas kapsulės tekstas
+lt	Своя	Sava
+lt	Свёрнуто	Suskleista
+lt	Сейчас играет	Dabar groja
+lt	Сеть · отправка	Tinklas · siuntimas
+lt	Сеть · приём	Tinklas · gavimas
+lt	Синхронизация подписок выключена.	Prenumeratų sinchronizavimas išjungtas.
+lt	Системные настройки	Sistemos nuostatos
+lt	Системные настройки и диспетчер задач	Sistemos nuostatos ir užduočių tvarkytuvė
+lt	Системные показатели	Sistemos rodikliai
+lt	Системный или непроверенный процесс	Sisteminis arba nepatikrintas procesas
+lt	Системный трей	Sistemos dėklas
+lt	Системный трей: %1 значков	Sistemos dėklas: %1 piktogramų
+lt	Скачать проверенный пакет	Atsisiųsti patikrintą paketą
+lt	Скорость %1%/ч · прогноз к сбросу %2%	Sparta %1%/val. · prognozė iki atstatymo %2%
+lt	Скорость диска	Disko sparta
+lt	Скругление углов (%)	Kampų apvalinimas (%)
+lt	Скрывать уведомления Smooth поверх полноэкранного окна	Slėpti Smooth pranešimus virš viso ekrano lango
+lt	Скрыт	Paslėptas
+lt	Скрыта	Paslėpta
+lt	Скрытые приложения	Paslėptos programos
+lt	Скрыть запись автозапуска	Slėpti automatinio paleidimo įrašą
+lt	Скрыть из меню приложений	Slėpti iš programų meniu
+lt	Скрыть приложение в капсуле	Slėpti programą kapsulėje
+lt	Скрыть текущее в капсуле	Slėpti dabartinį elementą kapsulėje
+lt	Скрыть уведомления	Slėpti pranešimus
+lt	Следующие приложения	Kitos programos
+lt	Смена раскладки не подтверждена	Išdėstymo keitimas nepatvirtintas
+lt	Сменить .ics	Pakeisti .ics
+lt	Смешанное состояние	Mišri būsena
+lt	Смонтирован	Prijungtas
+lt	Смонтировать и открыть выбранный съёмный раздел?	Prijungti ir atverti pasirinktą keičiamąjį skaidinį?
+lt	Снизу слева	Apačioje kairėje
+lt	Снизу справа	Apačioje dešinėje
+lt	Снимок профиля	Profilio momentinė kopija
+lt	Снять закрепление выбранной записи в Klipper?	Atsegti pasirinktą Klipper įrašą?
+lt	Событие…	Įvykis…
+lt	События за выбранный период: %1	Įvykiai per pasirinktą laikotarpį: %1
+lt	События: %1	Įvykiai: %1
+lt	Содержимое корзины будет удалено без возможности восстановления.	Šiukšlinės turinys bus ištrintas be galimybės atkurti.
+lt	Содержимое:	Turinys:
+lt	Создать новый рабочий стол в конце списка?	Sukurti naują darbalaukį sąrašo pabaigoje?
+lt	Создать папку закреплений	Sukurti prisegtų elementų aplanką
+lt	Состояние неизвестно	Būsena nežinoma
+lt	Состояние профиля подтверждено	Profilio būsena patvirtinta
+lt	Состояние системы	Sistemos būsena
+lt	Сохранено	Išsaugota
+lt	Сохранить в KWallet	Išsaugoti KWallet
+lt	Сохранить итоги задач ИИ	Išsaugoti DI užduočių rezultatus
+lt	Сохранить копию	Išsaugoti kopiją
+lt	Сохранить настройки Smooth	Išsaugoti Smooth nuostatas
+lt	Сохранить новую размеченную копию SVG	Išsaugoti naują pažymėtą SVG kopiją
+lt	Сохранить островки выбранной панели	Išsaugoti pasirinkto skydelio saleles
+lt	Сохранённые сети Wi-Fi	Išsaugoti Wi-Fi tinklai
+lt	Список событий сокращён до 500 записей.	Įvykių sąrašas sutrumpintas iki 500 įrašų.
+lt	Спокойные анимации без прыжков	Ramios animacijos be šuolių
+lt	Средняя кнопка закрывает окно	Vidurinysis mygtukas užveria langą
+lt	Ссылки	Nuorodos
+lt	Старт	Pradžia
+lt	Старые локальные	Seni vietiniai
+lt	Старые локальные записи без шифрования. Они не переносятся автоматически. Здесь можно только просмотреть, скопировать или удалить прежние записи.	Seni vietiniai įrašai be šifravimo. Jie automatiškai neperkeliami. Čia galite tik peržiūrėti, kopijuoti ar ištrinti ankstesnius įrašus.
+lt	Статус устарел	Būsena pasenusi
+lt	Стоматолог завтра в 15:30	Odontologas rytoj 15:30
+lt	Сторона экрана	Ekrano kraštinė
+lt	Сумма по умолчанию	Numatytoji suma
+lt	Существующий StatusNotifierWatcher недоступен. Штатный трей не изменён.	Esamas StatusNotifierWatcher nepasiekiamas. Įprastas sistemos dėklas nepakeistas.
+lt	Существующих профилей нет. Создание доступно в настройках KDE.	Esamų profilių nėra. Kurti galima KDE nuostatose.
+lt	Счётчики сообщений по заголовкам приложений	Pranešimų skaitikliai pagal programų antraštes
+lt	Таймер: 1ч 30м, 90 сек…	Laikmatis: 1v 30m, 90 sek.…
+lt	Также будут применены указанные в файле настройки групп островков, оформления, Пуска, единиц температуры и первого дня недели.	Taip pat bus pritaikytos faile nurodytos salelių grupių, apipavidalinimo, pradžios meniu, temperatūros vienetų ir pirmos savaitės dienos nuostatos.
+lt	Текст композиции	Dainos žodžiai
+lt	Текст скрыт	Tekstas paslėptas
+lt	Текущее сетевое соединение может прерваться. NetworkManager управляет остальными сохранёнными профилями.	Dabartinis tinklo ryšys gali nutrūkti. NetworkManager valdo likusius išsaugotus profilius.
+lt	Текущие	Dabartiniai
+lt	Тема и прозрачность	Tema ir skaidrumas
+lt	Тема, акцент, стекло, скругление, рамка, тени, анимации и шрифт.	Tema, akcentas, stiklas, apvalinimas, rėmelis, šešėliai, animacijos ir šriftas.
+lt	Тема: %1, прозрачность: %2%. Папки и закрепления будут заменены. Личные данные и приватные переключатели не импортируются.	Tema: %1, skaidrumas: %2%. Aplankai ir prisegti elementai bus pakeisti. Asmeniniai duomenys ir privatumo jungikliai neimportuojami.
+lt	Температура CPU: %1	CPU temperatūra: %1
+lt	Температура: %1	Temperatūra: %1
+lt	Тени островков (%)	Salelių šešėliai (%)
+lt	Тени по умолчанию выключены. Контрастный режим сохраняет читаемую рамку без теней.	Pagal numatymą šešėliai išjungti. Kontrastinis režimas išlaiko įskaitomą rėmelį be šešėlių.
+lt	Тихий режим капсулы	Tylusis kapsulės režimas
+lt	Тишина	Tyla
+lt	Только настройки Smooth. Закрепления, личные данные, приватные источники и настройки KDE не меняются.	Tik Smooth nuostatos. Prisegimai, asmeniniai duomenys, privatūs šaltiniai ir KDE nuostatos nekeičiami.
+lt	Только промежутки между островками. Колесо над значками, открытыми панелями и ползунками работает как раньше.	Tik tarpai tarp salelių. Ratukas virš piktogramų, atvertų skydelių ir slankiklių veikia kaip anksčiau.
+lt	Только процессы текущего пользователя. Защищённые и неподтверждённые процессы недоступны для завершения. CPU — доля общей мощности системы; RAM может включать общие страницы.	Tik dabartinio naudotojo procesai. Apsaugotų ir nepatvirtintų procesų užbaigti negalima. CPU — bendros sistemos galios dalis; RAM gali apimti bendrinamus puslapius.
+lt	Только съёмные, несистемные устройства. Принудительное извлечение и отключение соседних дисков не выполняются.	Tik keičiamieji, nesisteminiai įrenginiai. Priverstinis išėmimas ir gretimų diskų atjungimas neatliekami.
+lt	Только текущие обои и выбранный вами локальный файл. Другие экраны и стиль стекла не меняются.	Tik dabartinis fonas ir jūsų pasirinktas vietinis failas. Kiti ekranai ir stiklo stilius nekeičiami.
+lt	Только уже сохранённые профили; ключи и пароли не читаются.	Tik jau išsaugoti profiliai; raktai ir slaptažodžiai neskaitomi.
+lt	Тонировка стекла (%)	Stiklo atspalvis (%)
+lt	Точка	Taškas
+lt	Требуется ручное восстановление пакета.	Paketą reikia atkurti rankiniu būdu.
+lt	Трей KDE недоступен	KDE sistemos dėklas nepasiekiamas
+lt	У кнопки Пуск	Prie pradžios mygtuko
+lt	Уведомление изменилось или код устарел	Pranešimas pasikeitė arba kodas paseno
+lt	Уведомления · %1	Pranešimai · %1
+lt	Углы относятся только к открытой панели Smooth на её экране. Пока панель закрыта, уведомление остаётся в капсуле. Положение системных баннеров меняется в настройках KDE.	Kampai taikomi tik atvertam Smooth skydeliui jo ekrane. Kol skydelis užvertas, pranešimas lieka kapsulėje. Sisteminių juostų padėtis keičiama KDE nuostatose.
+lt	Удалится только локальный список Smooth, не история KDE.	Bus ištrintas tik vietinis Smooth sąrašas, ne KDE istorija.
+lt	Удалить выбранную закреплённую запись?	Ištrinti pasirinktą prisegtą įrašą?
+lt	Удалить локальную статистику	Ištrinti vietinę statistiką
+lt	Удалить рабочий стол?	Ištrinti darbalaukį?
+lt	Удалить текущий рабочий стол	Ištrinti dabartinį darbalaukį
+lt	Удалённый источник обновлений не настроен или выключен.	Nuotolinis naujinimų šaltinis nesukonfigūruotas arba išjungtas.
+lt	Укажи название и время ЧЧ:ММ	Nurodykite pavadinimą ir laiką VV:MM
+lt	Управление музыкой в капсуле	Muzikos valdymas kapsulėje
+lt	Управление панелями недоступно; используйте редактор KDE	Skydelių valdymas nepasiekiamas; naudokite KDE redaktorių
+lt	Установить выбранные обои только на этом мониторе?	Nustatyti pasirinktą foną tik šiame monitoriuje?
+lt	Установить подписанную версию %1 и перезапустить только оболочку Plasma? При сбое предыдущая версия будет восстановлена.	Įdiegti pasirašytą versiją %1 ir iš naujo paleisti tik Plasma apvalkalą? Kilus klaidai bus atkurta ankstesnė versija.
+lt	Установлена версия %1	Įdiegta versija %1
+lt	Установлено %1 · релиз %2	Įdiegta %1 · leidimas %2
+lt	Устройств: %1	Įrenginių: %1
+lt	Устройства Bluetooth KDE	KDE Bluetooth įrenginiai
+lt	Учитывать режим энергосбережения	Atsižvelgti į energijos taupymo režimą
+lt	Учтено за неделю: %1 · дней с данными: %2/7	Per savaitę užfiksuota: %1 · dienų su duomenimis: %2/7
+lt	Учёт времени приложений (локально)	Programų naudojimo laiko apskaita (vietiškai)
+lt	Файл настроек не подходит	Nuostatų failas netinka
+lt	Файл не прошёл проверку. Нужен свежий локальный экспорт с известными полями и доступными папками проектов.	Failas nepatikrintas. Reikia naujo vietinio eksporto su žinomais laukais ir pasiekiamais projektų aplankais.
+lt	Файлы добавлены в закладки	Failai pridėti prie žymelių
+lt	Файлы и изображения KDE	KDE failai ir vaizdai
+lt	Файлы и изображения хранит Klipper. Сохранение между сеансами и лимит истории настраиваются в KDE; шифрование не гарантируется.	Failus ir vaizdus saugo Klipper. Išsaugojimas tarp seansų ir istorijos riba nustatomi KDE; šifravimas negarantuojamas.
+lt	Файлы из Klipper	Failai iš Klipper
+lt	Файлы из индекса KDE	Failai iš KDE indekso
+lt	Физический источник по умолчанию	Numatytasis fizinis šaltinis
+lt	Физический источник по умолчанию недоступен	Numatytasis fizinis šaltinis nepasiekiamas
+lt	Фокус завершён: %1 мин.	Susikaupimas baigtas: %1 min.
+lt	Формат времени	Laiko formatas
+lt	Формат часов, секунды и дата	Laikrodžio formatas, sekundės ir data
+lt	Форматы часов, даты и пустой капсулы. Пользовательский текст сохраняется.	Laikrodžio, datos ir tuščios kapsulės formatai. Naudotojo tekstas išsaugomas.
+lt	Цвет акцента	Akcento spalva
+lt	Цвет акцента (#RRGGBB):	Akcento spalva (#RRGGBB):
+lt	Цвет стекла по обоям	Stiklo spalva pagal foną
+lt	Часть подписок недоступна. Показаны только полученные события.	Dalis prenumeratų nepasiekiama. Rodomi tik gauti įvykiai.
+lt	Часть профилей не успела обновиться	Dalis profilių nespėjo atsinaujinti
+lt	Часы и календарь	Laikrodis ir kalendorius
+lt	Часы и капсула	Laikrodis ir kapsulė
+lt	Чем выше значение, тем плотнее стекло. Для островков тонировка ограничена 30–95%.	Kuo didesnė vertė, tuo tankesnis stiklas. Salelių atspalvis ribojamas iki 30–95%.
+lt	Числа показывают	Skaičiai rodo
+lt	Читаю…	Skaitoma…
+lt	Чтение диска	Disko skaitymas
+lt	Шрифт Inter (только Smooth)	Inter šriftas (tik Smooth)
+lt	Шрифт Smooth	Smooth šriftas
+lt	Шрифт Smooth: %1	Smooth šriftas: %1
+lt	Шрифт меняется только внутри Smooth; системный шрифт KDE не изменяется.	Šriftas keičiamas tik Smooth viduje; KDE sistemos šriftas nekeičiamas.
+lt	Экран Plasma %1	Plasma ekranas %1
+lt	Экспорт и импорт оформления	Apipavidalinimo eksportas ir importas
+lt	Экспорт итогов содержит только количество задач по провайдерам и статусам, без ID, путей и токенов. Наличие задачи у провайдера подтверждается только выбранным экспортом.	Rezultatų eksporte yra tik užduočių skaičius pagal tiekėjus ir būsenas, be ID, kelių ir prieigos raktų. Užduoties buvimą pas tiekėją patvirtina tik pasirinktas eksportas.
+lt	Экспорт оформления	Eksportuoti apipavidalinimą
+lt	Экспорт только числа задач	Eksportuoti tik užduočių skaičių
+lt	Экспорт устарел: действия недоступны. Подготовь новый экспорт.	Eksportas pasenęs: veiksmai nepasiekiami. Paruoškite naują eksportą.
+lt	Эскиз недоступен	Miniatiūra nepasiekiama
+lt	Эта панель заблокирована или экран недоступен. Изменения отключены.	Šis skydelis užrakintas arba ekranas nepasiekiamas. Pakeitimai išjungti.
+lt	Это недавние публичные события, а не календарь вкладов.	Tai naujausi vieši įvykiai, o ne indėlių kalendorius.
+lt	Эффекты рабочего стола	Darbalaukio efektai
+lt	Явные источники из calendar-subscriptions.json. Только чтение, без записи в календарь.	Aiškiai nurodyti šaltiniai iš calendar-subscriptions.json. Tik skaitymas, be įrašymo į kalendorių.
+lt	Ядро не отвечает	Branduolys neatsako
+lt	Язык меняет только интерфейс Smooth. Системные диалоги KDE остаются на языке системы.	Kalba keičia tik Smooth sąsają. KDE sistemos dialogai lieka sistemos kalba.
+lt	Яркость внешних дисплеев	Išorinių ekranų ryškumas
+lt	не показывать	nerodyti
+lt	только число	tik skaičius
+lt	эта панель	šis skydelis
+lt	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  ввод для поиска	← → ↑ ↓  ·  Enter  ·  1–9  ·  Del  ·  rašykite paieškai
+lt	↑↓ — выбор, Space — просмотр, Enter — копировать. Ctrl+P — закрепить. Вставь вручную Ctrl+V в нужном приложении.	↑↓ — pasirinkti, Space — peržiūrėti, Enter — kopijuoti. Ctrl+P — prisegti. Įdėkite rankiniu būdu Ctrl+V reikiamoje programoje.
+lt	↑↓, Home/End — выбор; пробел — просмотр; Enter — копирование и закрытие. В целевом окне нажмите Ctrl+V.	↑↓, Home/End: pasirinkti; tarpas: peržiūra; Enter: kopijuoti ir užverti. Paskirties lange spauskite Ctrl+V.

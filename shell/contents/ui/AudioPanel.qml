@@ -166,7 +166,7 @@ ColumnLayout {
                         Layout.fillWidth:true
                         model:panel.audio.outputs
                         textRole:"label"
-                        currentIndex:panel.findOutput(modelData.sink)
+                        syncIndex:panel.findOutput(modelData.sink)
                         enabled:!panel.busy && model.length>1
                         Accessible.name:i18n("Выход приложения")
                         onActivated:function(index) { if (index>=0 && index<panel.audio.outputs.length && panel.audio.outputs[index].id!==modelData.sink) panel.action("move",modelData,panel.audio.outputs[index]) }

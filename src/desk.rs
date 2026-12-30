@@ -218,10 +218,10 @@ fn screenshot_rows(dir:&Path)->Option<Vec<(u64,String,String,u64)>>{
 }
 pub fn screenshots(token:&str)->String{
  let unavailable=r#"{"available":false,"items":[]}"#;
- let folder=if token=="default"{
-  run("xdg-user-dir",&["PICTURES"],4096,"2s").map(|s|PathBuf::from(s.trim()).join("Screenshots")).filter(|p|p.is_absolute())
- }else{apps::unhex(token).filter(|s|s.len()<=4096&&!s.chars().any(|c|c.is_control())).map(PathBuf::from).filter(|p|p.is_absolute())};
+ let folder=apps::unhex(token).filter(|s|s.len()<=4096&&!s.chars().any(|c|c.is_control())).map(PathBuf::from).filter(|p|p.is_absolute()&&p!=Path::new("/"));
  let Some(dir)=folder else{return unavailable.into()};
+ // A user-selected directory only; never resolve a default or walk subdirectories.
+ if fs::symlink_metadata(&dir).map(|m|!m.is_dir()||m.file_type().is_symlink()).unwrap_or(true){return unavailable.into()};
  let Some(rows)=screenshot_rows(&dir)else{return unavailable.into()};
  let out=rows.into_iter().map(|(t,n,p,b)|format!(r#"{{"name":{},"url":{},"modified":{t},"bytes":{b},"safe":true}}"#,json::string(&n),json::string(&p))).collect::<Vec<_>>();
  format!(r#"{{"available":true,"items":[{}]}}"#,out.join(","))
@@ -255,5 +255,18 @@ pub fn idle()->String{
  #[test]fn dbus_json_forms(){let v=parse(r#"{"type":"as","data":[["one","two"]]}"#).unwrap();assert_eq!(history_values(&v).unwrap(),["one","two"]);let v=parse(r#"{"type":"as","data":["one","two"]}"#).unwrap();assert_eq!(history_values(&v).unwrap(),["one","two"]);}
  #[test]fn qr_matrix(){let v=parse(&qr_code("68656c6c6f")).unwrap();let n=v.get("size").unwrap().num().unwrap()as usize;assert!(n>=21);assert_eq!(v.get("rows").unwrap().arr().unwrap().len(),n);assert_eq!(qr_code("bad"),"null");}
  #[test]fn screenshot_list_metadata_only(){let d=std::env::temp_dir().join(format!("smooth-screens-{}",std::process::id()));fs::create_dir_all(&d).unwrap();fs::write(d.join("shot.png"),b"metadata-only").unwrap();fs::write(d.join("unrelated.txt"),b"not image").unwrap();fs::write(d.join(".hidden.png"),b"x").unwrap();let rows=screenshot_rows(&d).unwrap();assert_eq!(rows.len(),1);assert_eq!(rows[0].1,"shot.png");fs::remove_dir_all(d).unwrap();}
+ #[test]fn screenshot_explicit_scope(){
+  let d=std::env::temp_dir().join(format!("smooth-shot-scope-{}",std::process::id()));fs::create_dir_all(&d).unwrap();
+  let selected=d.join("selected");fs::create_dir_all(&selected).unwrap();
+  fs::write(selected.join("shot.png"),b"synthetic").unwrap();fs::create_dir_all(selected.join("other")).unwrap();
+  fs::write(selected.join("other/hidden.png"),b"synthetic").unwrap();
+  let link=d.join("link");std::os::unix::fs::symlink(&selected,&link).unwrap();
+  let hex=|p:&Path|p.to_str().unwrap().bytes().map(|b|format!("{b:02x}")).collect::<String>();
+  assert!(screenshots("default").contains("\"available\":false"));
+  assert!(screenshots("2f").contains("\"available\":false"));
+  assert!(screenshots(&hex(&link)).contains("\"available\":false"));
+  let out=screenshots(&hex(&selected));assert!(out.contains("shot.png"));assert!(!out.contains("hidden.png"));
+  fs::remove_dir_all(d).unwrap();
+ }
  #[test]fn local_paths(){assert_eq!(local_url("/tmp/a b.png"),"file:///tmp/a%20b.png");assert!(!valid_image(Path::new("/etc/passwd")));assert!(!valid_image(Path::new("x.png")));}
 }

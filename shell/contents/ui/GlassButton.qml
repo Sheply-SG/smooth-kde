@@ -12,6 +12,7 @@ QQC2.Button {
  // Wrap resource labels before raising a button's height. Native Qt applies DPI.
  property bool compactLabel:false
  property bool leadingLabel:false
+ property bool centeredIconOnly:false
  font.family:colors.fontFamily
  font.pixelSize:colors.px(12)
  font.weight:Font.Medium
@@ -44,7 +45,9 @@ QQC2.Button {
  }
  contentItem:RowLayout{
    spacing:colors.unit(6)
-   SystemGlyph{source:b.icon.name;visible:!!b.icon.name;Layout.preferredWidth:colors.unit(18);Layout.preferredHeight:colors.unit(18);ink:colors.fg;fallbackColor:ink}
+   Item{visible:!!b.icon.name;Layout.preferredWidth:colors.unit(18);Layout.preferredHeight:colors.unit(18);Layout.fillWidth:b.centeredIconOnly&&!b.text
+       SystemGlyph{anchors.centerIn:parent;width:colors.unit(18);height:colors.unit(18);source:b.icon.name;ink:colors.fg;fallbackColor:ink}
+   }
    Text{id:label;font:b.font;text:b.text;textFormat:Text.PlainText;visible:!!text;color:colors.fg;horizontalAlignment:b.leadingLabel?(b.mirrored?Text.AlignRight:Text.AlignLeft):Text.AlignHCenter;verticalAlignment:Text.AlignVCenter
         wrapMode:b.compactLabel?Text.NoWrap:Text.WrapAtWordBoundaryOrAnywhere
         elide:b.compactLabel?Text.ElideRight:Text.ElideNone
