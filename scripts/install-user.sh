@@ -46,6 +46,8 @@ mkdir -p "$stage/shell/contents/bin"
 install -m 755 dist/smooth-kde-core "$stage/shell/contents/bin/smooth-kde-core"
 if test -x dist/smooth-kwallet-helper; then install -m 755 dist/smooth-kwallet-helper "$stage/shell/contents/bin/smooth-kwallet-helper"; fi
 test -f "$stage/shell/metadata.json"
+# Source archives may preserve old mtimes. Invalidate only staged Smooth QML/JS.
+python3 scripts/refresh-qml-timestamps.py --staged-package "$stage/shell"
 sh scripts/install_smooth_i18n.sh "$stage/i18n"
 if test -e "$dest" || test -L "$dest"; then
     test -d "$dest" && test ! -L "$dest" && grep -Eq '"Id"[[:space:]]*:[[:space:]]*"online.zombold.smoothshell"' "$dest/metadata.json" || { smooth_say "The path belongs to another package. Aborting." "Путь занят другим пакетом. Отмена." >&2; exit 1; }

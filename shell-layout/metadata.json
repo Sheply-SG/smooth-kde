@@ -5,7 +5,7 @@
     "Name[ru]": "Smooth Shell — единая панель",
     "Description": "Unified Smooth-like dock with native KDE tray",
     "Icon": "preferences-desktop-theme",
-    "Version": "0.32.6",
+    "Version": "0.32.7",
     "License": "GPL-3.0-only",
     "EnabledByDefault": true
   },
