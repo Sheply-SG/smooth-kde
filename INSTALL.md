@@ -12,7 +12,7 @@ Install the development tools provided by your distribution: Rust/Cargo, Python 
 ./scripts/install-user.sh
 ```
 
-The installer stages the package and 40 versioned localization catalogs in your XDG data directory, retaining a backup of any previous package. It does not activate the widget, alter existing panels or install system packages. No sudo is needed.
+The installer stages the package and 40 versioned localization catalogs in your XDG data directory, retaining a backup of any previous package. It does not activate the widget, alter existing panels or install system packages. No sudo is needed. The install, restore and uninstall prompts use Russian for a Russian message locale and English otherwise, even before KDE catalogs are installed. They honor LC_ALL, LC_MESSAGES, LANG and LANGUAGE preferences outside C/POSIX. Package checks and confirmation keys are unchanged.
 
 ## 2. Add the widget
 

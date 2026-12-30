@@ -1,6 +1,6 @@
 # Public source candidate review (0.29.1)
 
-Allowlisted 323 source/document/data files (5222109 bytes), before this manifest and report. Every listed file is SHA256-pinned in PUBLIC-MANIFEST.sha256. No symlinks, executable binaries, compiled objects, logs, build caches or packaged release artifacts included. Binary data consists only of Inter under OFL, the original attributed 64px Smooth icon and six reviewed synthetic UI screenshots (three 0.28, three 0.29); PNG chunks contain no text or EXIF.
+Allowlisted 324 source/document/data files (5232190 bytes), before this manifest and report. Every listed file is SHA256-pinned in PUBLIC-MANIFEST.sha256. No symlinks, executable binaries, compiled objects, logs, build caches or packaged release artifacts included. Binary data consists only of Inter under OFL, the original attributed 64px Smooth icon and six reviewed synthetic UI screenshots (three 0.28, three 0.29); PNG chunks contain no text or EXIF.
 
 Source delta against final 0.29.0: public patch version and immutable catalog name, previously reviewed generator change removing frozen KDE translations, neutral provider marks instead of optional vendor contours, source-only documentation and retained license notices. All new 0.29 code, including switcher placement/preferences JavaScript, is retained. The stable integration tree was not modified.
 
@@ -10,4 +10,4 @@ Static scan: zero personal host/domain mentions, private actual home paths, inte
 
 The complete original upstream archive is not bundled. All 40 original GPL dictionaries are hash-verified; upstream sources and full license/credit references appear in upstream/NOTICE.md and THIRD-PARTY-NOTICES.md. No personal desktop screenshots or user data are included.
 
-Only local staging was performed; no external publication occurred.
+The 0.29.1 source edition was published after its original review. This installer-locale follow-up adds English fallback and Russian message-locale prompts to three shell scripts; no other runtime behavior, native integration or UI changed. Synthetic tests exercise 13 locale combinations, actual restore/uninstall in separate temporary XDG data, cancel and failure paths, and shell syntax; all 3 regression tests passed.
