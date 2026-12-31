@@ -1,3 +1,9 @@
+# Public source review — 0.32.10 update
+
+Exact sanitized public 0.32.9 source baseline plus optional X11 compatibility split and accompanying test/documentation. Versioned domain smooth_kde_ui_v0_32_10 contains the same 42,600 app and 240 switcher values. The previous native binaries are unchanged; no private Kali binary enters this public distribution. A simulated KDE module without the legacy type reproduces the original compile failure, then successfully loads the corrected card with icon/title fallback. Actual Qt6.8.2 SDK loads the supported optional component and updates its winId binding. The public source screenshot fixture is generated separately for testing, not distributed. No actual user windows, settings, clipboard or account content were accessed. All distributed files are explicit manifest paths.
+
+---
+
 # Public source review — 0.32.9
 
 Independent public edition derived from the sanitized public 0.32.3 source, with exact grouped-preview correction, optional notification banner source changes, and a one-line native Wayland no-focus correction, stricter native fullscreen guard, and clock/calendar battery presentation, and scoped QML timestamp refresh on upgrades, and an optional standard KWin script/receiver with explicit activation. No private binary, log, raw configuration, user content or upstream source archive is included. Source manifest PUBLIC-MANIFEST.sha256 includes every source/document/media file except itself. The manifest is verified before packaging.

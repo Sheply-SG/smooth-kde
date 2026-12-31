@@ -1,4 +1,4 @@
-# Installing Smooth Shell 0.32.9
+# Installing Smooth Shell 0.32.10
 
 This repository is source-only. Use KDE Plasma 6 (not Plasma 5). Build locally for your architecture and current Qt/KF6 ABI. Tested development builds used Plasma 6.3.4 / Qt 6.8 and Plasma 6.7.4 Wayland; the source-only candidate has not been installed on a new user's desktop.
 

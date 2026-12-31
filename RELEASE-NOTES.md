@@ -1,3 +1,12 @@
+# Smooth KDE 0.32.10 — Plasma preview compatibility hotfix
+
+- Fixed applet startup on Plasma builds that do not export the legacy X11 `PlasmaCore.WindowThumbnail` type. The optional X11 component now loads only when requested. Its absence cannot prevent the task dock or panel from compiling; the card retains its existing icon, title and actions.
+- Retained legacy X11 thumbnails when supported, unchanged Wayland PipeWire preview logic and capture policy, and the previous 0.32.9 notification, battery and KWin behavior. No unrelated feature changes.
+- Exact tests: reproduced the old compile failure when the native type was absent, verified the new fallback and supported binding path under Qt6.8.2/Plasma6.3 SDK, 78 Qt tests in isolated synthetic fixtures, 41 Python tests, 115 QML files parsed, all 42,600 app and 240 switcher catalog values unchanged. The portable prebuilt package uses the same prior generic Qt6.8/KF6.13 native module binaries. This is not a guarantee of other missing required Plasma modules or of all distributions.
+- For direct KPackage upgrade, use the scoped QML timestamp refresh helper described in INSTALL.md before restarting only plasmashell. No shared cache deletion.
+
+---
+
 # Smooth KDE 0.32.9
 
 Public source release combining the independently tested grouped preview correction and optional notification banners with the earlier feature set. This public version uses its own immutable translation domain, independently authored translation replacements and neutral AI-provider initials. It is not byte-identical with 0.32.2.

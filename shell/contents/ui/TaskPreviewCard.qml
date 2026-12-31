@@ -4,7 +4,6 @@ import QtQuick.Controls as QQC2
 import QtQuick.Window
 import "WindowDragLogic.js" as WindowDrag
 import QtQml.Models
-import org.kde.plasma.core as PlasmaCore
 import org.kde.kirigami as Kirigami
 
 Item {
@@ -164,14 +163,19 @@ Item {
 
         Loader {
             id: x11
+            objectName: "x11ThumbnailLoader"
             anchors.fill: parent
             active: card.captureEnabled && Number.isInteger(card.windowId) && card.windowId > 0 && !card.minimized
             asynchronous: true
             visible: status === Loader.Ready && (item?.thumbnailAvailable ?? false)
-            sourceComponent: PlasmaCore.WindowThumbnail { winId: Number(card.windowId) }
+            // Some Plasma 6 builds omit the legacy X11 type. Resolve it only
+            // when needed; an unavailable component must not break TaskDock.
+            source: active ? Qt.resolvedUrl("TaskPreviewX11.qml") : ""
+            onLoaded: item.winId = Qt.binding(() => Number(card.windowId))
         }
 
         Column {
+            objectName: "thumbnailFallback"
             anchors.centerIn: parent
             spacing: 5
             visible: !thumb.actual
