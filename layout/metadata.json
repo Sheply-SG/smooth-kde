@@ -6,7 +6,7 @@
     "Description": "A new bottom panel; existing panels are untouched",
     "Description[ru]": "Новая нижняя панель; существующие панели не изменяются",
     "Icon": "preferences-desktop-theme",
-    "Version": "0.32.7",
+    "Version": "0.32.9",
     "License": "GPL-3.0-only",
     "EnabledByDefault": true
   },

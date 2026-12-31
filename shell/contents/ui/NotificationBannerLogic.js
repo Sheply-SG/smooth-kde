@@ -21,6 +21,12 @@ function edit(prefs,key,want){
 function nativeEligibility(key,nativePopupDisabled,nativeHistoryAllowed,capsuleMode){
     return Rules.safeKey(key)&&nativePopupDisabled===true&&nativeHistoryAllowed===true&&capsuleMode==="normal"
 }
+// An enabled bridge requires its own fresh positive evidence. An independent native veto wins.
+function fullscreenEvidence(enabled,nativeState,bridgeState){
+    if(enabled!==true)return nativeState
+    if(nativeState==="fullscreen"||bridgeState==="fullscreen")return "fullscreen"
+    return ["normal","desktop","null-clear"].includes(bridgeState)?"clear":"unknown"
+}
 function allowed(lock,fullscreen,dnd,nativeValid,quiet){
     return lock==="unlocked"&&fullscreen==="clear"&&dnd===false&&nativeValid===true&&quiet===false
 }

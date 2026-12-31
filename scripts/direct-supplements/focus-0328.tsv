@@ -1,0 +1,229 @@
+lang	source	translation
+ar	Использовать отдельный скрипт KWin для проверки полноэкранного режима	استخدام برنامج نصي مستقل لـ KWin للتحقق من وضع ملء الشاشة
+ar	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	ثبّت البرنامج النصي Smooth Fullscreen Evidence وفعّله بشكل منفصل في إعدادات KWin. لا يثبّته Smooth أو يفعّله تلقائيًا. إذا تعذّر الحصول على إشارة موثوقة، فاترك إشعارات KDE العادية مفعّلة.
+ar	Связь с KWin установлена	تم الاتصال بـ KWin
+ar	Выберите приложение в правилах баннеров	اختر تطبيقًا في قواعد اللافتات
+ar	Получатель KWin недоступен	مستقبِل KWin غير متاح
+ar	Ожидание безопасного сигнала KWin	بانتظار إشارة موثوقة من KWin
+bg	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Използване на отделен скрипт на KWin за проверка на режим на цял екран
+bg	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Инсталирайте и включете скрипта Smooth Fullscreen Evidence отделно в настройките на KWin. Smooth не го инсталира и не го включва автоматично. Ако няма надежден сигнал, оставете стандартните известия на KDE включени.
+bg	Связь с KWin установлена	Връзката с KWin е установена
+bg	Выберите приложение в правилах баннеров	Изберете приложение в правилата за банери
+bg	Получатель KWin недоступен	Приемникът на KWin не е достъпен
+bg	Ожидание безопасного сигнала KWin	Изчакване на надежден сигнал от KWin
+bn	Использовать отдельный скрипт KWin для проверки полноэкранного режима	পূর্ণস্ক্রিন মোড যাচাই করতে আলাদা KWin স্ক্রিপ্ট ব্যবহার করুন
+bn	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	KWin-এর সেটিংসে Smooth Fullscreen Evidence স্ক্রিপ্টটি আলাদাভাবে ইনস্টল ও সক্রিয় করুন। Smooth স্বয়ংক্রিয়ভাবে এটি ইনস্টল বা সক্রিয় করে না। নিরাপদ সংকেত পাওয়া না গেলে KDE-এর সাধারণ বিজ্ঞপ্তিগুলি সক্রিয় রাখুন।
+bn	Связь с KWin установлена	KWin-এর সাথে সংযোগ স্থাপিত হয়েছে
+bn	Выберите приложение в правилах баннеров	ব্যানারের নিয়মে একটি অ্যাপ বেছে নিন
+bn	Получатель KWin недоступен	KWin রিসিভার অনুপলব্ধ
+bn	Ожидание безопасного сигнала KWin	KWin থেকে নিরাপদ সংকেতের অপেক্ষা
+ca	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Utilitza un script separat de KWin per detectar el mode de pantalla completa
+ca	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Instal·la i activa per separat l'script Smooth Fullscreen Evidence a la configuració de KWin. Smooth no l'instal·la ni l'activa automàticament. Si no hi ha cap senyal fiable, mantén activades les notificacions estàndard del KDE.
+ca	Связь с KWin установлена	S'ha establert la connexió amb KWin
+ca	Выберите приложение в правилах баннеров	Tria una aplicació a les regles dels bàners
+ca	Получатель KWin недоступен	El receptor de KWin no està disponible
+ca	Ожидание безопасного сигнала KWin	S'està esperant un senyal fiable de KWin
+cs	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Použít samostatný skript KWin ke zjišťování celoobrazovkového režimu
+cs	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Skript Smooth Fullscreen Evidence je nutné samostatně nainstalovat a povolit v nastavení KWin. Smooth jej automaticky neinstaluje ani nepovoluje. Pokud není dostupný spolehlivý signál, nechte běžná oznámení KDE zapnutá.
+cs	Связь с KWin установлена	Spojení s KWin navázáno
+cs	Выберите приложение в правилах баннеров	Vyberte aplikaci v pravidlech bannerů
+cs	Получатель KWin недоступен	Přijímač KWin není dostupný
+cs	Ожидание безопасного сигнала KWin	Čekání na spolehlivý signál KWin
+da	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Brug et separat KWin-script til at registrere fuldskærmstilstand
+da	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installér og aktivér scriptet Smooth Fullscreen Evidence særskilt i KWin-indstillingerne. Smooth installerer eller aktiverer det ikke automatisk. Hvis der ikke er et pålideligt signal, skal almindelige KDE-notifikationer forblive aktiveret.
+da	Связь с KWin установлена	Forbindelse til KWin oprettet
+da	Выберите приложение в правилах баннеров	Vælg en app i bannerreglerne
+da	Получатель KWin недоступен	KWin-modtageren er ikke tilgængelig
+da	Ожидание безопасного сигнала KWin	Venter på et pålideligt signal fra KWin
+de	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Separates KWin-Skript zur Erkennung des Vollbildmodus verwenden
+de	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installieren und aktivieren Sie das Skript Smooth Fullscreen Evidence separat in den KWin-Einstellungen. Smooth installiert oder aktiviert es nicht automatisch. Lassen Sie die normalen KDE-Benachrichtigungen aktiviert, wenn kein verlässliches Signal verfügbar ist.
+de	Связь с KWin установлена	Verbindung zu KWin hergestellt
+de	Выберите приложение в правилах баннеров	Wählen Sie eine Anwendung in den Bannerregeln aus
+de	Получатель KWin недоступен	KWin-Empfänger nicht verfügbar
+de	Ожидание безопасного сигнала KWin	Warten auf ein verlässliches Signal von KWin
+el	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Χρήση ξεχωριστής δέσμης ενεργειών KWin για ανίχνευση πλήρους οθόνης
+el	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Εγκαταστήστε και ενεργοποιήστε χωριστά τη δέσμη ενεργειών Smooth Fullscreen Evidence στις ρυθμίσεις του KWin. Το Smooth δεν την εγκαθιστά ούτε την ενεργοποιεί αυτόματα. Αν δεν υπάρχει αξιόπιστο σήμα, διατηρήστε ενεργές τις κανονικές ειδοποιήσεις του KDE.
+el	Связь с KWin установлена	Η σύνδεση με το KWin δημιουργήθηκε
+el	Выберите приложение в правилах баннеров	Επιλέξτε εφαρμογή στους κανόνες πλαισίων ειδοποιήσεων
+el	Получатель KWin недоступен	Ο δέκτης KWin δεν είναι διαθέσιμος
+el	Ожидание безопасного сигнала KWin	Αναμονή για αξιόπιστο σήμα από το KWin
+es	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Usar un script independiente de KWin para detectar el modo de pantalla completa
+es	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Instala y activa por separado el script Smooth Fullscreen Evidence en la configuración de KWin. Smooth no lo instala ni lo activa automáticamente. Si no se dispone de una señal fiable, mantén activadas las notificaciones normales de KDE.
+es	Связь с KWin установлена	Conexión con KWin establecida
+es	Выберите приложение в правилах баннеров	Selecciona una aplicación en las reglas de los báneres
+es	Получатель KWin недоступен	Receptor de KWin no disponible
+es	Ожидание безопасного сигнала KWin	Esperando una señal fiable de KWin
+et	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Kasuta täisekraanirežiimi tuvastamiseks eraldi KWin skripti
+et	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Paigalda ja lülita skript Smooth Fullscreen Evidence sisse eraldi KWin seadetes. Smooth ei paigalda ega lülita seda automaatselt sisse. Kui usaldusväärne signaal puudub, jäta tavalised KDE teavitused sisse.
+et	Связь с KWin установлена	Ühendus KWiniga loodud
+et	Выберите приложение в правилах баннеров	Vali rakendus bännerite reeglites
+et	Получатель KWin недоступен	KWin vastuvõtja pole saadaval
+et	Ожидание безопасного сигнала KWin	Usaldusväärse KWin signaali ootamine
+fa	Использовать отдельный скрипт KWin для проверки полноэкранного режима	استفاده از اسکریپت جداگانهٔ KWin برای تشخیص حالت تمام‌صفحه
+fa	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	اسکریپت Smooth Fullscreen Evidence را جداگانه در تنظیمات KWin نصب و فعال کنید. Smooth آن را خودکار نصب یا فعال نمی‌کند. اگر سیگنال قابل اطمینان در دسترس نیست، اعلان‌های عادی KDE را فعال نگه دارید.
+fa	Связь с KWin установлена	ارتباط با KWin برقرار شد
+fa	Выберите приложение в правилах баннеров	برنامه‌ای را در قوانین بنرها انتخاب کنید
+fa	Получатель KWin недоступен	گیرندهٔ KWin در دسترس نیست
+fa	Ожидание безопасного сигнала KWin	در انتظار سیگنال قابل اطمینان KWin
+fi	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Käytä erillistä KWin-komentosarjaa koko näytön tilan tunnistamiseen
+fi	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Asenna ja ota Smooth Fullscreen Evidence -komentosarja erikseen käyttöön KWin-asetuksissa. Smooth ei asenna eikä ota sitä automaattisesti käyttöön. Jos luotettavaa signaalia ei ole, pidä tavalliset KDE-ilmoitukset käytössä.
+fi	Связь с KWin установлена	Yhteys KWiniin muodostettu
+fi	Выберите приложение в правилах баннеров	Valitse sovellus bannerisäännöissä
+fi	Получатель KWin недоступен	KWin-vastaanotin ei ole käytettävissä
+fi	Ожидание безопасного сигнала KWin	Odotetaan luotettavaa signaalia KWiniltä
+fr	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Utiliser un script KWin distinct pour détecter le mode plein écran
+fr	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installez et activez séparément le script Smooth Fullscreen Evidence dans la configuration de KWin. Smooth ne l'installe ni ne l'active automatiquement. En l'absence de signal fiable, laissez les notifications standard de KDE activées.
+fr	Связь с KWin установлена	Connexion à KWin établie
+fr	Выберите приложение в правилах баннеров	Sélectionnez une application dans les règles des bannières
+fr	Получатель KWin недоступен	Récepteur KWin indisponible
+fr	Ожидание безопасного сигнала KWin	En attente d'un signal fiable de KWin
+hi	Использовать отдельный скрипт KWin для проверки полноэкранного режима	फ़ुलस्क्रीन मोड का पता लगाने के लिए अलग KWin स्क्रिप्ट इस्तेमाल करें
+hi	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	KWin सेटिंग में Smooth Fullscreen Evidence स्क्रिप्ट को अलग से इंस्टॉल और सक्षम करें। Smooth इसे अपने आप इंस्टॉल या सक्षम नहीं करता। भरोसेमंद संकेत उपलब्ध न हो तो KDE की सामान्य सूचनाएँ चालू रखें।
+hi	Связь с KWin установлена	KWin से कनेक्शन स्थापित है
+hi	Выберите приложение в правилах баннеров	बैनर के नियमों में कोई ऐप चुनें
+hi	Получатель KWin недоступен	KWin रिसीवर उपलब्ध नहीं है
+hi	Ожидание безопасного сигнала KWin	KWin से भरोसेमंद संकेत की प्रतीक्षा
+hr	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Koristi zasebnu skriptu KWin za otkrivanje prikaza preko cijelog zaslona
+hr	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Zasebno instalirajte i uključite skriptu Smooth Fullscreen Evidence u postavkama KWin. Smooth je ne instalira niti uključuje automatski. Ako nema pouzdanog signala, ostavite uobičajene obavijesti KDE-a uključenima.
+hr	Связь с KWin установлена	Veza s KWinom uspostavljena
+hr	Выберите приложение в правилах баннеров	Odaberite aplikaciju u pravilima traka obavijesti
+hr	Получатель KWin недоступен	Prijamnik KWin nije dostupan
+hr	Ожидание безопасного сигнала KWin	Čekanje pouzdanog signala od KWin
+hu	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Külön KWin-parancsfájl használata a teljes képernyős mód felismeréséhez
+hu	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Külön telepítse és engedélyezze a Smooth Fullscreen Evidence parancsfájlt a KWin beállításaiban. A Smooth nem telepíti és nem engedélyezi automatikusan. Ha nem érhető el megbízható jelzés, hagyja bekapcsolva a KDE szokásos értesítéseit.
+hu	Связь с KWin установлена	A KWin-kapcsolat létrejött
+hu	Выберите приложение в правилах баннеров	Válasszon alkalmazást az értesítési sávok szabályai között
+hu	Получатель KWin недоступен	A KWin-vevő nem érhető el
+hu	Ожидание безопасного сигнала KWin	Várakozás megbízható KWin-jelzésre
+id	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Gunakan skrip KWin terpisah untuk mendeteksi mode layar penuh
+id	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Instal dan aktifkan skrip Smooth Fullscreen Evidence secara terpisah di pengaturan KWin. Smooth tidak memasang atau mengaktifkannya secara otomatis. Jika sinyal tepercaya tidak tersedia, biarkan notifikasi standar KDE tetap aktif.
+id	Связь с KWin установлена	Koneksi ke KWin terjalin
+id	Выберите приложение в правилах баннеров	Pilih aplikasi di aturan banner
+id	Получатель KWin недоступен	Penerima KWin tidak tersedia
+id	Ожидание безопасного сигнала KWin	Menunggu sinyal tepercaya dari KWin
+it	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Usa uno script KWin separato per rilevare la modalità a schermo intero
+it	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installa e abilita separatamente lo script Smooth Fullscreen Evidence nelle impostazioni di KWin. Smooth non lo installa né lo abilita automaticamente. Se non è disponibile un segnale attendibile, lascia attive le notifiche standard di KDE.
+it	Связь с KWin установлена	Connessione a KWin stabilita
+it	Выберите приложение в правилах баннеров	Seleziona un'applicazione nelle regole dei banner
+it	Получатель KWin недоступен	Ricevitore KWin non disponibile
+it	Ожидание безопасного сигнала KWin	In attesa di un segnale attendibile da KWin
+ja	Использовать отдельный скрипт KWin для проверки полноэкранного режима	全画面モードの検出に専用の KWin スクリプトを使用する
+ja	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	KWin の設定で Smooth Fullscreen Evidence スクリプトを別途インストールし、有効にしてください。Smooth が自動的にインストールしたり有効にしたりすることはありません。信頼できる信号が得られない場合は、KDE の標準通知を有効にしたままにしてください。
+ja	Связь с KWin установлена	KWin への接続が確立されました
+ja	Выберите приложение в правилах баннеров	バナーのルールでアプリを選択してください
+ja	Получатель KWin недоступен	KWin の受信機能を利用できません
+ja	Ожидание безопасного сигнала KWin	KWin からの信頼できる信号を待機中
+kk	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Толық экран режимін анықтау үшін бөлек KWin скриптін пайдалану
+kk	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Smooth Fullscreen Evidence скриптін KWin баптауларында бөлек орнатып, іске қосыңыз. Smooth оны автоматты түрде орнатпайды және іске қоспайды. Сенімді сигнал болмаса, KDE-нің қалыпты хабарландыруларын қосулы қалдырыңыз.
+kk	Связь с KWin установлена	KWin-мен байланыс орнатылды
+kk	Выберите приложение в правилах баннеров	Баннер ережелерінен қолданбаны таңдаңыз
+kk	Получатель KWin недоступен	KWin қабылдағышы қолжетімсіз
+kk	Ожидание безопасного сигнала KWin	KWin-нен сенімді сигнал күтілуде
+ko	Использовать отдельный скрипт KWin для проверки полноэкранного режима	전체 화면 모드를 감지하기 위해 별도의 KWin 스크립트 사용
+ko	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	KWin 설정에서 Smooth Fullscreen Evidence 스크립트를 별도로 설치하고 활성화하세요. Smooth는 이를 자동으로 설치하거나 활성화하지 않습니다. 신뢰할 수 있는 신호를 받지 못하면 KDE의 일반 알림을 활성화된 상태로 두세요.
+ko	Связь с KWin установлена	KWin 연결이 설정됨
+ko	Выберите приложение в правилах баннеров	배너 규칙에서 앱을 선택하세요
+ko	Получатель KWin недоступен	KWin 수신기를 사용할 수 없음
+ko	Ожидание безопасного сигнала KWin	KWin에서 신뢰할 수 있는 신호를 기다리는 중
+lt	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Viso ekrano režimui aptikti naudoti atskirą KWin scenarijų
+lt	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	KWin nuostatose atskirai įdiekite ir įjunkite scenarijų Smooth Fullscreen Evidence. Smooth jo automatiškai neįdiegia ir neįjungia. Jei patikimo signalo nėra, įprastus KDE pranešimus palikite įjungtus.
+lt	Связь с KWin установлена	Ryšys su KWin užmegztas
+lt	Выберите приложение в правилах баннеров	Pasirinkite programą pranešimų juostų taisyklėse
+lt	Получатель KWin недоступен	KWin imtuvas nepasiekiamas
+lt	Ожидание безопасного сигнала KWin	Laukiama patikimo KWin signalo
+lv	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Izmantot atsevišķu KWin skriptu pilnekrāna režīma noteikšanai
+lv	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Atsevišķi instalējiet un iespējojiet skriptu Smooth Fullscreen Evidence KWin iestatījumos. Smooth to automātiski neinstalē un neiespējo. Ja uzticams signāls nav pieejams, atstājiet parastos KDE paziņojumus ieslēgtus.
+lv	Связь с KWin установлена	Savienojums ar KWin izveidots
+lv	Выберите приложение в правилах баннеров	Izvēlieties lietotni paziņojumu joslu noteikumos
+lv	Получатель KWin недоступен	KWin uztvērējs nav pieejams
+lv	Ожидание безопасного сигнала KWin	Gaida uzticamu signālu no KWin
+nb	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Bruk et eget KWin-skript for å oppdage fullskjermmodus
+nb	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installer og aktiver skriptet Smooth Fullscreen Evidence separat i KWin-innstillingene. Smooth installerer eller aktiverer det ikke automatisk. Hvis det ikke finnes et pålitelig signal, må vanlige KDE-varsler forbli aktivert.
+nb	Связь с KWin установлена	Tilkobling til KWin opprettet
+nb	Выберите приложение в правилах баннеров	Velg en app i bannerreglene
+nb	Получатель KWin недоступен	KWin-mottakeren er ikke tilgjengelig
+nb	Ожидание безопасного сигнала KWin	Venter på et pålitelig signal fra KWin
+nl	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Een afzonderlijk KWin-script gebruiken om de volledigeschermmodus te detecteren
+nl	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installeer en activeer het script Smooth Fullscreen Evidence afzonderlijk in de KWin-instellingen. Smooth installeert of activeert het niet automatisch. Laat de gewone KDE-meldingen ingeschakeld als er geen betrouwbaar signaal beschikbaar is.
+nl	Связь с KWin установлена	Verbinding met KWin tot stand gebracht
+nl	Выберите приложение в правилах баннеров	Selecteer een toepassing in de bannerregels
+nl	Получатель KWin недоступен	KWin-ontvanger niet beschikbaar
+nl	Ожидание безопасного сигнала KWin	Wachten op een betrouwbaar signaal van KWin
+pl	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Używaj osobnego skryptu KWin do wykrywania trybu pełnoekranowego
+pl	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Zainstaluj i włącz osobno skrypt Smooth Fullscreen Evidence w ustawieniach KWin. Smooth nie instaluje go ani nie włącza automatycznie. Jeśli nie ma wiarygodnego sygnału, pozostaw włączone standardowe powiadomienia KDE.
+pl	Связь с KWin установлена	Nawiązano połączenie z KWin
+pl	Выберите приложение в правилах баннеров	Wybierz aplikację w regułach banerów
+pl	Получатель KWin недоступен	Odbiornik KWin niedostępny
+pl	Ожидание безопасного сигнала KWin	Oczekiwanie na wiarygodny sygnał z KWin
+pt	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Utilizar um script KWin separado para detetar o modo de ecrã inteiro
+pt	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Instale e ative separadamente o script Smooth Fullscreen Evidence nas definições do KWin. O Smooth não o instala nem o ativa automaticamente. Se não estiver disponível um sinal fiável, mantenha as notificações normais do KDE ativadas.
+pt	Связь с KWin установлена	Ligação ao KWin estabelecida
+pt	Выберите приложение в правилах баннеров	Selecione uma aplicação nas regras dos banners
+pt	Получатель KWin недоступен	Recetor KWin indisponível
+pt	Ожидание безопасного сигнала KWin	A aguardar um sinal fiável do KWin
+ro	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Folosește un script KWin separat pentru detectarea modului pe tot ecranul
+ro	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Instalează și activează separat scriptul Smooth Fullscreen Evidence în configurările KWin. Smooth nu îl instalează și nu îl activează automat. Dacă nu există un semnal de încredere, lasă activate notificările obișnuite KDE.
+ro	Связь с KWin установлена	Conexiune cu KWin stabilită
+ro	Выберите приложение в правилах баннеров	Alege o aplicație în regulile bannerelor
+ro	Получатель KWin недоступен	Receptorul KWin nu este disponibil
+ro	Ожидание безопасного сигнала KWin	Se așteaptă un semnal de încredere de la KWin
+sk	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Použiť samostatný skript KWin na zisťovanie režimu celej obrazovky
+sk	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Skript Smooth Fullscreen Evidence nainštalujte a povoľte samostatne v nastaveniach KWin. Smooth ho automaticky neinštaluje ani nepovoľuje. Ak nie je dostupný spoľahlivý signál, ponechajte bežné oznámenia KDE zapnuté.
+sk	Связь с KWin установлена	Spojenie s KWin nadviazané
+sk	Выберите приложение в правилах баннеров	Vyberte aplikáciu v pravidlách bannerov
+sk	Получатель KWin недоступен	Prijímač KWin nie je dostupný
+sk	Ожидание безопасного сигнала KWin	Čaká sa na spoľahlivý signál z KWin
+sl	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Uporabi ločen skript KWin za zaznavanje celozaslonskega načina
+sl	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Skript Smooth Fullscreen Evidence namestite in omogočite posebej v nastavitvah KWin. Smooth ga ne namesti ali omogoči samodejno. Če zanesljiv signal ni na voljo, pustite običajna obvestila KDE omogočena.
+sl	Связь с KWin установлена	Povezava s KWin je vzpostavljena
+sl	Выберите приложение в правилах баннеров	Izberite program v pravilih pasic
+sl	Получатель KWin недоступен	Sprejemnik KWin ni na voljo
+sl	Ожидание безопасного сигнала KWin	Čakanje na zanesljiv signal KWin
+sr	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Koristi zasebnu KWin skriptu za otkrivanje režima celog ekrana
+sr	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Zasebno instalirajte i uključite skriptu Smooth Fullscreen Evidence u podešavanjima KWin-a. Smooth je ne instalira niti uključuje automatski. Ako nema pouzdanog signala, ostavite obična KDE obaveštenja uključena.
+sr	Связь с KWin установлена	Veza sa KWin-om je uspostavljena
+sr	Выберите приложение в правилах баннеров	Izaberite aplikaciju u pravilima banera
+sr	Получатель KWin недоступен	KWin prijemnik nije dostupan
+sr	Ожидание безопасного сигнала KWin	Čekanje pouzdanog signala iz KWin-a
+sv	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Använd ett separat KWin-skript för att upptäcka helskärmsläge
+sv	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Installera och aktivera skriptet Smooth Fullscreen Evidence separat i KWin-inställningarna. Smooth installerar eller aktiverar det inte automatiskt. Om en tillförlitlig signal saknas, låt de vanliga KDE-aviseringarna vara aktiverade.
+sv	Связь с KWin установлена	Anslutning till KWin upprättad
+sv	Выберите приложение в правилах баннеров	Välj ett program i bannerreglerna
+sv	Получатель KWin недоступен	KWin-mottagaren är inte tillgänglig
+sv	Ожидание безопасного сигнала KWin	Väntar på en tillförlitlig signal från KWin
+th	Использовать отдельный скрипт KWin для проверки полноэкранного режима	ใช้สคริปต์ KWin แยกต่างหากเพื่อตรวจหาโหมดเต็มหน้าจอ
+th	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	ให้ติดตั้งและเปิดใช้งานสคริปต์ Smooth Fullscreen Evidence แยกต่างหากในการตั้งค่า KWin โดย Smooth จะไม่ติดตั้งหรือเปิดใช้งานให้อัตโนมัติ หากไม่มีสัญญาณที่เชื่อถือได้ ให้เปิดการแจ้งเตือนตามปกติของ KDE ไว้
+th	Связь с KWin установлена	เชื่อมต่อกับ KWin แล้ว
+th	Выберите приложение в правилах баннеров	เลือกแอปในกฎแบนเนอร์
+th	Получатель KWin недоступен	ตัวรับสัญญาณ KWin ไม่พร้อมใช้งาน
+th	Ожидание безопасного сигнала KWin	กำลังรอสัญญาณที่เชื่อถือได้จาก KWin
+tr	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Tam ekran modunu algılamak için ayrı bir KWin betiği kullan
+tr	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Smooth Fullscreen Evidence betiğini KWin ayarlarında ayrıca kurun ve etkinleştirin. Smooth bu betiği otomatik olarak kurmaz veya etkinleştirmez. Güvenilir bir sinyal yoksa normal KDE bildirimlerini etkin bırakın.
+tr	Связь с KWin установлена	KWin bağlantısı kuruldu
+tr	Выберите приложение в правилах баннеров	Bildirim bandı kurallarından bir uygulama seçin
+tr	Получатель KWin недоступен	KWin alıcısı kullanılamıyor
+tr	Ожидание безопасного сигнала KWin	KWin'den güvenilir sinyal bekleniyor
+uk	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Використовувати окремий скрипт KWin для перевірки повноекранного режиму
+uk	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Окремо встановіть і ввімкніть скрипт Smooth Fullscreen Evidence у налаштуваннях KWin. Smooth не встановлює й не вмикає його автоматично. Якщо надійного сигналу немає, залиште звичайні сповіщення KDE ввімкненими.
+uk	Связь с KWin установлена	З'єднання з KWin встановлено
+uk	Выберите приложение в правилах баннеров	Виберіть програму в правилах банерів
+uk	Получатель KWin недоступен	Приймач KWin недоступний
+uk	Ожидание безопасного сигнала KWin	Очікування надійного сигналу KWin
+vi	Использовать отдельный скрипт KWin для проверки полноэкранного режима	Dùng tập lệnh KWin riêng để phát hiện chế độ toàn màn hình
+vi	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Hãy cài đặt và bật riêng tập lệnh Smooth Fullscreen Evidence trong phần cài đặt KWin. Smooth không tự động cài đặt hay bật tập lệnh này. Nếu không có tín hiệu đáng tin cậy, hãy giữ thông báo thông thường của KDE ở trạng thái bật.
+vi	Связь с KWin установлена	Đã kết nối với KWin
+vi	Выберите приложение в правилах баннеров	Chọn ứng dụng trong bộ quy tắc biểu ngữ
+vi	Получатель KWin недоступен	Không có bộ tiếp nhận KWin
+vi	Ожидание безопасного сигнала KWin	Đang chờ tín hiệu đáng tin cậy từ KWin
+zh-cn	Использовать отдельный скрипт KWin для проверки полноэкранного режима	使用独立的 KWin 脚本检测全屏模式
+zh-cn	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	请在 KWin 设置中单独安装并启用 Smooth Fullscreen Evidence 脚本。Smooth 不会自动安装或启用它。如果无法获得可靠的信号，请保持 KDE 标准通知处于启用状态。
+zh-cn	Связь с KWin установлена	已连接到 KWin
+zh-cn	Выберите приложение в правилах баннеров	在通知横幅规则中选择应用
+zh-cn	Получатель KWin недоступен	KWin 接收器不可用
+zh-cn	Ожидание безопасного сигнала KWin	正在等待 KWin 的可靠信号
+zh-tw	Использовать отдельный скрипт KWin для проверки полноэкранного режима	使用獨立的 KWin 指令碼偵測全螢幕模式
+zh-tw	Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	請在 KWin 設定中另外安裝並啟用 Smooth Fullscreen Evidence 指令碼。Smooth 不會自動安裝或啟用它。若無可靠訊號，請保持 KDE 標準通知啟用。
+zh-tw	Связь с KWin установлена	已與 KWin 建立連線
+zh-tw	Выберите приложение в правилах баннеров	在通知橫幅規則中選擇應用程式
+zh-tw	Получатель KWin недоступен	KWin 接收器無法使用
+zh-tw	Ожидание безопасного сигнала KWin	正在等待 KWin 的可靠訊號

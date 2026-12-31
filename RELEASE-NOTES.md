@@ -1,8 +1,10 @@
-# Smooth KDE 0.32.7
+# Smooth KDE 0.32.9
 
 Public source release combining the independently tested grouped preview correction and optional notification banners with the earlier feature set. This public version uses its own immutable translation domain, independently authored translation replacements and neutral AI-provider initials. It is not byte-identical with 0.32.2.
 
 ## Highlights
+- Smooth notification countdown follows the wall-clock deadline continuously when motion is enabled, with exact reset on new banner and no lingering strip on close. Reduced-motion mode retains sampled updates.
+- Optional separate standard KWin script and matching native receiver for fullscreen evidence. Both default disabled; explicit manual install and user activation only. Native fullscreen, lock/DND, app permission and native notification restrictions remain mandatory. Unknown/stale signal suppresses; only aggregate state and ephemeral nonce are exchanged, never window content or identity. Tested in isolated native Wayland and confirmed by the user on their private setup.
 - Maintenance fix for deterministic package timestamps: source installer refreshes only staged Smooth QML/JS mtimes. Direct KPackage upgrades can run the included scoped refresh helper before restarting plasmashell. Native isolated regression reproduced stale OLD→OLD and verified refreshed NEW. No shared cache deletion; 0.32.6 release is unchanged.
 - Battery icon and percentage appear in clock/calendar only when supported battery telemetry exists. Respects percentage display preferences and available panel space; device without battery gets no empty indicator.
 - Stricter native fullscreen proof for optional notification banners. Unknown/untracked focus and possible fullscreen conflicts suppress instead of guessing; native history is retained.
@@ -20,8 +22,8 @@ Public source release combining the independently tested grouped preview correct
 Download the source archive, verify SHA256SUMS, and build using the source instructions in INSTALL.md. The full prebuilt Linux x86-64 bundle requires glibc ≥2.39 and the matching Qt 6.8/KF6 6.13 ABI. A core-only archive or local build is available for other supported ABI combinations. Keep the existing panel until the new one is tested. Smooth does not automatically change system-wide fonts, themes or KWin settings.
 
 ## Verification
-- 282 Rust unit tests, 44 synthetic Python tests, 112 application QML files parsed.
-- 42,360 app translation values and 240 switcher entries exactly verified, 40 languages, no English fallback for missing labels and no frozen KDE catalog excerpts.
+- 282 Rust unit tests, 44 synthetic Python tests, 114 application QML files parsed.
+- 42,600 app translation values and 240 switcher entries exactly verified, 40 languages, no English fallback for missing labels and no frozen KDE catalog excerpts.
 - Five native modules/helper built from byte-identical public native source verified with Qt 6.8.2/KF6 6.13.0 and isolated smoke tests. Native build is optional; ABI support varies with distribution.
 - The preceding public installer, reinstallation backup, uninstall and switcher installation were tested in isolated directories. The new banner logic passed nine Qt tests, with synthetic native default action, independent dismissal and suppression tests on the corresponding development UI.
 - Under exact native private development fixtures, a pre-minimized synthetic painted window produced a real preview frame without restoring the window; closing released capture. Cursor/frame corrections tested on seven synthetic island hits and both themes, with duplicate single title removed. The public release contains these verified source corrections; physical user monitors and every compositor/application combination are not certified. On Wayland, non-focusable banners may require native notification history for keyboard access.
@@ -31,10 +33,12 @@ GPL-3.0-only with original Smooth/KDE provenance and OFL font notices. Source ar
 
 ----
 
-# Smooth KDE 0.32.7
+# Smooth KDE 0.32.9
 
 Публичный релиз с исправленным предпросмотром групп окон и отдельными баннерами. У публичной версии отдельный неизменяемый каталог переводов, проверенные исходники, самостоятельно подготовленные переводы и нейтральные инициалы AI-сервисов.
 
+- Плавная полоса времени уведомления при включённой анимации. При отключённом движении обновляется обычными шагами; новый баннер сбрасывает таймер.
+- Дополнительный скрипт KWin обеспечивает надёжный сигнал полноэкранного режима по явному согласию. По умолчанию скрипт и переключатель выключены; при недоступности сигнала остаются обычные уведомления KDE.
 - Исправлено обновление: метки времени QML/JS обновляются только внутри Smooth, чтобы Qt не загружал старый код из кэша. Для прямого обновления KPackage предусмотрена команда из QML-CACHE-REFRESH.md.
 - Заряд батареи рядом с часами и в календаре появляется только при доступных показаниях, без пустого значка на настольном ПК.
 - Отдельные баннеры проверяют в том числе скрытые из панели задачи. Неизвестный статус или возможный полноэкранный конфликт подавляют баннер, история KDE сохраняется.
@@ -49,4 +53,4 @@ GPL-3.0-only with original Smooth/KDE provenance and OFL font notices. Source ar
 
 Установка: скачать архив, проверить SHA256SUMS, собрать по инструкции INSTALL.md. Дополнительный готовый Rust-бэкенд для Linux x86-64 требует указанной версии glibc; нативные Qt/KF6-модули собираются локально. Сохраните прежнюю панель до проверки новой.
 
-Проверены 282 Rust-теста, 44 синтетических Python-теста, 112 QML-файлов, 42 360 значений интерфейса и 240 строк переключателя, девять Qt-тестов баннеров, нативные тесты на синтетических данных и установка предыдущей версии в изолированных каталогах. Физические мониторы, все дистрибутивы и все приложения не сертифицированы. GPLv3 с сохранением авторства и лицензий OFL.
+Проверены 282 Rust-теста, 44 синтетических Python-теста, 114 QML-файлов, 42 600 значений интерфейса и 240 строк переключателя, девять Qt-тестов баннеров, нативные тесты на синтетических данных и установка предыдущей версии в изолированных каталогах. Физические мониторы, все дистрибутивы и все приложения не сертифицированы. GPLv3 с сохранением авторства и лицензий OFL.

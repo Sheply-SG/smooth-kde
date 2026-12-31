@@ -138,6 +138,7 @@ Windows	Windows
 Вся сторона экрана	Fill screen edge
 Второй календарь недоступен	Secondary calendar unavailable
 Выбери специально подготовленный smooth-agent-targets-v1 JSON только с локальными ID и статусами. Smooth не читает историю диалогов, аккаунты или содержимое проектов.	Choose a specially prepared smooth-agent-targets-v1 JSON with local IDs and statuses only. Smooth does not read conversation history, accounts or project contents.
+Выберите приложение в правилах баннеров	Select an app in the banner rules
 Выберите приложения в истории уведомлений, раздел «Правила». В настройках KDE отключите всплывающие уведомления только для выбранных приложений, оставив историю. Smooth не меняет эти настройки. По умолчанию текст скрыт.	Select apps in notification history under Rules. In KDE settings, disable popups only for those apps and keep history enabled. Smooth does not change these settings. Text is hidden by default.
 Выбор цвета	Color picker
 Выбранные	Selected
@@ -310,6 +311,7 @@ Windows	Windows
 Исключён	Excluded
 Исключённые плееры	Excluded players
 Исламский	Islamic
+Использовать отдельный скрипт KWin для проверки полноэкранного режима	Use a separate KWin script for fullscreen detection
 Используется в локальном аудио/видеопотоке	Used in a local audio/video stream
 Используется история KDE; Smooth её не сохраняет.	Uses KDE history; Smooth does not store it.
 История выбора удалена	Selection history deleted
@@ -547,6 +549,7 @@ Windows	Windows
 Обычный	Normal
 Одиночные процессы	Single processes
 Ожидает	Waiting
+Ожидание безопасного сигнала KWin	Waiting for safe KWin evidence
 Ожидание…	Waiting…
 Окна под панелью	Windows go below
 Окна только с этого монитора	Windows on this monitor only
@@ -700,6 +703,7 @@ Windows	Windows
 Полный	Full
 Полный просмотр недоступен: запись изменилась или защищена.	Full preview is unavailable: the item changed or is protected.
 Положение и скрытие панели	Panel position and hiding
+Получатель KWin недоступен	KWin receiver unavailable
 Получать события из настроенных подписок	Fetch events from configured subscriptions
 Порядок быстрых переключателей	Quick switch order
 Порядок и состав быстрых плиток.	Order and selection of quick tiles.
@@ -796,6 +800,7 @@ Windows	Windows
 Свой текст	Custom text
 Свой текст капсулы	Custom capsule text
 Своя	Custom
+Связь с KWin установлена	KWin connection established
 Свёрнуто	Collapsed
 Сегодня — приблизительное активное время	Today — approximate active time
 Сейчас играет	Now playing
@@ -928,6 +933,7 @@ Windows	Windows
 Тонировка стекла (%)	Glass tint (%)
 Точка	Dot
 Точка доступа	Hotspot
+Требуется отдельно установить и включить скрипт Smooth Fullscreen Evidence в настройках KWin. Smooth не устанавливает и не включает его автоматически. При отсутствии безопасного сигнала оставьте обычные уведомления KDE включёнными.	Install and enable the Smooth Fullscreen Evidence script separately in KWin settings. Smooth does not install or enable it automatically. If safe evidence is unavailable, keep standard KDE notifications enabled.
 Требуется ручное восстановление пакета.	Manual package recovery is required.
 Трей KDE недоступен	KDE tray unavailable
 У капсулы	At the pill

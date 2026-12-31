@@ -92,6 +92,7 @@
 <entry name="notificationAppRules" type="String"><default>{}</default></entry>
 <entry name="notificationCapsuleQuiet" type="Bool"><default>false</default></entry>
 <entry name="notificationBannerEnabled" type="Bool"><default>false</default></entry>
+<entry name="notificationCompositorEvidence" type="Bool"><default>false</default></entry>
 <entry name="notificationBannerRules" type="String"><default>{}</default></entry>
 <entry name="aiCatalogDirectory" type="String"><default></default></entry>
 <entry name="aiCatalogApproved" type="String"><default>[]</default></entry>

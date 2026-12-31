@@ -30,3 +30,9 @@ The native popup uses WindowDoesNotAcceptFocus in addition to the frameless hint
 
 ### 0.32.6 stricter native fullscreen proof
 The optional dedicated model now explicitly checks its filter shape and native roles, includes normally taskbar-hidden windows, and accepts only positive normal-window or explicit Show Desktop evidence without conflicts. Unknown or untracked focus and a potentially visible fullscreen task are conservative suppression states; native history remains available. The feature remains off by default and per-app metadata-only is the non-content mode; no native KDE settings are changed automatically. Keep native popups enabled if the optional banner cannot be safely shown. See [the guard specification](NOTIFICATION-BANNER-FULLSCREEN-PROOF.md).
+
+### 0.32.8 optional compositor evidence
+Where the native task model cannot positively establish ordinary desktop focus, the user may explicitly enable a separate standard KWin script and the matching Smooth receiver. Both default off; no automatic installation or enablement. Only a fixed aggregate-state enum and ephemeral nonce cross the local D-Bus interface; no window names, identifiers, positions, paths, content or notification text. The exact KWin bus owner is validated, the signal expires and fails closed, native fullscreen veto and lock/DND rules still apply. Keep native KDE popups on when safe evidence is unavailable. See [the manual installation guide](kwin-focus/README.md).
+
+### 0.32.9 continuous countdown
+When animation is enabled, the countdown strip decreases continuously against the wall-clock deadline, rather than a frame-count or animation-duration estimate, and resets on a new banner. Reduced-motion mode keeps sampled updates. Closing or expiring a banner stops its countdown. The eligibility, consent and native default-action safeguards are unchanged.

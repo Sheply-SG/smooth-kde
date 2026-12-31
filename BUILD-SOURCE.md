@@ -23,7 +23,7 @@ Do not install multiple versions with duplicate protected native QML modules in 
 ## Translation catalogs
 The 40 dictionaries in src/lang are byte-identical to the original Smooth v0.7.1 source archive (GPL-3.0-only with component exceptions). The generator verifies their SHA256 against upstream/dictionary-manifest.json and requires no archive or network. Original archive SHA256: 89aac5ec7767b743315957737eee30f102ce8bbfac90acae9f410b6668c585e7; upstream release URL is recorded in upstream/NOTICE.md.
 
-The public 0.32.7 catalog is independent of 0.32.2. No extracted KDE translation dataset is bundled. The 40 original dictionaries and directly authored supplements generate all app and switcher labels. The distinct domain is smooth_kde_ui_v0_32_7; previous domains are retained for rollback. scripts/install-user.sh calls the generator and installs the versioned domain. For a build-only translation test:
+The public 0.32.9 catalog is independent of 0.32.2. No extracted KDE translation dataset is bundled. The 40 original dictionaries and directly authored supplements generate all app and switcher labels. The distinct domain is smooth_kde_ui_v0_32_9; previous domains are retained for rollback. scripts/install-user.sh calls the generator and installs the versioned domain. For a build-only translation test:
 
     python3 scripts/generate_smooth_i18n.py --project "$PWD" --output build/i18n-test
     python3 tests/test_language_catalogs.py build/i18n-test
@@ -33,3 +33,13 @@ The output is generated, not committed. See THIRD-PARTY-NOTICES.md for retained 
 
 ## Uninstall
 See INSTALL.md; remove only the explicitly installed applet and optional switcher. Never delete or overwrite unrelated user configuration.
+
+## Optional KWin fullscreen evidence (0.32.9)
+This experimental integration is off by default. Compile the receiver for your own compatible Qt SDK (Core, Qml, DBus, Qt 6.8+):
+
+    cmake -S native/focus -B build/native-focus -DCMAKE_BUILD_TYPE=Release
+    cmake --build build/native-focus --parallel 2
+    install -m 755 build/native-focus/focus/libsmoothfocusplugin.so shell/contents/ui/focus/
+    ./scripts/install-user.sh
+
+This only installs Smooth user-local files, not KWin scripts. The separate standard KWin package may be installed manually from `kwin-focus/package` and enabled by the user in System Settings. See [the optional integration guide](kwin-focus/README.md). Keep ordinary KDE notifications enabled if eligibility is unknown or native evidence is unavailable.

@@ -1,4 +1,4 @@
-# Installing Smooth Shell 0.32.7
+# Installing Smooth Shell 0.32.9
 
 This repository is source-only. Use KDE Plasma 6 (not Plasma 5). Build locally for your architecture and current Qt/KF6 ABI. Tested development builds used Plasma 6.3.4 / Qt 6.8 and Plasma 6.7.4 Wayland; the source-only candidate has not been installed on a new user's desktop.
 
@@ -49,8 +49,11 @@ Optional independent Smooth notification banners are disabled by default; see [t
 The full prebuilt source-inclusive release bundle is labelled Linux x86-64, glibc ≥2.39, Qt 6.8/KF6 6.13 ABI. It includes the native modules; no compiler is needed for that matching ABI. Otherwise use the core-only bundle where glibc is compatible or build locally. Verify SHA256SUMS before extracting. Checksums are not signatures.
 
 ### Upgrade through KPackage
-After successfully upgrading a 0.32.7 or later plasmoid with kpackagetool6, before normally restarting plasmashell, run:
+After successfully upgrading a 0.32.9 or later plasmoid with kpackagetool6, before normally restarting plasmashell, run:
 
     python3 "${XDG_DATA_HOME:-$HOME/.local/share}/plasma/plasmoids/online.zombold.smoothshell/contents/tools/refresh-qml-timestamps.py"
 
 The user-local source installer refreshes its staged package automatically. See [QML-CACHE-REFRESH.md](QML-CACHE-REFRESH.md). Do not delete the global Qt cache.
+
+### Optional KWin fullscreen evidence
+See [kwin-focus/README.md](kwin-focus/README.md) for the separate opt-in standard KWin script, native receiver ABI and manual installation/activation. Both are disabled by default; Smooth never enables the script or changes the global native notification settings. Standard KDE notifications remain recommended unless the optional configuration has been tested.

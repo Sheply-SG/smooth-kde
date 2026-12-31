@@ -1,0 +1,6 @@
+{
+  "KPlugin":{"Id":"online.zombold.smooth.focus-evidence","Name":"Smooth Fullscreen Evidence (experimental)","Description":"Optional fullscreen state only; no window content, names or identifiers. Enable only with the Smooth receiver.","Version":"0.1.0","License":"GPL-3.0-only","EnabledByDefault":false},
+  "KPackageStructure":"KWin/Script",
+  "X-Plasma-API":"javascript",
+  "X-Plasma-MainScript":"code/main.js"
+}

@@ -15,6 +15,10 @@ Item {
     property bool hasDefault:false
     property real remaining:1
     property bool animated:true
+    property bool countingDown:false
+    property int countdownMs:15000
+    signal expired()
+    NotificationCountdown{id:countdown;active:card.countingDown;motion:card.animated&&colors.motionAllowed;durationMs:card.countdownMs;sampledRemaining:card.remaining;onExpired:card.expired()}
     signal dismiss()
     signal activate(var activationWindow)
     implicitWidth:colors.unit(372)
@@ -29,9 +33,7 @@ Item {
             GradientStop{position:1;color:colors.surface}
         }
         Rectangle{anchors.left:parent.left;anchors.right:parent.right;anchors.bottom:parent.bottom;anchors.leftMargin:18;anchors.rightMargin:18;anchors.bottomMargin:6;height:3;radius:2;color:colors.field
-            Rectangle{width:parent.width*Math.max(0,Math.min(1,card.remaining));height:parent.height;radius:2;color:card.critical?colors.warningText:colors.accentColor
-                Behavior on width {enabled:card.animated&&colors.motionAllowed;NumberAnimation{duration:160}}
-            }
+            Rectangle{objectName:"notificationTimerStrip";width:parent.width*countdown.fraction;height:parent.height;radius:2;color:card.critical?colors.warningText:colors.accentColor}
         }
         QQC2.Button {
             id:cardAction

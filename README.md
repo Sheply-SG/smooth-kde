@@ -11,7 +11,7 @@ Smooth KDE brings configurable islands, an animated application dock, an integra
 
 ## Interface
 
-The screenshots were captured in an isolated native Plasma Viewer running development build 0.32.2 with synthetic app names, metrics and media. They demonstrate the UI retained by this public release, not a user's desktop or captures of 0.32.7.
+The screenshots were captured in an isolated native Plasma Viewer running development build 0.32.2 with synthetic app names, metrics and media. They demonstrate the UI retained by this public release, not a user's desktop or captures of 0.32.9.
 
 ![Dark panel with synthetic apps and system metrics](docs/screenshots/panel-dark.png)
 ![Light panel](docs/screenshots/panel-light.png)
@@ -46,4 +46,7 @@ The panel uses local native APIs. Optional data sources require explicit setting
 GPL-3.0-only; original GPL, MIT/Apache component and KDE attribution plus OFL font notices are preserved in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Contributions, reproducible bugs and translation corrections are welcome.
 
 ### Upgrade safeguard
-Version 0.32.7 refreshes only Smooth QML/JS source timestamps to prevent stale Qt compiled code on upgrade. Direct KPackage upgrades require the scoped helper in [QML-CACHE-REFRESH.md](QML-CACHE-REFRESH.md); no shared cache deletion.
+Version 0.32.9 refreshes only Smooth QML/JS source timestamps to prevent stale Qt compiled code on upgrade. Direct KPackage upgrades require the scoped helper in [QML-CACHE-REFRESH.md](QML-CACHE-REFRESH.md); no shared cache deletion.
+
+### Optional KWin integration
+The optional standard compositor-evidence script and matching ABI-specific receiver are disabled by default. It shares only an aggregate fullscreen/desktop enum through local D-Bus. See [manual setup](kwin-focus/README.md), with native KDE popups as fallback.

@@ -12,6 +12,7 @@ Item {
     property string appRules:"{}"
     property string bannerRules:"{}"
     property bool quiet:false
+    property bool compositorEvidence:false
     property bool animated:true
     property int durationSeconds:15
     property string placement:"top-right"
@@ -23,7 +24,9 @@ Item {
     readonly property bool nativeDnd:Notifications.Server.inhibited||nativeSettings.notificationsInhibitedByApplication||
         (nativeSettings.inhibitNotificationsWhenScreensMirrored&&nativeSettings.screensMirrored)||
         (Number.isFinite(nativeSettings.notificationsInhibitedUntil?.getTime())&&nativeSettings.notificationsInhibitedUntil.getTime()>Date.now())
-    readonly property bool permitted:Logic.allowed(lockProbe.item?.stateValue??"unknown",fullscreenProbe.item?.stateValue??"unknown",nativeDnd,Notifications.Server.valid,quiet)
+    readonly property string bridgeReadiness:!compositorEvidence?"disabled":!Object.keys(prefs).length?"inactive":focusBridge.status===Loader.Error?"unavailable":focusBridge.item?.readiness??"waiting"
+    readonly property string fullscreenEvidence:Logic.fullscreenEvidence(compositorEvidence,fullscreenProbe.item?.stateValue??"unknown",focusBridge.item?.evidence??"unknown")
+    readonly property bool permitted:Logic.allowed(lockProbe.item?.stateValue??"unknown",fullscreenEvidence,nativeDnd,Notifications.Server.valid,quiet)
     readonly property string guardState:permitted?"ready":nativeDnd||quiet?"quiet":"unavailable"
     property var known:[]
     property bool hasBaseline:false
@@ -44,6 +47,7 @@ Item {
     Connections{target:nativeSettings;function onSettingsChanged(){controller.reset()}}
     Loader{id:lockProbe;active:true;source:"NotificationBannerLock.qml"}
     Loader{id:fullscreenProbe;active:true;source:"NotificationBannerFullscreen.qml";onLoaded:item.ownScreen=Qt.binding(()=>controller.screenGeometry)}
+    Loader{id:focusBridge;active:controller.compositorEvidence&&Object.keys(controller.prefs).length>0;source:"FocusBridge.qml";onLoaded:item.receiverEnabled=true}
     Notifications.Notifications{
         id:history;showExpired:false;showDismissed:false;showJobs:false;showAddedDuringInhibition:false
         sortMode:Notifications.Notifications.SortByDate;sortOrder:Qt.DescendingOrder
@@ -117,7 +121,7 @@ Item {
         if(current)return
         for(const row of rows){
             const candidate=eligible(row.index,row.record)
-            if(candidate){current=candidate;shownAt=timeNow;break}
+            if(candidate){shownAt=timeNow;current=candidate;break}
         }
     }
     function invoke(w){
@@ -149,7 +153,8 @@ Item {
             appName:controller.current?.name??"";iconName:controller.current?.icon??"dialog-information"
             title:controller.current?.title??"";body:controller.current?.body??""
             critical:controller.current?.critical??false;hasDefault:!!controller.current?.target
-            animated:controller.animated;remaining:controller.current?Math.max(0,Math.min(1,(controller.shownAt+controller.duration-controller.timeNow)/controller.duration)):0
+            animated:controller.animated;countingDown:controller.showing;countdownMs:controller.duration;remaining:controller.current?Math.max(0,Math.min(1,(controller.shownAt+controller.duration-controller.timeNow)/controller.duration)):0
+            onExpired:controller.clear()
             onDismiss:controller.clear()
             onActivate:w=>controller.invoke(w)
         }
